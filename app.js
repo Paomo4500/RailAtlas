@@ -73,9 +73,25 @@
   function seriesId(id) {
     return seriesBySlug[id] ? id : modelBySlug[id] ? modelBySlug[id].sr : null;
   }
+  function resolveSeriesTarget(slug, variant) {
+    var legacy = (RA.legacySeries || {})[slug] || [];
+    var model = modelBySlug[variant];
+    if (model && (model.sr === slug || legacy.includes(model.sr))) return model.sr;
+    return seriesBySlug[slug] ? slug : legacy[0] || slug;
+  }
+  function migrateFavoriteEntries(list) {
+    return list.flatMap(function (item, i) {
+      var id = typeof item === 'string' ? item : item && item.id;
+      var time = Number(item && item.addedAt) || i + 1;
+      var legacy = (RA.legacySeries || {})[id];
+      var ids = typeof item === 'string' && modelBySlug[id] ? [modelBySlug[id].sr] : legacy || [id];
+      return ids.map(function (entry) { return { id: entry, addedAt: time }; });
+    });
+  }
   function favorites() {
     var seen = {};
-    return readList(FAV).map(function (item, i) {
+    var list = hasStoredList(FAV) ? readList(FAV) : migrateFavoriteEntries(readList('railatlas-favorites'));
+    return list.map(function (item, i) {
       var id = seriesId(typeof item === 'string' ? item : item && item.id);
       return { id: id, addedAt: Number(item && item.addedAt) || i + 1 };
     }).sort(function (a, b) { return b.addedAt - a.addedAt; }).filter(function (item) {
@@ -112,7 +128,7 @@
     return RA.models.map(function (m) {
       var s = seriesBySlug[m.sr];
       var primary = [m.c, m.n, m.s].map(compact);
-      var alternate = [m.e].concat(m.al || [], s ? [s.n, s.e] : []).map(compact).filter(Boolean);
+      var alternate = [m.e].concat(m.al || [], s ? [s.n, s.e].concat(s.familyNames || []) : []).map(compact).filter(Boolean);
       var entities = (m.mf || []).flatMap(function (x) {
         var entity = RA.manufacturers.find(function (v) { return v.s === x[0]; });
         return [x[1], x[2], entity && entity.a, entity && entity.n];
@@ -125,7 +141,7 @@
       if (primary.includes(needle)) { score = 0; reason = '型号 / 正式名称'; }
       else if (primary.some(function (v) { return v.startsWith(needle); })) { score = 1; reason = '型号匹配'; }
       else if (primary.some(function (v) { return v.includes(needle); })) { score = 2; reason = '名称匹配'; }
-      else if (alternate.some(function (v) { return v.includes(needle); })) { score = 3; reason = '系列 / 别名'; }
+      else if (alternate.some(function (v) { return v.includes(needle); })) { score = 3; reason = '车型 / 别名'; }
       else if (entities.some(function (v) { return v.includes(needle); })) { score = 4; reason = '制造商 / 运营商'; }
       else if (terms.length > 1 && terms.every(function (term) { return primary.concat(alternate, entities).some(function (v) { return v.includes(term); }); })) { score = 5; reason = '组合匹配'; }
       else if (needle.length >= 4 && primary.concat(alternate).some(function (v) {
@@ -166,6 +182,10 @@
     return 'emu';
   }
   var memoryLists = {};
+  function hasStoredList(key) {
+    if (Object.prototype.hasOwnProperty.call(memoryLists, key)) return true;
+    try { return localStorage.getItem(key) !== null; } catch (e) { return false; }
+  }
   function readList(key) {
     if (Object.prototype.hasOwnProperty.call(memoryLists, key)) return memoryLists[key];
     try {
@@ -177,7 +197,7 @@
     memoryLists[key] = list;
     try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) { /* file:// 下可能被禁用 */ }
   }
-  var FAV = 'railatlas-favorites';
+  var FAV = 'railatlas-favorites-v2';
   var CMP = 'railatlas-compare';
 
   function icon(name) {
@@ -259,15 +279,13 @@
   function specTable(m) {
     var tpl = templateOf(m.cat);
     var defs = RA.specDefs.filter(function (d) { return d.a === 'all' || String(d.a).split(',').includes(tpl); });
-    var html = '<p class="muted">缺失数据不作估算；原始资料说明随参数保留。</p>';
+    var html = '';
     GROUP_ORDER.forEach(function (group) {
       var items = defs.filter(function (d) { return d.g === group; });
       if (!items.length) return;
       html += '<section class="spec-section"><h3>' + GROUP_NAMES[group] + '</h3><table class="technical-specs"><tbody>' + items.map(function (d) {
-        var v = m.sp && m.sp[d.k], value = specText(m, d.k, d.u);
-        var status = v && v[v.length - 1];
-        var note = v && v.length > 2 ? v[1] : '';
-        return '<tr><th scope="row">' + esc(d.n) + '</th><td>' + (value ? esc(value.text) + (value.unit ? '<span class="unit">' + esc(value.unit) + '</span>' : '') : '<span class="na">暂无数据</span>') + (note ? '<small>' + esc(note) + '</small>' : '') + (value ? '<small>' + (status === 'verified' ? '原始资料标注：已核实' : '公开资料，待核实') + '</small>' : '') + '</td></tr>';
+        var value = specText(m, d.k, d.u);
+        return '<tr><th scope="row">' + esc(d.n) + '</th><td>' + (value ? esc(value.text) + (value.unit ? '<span class="unit">' + esc(value.unit) + '</span>' : '') : '<span class="na">—</span>') + '</td></tr>';
       }).join('') + '</tbody></table></section>';
     });
     return html;
@@ -275,7 +293,7 @@
 
   function galleryHtml(m) {
     var photos = m.md || [];
-    if (!photos.length) return '<div class="notice"><div>暂无该车型的授权照片。页面不显示示意图，也不使用其它车型的照片替代。</div></div>';
+    if (!photos.length) return '<div class="notice"><div>暂无照片</div></div>';
     var cats = {};
     photos.forEach(function (p) { var k = p[8] || 'exterior'; cats[k] = (cats[k] || 0) + 1; });
     var filters = '<button type="button" class="gfilter" data-gfilter="all" data-on="true">全部 <span>' + photos.length + '</span></button>';
@@ -326,7 +344,7 @@
       '<section class="home-search">' + searchForm() + '</section>' +
       '<section class="home-discover"><div class="section-head"><h2>发现车型</h2></div>' +
       '<div class="vehicle-grid" id="discover-grid">' + cards + '</div>' +
-      '<div class="discover-status" id="discover-status">' + (discoverShown < discoverOrder.length ? '继续向下滚动加载更多' : '已浏览全部车型系列') + '</div>' +
+      '<div class="discover-status" id="discover-status">' + (discoverShown < discoverOrder.length ? '继续向下滚动加载更多' : '已浏览全部车型') + '</div>' +
       '</section></div></div>';
   }
 
@@ -364,8 +382,8 @@
       '<label class="field"><span>车辆类型</span><select class="select" name="type">' + tOpts + '</select></label>' +
       '<label class="field"><span>速度分类</span><select class="select" name="speed" aria-describedby="speed-classification-note">' + speedOpts + '</select></label>' +
       ((country || type || speed) ? '<a class="btn btn-sm" href="#/explore">清除筛选</a>' : '') + '</form>' +
-      '<p class="explore-speed-note muted" id="speed-classification-note">按具体型号的最高运营速度分类，显示包含匹配型号的系列。</p>' +
-      '<div class="explore-result-head"><span class="result-count" role="status">共 <b>' + items.length + '</b> 个车型系列</span></div>' +
+      '<p class="explore-speed-note muted" id="speed-classification-note">按车型的最高运营速度分类。</p>' +
+      '<div class="explore-result-head"><span class="result-count" role="status">共 <b>' + items.length + '</b> 款车型</span></div>' +
       (items.length ? '<div class="vehicle-grid">' + items.map(function (s) { return seriesCard(s, speed ? matchingModels[s.s] : null); }).join('') + '</div>' :
         '<div class="empty"><h3>暂无符合条件的车型</h3><p>请选择其他国家、车辆类型或速度。</p><a class="btn btn-sm" href="#/explore">清除筛选</a></div>') + '</div></div>';
   }
@@ -421,29 +439,29 @@
     }).join('') + '</nav>' : '';
     var metrics = [
       ['最高运营速度', specText(m, 'speed_operating', 'km/h')],
-      [m.cat === 'freight-wagon' ? '载重量' : '持续功率', specText(m, m.cat === 'freight-wagon' ? 'payload_t' : 'power_total', m.cat === 'freight-wagon' ? 't' : 'kW')],
+      [m.cat === 'freight-wagon' ? '载重量' : '功率', specText(m, m.cat === 'freight-wagon' ? 'payload_t' : 'power_total', m.cat === 'freight-wagon' ? 't' : 'kW')],
       ['整备质量', specText(m, 'mass_t', 't')],
     ];
     var relatedIds = variants.flatMap(function (v) { return v.rel || []; }).map(seriesId).filter(Boolean);
     var related = RA.series.filter(function (x) { return x.s !== s.s && relatedIds.includes(x.s); });
     return '<div class="page series-page"><div class="wrap">' +
       '<nav class="crumbs"><a href="#/">首页</a><a href="#/vehicles">车型数据库</a><span>' + esc(s.n) + '</span></nav>' +
-      '<header class="series-head"><h1>' + esc(s.n) + '</h1><p class="series-summary">' + esc(s.sm) + '</p><div class="series-meta"><span>' + esc(s.cn) + '</span><span>' + esc(s.cat) + '</span><span>' + variants.length + ' 个型号</span></div></header>' + (s.hi ? '<section class="series-history prose-block"><h2>系列发展</h2><p>' + esc(s.hi) + '</p></section>' : '') + tabs +
+      '<header class="series-head"><h1>' + esc(s.n) + '</h1><p class="series-summary">' + esc(s.sm) + '</p><div class="series-meta"><span>' + esc(s.cn) + '</span><span>' + esc(s.cat) + '</span><span>' + variants.length + ' 个型号</span></div></header>' + (s.hi ? '<section class="series-history prose-block"><h2>发展历史</h2><p>' + esc(s.hi) + '</p></section>' : '') + tabs +
       '<section class="variant-block" data-variant="' + esc(m.s) + '"><div class="variant-title"><div><div class="mono variant-code">' + esc(m.c) + '</div><h2>' + esc(m.n) + '</h2></div>' +
       '<div class="variant-actions"><button type="button" class="btn btn-sm" data-fav="' + esc(m.sr) + '">' + icon('bookmark') + ' 收藏</button><button type="button" class="btn btn-sm" data-compare="' + esc(m.s) + '">' + icon('compare') + ' 加入对比</button></div></div>' +
       '<div class="variant-hero"><figure class="hero-photo">' + (main
         ? '<button type="button" class="hero-photo-open" data-lightbox="0"><img id="hero-photo-img" src="' + esc(main[0]) + '" alt="' + esc(m.n) + '"></button><figcaption id="hero-photo-credit">' + esc([main[3], main[4]].filter(Boolean).join(' · ')) + '</figcaption>'
-        : '<span class="media-empty media-empty-lg">' + esc(m.c) + '</span><figcaption>暂无该型号的授权照片</figcaption>') + '</figure>' + (thumbs ? '<div class="hero-thumbs">' + thumbs + '</div>' : '') + '</div>' +
+        : '<span class="media-empty media-empty-lg">' + esc(m.c) + '</span><figcaption>暂无照片</figcaption>') + '</figure>' + (thumbs ? '<div class="hero-thumbs">' + thumbs + '</div>' : '') + '</div>' +
       '<div class="key-metrics">' + metrics.map(function (x) {
-        return '<div class="key-metric"><span>' + x[0] + '</span>' + (x[1] ? '<strong>' + esc(x[1].text) + '<em>' + esc(x[1].unit) + '</em></strong>' : '<strong class="na-text">暂无数据</strong>') + '</div>';
+        return '<div class="key-metric"><span>' + x[0] + '</span>' + (x[1] ? '<strong>' + esc(x[1].text) + '<em>' + esc(x[1].unit) + '</em></strong>' : '<strong class="na-text">—</strong>') + '</div>';
       }).join('') + '</div>' +
       '<div class="meta-chips"><span class="tag tag-status">' + esc(STATUS[m.st] || m.st) + '</span>' + (m.ct || []).map(function (c) { return '<span class="tag">' + esc(countryName[c[0]] || '') + '</span>'; }).join('') + '</div></section>' +
       '<section class="series-section"><div class="section-head"><h2>简介</h2></div><div class="prose-block"><p>' + esc(m.ov || m.sm) + '</p></div>' + (m.dv ? '<div class="prose-block"><p>' + esc(m.dv) + '</p></div>' : '') + (m.ft ? '<div class="prose-block"><p>' + esc(m.ft) + '</p></div>' : '') + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>技术参数</h2></div>' + specTable(m) + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>制造与运营</h2></div><div class="info-grid">' +
-      '<div class="info-card"><h4>制造商</h4><p>' + esc((m.mf || []).map(function (x) { return x[1]; }).join('、') || '暂无数据') + '</p></div>' +
-      '<div class="info-card"><h4>运营商</h4><p>' + esc((m.op || []).map(function (x) { return x[0]; }).join('、') || '暂无数据') + '</p></div>' +
-      '<div class="info-card"><h4>投入运营</h4><p>' + (m.iy ? m.iy + ' 年' : '暂无数据') + '</p></div></div></section>' +
+      '<div class="info-card"><h4>制造商</h4><p>' + esc((m.mf || []).map(function (x) { return x[1]; }).join('、') || '—') + '</p></div>' +
+      '<div class="info-card"><h4>运营商</h4><p>' + esc((m.op || []).map(function (x) { return x[0]; }).join('、') || '—') + '</p></div>' +
+      '<div class="info-card"><h4>投入运营</h4><p>' + (m.iy ? m.iy + ' 年' : '—') + '</p></div></div></section>' +
       '<section class="series-section"><div class="section-head"><h2>图片</h2></div>' + galleryHtml(m) + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>参考资料</h2></div>' + ((m.sc && m.sc.length) ? '<ul class="source-list">' + m.sc.map(function (x) { return '<li>' + (x[2] ? '<a href="' + esc(x[2]) + '" target="_blank" rel="noopener noreferrer">' + esc(x[0]) + '</a>' : '<span>' + esc(x[0]) + '</span>') + '<span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>' : '<p class="muted">暂无参考资料。</p>') + '</section>' +
       (related.length ? '<section class="series-section"><div class="section-head"><h2>相关车型</h2></div><div class="vehicle-grid">' + related.map(seriesCard).join('') + '</div></section>' : '') +
@@ -467,12 +485,12 @@
           if (onlyDiff && same) return '';
           visibleRows++;
           return '<tr data-difference="' + diff + '"><th scope="row">' + esc(d.n) + '</th>' + vals.map(function (v) {
-            return '<td data-diff="' + (diff && !!v) + '">' + (v ? esc(v.text) + (v.unit ? '<span class="cmp-unit">' + esc(v.unit) + '</span>' : '') : '<span class="na">暂无数据</span>') + '</td>';
+            return '<td data-diff="' + (diff && !!v) + '">' + (v ? esc(v.text) + (v.unit ? '<span class="cmp-unit">' + esc(v.unit) + '</span>' : '') : '<span class="na">—</span>') + '</td>';
           }).join('') + '</tr>';
         }).join('');
         return groupRows ? '<tr class="comparison-group"><th scope="rowgroup">' + esc(GROUP_NAMES[group]) + '</th><td colspan="' + models.length + '"></td></tr>' + groupRows : '';
       }).join('');
-      content = '<div class="compare-controls"><label class="switch-row"><input type="checkbox" id="only-differences"' + (onlyDiff ? ' checked' : '') + '><span>仅看差异</span></label><p class="muted">灰底标出已知差异；缺失数据不判定为技术差异。</p></div>' +
+      content = '<div class="compare-controls"><label class="switch-row"><input type="checkbox" id="only-differences"' + (onlyDiff ? ' checked' : '') + '><span>仅看差异</span></label></div>' +
         '<div class="comparison-scroll" tabindex="0" role="region" aria-label="车型参数对比，可横向滚动"><table class="comparison"><thead><tr><th scope="col">参数</th>' + models.map(function (m) {
           return '<th scope="col"><a href="#/series/' + encodeURIComponent(m.sr) + '?variant=' + encodeURIComponent(m.s) + '">' + esc(m.c) + '</a><span>' + esc(m.n) + '</span><button type="button" class="cmp-remove" data-compare-remove="' + esc(m.s) + '" aria-label="移除 ' + esc(m.c) + '">移除</button></th>';
         }).join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
@@ -489,11 +507,11 @@
       (items.length ? '<div class="favorite-list">' + items.map(function (item) {
         var s = seriesBySlug[item.id];
         return '<article class="favorite-row"><a href="#/series/' + encodeURIComponent(s.s) + '"><div class="favorite-thumb">' + (s.ct ? '<img src="' + esc(s.ct) + '" alt="" loading="lazy">' : '<span>暂无照片</span>') + '</div><div><h2>' + esc(s.n) + '</h2><p class="muted">' + esc(seriesCountries(s).map(function (id) { return countryName[id]; }).join(' / ')) + '</p></div></a><button class="btn btn-sm" type="button" data-fav="' + esc(s.s) + '">取消收藏</button></article>';
-      }).join('') + '</div>' : '<div class="empty"><h3>还没有收藏车型系列</h3><p>在车型详情页点击收藏。</p><a class="btn btn-sm" href="#/vehicles">浏览车型数据库</a></div>') + '</div></div>';
+      }).join('') + '</div>' : '<div class="empty"><h3>还没有收藏车型</h3><p>在车型详情页点击收藏。</p><a class="btn btn-sm" href="#/vehicles">浏览车型数据库</a></div>') + '</div></div>';
   }
 
   function pageAbout() {
-    return '<div class="page"><div class="wrap"><header class="db-head"><h1>关于</h1></header><div class="prose-block"><p>RailAtlas 是一个铁路车辆百科数据库，收录中国与德国铁路的主要车型，按国家、类型、制造商与运营商统一检索。</p><p>本文件为单文件本地版：数据、样式与脚本全部内联，无需安装或登录。实车照片来自 Wikimedia Commons，需要网络加载；照片来源与许可证保留在车型详情中。现有资料尚未全部核实，缺失参数不作估算。</p></div></div></div>';
+    return '<div class="page"><div class="wrap"><header class="db-head"><h1>关于</h1></header><div class="prose-block"><p>RailAtlas 是一个铁路车辆百科数据库，收录中国与德国铁路的主要车型，按国家、类型、制造商与运营商统一检索。</p><p>实车照片来自 Wikimedia Commons，照片来源与许可证可在车型详情中查看。</p></div></div></div>';
   }
 
   function notFound() {
@@ -540,8 +558,8 @@
       var on = ids.includes(seriesId(b.dataset.fav));
       b.dataset.on = String(on);
       b.setAttribute('aria-pressed', String(on));
-      b.setAttribute('aria-label', on ? '取消收藏系列' : '收藏系列');
-      if (!b.classList.contains('card-action')) b.innerHTML = icon('bookmark') + (b.closest('.favorite-row') ? ' 取消收藏' : on ? ' 已收藏' : ' 收藏系列');
+      b.setAttribute('aria-label', on ? '取消收藏' : '收藏车型');
+      if (!b.classList.contains('card-action')) b.innerHTML = icon('bookmark') + (b.closest('.favorite-row') ? ' 取消收藏' : on ? ' 已收藏' : ' 收藏车型');
     });
     var cmps = comparisons();
     document.querySelectorAll('[data-compare]').forEach(function (b) {
@@ -783,7 +801,16 @@
     else if (path === '/compare') { body = pageCompare(params); active = '/compare'; }
     else if (path === '/about') body = pageAbout();
     else if ((match = path.match(/^\/series\/([^/]+)$/))) {
-      try { body = pageSeries(decodeURIComponent(match[1]), params); } catch (e) { body = notFound(); }
+      try {
+        var requested = decodeURIComponent(match[1]);
+        var resolved = resolveSeriesTarget(requested, params.get('variant'));
+        if (resolved !== requested) {
+          path = '/series/' + encodeURIComponent(resolved);
+          raw = '#' + path + (parts[1] ? '?' + parts[1] : '');
+          history.replaceState(null, '', raw);
+        }
+        body = pageSeries(resolved, params);
+      } catch (e) { body = notFound(); }
       active = '/vehicles';
     } else body = notFound();
     currentRoute = raw;
@@ -809,7 +836,7 @@
     discoverShown += next.length;
     grid.insertAdjacentHTML('beforeend', next.map(seriesCard).join(''));
     if (discoverShown >= discoverOrder.length) {
-      status.textContent = '已浏览全部 ' + discoverOrder.length + ' 个车型系列';
+      status.textContent = '已浏览全部 ' + discoverOrder.length + ' 款车型';
       if (discoverObserver) discoverObserver.disconnect();
     } else requestAnimationFrame(checkDiscoverPosition);
   }
@@ -852,7 +879,7 @@
       else list.unshift({ id: id, addedAt: Date.now() });
       writeList(FAV, list);
       if (location.hash === '#/favorites') render(true); else syncBadges();
-      toast(removed ? '已取消收藏' : '已收藏整个车型系列', removed ? function () {
+      toast(removed ? '已取消收藏' : '已收藏整款车型', removed ? function () {
         var restored = favorites().filter(function (x) { return x.id !== id; });
         restored.push(removed);
         writeList(FAV, restored);
