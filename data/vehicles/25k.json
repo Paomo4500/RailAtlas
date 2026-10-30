@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "25k",
+    "c": "25K",
+    "n": "25K 型铁路客车",
+    "e": "Type 25K Passenger Coach",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆（按编组连挂运用）",
+    "iy": 1997,
+    "pf": null,
+    "sm": "25 型客车中的 140 km/h 级子型，为 1997 年铁路第一次大提速研制，是快速列车的主力车种。",
+    "ov": "25K 型客车是按 140 km/h 构造速度设计的 25 型客车子型，采用 209HS、CW-2、SW-160 等转向架，主要用于快速旅客列车。",
+    "dv": "为配合 1997 年铁路第一次大提速研制，1996 年起生产，1997 年起投入运用。2000 年代后部分运用被 25T 与动车组替代，仍有大量车辆在快速列车中运用。",
+    "ft": "车体长 25.5 m，采用 140 km/h 级转向架与 104 型空气制动机，车内配置空调与电热采暖，由发电车集中供电。",
+    "rl": "属 25 型客车系列，速度等级介于 25G（120 km/h）与 25T（160 km/h）之间，与二者共同构成 25 型客车的完整速度梯度。",
+    "fam": "25 型铁路客车",
+    "sr": "25k",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-puzhen",
+        "中车南京浦镇车辆有限公司",
+        "中车浦镇",
+        "主要生产单位"
+      ],
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "主要生产单位"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "主要生产单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1997
+      ]
+    ],
+    "al": [
+      "25K",
+      "25k",
+      "YZ25K",
+      "快速列车",
+      "25型客车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单辆（按编组连挂运用）"
+      ],
+      "bogie": [
+        "SW-160 / CW-200 / SW-220K"
+      ],
+      "length_mm": [
+        25500
+      ],
+      "width_mm": [
+        3105
+      ],
+      "height_mm": [
+        4433
+      ],
+      "mass_t": [
+        45
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        140
+      ],
+      "braking_system": [
+        "104 / F8 型电空制动、防滑器、盘形制动"
+      ],
+      "seats": [
+        "硬座 112–118／硬卧 60–66／软卧 36"
+      ],
+      "seat_classes": [
+        "硬座、硬卧、软卧、餐车等"
+      ],
+      "interior": [
+        "按车种分为硬座车、硬卧车、软卧车、餐车、行李车等"
+      ],
+      "accessibility": [
+        "原设计无无障碍设施"
+      ],
+      "facilities": [
+        "空调、电热采暖、发电车集中供电"
+      ],
+      "train_supply": [
+        "AC 380 V / DC 600 V"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dezhou_Railway_Station_platform_2014-04-03_01.JPG/1280px-Dezhou_Railway_Station_platform_2014-04-03_01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dezhou_Railway_Station_platform_2014-04-03_01.JPG/500px-Dezhou_Railway_Station_platform_2014-04-03_01.JPG",
+        "Dezhou Railway Station platform 2014-04-03 01",
+        "Siyuwj",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Dezhou_Railway_Station_platform_2014-04-03_01.JPG",
+        "2014-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/201608_T306_at_Nanchangxi_Station.jpg/1280px-201608_T306_at_Nanchangxi_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/201608_T306_at_Nanchangxi_Station.jpg/500px-201608_T306_at_Nanchangxi_Station.jpg",
+        "201608 T306 at Nanchangxi Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201608_T306_at_Nanchangxi_Station.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/201609_T116_departs_from_Wuxi_Station.jpg/1280px-201609_T116_departs_from_Wuxi_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/201609_T116_departs_from_Wuxi_Station.jpg/500px-201609_T116_departs_from_Wuxi_Station.jpg",
+        "201609 T116 departs from Wuxi Station",
+        "MNXANL This photo was taken with Sony NEX-5N",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_T116_departs_from_Wuxi_Station.jpg",
+        "2016",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/201705_Coaches_of_T101_at_Shangrao_Station.jpg/1280px-201705_Coaches_of_T101_at_Shangrao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/201705_Coaches_of_T101_at_Shangrao_Station.jpg/500px-201705_Coaches_of_T101_at_Shangrao_Station.jpg",
+        "201705 Coaches of T101 at Shangrao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_Coaches_of_T101_at_Shangrao_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Platform_3_of_Haining_Railway_Station.JPG/1280px-Platform_3_of_Haining_Railway_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Platform_3_of_Haining_Railway_Station.JPG/500px-Platform_3_of_Haining_Railway_Station.JPG",
+        "Platform 3 of Haining Railway Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Platform_3_of_Haining_Railway_Station.JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/201510_T206_and_G7364_at_SHA.JPG/1280px-201510_T206_and_G7364_at_SHA.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/201510_T206_and_G7364_at_SHA.JPG/500px-201510_T206_and_G7364_at_SHA.JPG",
+        "201510 T206 and G7364 at SHA",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201510_T206_and_G7364_at_SHA.JPG",
+        "2015-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nanchang_Railway_Station_20150315_124635.jpg/1280px-Nanchang_Railway_Station_20150315_124635.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nanchang_Railway_Station_20150315_124635.jpg/500px-Nanchang_Railway_Station_20150315_124635.jpg",
+        "Nanchang Railway Station 20150315 124635",
+        "Qa003qa003",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Nanchang_Railway_Station_20150315_124635.jpg",
+        "2015-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/201907_Coaches_of_T236_at_Changzhou_Station.jpg/1280px-201907_Coaches_of_T236_at_Changzhou_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/201907_Coaches_of_T236_at_Changzhou_Station.jpg/500px-201907_Coaches_of_T236_at_Changzhou_Station.jpg",
+        "201907 Coaches of T236 at Changzhou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201907_Coaches_of_T236_at_Changzhou_Station.jpg",
+        "2019-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/HXD3D-0539_Locomotive_dragging_Double_Decker_25K_coach_%28K1001%2C_-4%29_Approaching_Yinzhen_Railway_Station%2C_Mar_1_2024.jpg/1280px-HXD3D-0539_Locomotive_dragging_Double_Decker_25K_coach_%28K1001%2C_-4%29_Approaching_Yinzhen_Railway_Station%2C_Mar_1_2024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/HXD3D-0539_Locomotive_dragging_Double_Decker_25K_coach_%28K1001%2C_-4%29_Approaching_Yinzhen_Railway_Station%2C_Mar_1_2024.jpg/500px-HXD3D-0539_Locomotive_dragging_Double_Decker_25K_coach_%28K1001%2C_-4%29_Approaching_Yinzhen_Railway_Station%2C_Mar_1_2024.jpg",
+        "HXD3D-0539 Locomotive dragging Double Decker 25K coach (K1001, -4) Approaching Yinzhen Railway Station, Mar 1 ",
+        "P. K. Koo",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD3D-0539_Locomotive_dragging_Double_Decker_25K_coach_(K1001,_-4)_Approaching_Yinzhen_Railway_Station,_Mar_1_2024.jpg",
+        "2024-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Guilin_China_%2811352908254%29.jpg/1280px-Guilin_China_%2811352908254%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Guilin_China_%2811352908254%29.jpg/500px-Guilin_China_%2811352908254%29.jpg",
+        "Guilin China (11352908254)",
+        "Clay Gilliland",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Guilin_China_(11352908254).jpg",
+        "2013-10",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《铁道车辆》期刊",
+        "中车四方车辆研究所",
+        ""
+      ],
+      [
+        "国家铁路局铁路技术标准（TB/T 系列）",
+        "国家铁路局",
+        ""
+      ],
+      [
+        "车型介绍与技术参数",
+        "中车长客",
+        "https://www.crrcgc.cc/cccl/2017-11/08/article_52D30819DE2242E2959146A57186C44C.html"
+      ]
+    ],
+    "rel": [
+      "25g",
+      "25t"
+    ]
+  },
+  "series": {
+    "s": "25k",
+    "n": "25K 型铁路客车",
+    "e": "Type 25K Passenger Coach",
+    "cn": "中国",
+    "cat": "铁路客车",
+    "sm": "25 型客车中的 140 km/h 级子型，为 1997 年铁路第一次大提速研制，是快速列车的主力车种。",
+    "hi": "为配合 1997 年铁路第一次大提速研制，1996 年起生产，1997 年起投入运用。2000 年代后部分运用被 25T 与动车组替代，仍有大量车辆在快速列车中运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dezhou_Railway_Station_platform_2014-04-03_01.JPG/500px-Dezhou_Railway_Station_platform_2014-04-03_01.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dezhou_Railway_Station_platform_2014-04-03_01.JPG/1280px-Dezhou_Railway_Station_platform_2014-04-03_01.JPG",
+    "ms": [
+      "25k"
+    ],
+    "ft": false,
+    "family": "coach-25",
+    "familyNames": [
+      "25 型客车系列",
+      "Type 25 Coach Series"
+    ]
+  }
+}

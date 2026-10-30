@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-612",
+    "c": "BR 612",
+    "n": "BR 612 型内燃摆式动车组",
+    "e": "DB Class 612 RegioSwinger",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "2 节编组",
+    "iy": 1998,
+    "pf": null,
+    "sm": "德国区域运输的柴油摆式动车组，最高运营速度 160 km/h，用于曲线较多的非电气化线路。",
+    "ov": "BR 612 是德国铁路的柴油摆式动车组，2 节编组，车体可在曲线上倾摆以提高通过速度，主要用于非电气化、曲线半径较小的区域线路。",
+    "dv": "1998 年起投入运用，接替老式 BR 628 等车型。因摆式系统维护成本较高，部分线路改用非摆式车辆，但 BR 612 仍在巴伐利亚、图林根等地运用。",
+    "ft": "两节车厢各设柴油机与液力传动装置，具备倾摆控制；车内设一等座、二等座和多用途区域。",
+    "rl": "与 ICE T、ICE TD 同属摆式列车技术路线，但定位为区域运输；接替 BR 628 的部分任务。",
+    "fam": "德国区域动车组",
+    "sr": "br-612",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1998
+      ]
+    ],
+    "al": [
+      "BR 612",
+      "RegioSwinger",
+      "612 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 节编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油液力传动"
+      ],
+      "braking_system": [
+        "空气制动、液力制动、磁轨制动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "power_total": [
+        1120
+      ],
+      "power_unit": [
+        560
+      ],
+      "seats": [
+        146
+      ],
+      "facilities": [
+        "空调、旅客信息系统、自行车区域"
+      ],
+      "mass_t": [
+        98
+      ],
+      "interior": [
+        "两辆动车固定编组，客室配有空调；车门位于每辆车靠中部区域"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经液力传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油液力传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20150525.Schiefe_Ebene_Lehrpfad.-068.jpg/1280px-20150525.Schiefe_Ebene_Lehrpfad.-068.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20150525.Schiefe_Ebene_Lehrpfad.-068.jpg/500px-20150525.Schiefe_Ebene_Lehrpfad.-068.jpg",
+        "20150525.Schiefe Ebene Lehrpfad.-068",
+        "Bybbisch94, Christian Gebhardt",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20150525.Schiefe_Ebene_Lehrpfad.-068.jpg",
+        "2015-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/20070306.Bahnbetriebswerk_Dresden-Altstadt.-012.jpg/1280px-20070306.Bahnbetriebswerk_Dresden-Altstadt.-012.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/20070306.Bahnbetriebswerk_Dresden-Altstadt.-012.jpg/500px-20070306.Bahnbetriebswerk_Dresden-Altstadt.-012.jpg",
+        "20070306.Bahnbetriebswerk Dresden-Altstadt.-012",
+        "Bybbisch94, Christian Gebhardt",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20070306.Bahnbetriebswerk_Dresden-Altstadt.-012.jpg",
+        "2007-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/20070306.Bahnbetriebswerk_Dresden-Altstadt.-011.jpg/1280px-20070306.Bahnbetriebswerk_Dresden-Altstadt.-011.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/20070306.Bahnbetriebswerk_Dresden-Altstadt.-011.jpg/500px-20070306.Bahnbetriebswerk_Dresden-Altstadt.-011.jpg",
+        "20070306.Bahnbetriebswerk Dresden-Altstadt.-011",
+        "Bybbisch94, Christian Gebhardt",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20070306.Bahnbetriebswerk_Dresden-Altstadt.-011.jpg",
+        "2007-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/03.07.19_Hof_Hbf_612463_%2848249757936%29.jpg/1280px-03.07.19_Hof_Hbf_612463_%2848249757936%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/03.07.19_Hof_Hbf_612463_%2848249757936%29.jpg/500px-03.07.19_Hof_Hbf_612463_%2848249757936%29.jpg",
+        "03.07.19 Hof Hbf 612463 (48249757936)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:03.07.19_Hof_Hbf_612463_(48249757936).jpg",
+        "2019-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/03.07.19_Hof_Hbf_612170_and_223064_%2848249758611%29.jpg/1280px-03.07.19_Hof_Hbf_612170_and_223064_%2848249758611%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/03.07.19_Hof_Hbf_612170_and_223064_%2848249758611%29.jpg/500px-03.07.19_Hof_Hbf_612170_and_223064_%2848249758611%29.jpg",
+        "03.07.19 Hof Hbf 612170 and 223064 (48249758611)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:03.07.19_Hof_Hbf_612170_and_223064_(48249758611).jpg",
+        "2019-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/28.05.17_Aulendorf_218.438_%2834436972383%29.jpg/1280px-28.05.17_Aulendorf_218.438_%2834436972383%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/28.05.17_Aulendorf_218.438_%2834436972383%29.jpg/500px-28.05.17_Aulendorf_218.438_%2834436972383%29.jpg",
+        "28.05.17 Aulendorf 218.438 (34436972383)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:28.05.17_Aulendorf_218.438_(34436972383).jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/25.05.17_Aulendorf_612.021_%2834885176531%29.jpg/1280px-25.05.17_Aulendorf_612.021_%2834885176531%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/25.05.17_Aulendorf_612.021_%2834885176531%29.jpg/500px-25.05.17_Aulendorf_612.021_%2834885176531%29.jpg",
+        "25.05.17 Aulendorf 612.021 (34885176531)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:25.05.17_Aulendorf_612.021_(34885176531).jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/33_Bf_Le-Dre_Gbf.jpg/1280px-33_Bf_Le-Dre_Gbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/33_Bf_Le-Dre_Gbf.jpg/500px-33_Bf_Le-Dre_Gbf.jpg",
+        "33 Bf Le-Dre Gbf",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:33_Bf_Le-Dre_Gbf.jpg",
+        "2006",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2018-Nahverkehr_im_Bahnhof_Leinefelde.jpg/1280px-2018-Nahverkehr_im_Bahnhof_Leinefelde.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2018-Nahverkehr_im_Bahnhof_Leinefelde.jpg/500px-2018-Nahverkehr_im_Bahnhof_Leinefelde.jpg",
+        "2018-Nahverkehr im Bahnhof Leinefelde",
+        "Simon-Martin",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2018-Nahverkehr_im_Bahnhof_Leinefelde.jpg",
+        "2018-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/612_054_in_T%C3%BCrkism%C3%BChle.jpg/1280px-612_054_in_T%C3%BCrkism%C3%BChle.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/612_054_in_T%C3%BCrkism%C3%BChle.jpg/500px-612_054_in_T%C3%BCrkism%C3%BChle.jpg",
+        "612 054 in Türkismühle",
+        "Maju43",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:612_054_in_T%C3%BCrkism%C3%BChle.jpg",
+        "2013-03",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Regio",
+        "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+      ],
+      [
+        "车型技术资料",
+        "Deutsches Kupferinstitut",
+        "https://kupfer.de/wp-content/uploads/2020/01/BahnEffizienz-1.pdf"
+      ],
+      [
+        "DB Regio Geschäftsbericht 2004，车型资料",
+        "DB Regio",
+        "https://www1.deutschebahn.com/resource/blob/1045420/58906c5dd6af3d280838c2bc1fc74e6b/2004_gb_dbregio_de-data.pdf"
+      ],
+      [
+        "Einsatzmerkblatt Baureihe 612",
+        "Deutsche Bahn",
+        "https://www.deutschebahn.com/resource/blob/12724088/d31703d851ccdbbde947fe32df0a6447/DB-612______08-2006-data.pdf"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-620",
+      "br-622",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-612",
+    "n": "BR 612 型内燃摆式动车组",
+    "e": "DB Class 612 RegioSwinger",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "德国区域运输的柴油摆式动车组，最高运营速度 160 km/h，用于曲线较多的非电气化线路。",
+    "hi": "1998 年起投入运用，接替老式 BR 628 等车型。因摆式系统维护成本较高，部分线路改用非摆式车辆，但 BR 612 仍在巴伐利亚、图林根等地运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20150525.Schiefe_Ebene_Lehrpfad.-068.jpg/500px-20150525.Schiefe_Ebene_Lehrpfad.-068.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20150525.Schiefe_Ebene_Lehrpfad.-068.jpg/1280px-20150525.Schiefe_Ebene_Lehrpfad.-068.jpg",
+    "ms": [
+      "br-612"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

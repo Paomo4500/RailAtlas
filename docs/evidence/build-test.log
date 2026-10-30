@@ -1,0 +1,37 @@
+PASS exact variant ranks first
+PASS partial model search finds related variants
+PASS English manufacturer alias is searchable
+PASS Chinese manufacturer search works
+PASS English name search works
+PASS minor typo is tolerated
+PASS related branding search works
+PASS unmatched search stays empty
+PASS series has correct primary class
+PASS all distinct models appear once in discovery
+PASS daily ordering policy can be changed independently
+PASS legacy model favorites remain independently saved
+PASS favorites are ordered by saved time
+PASS legacy family favorites retain every previously included model
+PASS new favorites do not expand again after individual cancellation
+PASS every original variant deep link resolves to its own page
+PASS all records have a unique independent page and correct photo
+PASS ICE generations appear separately in classification results
+PASS saved comparison validates IDs, uniqueness and limit
+PASS comparison renders full parameter definitions
+PASS explore country + type AND logic
+PASS unknown filters produce honest empty result
+22 logic checks passed.
+PASS all 59 detail pages render their stable ID, model name and source citations
+PASS photograph-free records render honest fallbacks even after all existing photos are completed
+PASS unknown detail route has a safe missing-page result
+PASS country, type and speed filters intersect correctly for every existing combination
+PASS legacy country-name filter links equal country-code links
+PASS speed boundaries and unknown speeds use operating speed, never design speed
+PASS each legacy series/variant deep link resolves to the same specific detail page
+PASS legacy family favorites preserve all members, timestamps and valid detail links
+PASS existing v2 favorites retain individual identities without expanding family entries
+PASS saved comparisons preserve existing IDs, discard invalid duplicates and respect three-item limit
+PASS blocked browser storage and malformed stored lists render without crashing
+PASS new in-memory model appears in search, classification, details, discovery and dynamic totals
+12 extended UI logic checks passed (59 existing detail pages; exhaustive filter combinations).
+BUILD PASS: 59 vehicles, 590 photos -> /Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas/dist/index.html

@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-185",
+    "c": "BR 185",
+    "n": "BR 185 型电力机车",
+    "e": "DB Class 185 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 2000,
+    "pf": null,
+    "sm": "庞巴迪 TRAXX 平台的多系统货运电力机车，最高运营速度 140 km/h，可跨境运行至周边国家。",
+    "ov": "BR 185 是庞巴迪 TRAXX 平台为德国铁路研制的多系统电力机车，采用 Bo-Bo 轴式与交流传动，持续功率 5,600 kW，可在德国、奥地利、瑞士、荷兰等国电网下运行。",
+    "dv": "1999 年起交付，逐步取代老式货运机车。此后派生出 BR 186（AC2）、BR 187（AC3，带最后一英里柴油动力）等型号，构成欧洲数量最大的机车家族之一。",
+    "ft": "机车采用 IGBT 变流器与异步牵引电机，具备再生制动与多制式受电能力；车体为模块化结构，便于按运用地区配置信号与供电设备。",
+    "rl": "属 TRAXX 平台，与 BR 186、BR 187 同族；是欧洲跨境货运的主力机型。",
+    "fam": "TRAXX 机车平台",
+    "sr": "br-185",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路货运公司",
+        2000
+      ]
+    ],
+    "al": [
+      "BR 185",
+      "TRAXX",
+      "185 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        18900
+      ],
+      "mass_t": [
+        84
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_unit": [
+        5600
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB / LZB / ETCS"
+      ],
+      "width_mm": [
+        2978
+      ],
+      "wheel_diameter": [
+        1250
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "power_total": [
+        5600
+      ],
+      "height_mm": [
+        "BR 185.1：4238／BR 185.2：4283"
+      ],
+      "tractive_effort_cont": [
+        "BR 185.1：265／BR 185.2：270"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/1280px-20250703_DB_Cargo_185118.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/500px-20250703_DB_Cargo_185118.jpg",
+        "20250703 DB Cargo 185118",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20250703_DB_Cargo_185118.jpg",
+        "2025",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/185_593_K%C3%B6ln_West.jpg/1280px-185_593_K%C3%B6ln_West.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/185_593_K%C3%B6ln_West.jpg/500px-185_593_K%C3%B6ln_West.jpg",
+        "185 593 Köln West",
+        "The Nikon User",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:185_593_K%C3%B6ln_West.jpg",
+        "2022-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/185_290_%2847170%29_Gem%C3%BCnden_am_Main.jpg/1280px-185_290_%2847170%29_Gem%C3%BCnden_am_Main.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/185_290_%2847170%29_Gem%C3%BCnden_am_Main.jpg/500px-185_290_%2847170%29_Gem%C3%BCnden_am_Main.jpg",
+        "185 290 (47170) Gemünden am Main",
+        "The Nikon User",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:185_290_(47170)_Gem%C3%BCnden_am_Main.jpg",
+        "2023-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/185_093_Pratteln.jpg/1280px-185_093_Pratteln.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/185_093_Pratteln.jpg/500px-185_093_Pratteln.jpg",
+        "185 093 Pratteln",
+        "The Nikon User",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:185_093_Pratteln.jpg",
+        "2023-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/20250704_DB_Cargo_185402.jpg/1280px-20250704_DB_Cargo_185402.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/20250704_DB_Cargo_185402.jpg/500px-20250704_DB_Cargo_185402.jpg",
+        "20250704 DB Cargo 185402",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20250704_DB_Cargo_185402.jpg",
+        "2025",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DB_Cargo_185_108_Bellinzona_2026-10-10.jpg/1280px-DB_Cargo_185_108_Bellinzona_2026-10-10.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DB_Cargo_185_108_Bellinzona_2026-10-10.jpg/500px-DB_Cargo_185_108_Bellinzona_2026-10-10.jpg",
+        "DB Cargo 185 108 Bellinzona 2026-10-10",
+        "Taavi Väänänen",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Cargo_185_108_Bellinzona_2026-10-10.jpg",
+        "2026",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/CO2_Roncalli_Sonderzug_%2837203226495%29.jpg/1280px-CO2_Roncalli_Sonderzug_%2837203226495%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/CO2_Roncalli_Sonderzug_%2837203226495%29.jpg/500px-CO2_Roncalli_Sonderzug_%2837203226495%29.jpg",
+        "CO2 Roncalli Sonderzug (37203226495)",
+        "Circus Roncalli",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:CO2_Roncalli_Sonderzug_(37203226495).jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/185_301_%2B_185_345_Erzbomber.jpg/1280px-185_301_%2B_185_345_Erzbomber.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/185_301_%2B_185_345_Erzbomber.jpg/500px-185_301_%2B_185_345_Erzbomber.jpg",
+        "185 301 + 185 345 Erzbomber",
+        "Zug Videos Bilder",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:185_301_%2B_185_345_Erzbomber.jpg",
+        "2021-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2_DB_185_DB_185_117-9_%2B_185_%3F%3F_%2831197528000%29.jpg/1280px-2_DB_185_DB_185_117-9_%2B_185_%3F%3F_%2831197528000%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2_DB_185_DB_185_117-9_%2B_185_%3F%3F_%2831197528000%29.jpg/500px-2_DB_185_DB_185_117-9_%2B_185_%3F%3F_%2831197528000%29.jpg",
+        "2 DB 185 DB 185 117-9 + 185 ?? (31197528000)",
+        "flybyeigenheer",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:2_DB_185_DB_185_117-9_%2B_185_%3F%3F_(31197528000).jpg",
+        "2016",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/locofinder/?cid=all"
+      ]
+    ],
+    "rel": [
+      "br-187"
+    ]
+  },
+  "series": {
+    "s": "br-185",
+    "n": "BR 185 型电力机车",
+    "e": "DB Class 185 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "庞巴迪 TRAXX 平台的多系统货运电力机车，最高运营速度 140 km/h，可跨境运行至周边国家。",
+    "hi": "1999 年起交付，逐步取代老式货运机车。此后派生出 BR 186（AC2）、BR 187（AC3，带最后一英里柴油动力）等型号，构成欧洲数量最大的机车家族之一。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/500px-20250703_DB_Cargo_185118.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/1280px-20250703_DB_Cargo_185118.jpg",
+    "ms": [
+      "br-185"
+    ],
+    "ft": false,
+    "family": "traxx",
+    "familyNames": [
+      "TRAXX 机车系列",
+      "TRAXX Locomotive Series"
+    ]
+  }
+}

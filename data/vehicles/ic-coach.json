@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ic-coach",
+    "c": "Bpmz 294",
+    "n": "Bpmz 294 型 IC 城际客车",
+    "e": "DB Intercity Coach (Bpmz)",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单节（按编组连挂）",
+    "iy": 1990,
+    "pf": null,
+    "sm": "德国铁路 IC 列车使用的二等座开放式客车，设 80 个座位，最高运行速度 200 km/h。",
+    "ov": "Bpmz 系列是德国铁路 IC 列车使用的主型客车，车体长 26.4 m，采用空气弹簧转向架与密闭式车窗，最高运行速度 200 km/h，可与 BR 101、BR 120 等机车组成推挽编组。",
+    "dv": "1990 年代起随 IC 网络扩充而大批制造，替代早期的 Bm 系列客车。2000 年代后部分车辆进行内装翻新，加装电源插座与信息显示；随着 ICE 4 与 IC2 的投入，逐步转用于次要线路。",
+    "ft": "车体长 26.4 m、宽 2.825 m，开放式二等座客室设 16 个对坐和 64 个顺排座位；配有阅读灯、行李架与两间卫生间。",
+    "rl": "与 IC2 双层客车同为德国长途客运车辆；由 BR 101、BR 120 等机车牵引。",
+    "fam": "德国铁路客车",
+    "sr": "ic-coach",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "参与制造"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "车体制造（原 Linke-Hofmann-Busch）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1990
+      ]
+    ],
+    "al": [
+      "IC 客车",
+      "Bpmz",
+      "城际客车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "length_mm": [
+        26400
+      ],
+      "width_mm": [
+        2825
+      ],
+      "speed_design": [
+        200
+      ],
+      "speed_operating": [
+        200
+      ],
+      "seat_classes": [
+        "二等座"
+      ],
+      "interior": [
+        "开放式客室，16 个对坐座位、64 个顺排座位"
+      ],
+      "accessibility": [
+        "部分车辆设无障碍区与轮椅位"
+      ],
+      "facilities": [
+        "2 间卫生间、阅读灯、行李架、对坐区域电源插座"
+      ],
+      "mass_t": [
+        43
+      ],
+      "seats": [
+        80
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/1280px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/500px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
+        "Amsterdam Zuid station Duitse IC II",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Amsterdam_Zuid_station_Duitse_IC_II.JPG",
+        "2013-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/DB_Bpmz.jpg/1280px-DB_Bpmz.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/DB_Bpmz.jpg/500px-DB_Bpmz.jpg",
+        "DB Bpmz",
+        "ArtVandelay13",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Bpmz.jpg",
+        "2009-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/DB_Bpmz_interior.jpg/1280px-DB_Bpmz_interior.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/DB_Bpmz_interior.jpg/500px-DB_Bpmz_interior.jpg",
+        "DB Bpmz interior",
+        "ArtVandelay13",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Bpmz_interior.jpg",
+        "2011-07",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bpmz_Stralsund_15062013.JPG/1280px-Bpmz_Stralsund_15062013.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bpmz_Stralsund_15062013.JPG/500px-Bpmz_Stralsund_15062013.JPG",
+        "Bpmz Stralsund 15062013",
+        "Steinfurth ( Nordlicht8 )",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bpmz_Stralsund_15062013.JPG",
+        "2013-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2013-09-15_13-00-14_BW_Basel_angehobener_Wagenkasten_Bpmz_f%C3%BCr_Drehgestelltausch.jpg/1280px-2013-09-15_13-00-14_BW_Basel_angehobener_Wagenkasten_Bpmz_f%C3%BCr_Drehgestelltausch.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2013-09-15_13-00-14_BW_Basel_angehobener_Wagenkasten_Bpmz_f%C3%BCr_Drehgestelltausch.jpg/500px-2013-09-15_13-00-14_BW_Basel_angehobener_Wagenkasten_Bpmz_f%C3%BCr_Drehgestelltausch.jpg",
+        "2013-09-15 13-00-14 BW Basel angehobener Wagenkasten Bpmz für Drehgestelltausch",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_13-00-14_BW_Basel_angehobener_Wagenkasten_Bpmz_f%C3%BCr_Drehgestelltausch.jpg",
+        "2013-09",
+        "detail"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2013-09-15_13-05-23_Drehgestellwechsel_an_Bpmz_Drehpfannen_greifen_ineinander.jpg/1280px-2013-09-15_13-05-23_Drehgestellwechsel_an_Bpmz_Drehpfannen_greifen_ineinander.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2013-09-15_13-05-23_Drehgestellwechsel_an_Bpmz_Drehpfannen_greifen_ineinander.jpg/500px-2013-09-15_13-05-23_Drehgestellwechsel_an_Bpmz_Drehpfannen_greifen_ineinander.jpg",
+        "2013-09-15 13-05-23 Drehgestellwechsel an Bpmz Drehpfannen greifen ineinander",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_13-05-23_Drehgestellwechsel_an_Bpmz_Drehpfannen_greifen_ineinander.jpg",
+        "2013-09",
+        "detail"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2013-09-15_13-30-35_Bpmz_Wagen_mit_oberer_Drehpfanne_und_Drehzapfen.jpg/1280px-2013-09-15_13-30-35_Bpmz_Wagen_mit_oberer_Drehpfanne_und_Drehzapfen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2013-09-15_13-30-35_Bpmz_Wagen_mit_oberer_Drehpfanne_und_Drehzapfen.jpg/500px-2013-09-15_13-30-35_Bpmz_Wagen_mit_oberer_Drehpfanne_und_Drehzapfen.jpg",
+        "2013-09-15 13-30-35 Bpmz Wagen mit oberer Drehpfanne und Drehzapfen",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_13-30-35_Bpmz_Wagen_mit_oberer_Drehpfanne_und_Drehzapfen.jpg",
+        "2013-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2013-09-15_13-32-59_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg/1280px-2013-09-15_13-32-59_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2013-09-15_13-32-59_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg/500px-2013-09-15_13-32-59_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "2013-09-15 13-32-59 obere Drehpfanne mit Drehzapfen an Bpmz Wagen",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_13-32-59_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "2013-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2013-09-15_13-33-17_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg/1280px-2013-09-15_13-33-17_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2013-09-15_13-33-17_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg/500px-2013-09-15_13-33-17_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "2013-09-15 13-33-17 obere Drehpfanne mit Drehzapfen an Bpmz Wagen",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_13-33-17_obere_Drehpfanne_mit_Drehzapfen_an_Bpmz_Wagen.jpg",
+        "2013-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2013-09-15_12-54-00_Bw_Basel_Bpmz_Wagen_mit_Signalflagge_Vorsicht_Hochspannung_Lebensgefahr.jpg/1280px-2013-09-15_12-54-00_Bw_Basel_Bpmz_Wagen_mit_Signalflagge_Vorsicht_Hochspannung_Lebensgefahr.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2013-09-15_12-54-00_Bw_Basel_Bpmz_Wagen_mit_Signalflagge_Vorsicht_Hochspannung_Lebensgefahr.jpg/500px-2013-09-15_12-54-00_Bw_Basel_Bpmz_Wagen_mit_Signalflagge_Vorsicht_Hochspannung_Lebensgefahr.jpg",
+        "2013-09-15 12-54-00 Bw Basel Bpmz Wagen mit Signalflagge Vorsicht Hochspannung Lebensgefahr",
+        "Manuel Schneider",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2013-09-15_12-54-00_Bw_Basel_Bpmz_Wagen_mit_Signalflagge_Vorsicht_Hochspannung_Lebensgefahr.jpg",
+        "2013-09",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "IC 车辆手册：Bpmz 294",
+        "Deutsche Bahn AG",
+        "https://assets.static-bahn.de/dam/jcr%3A7d42e476-6662-4ba1-a7f5-8686d0419056/225824-302431.pdf"
+      ]
+    ],
+    "rel": [
+      "n-wagen",
+      "ic2"
+    ]
+  },
+  "series": {
+    "s": "ic-coach",
+    "n": "Bpmz 294 型 IC 城际客车",
+    "e": "DB Intercity Coach (Bpmz)",
+    "cn": "德国",
+    "cat": "铁路客车",
+    "sm": "德国铁路 IC 列车使用的二等座开放式客车，设 80 个座位，最高运行速度 200 km/h。",
+    "hi": "1990 年代起随 IC 网络扩充而大批制造，替代早期的 Bm 系列客车。2000 年代后部分车辆进行内装翻新，加装电源插座与信息显示；随着 ICE 4 与 IC2 的投入，逐步转用于次要线路。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/500px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/1280px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
+    "ms": [
+      "ic-coach"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

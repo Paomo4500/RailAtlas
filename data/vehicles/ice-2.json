@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-2",
+    "c": "BR 402",
+    "n": "ICE 2 城际特快动车组",
+    "e": "ICE 2 High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "1 节动力车 + 6 节客车 + 1 节控制车",
+    "iy": 1997,
+    "pf": null,
+    "sm": "ICE 系列的第二代，改为单动力车推挽编组，最高运营速度 280 km/h，控制车在前时限制为 250 km/h。",
+    "ov": "ICE 2 采用推挽式布局：一端为 BR 402 动力车，另一端为带司机室的控制车，中间 6 节客车。相比 ICE 1，编组更短、运用更灵活，可两列重联运行以应对客流高峰。",
+    "dv": "1995 年起交付，1997 年投入运营。由于只有一节动力车，整列功率降至 4,800 kW，但通过减轻自重与优化编组，仍可在新建高速线上达到 280 km/h。控制车在前运行时受头部气动与走行部条件限制，最高 250 km/h。",
+    "ft": "动力车采用与 ICE 1 同源的牵引系统，控制车设司机室与二等座。列车具备重联运行能力，两列重联时受电弓间距影响，最高速度进一步限制。",
+    "rl": "属 ICE 系列第二代，与 ICE 1 共用部分技术；后续被动力分散的 ICE 3 取代。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-2",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1997
+      ]
+    ],
+    "al": [
+      "ICE 2",
+      "BR 402",
+      "Intercity-Express 2"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "1 辆动力车 + 6 辆中间车 + 1 辆控制车"
+      ],
+      "cars": [
+        8
+      ],
+      "speed_design": [
+        280
+      ],
+      "speed_operating": [
+        280
+      ],
+      "power_total": [
+        4800
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "LZB（兼容 PZB）"
+      ],
+      "seats": [
+        381
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐车"
+      ],
+      "length_mm": [
+        205000
+      ],
+      "mass_t": [
+        418
+      ],
+      "facilities": [
+        "旅客信息显示、空调、座位预订显示"
+      ],
+      "width_mm": [
+        3020
+      ],
+      "axle_load_t": [
+        19.5
+      ],
+      "power_unit": [
+        4800
+      ],
+      "bogie": [
+        "中间车及控制车：Siemens SF400"
+      ],
+      "wheel_diameter": [
+        "中间车及控制车：920（新轮）／860（磨耗）"
+      ],
+      "interior": [
+        "一等及二等座客室、餐饮区、家庭区域"
+      ],
+      "accessibility": [
+        "2 个轮椅席位"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg/1280px-Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg/500px-Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg",
+        "Bahnhof Emden Außenhafen ist ICE-Bahnhof (2024)",
+        "JoachimKohler-HB",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_(2024).jpg",
+        "2024-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Berlin_20260627_Hauptbahnhof_ICE_542.jpg/1280px-Berlin_20260627_Hauptbahnhof_ICE_542.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Berlin_20260627_Hauptbahnhof_ICE_542.jpg/500px-Berlin_20260627_Hauptbahnhof_ICE_542.jpg",
+        "Berlin 20260627 Hauptbahnhof ICE 542",
+        "NutzerAusBerlin",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Berlin_20260627_Hauptbahnhof_ICE_542.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024-12-26_ICE_2%2C_Berlin_Hbf.jpg/1280px-2024-12-26_ICE_2%2C_Berlin_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024-12-26_ICE_2%2C_Berlin_Hbf.jpg/500px-2024-12-26_ICE_2%2C_Berlin_Hbf.jpg",
+        "2024-12-26 ICE 2, Berlin Hbf",
+        "RAIL P ( RAIL.PHOTOGRAPHY )",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:2024-12-26_ICE_2,_Berlin_Hbf.jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Berlin_Hbf_DB_402_041-402_006_als_ICE_548-558_K%C3%B6ln_Bonn_Flughafen_%2815139060404%29.jpg/1280px-Berlin_Hbf_DB_402_041-402_006_als_ICE_548-558_K%C3%B6ln_Bonn_Flughafen_%2815139060404%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Berlin_Hbf_DB_402_041-402_006_als_ICE_548-558_K%C3%B6ln_Bonn_Flughafen_%2815139060404%29.jpg/500px-Berlin_Hbf_DB_402_041-402_006_als_ICE_548-558_K%C3%B6ln_Bonn_Flughafen_%2815139060404%29.jpg",
+        "Berlin Hbf DB 402 041-402 006 als ICE 548-558 Köln Bonn Flughafen (15139060404)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Berlin_Hbf_DB_402_041-402_006_als_ICE_548-558_K%C3%B6ln_Bonn_Flughafen_(15139060404).jpg",
+        "2014-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Angermund_ICE2_duo_402_031-030_als_ICE_942_Berlin_Hbf-K%C3%B6ln_Hbf_%2833754015610%29.jpg/1280px-Angermund_ICE2_duo_402_031-030_als_ICE_942_Berlin_Hbf-K%C3%B6ln_Hbf_%2833754015610%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Angermund_ICE2_duo_402_031-030_als_ICE_942_Berlin_Hbf-K%C3%B6ln_Hbf_%2833754015610%29.jpg/500px-Angermund_ICE2_duo_402_031-030_als_ICE_942_Berlin_Hbf-K%C3%B6ln_Hbf_%2833754015610%29.jpg",
+        "Angermund ICE2 duo 402 031-030 als ICE 942 Berlin Hbf-Köln Hbf (33754015610)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE2_duo_402_031-030_als_ICE_942_Berlin_Hbf-K%C3%B6ln_Hbf_(33754015610).jpg",
+        "2017",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Angermund_ICE_402_007_als_ICE_641_Berlin_Ostbahnhof_%2819408615191%29.jpg/1280px-Angermund_ICE_402_007_als_ICE_641_Berlin_Ostbahnhof_%2819408615191%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Angermund_ICE_402_007_als_ICE_641_Berlin_Ostbahnhof_%2819408615191%29.jpg/500px-Angermund_ICE_402_007_als_ICE_641_Berlin_Ostbahnhof_%2819408615191%29.jpg",
+        "Angermund ICE 402 007 als ICE 641 Berlin Ostbahnhof (19408615191)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE_402_007_als_ICE_641_Berlin_Ostbahnhof_(19408615191).jpg",
+        "2015-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Jannowitzbr%C3%BCcke_ICE_692_uit_Stuttgart_Hbf_%2815703844855%29.jpg/1280px-Berlin_Jannowitzbr%C3%BCcke_ICE_692_uit_Stuttgart_Hbf_%2815703844855%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Jannowitzbr%C3%BCcke_ICE_692_uit_Stuttgart_Hbf_%2815703844855%29.jpg/500px-Berlin_Jannowitzbr%C3%BCcke_ICE_692_uit_Stuttgart_Hbf_%2815703844855%29.jpg",
+        "Berlin Jannowitzbrücke ICE 692 uit Stuttgart Hbf (15703844855)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Berlin_Jannowitzbr%C3%BCcke_ICE_692_uit_Stuttgart_Hbf_(15703844855).jpg",
+        "2014",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Angermund_ICE_548_Berlin_Gesundbrunnen-_D%C3%BCsseldorf_Hbf_%28402_035%29_%2840090388185%29.jpg/1280px-Angermund_ICE_548_Berlin_Gesundbrunnen-_D%C3%BCsseldorf_Hbf_%28402_035%29_%2840090388185%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Angermund_ICE_548_Berlin_Gesundbrunnen-_D%C3%BCsseldorf_Hbf_%28402_035%29_%2840090388185%29.jpg/500px-Angermund_ICE_548_Berlin_Gesundbrunnen-_D%C3%BCsseldorf_Hbf_%28402_035%29_%2840090388185%29.jpg",
+        "Angermund ICE 548 Berlin Gesundbrunnen- Düsseldorf Hbf (402 035) (40090388185)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE_548_Berlin_Gesundbrunnen-_D%C3%BCsseldorf_Hbf_(402_035)_(40090388185).jpg",
+        "2018-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Angermund_ICE_402_032-004_ICE_642_Berlin_Ostbahnhof-D%C3%BCsseldorf_Hbf_%2836427792481%29.jpg/1280px-Angermund_ICE_402_032-004_ICE_642_Berlin_Ostbahnhof-D%C3%BCsseldorf_Hbf_%2836427792481%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Angermund_ICE_402_032-004_ICE_642_Berlin_Ostbahnhof-D%C3%BCsseldorf_Hbf_%2836427792481%29.jpg/500px-Angermund_ICE_402_032-004_ICE_642_Berlin_Ostbahnhof-D%C3%BCsseldorf_Hbf_%2836427792481%29.jpg",
+        "Angermund ICE 402 032-004 ICE 642 Berlin Ostbahnhof-Düsseldorf Hbf (36427792481)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE_402_032-004_ICE_642_Berlin_Ostbahnhof-D%C3%BCsseldorf_Hbf_(36427792481).jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Angermund_DB_ICE2_402_004_als_ICE_641_Berlin_Gesundbrunnen_%2827764948836%29.jpg/1280px-Angermund_DB_ICE2_402_004_als_ICE_641_Berlin_Gesundbrunnen_%2827764948836%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Angermund_DB_ICE2_402_004_als_ICE_641_Berlin_Gesundbrunnen_%2827764948836%29.jpg/500px-Angermund_DB_ICE2_402_004_als_ICE_641_Berlin_Gesundbrunnen_%2827764948836%29.jpg",
+        "Angermund DB ICE2 402 004 als ICE 641 Berlin Gesundbrunnen (27764948836)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_DB_ICE2_402_004_als_ICE_641_Berlin_Gesundbrunnen_(27764948836).jpg",
+        "2016-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "DB Fernverkehr",
+        "https://www.bahn.de/service/ueber-uns/zugtypen/ice-2"
+      ],
+      [
+        "高速列车车型参数汇总",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "MoComp SF400 转向架数据表",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:ba9778fe-34d8-4f92-ac19-3b0c87400d74/mobility-datasheet-bogies-sf400-en.pdf"
+      ],
+      [
+        "Fahrzeuglexikon 2019：ICE 2",
+        "DB Fernverkehr AG",
+        "https://trovestardata.com/Assets/Collections/4/pdf/Fahrzeuglexikon_2019.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-4",
+      "ice-td"
+    ]
+  },
+  "series": {
+    "s": "ice-2",
+    "n": "ICE 2 城际特快动车组",
+    "e": "ICE 2 High-Speed Train",
+    "cn": "德国",
+    "cat": "高速动车组",
+    "sm": "ICE 系列的第二代，改为单动力车推挽编组，最高运营速度 280 km/h，控制车在前时限制为 250 km/h。",
+    "hi": "1995 年起交付，1997 年投入运营。由于只有一节动力车，整列功率降至 4,800 kW，但通过减轻自重与优化编组，仍可在新建高速线上达到 280 km/h。控制车在前运行时受头部气动与走行部条件限制，最高 250 km/h。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg/500px-Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg/1280px-Bahnhof_Emden_Au%C3%9Fenhafen_ist_ICE-Bahnhof_%282024%29.jpg",
+    "ms": [
+      "ice-2"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

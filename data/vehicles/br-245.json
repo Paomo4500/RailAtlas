@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-245",
+    "c": "BR 245",
+    "n": "BR 245 型内燃机车",
+    "e": "DB Class 245 Diesel Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 2009,
+    "pf": null,
+    "sm": "庞巴迪 TRAXX P160 DE ME 平台的干线内燃机车，最高运营速度 160 km/h，用于替代老旧的 BR 218 牵引区域列车。",
+    "ov": "BR 245 是庞巴迪 TRAXX P160 DE ME 平台为德国铁路研制的干线内燃机车，采用四台柴油机与电传动、模块化车体，最高速度 160 km/h，主要配属 DB Regio 用于非电气化线路的区域快车。",
+    "dv": "2008 年起交付，2009 年投入运用，计划替代 BR 218。实际运用中因可靠性问题，部分车辆提前停用或转为备用，德国铁路随后转向其他机型补充。",
+    "ft": "机车装用四台柴油机（合计约 2,252 kW）与牵引变流器，可按负载启停各组柴油机以降低油耗；具备列车供电与再生制动能力，车体为模块化结构。",
+    "rl": "属庞巴迪 TRAXX 平台的柴油版本，与 BR 246 同源；接替 BR 218 的区域运输任务。",
+    "fam": "德国铁路内燃机车",
+    "sr": "br-245",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2009
+      ]
+    ],
+    "al": [
+      "BR 245",
+      "245 型",
+      "Vossloh"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "mass_t": [
+        80
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_supply": [
+        "车载柴油机（四台）"
+      ],
+      "transmission": [
+        "柴油发电 + 电力传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "power_unit": [
+        2252
+      ],
+      "power_total": [
+        2252
+      ],
+      "length_mm": [
+        18900
+      ],
+      "width_mm": [
+        2978
+      ],
+      "height_mm": [
+        4385
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "diesel_engine": [
+        "4 × Caterpillar CAT C18"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/DB-Diesellok_245_037_in_Langenargen.jpg/1280px-DB-Diesellok_245_037_in_Langenargen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/DB-Diesellok_245_037_in_Langenargen.jpg/1280px-DB-Diesellok_245_037_in_Langenargen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "DB-Diesellok 245 037 in Langenargen",
+        "JoachimKohler-HB",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB-Diesellok_245_037_in_Langenargen.jpg",
+        "2021-07-31",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Traxx P160 DE ME 技术数据",
+        "Northrail",
+        "https://northrail.com/en/passenger-trains/traxx-deme-traxx-deme-standard"
+      ]
+    ],
+    "rel": [
+      "br-218",
+      "br-232",
+      "br-294"
+    ]
+  },
+  "series": {
+    "s": "br-245",
+    "n": "BR 245 型内燃机车",
+    "e": "DB Class 245 Diesel Locomotive",
+    "cn": "德国",
+    "cat": "内燃机车",
+    "sm": "庞巴迪 TRAXX P160 DE ME 平台的干线内燃机车，最高运营速度 160 km/h，用于替代老旧的 BR 218 牵引区域列车。",
+    "hi": "2008 年起交付，2009 年投入运用，计划替代 BR 218。实际运用中因可靠性问题，部分车辆提前停用或转为备用，德国铁路随后转向其他机型补充。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/DB-Diesellok_245_037_in_Langenargen.jpg/1280px-DB-Diesellok_245_037_in_Langenargen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/DB-Diesellok_245_037_in_Langenargen.jpg/1280px-DB-Diesellok_245_037_in_Langenargen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ms": [
+      "br-245"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

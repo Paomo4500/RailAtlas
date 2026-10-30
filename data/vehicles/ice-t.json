@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-t",
+    "c": "BR 411 / 415",
+    "n": "ICE T 摆式动车组",
+    "e": "ICE T Tilting Train",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "7 节（BR 411）或 5 节（BR 415）",
+    "iy": 1999,
+    "pf": null,
+    "sm": "ICE 系列的电力摆式动车组，最高运营速度 230 km/h，用于曲线较多的既有线，以倾摆提高通过速度。",
+    "ov": "ICE T 是为德国既有线改造线路研制的摆式列车，车体在曲线上可倾摆约 8°，从而在不大幅改建线路的前提下提高通过速度。分 7 节编组（BR 411）与 5 节编组（BR 415）两种。",
+    "dv": "1996 年起制造，1999 年投入运营，主要服务于德国中南部与东部曲线较多的线路。投入初期曾因倾摆系统与走行部问题出现运用故障，后经改进稳定。",
+    "ft": "列车为动力分散式，牵引设备布置于车底；倾摆由液压作动器驱动，配合信号系统的线路数据工作。车内设一等座、二等座与餐吧，部分编组设儿童区。",
+    "rl": "与 ICE TD（BR 605）同为摆式列车，后者采用柴油动力；与 ICE 3 共享部分电气部件。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-t",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "参与车体制造"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1999
+      ]
+    ],
+    "al": [
+      "ICE T",
+      "BR 411",
+      "BR 415",
+      "ICT",
+      "摆式列车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "BR 411：4 动 3 拖／BR 415：3 动 2 拖"
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "LZB / ETCS（兼容 PZB）"
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐吧"
+      ],
+      "length_mm": [
+        "BR 411：185000／BR 415：133000"
+      ],
+      "mass_t": [
+        "BR 411：386"
+      ],
+      "seats": [
+        "BR 411：359–376／BR 415：250"
+      ],
+      "accessibility": [
+        "轮椅席位"
+      ],
+      "facilities": [
+        "餐厅、旅客信息系统"
+      ],
+      "cars": [
+        "BR 411：7／BR 415：5"
+      ],
+      "width_mm": [
+        2850
+      ],
+      "axle_load_t": [
+        15
+      ],
+      "power_total": [
+        "BR 411：4000／BR 415：3000"
+      ],
+      "safety_system": [
+        "ETCS 欧洲列车控制系统"
+      ],
+      "interior": [
+        "驾驶室后观景区，7 辆编组设餐饮区"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/LR25_Vereinigung_ICE_T.jpg/1280px-LR25_Vereinigung_ICE_T.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/LR25_Vereinigung_ICE_T.jpg/500px-LR25_Vereinigung_ICE_T.jpg",
+        "LR25 Vereinigung ICE T",
+        "E235JREMU",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:LR25_Vereinigung_ICE_T.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/411_067-2_in_Stralsund%2C_2019_%2805%29.jpg/1280px-411_067-2_in_Stralsund%2C_2019_%2805%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/411_067-2_in_Stralsund%2C_2019_%2805%29.jpg/500px-411_067-2_in_Stralsund%2C_2019_%2805%29.jpg",
+        "411 067-2 in Stralsund, 2019 (05)",
+        "Bahnfrend",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:411_067-2_in_Stralsund,_2019_(05).jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%931.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%931.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%931.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%931.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–1",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%931.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%932.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%932.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%932.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%932.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–2",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%932.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%933.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%933.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%933.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%933.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–3",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%933.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%934.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%934.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%934.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%934.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–4",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%934.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%935.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%935.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%935.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%935.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–5",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%935.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%936.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%936.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%936.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%936.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–6",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%936.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%937.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%937.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%937.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%937.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–7",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%937.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%938.jpg/1280px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%938.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%938.jpg/500px-2016-05-23_ICE_T_%28Tz_1184%29_at_Dresden_Hauptbahnhof_by_DCB%E2%80%938.jpg",
+        "2016-05-23 ICE T (Tz 1184) at Dresden Hauptbahnhof by DCB–8",
+        "DCB , Wikimedia Commons",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:2016-05-23_ICE_T_(Tz_1184)_at_Dresden_Hauptbahnhof_by_DCB%E2%80%938.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/L02_426_Hp_Bergwitz%2C_415_xxx.jpg/1280px-L02_426_Hp_Bergwitz%2C_415_xxx.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/L02_426_Hp_Bergwitz%2C_415_xxx.jpg/500px-L02_426_Hp_Bergwitz%2C_415_xxx.jpg",
+        "L02 426 Hp Bergwitz, 415 xxx",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:L02_426_Hp_Bergwitz,_415_xxx.jpg",
+        "2023-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/L02_427_Hp_Bergwitz%2C_415_xxx.jpg/1280px-L02_427_Hp_Bergwitz%2C_415_xxx.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/L02_427_Hp_Bergwitz%2C_415_xxx.jpg/500px-L02_427_Hp_Bergwitz%2C_415_xxx.jpg",
+        "L02 427 Hp Bergwitz, 415 xxx",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:L02_427_Hp_Bergwitz,_415_xxx.jpg",
+        "2023-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ICE_%22Gotha%22_im_Rheintal_-_Flickr_-_abbilder.jpg/1280px-ICE_%22Gotha%22_im_Rheintal_-_Flickr_-_abbilder.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ICE_%22Gotha%22_im_Rheintal_-_Flickr_-_abbilder.jpg/500px-ICE_%22Gotha%22_im_Rheintal_-_Flickr_-_abbilder.jpg",
+        "ICE \"Gotha\" im Rheintal - Flickr - abbilder",
+        "abbilder",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:ICE_%22Gotha%22_im_Rheintal_-_Flickr_-_abbilder.jpg",
+        "2024",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Fernverkehr",
+        "https://www.bahn.de/service/ueber-uns/zugtypen/ice-t"
+      ],
+      [
+        "高速列车车型参数汇总",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-4",
+      "ice-td"
+    ]
+  },
+  "series": {
+    "s": "ice-t",
+    "n": "ICE T 摆式动车组",
+    "e": "ICE T Tilting Train",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "ICE 系列的电力摆式动车组，最高运营速度 230 km/h，用于曲线较多的既有线，以倾摆提高通过速度。",
+    "hi": "1996 年起制造，1999 年投入运营，主要服务于德国中南部与东部曲线较多的线路。投入初期曾因倾摆系统与走行部问题出现运用故障，后经改进稳定。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/LR25_Vereinigung_ICE_T.jpg/500px-LR25_Vereinigung_ICE_T.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/LR25_Vereinigung_ICE_T.jpg/1280px-LR25_Vereinigung_ICE_T.jpg",
+    "ms": [
+      "ice-t"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

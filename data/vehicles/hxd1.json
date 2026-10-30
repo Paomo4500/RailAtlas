@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "hxd1",
+    "c": "HXD1",
+    "n": "和谐型 HXD1 型电力机车",
+    "e": "HXD1 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "双节固定重联（Bo-Bo + Bo-Bo）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "9,600 kW 双节重联大功率交流传动电力机车，25 t 轴重，是大秦线等重载通道的主力牵引机型。",
+    "ov": "HXD1 型电力机车是中车株洲在西门子 EuroSprinter 技术平台上研制的双节固定重联大功率交流传动电力机车，两节合计持续功率 9,600 kW，轴式 Bo-Bo + Bo-Bo，适用于重载货运。",
+    "dv": "2004 年起通过技术引进研制，2006 年首台车下线，2007 年前后投入大秦线运用。此后派生出 HXD1B、HXD1C、HXD1D（客运型）以及深度国产化的 HXD1 系列改进型。",
+    "ft": "采用交—直—交传动、水冷 IGBT 变流器与异步牵引电机，具备再生制动与列车供电能力。车体为整体承载式结构，两端设司机室，双节之间通过固定重联实现同步控制。",
+    "rl": "属和谐型 HXD1 系列，与 HXD2（阿尔斯通技术）、HXD3（东芝技术）并列为中国大功率交流传动电力机车的三大技术分支。",
+    "fam": "和谐型 HXD1 系列",
+    "sr": "hxd1",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "al": [
+      "和谐号",
+      "HXD1",
+      "hxd1",
+      "和谐电1",
+      "大功率电力机车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双节固定重联"
+      ],
+      "axle_arrangement": [
+        "Bo-Bo + Bo-Bo"
+      ],
+      "length_mm": [
+        35240
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        200
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_total": [
+        9600
+      ],
+      "power_unit": [
+        4800
+      ],
+      "tractive_effort_start": [
+        760
+      ],
+      "tractive_effort_cont": [
+        532
+      ],
+      "braking_system": [
+        "CCB II 微机控制空气制动、再生制动、轮盘制动"
+      ],
+      "transmission": [
+        "交—直—交电传动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 水冷牵引变流器"
+      ],
+      "control_system": [
+        "SIBAS 32、TCN（MVB / WTB）、LOCOTROL"
+      ],
+      "safety_system": [
+        "机车信号、列车运行监控装置"
+      ],
+      "train_supply": [
+        "具备列车供电能力"
+      ],
+      "wheel_diameter": [
+        1250
+      ],
+      "height_mm": [
+        4020
+      ],
+      "bogie": [
+        "每节两台两轴转向架，H 型焊接构架、抱轴式半悬挂"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg/1280px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg/500px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg",
+        "HXD1-6127于成昆铁路三堆子站 03",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg",
+        "2025-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_01.jpg/1280px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_01.jpg/500px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_01.jpg",
+        "HXD1-6127于成昆铁路三堆子站 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_01.jpg",
+        "2025-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_02.jpg/1280px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_02.jpg/500px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_02.jpg",
+        "HXD1-6127于成昆铁路三堆子站 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_02.jpg",
+        "2025-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_03.jpg/1280px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_03.jpg/500px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_03.jpg",
+        "伊金霍洛 HXD1-5267牵引货列上行通过包西铁路纬十九路跨线桥段 03",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_03.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_02.jpg/1280px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_02.jpg/500px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_02.jpg",
+        "伊金霍洛 HXD1-5267牵引货列上行通过包西铁路纬十九路跨线桥段 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_02.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_01.jpg/1280px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_01.jpg/500px-%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_01.jpg",
+        "伊金霍洛 HXD1-5267牵引货列上行通过包西铁路纬十九路跨线桥段 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E9%87%91%E9%9C%8D%E6%B4%9B_HXD1-5267%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E5%8C%85%E8%A5%BF%E9%93%81%E8%B7%AF%E7%BA%AC%E5%8D%81%E4%B9%9D%E8%B7%AF%E8%B7%A8%E7%BA%BF%E6%A1%A5%E6%AE%B5_01.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HXD1-0085%E4%BA%8E%E5%A4%A7%E5%90%8C%E7%AB%99.jpg/1280px-HXD1-0085%E4%BA%8E%E5%A4%A7%E5%90%8C%E7%AB%99.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HXD1-0085%E4%BA%8E%E5%A4%A7%E5%90%8C%E7%AB%99.jpg/500px-HXD1-0085%E4%BA%8E%E5%A4%A7%E5%90%8C%E7%AB%99.jpg",
+        "HXD1-0085于大同站",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1-0085%E4%BA%8E%E5%A4%A7%E5%90%8C%E7%AB%99.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%A4%A7%E7%A7%A6%E9%93%81%E8%B7%AF%E4%B8%8B%E8%8E%8A%E7%AB%99%E9%99%84%E8%BF%91_2018-06-18_114648.jpg/1280px-%E5%A4%A7%E7%A7%A6%E9%93%81%E8%B7%AF%E4%B8%8B%E8%8E%8A%E7%AB%99%E9%99%84%E8%BF%91_2018-06-18_114648.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%A4%A7%E7%A7%A6%E9%93%81%E8%B7%AF%E4%B8%8B%E8%8E%8A%E7%AB%99%E9%99%84%E8%BF%91_2018-06-18_114648.jpg/500px-%E5%A4%A7%E7%A7%A6%E9%93%81%E8%B7%AF%E4%B8%8B%E8%8E%8A%E7%AB%99%E9%99%84%E8%BF%91_2018-06-18_114648.jpg",
+        "大秦铁路下莊站附近 2018-06-18 114648",
+        "David290",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A7%A6%E9%93%81%E8%B7%AF%E4%B8%8B%E8%8E%8A%E7%AB%99%E9%99%84%E8%BF%91_2018-06-18_114648.jpg",
+        "2018-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/HXD10290_20231003.jpg/1280px-HXD10290_20231003.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/HXD10290_20231003.jpg/500px-HXD10290_20231003.jpg",
+        "HXD10290 20231003",
+        "颐园居",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD10290_20231003.jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/HXD10081_20231003.jpg/1280px-HXD10081_20231003.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/HXD10081_20231003.jpg/500px-HXD10081_20231003.jpg",
+        "HXD10081 20231003",
+        "颐园居",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD10081_20231003.jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/HXD10244_20231003.jpg/1280px-HXD10244_20231003.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/HXD10244_20231003.jpg/500px-HXD10244_20231003.jpg",
+        "HXD10244 20231003",
+        "颐园居",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD10244_20231003.jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HXD10096_20180210.jpg/1280px-HXD10096_20180210.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HXD10096_20180210.jpg/500px-HXD10096_20180210.jpg",
+        "HXD10096 20180210",
+        "Tyg728",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD10096_20180210.jpg",
+        "2018-02",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/zy/2021-07/29/article_7F3217797BB64BCD9B8041DBC8E2E779.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_DEB081A083894179B9CDAE06FA6815A9.html"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "hxd1",
+    "n": "和谐型 HXD1 型电力机车",
+    "e": "HXD1 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "9,600 kW 双节重联大功率交流传动电力机车，25 t 轴重，是大秦线等重载通道的主力牵引机型。",
+    "hi": "2004 年起通过技术引进研制，2006 年首台车下线，2007 年前后投入大秦线运用。此后派生出 HXD1B、HXD1C、HXD1D（客运型）以及深度国产化的 HXD1 系列改进型。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg/500px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg/1280px-HXD1-6127%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E4%B8%89%E5%A0%86%E5%AD%90%E7%AB%99_03.jpg",
+    "ms": [
+      "hxd1"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

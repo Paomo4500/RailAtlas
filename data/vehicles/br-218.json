@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-218",
+    "c": "BR 218",
+    "n": "BR 218 型内燃机车",
+    "e": "DB Class 218 Diesel Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1971,
+    "pf": null,
+    "sm": "德国联邦铁路数量最多的干线内燃机车，最高运营速度 140 km/h，长期承担非电气化线路的客货运输。",
+    "ov": "BR 218 是德国联邦铁路 1960 年代末研制的干线内燃机车，采用液力传动与双司机室结构，最高速度 140 km/h，共制造约 400 台，是西德非电气化线路的主力。",
+    "dv": "1968 年起交付，1971 年起大批投入运用。两德统一后继续在 DB Regio 与 DB Cargo 服役，至今仍有相当数量在役，部分用于牵引旅游列车与工程列车。",
+    "ft": "机车装用 MTU 柴油机与液力传动装置，具备列车供电能力，可牵引客车编组；车体为整体承载结构，两端设司机室，走行部为 Bo-Bo 转向架。",
+    "rl": "属德国 V 160 系列家族，与 BR 216、BR 217 同源；是德国最后一代大批量干线液力传动内燃机车。",
+    "fam": "德国铁路内燃机车",
+    "sr": "br-218",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "henschel",
+        "亨舍尔",
+        "Henschel",
+        "参与制造"
+      ],
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1971
+      ]
+    ],
+    "al": [
+      "BR 218",
+      "218 型",
+      "V 160"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        16400
+      ],
+      "mass_t": [
+        79
+      ],
+      "axle_load_t": [
+        19.8
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "液力传动"
+      ],
+      "diesel_engine": [
+        "MTU TB11"
+      ],
+      "braking_system": [
+        "KE-GPR₂ R-H mZ 空气制动"
+      ],
+      "train_supply": [
+        "AC 1000 V，400 kVA"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "width_mm": [
+        3136
+      ],
+      "height_mm": [
+        4275
+      ],
+      "wheel_diameter": [
+        1000
+      ],
+      "power_total": [
+        2060
+      ],
+      "power_unit": [
+        2060
+      ],
+      "tractive_effort_start": [
+        235
+      ],
+      "tractive_effort_cont": [
+        175
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BR_218_bei_Feldmoching.jpg/1280px-BR_218_bei_Feldmoching.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BR_218_bei_Feldmoching.jpg/500px-BR_218_bei_Feldmoching.jpg",
+        "BR 218 bei Feldmoching",
+        "Noah Hohenegger",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:BR_218_bei_Feldmoching.jpg",
+        "2024-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/218_446_218_415_IC_2012_Rosensteinbr%C3%BCcke.jpg/1280px-218_446_218_415_IC_2012_Rosensteinbr%C3%BCcke.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/218_446_218_415_IC_2012_Rosensteinbr%C3%BCcke.jpg/500px-218_446_218_415_IC_2012_Rosensteinbr%C3%BCcke.jpg",
+        "218 446 218 415 IC 2012 Rosensteinbrücke",
+        "Leonhard. 628",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:218_446_218_415_IC_2012_Rosensteinbr%C3%BCcke.jpg",
+        "2025-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brohl_2026c.jpg/1280px-Brohl_2026c.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brohl_2026c.jpg/500px-Brohl_2026c.jpg",
+        "Brohl 2026c",
+        "Whgler",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:Brohl_2026c.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/218_Lok_Regensburg_Hbf.jpg/1280px-218_Lok_Regensburg_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/218_Lok_Regensburg_Hbf.jpg/500px-218_Lok_Regensburg_Hbf.jpg",
+        "218 Lok Regensburg Hbf",
+        "Hallilogod",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:218_Lok_Regensburg_Hbf.jpg",
+        "2026-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Abschleppen_-_2_DB_BR_218-Dieselloks_ziehen_eine_ICE_3_%28K%C3%B6ln_Hbf%2C_2019%29.jpg/1280px-Abschleppen_-_2_DB_BR_218-Dieselloks_ziehen_eine_ICE_3_%28K%C3%B6ln_Hbf%2C_2019%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Abschleppen_-_2_DB_BR_218-Dieselloks_ziehen_eine_ICE_3_%28K%C3%B6ln_Hbf%2C_2019%29.jpg/500px-Abschleppen_-_2_DB_BR_218-Dieselloks_ziehen_eine_ICE_3_%28K%C3%B6ln_Hbf%2C_2019%29.jpg",
+        "Abschleppen - 2 DB BR 218-Dieselloks ziehen eine ICE 3 (Köln Hbf, 2019)",
+        "JoachimKohler-HB",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Abschleppen_-_2_DB_BR_218-Dieselloks_ziehen_eine_ICE_3_(K%C3%B6ln_Hbf,_2019).jpg",
+        "2019-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bornheim_Brohltal_Bahn_218_396_aluminiumtrein_%2852327802070%29.jpg/1280px-Bornheim_Brohltal_Bahn_218_396_aluminiumtrein_%2852327802070%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bornheim_Brohltal_Bahn_218_396_aluminiumtrein_%2852327802070%29.jpg/500px-Bornheim_Brohltal_Bahn_218_396_aluminiumtrein_%2852327802070%29.jpg",
+        "Bornheim Brohltal Bahn 218 396 aluminiumtrein (52327802070)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Bornheim_Brohltal_Bahn_218_396_aluminiumtrein_(52327802070).jpg",
+        "2022-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%2820260418_095000871%29_Bad_Kleinen_Saturday_morning.jpg/1280px-%2820260418_095000871%29_Bad_Kleinen_Saturday_morning.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%2820260418_095000871%29_Bad_Kleinen_Saturday_morning.jpg/500px-%2820260418_095000871%29_Bad_Kleinen_Saturday_morning.jpg",
+        "(20260418 095000871) Bad Kleinen Saturday morning",
+        "Roy Zuo",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:(20260418_095000871)_Bad_Kleinen_Saturday_morning.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/BR_218_vor_dem_Bahnbetriebswerk_M%C3%BChldorf.jpg/1280px-BR_218_vor_dem_Bahnbetriebswerk_M%C3%BChldorf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/BR_218_vor_dem_Bahnbetriebswerk_M%C3%BChldorf.jpg/500px-BR_218_vor_dem_Bahnbetriebswerk_M%C3%BChldorf.jpg",
+        "BR 218 vor dem Bahnbetriebswerk Mühldorf",
+        "Haxpointner",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:BR_218_vor_dem_Bahnbetriebswerk_M%C3%BChldorf.jpg",
+        "2022-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BR_218_vor_der_Halle_des_BW_M%C3%BChldorf.jpg/1280px-BR_218_vor_der_Halle_des_BW_M%C3%BChldorf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BR_218_vor_der_Halle_des_BW_M%C3%BChldorf.jpg/500px-BR_218_vor_der_Halle_des_BW_M%C3%BChldorf.jpg",
+        "BR 218 vor der Halle des BW Mühldorf",
+        "Haxpointner",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:BR_218_vor_der_Halle_des_BW_M%C3%BChldorf.jpg",
+        "2022-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Baureihe_218_am_Bahnhof_Kleve_%282026%29.jpg/1280px-Baureihe_218_am_Bahnhof_Kleve_%282026%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Baureihe_218_am_Bahnhof_Kleve_%282026%29.jpg/500px-Baureihe_218_am_Bahnhof_Kleve_%282026%29.jpg",
+        "Baureihe 218 am Bahnhof Kleve (2026)",
+        "Sneeuwvlakte",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Baureihe_218_am_Bahnhof_Kleve_(2026).jpg",
+        "2026-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "BR 218 技术数据",
+        "HEROS Rail",
+        "https://heros-rail.com/images/PDFs_DE/Datenblatt_BR218.pdf"
+      ]
+    ],
+    "rel": [
+      "br-232",
+      "br-245",
+      "br-294"
+    ]
+  },
+  "series": {
+    "s": "br-218",
+    "n": "BR 218 型内燃机车",
+    "e": "DB Class 218 Diesel Locomotive",
+    "cn": "德国",
+    "cat": "内燃机车",
+    "sm": "德国联邦铁路数量最多的干线内燃机车，最高运营速度 140 km/h，长期承担非电气化线路的客货运输。",
+    "hi": "1968 年起交付，1971 年起大批投入运用。两德统一后继续在 DB Regio 与 DB Cargo 服役，至今仍有相当数量在役，部分用于牵引旅游列车与工程列车。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BR_218_bei_Feldmoching.jpg/500px-BR_218_bei_Feldmoching.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BR_218_bei_Feldmoching.jpg/1280px-BR_218_bei_Feldmoching.jpg",
+    "ms": [
+      "br-218"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

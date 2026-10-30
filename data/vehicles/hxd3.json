@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "hxd3",
+    "c": "HXD3",
+    "n": "和谐型 HXD3 型电力机车",
+    "e": "HXD3 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节六轴（Co-Co）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "7,200 kW 单节六轴大功率交流传动电力机车，是国内干线货运的主力机型之一，保有量大、运用范围广。",
+    "ov": "HXD3 型电力机车由中车大连在東芝技术平台上研制，单节六轴 Co-Co，持续功率 7,200 kW，主要用于干线货运，也可担当部分客运任务。",
+    "dv": "2004 年通过技术引进研制，2006 年首台车下线，2007 年起批量投入运用。此后派生出 HXD3B（9,600 kW 六轴）、HXD3C（客运型，带列车供电）、HXD3D（客运型）等型号。",
+    "ft": "采用交—直—交传动与水冷 IGBT 变流器，单轴功率 1,200 kW。车体为整体承载结构，两端设司机室，具备双机重联控制能力。",
+    "rl": "属和谐型 HXD3 系列基本型号，与 HXD1（株洲/西门子体系）、HXD2（大同/阿尔斯通体系）并列，派生型号覆盖货运与客运。",
+    "fam": "和谐型 HXD3 系列",
+    "sr": "hxd3",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "al": [
+      "和谐号",
+      "HXD3",
+      "hxd3",
+      "和谐电3"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴"
+      ],
+      "axle_arrangement": [
+        "Co-Co"
+      ],
+      "length_mm": [
+        20846
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_total": [
+        7200
+      ],
+      "tractive_effort_start": [
+        570
+      ],
+      "tractive_effort_cont": [
+        400
+      ],
+      "braking_system": [
+        "再生制动、空气制动"
+      ],
+      "transmission": [
+        "交—直—交电传动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "水冷 IGBT 牵引变流器"
+      ],
+      "control_system": [
+        "LKJ2000 / CTCS-0（视线路条件）"
+      ],
+      "safety_system": [
+        "机车信号、列车运行监控装置"
+      ],
+      "train_supply": [
+        "基本型不设列车供电（HXD3C 等客运型另设）"
+      ],
+      "wheel_diameter": [
+        1250
+      ],
+      "speed_test": [
+        132
+      ],
+      "height_mm": [
+        4100
+      ],
+      "bogie": [
+        "两台三轴转向架"
+      ],
+      "power_unit": [
+        7200
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg/1280px-%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg/500px-%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg",
+        "南仓站编组场内的机车（20190806）",
+        "Lhy123456",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0175.jpg/1280px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0175.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0175.jpg/500px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0175.jpg",
+        "秦岭站的HXD3-0175",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0175.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0402.jpg/1280px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0402.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0402.jpg/500px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0402.jpg",
+        "秦岭站的HXD3-0402",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0402.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0153.jpg/1280px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0153.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0153.jpg/500px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0153.jpg",
+        "秦岭站的HXD3-0153",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0153.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0638.jpg/1280px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0638.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0638.jpg/500px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0638.jpg",
+        "秦岭站的HXD3-0638",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0638.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0150.jpg/1280px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0150.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0150.jpg/500px-%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0150.jpg",
+        "秦岭站的HXD3-0150",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%9A%84HXD3-0150.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "中宁 HXD3-0766牵引货列下行通过枣园堡站之西的包兰铁路 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "中宁 HXD3-0766牵引货列下行通过枣园堡站之西的包兰铁路 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0766%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8B%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "中宁 HXD3-0718牵引货列上行通过枣园堡站之西的包兰铁路 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "中宁 HXD3-0718牵引货列上行通过枣园堡站之西的包兰铁路 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0718%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "中宁 HXD3-0764牵引货列上行通过枣园堡站之西的包兰铁路 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_01.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/1280px-%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg/500px-%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "中宁 HXD3-0764牵引货列上行通过枣园堡站之西的包兰铁路 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%AE%81_HXD3-0764%E7%89%B5%E5%BC%95%E8%B4%A7%E5%88%97%E4%B8%8A%E8%A1%8C%E9%80%9A%E8%BF%87%E6%9E%A3%E5%9B%AD%E5%A0%A1%E7%AB%99%E4%B9%8B%E8%A5%BF%E7%9A%84%E5%8C%85%E5%85%B0%E9%93%81%E8%B7%AF_02.jpg",
+        "2024-11",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2016-01/19/article_96E9663AB3B74E3F991B6B8C68AACA53.html"
+      ],
+      [
+        "车型技术资料",
+        "HXD3 机车培训教材",
+        "https://files.17bb.cn/users/2309/f16c2bb852f526bab78316ca8240228f.pdf"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "hxd3",
+    "n": "和谐型 HXD3 型电力机车",
+    "e": "HXD3 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "7,200 kW 单节六轴大功率交流传动电力机车，是国内干线货运的主力机型之一，保有量大、运用范围广。",
+    "hi": "2004 年通过技术引进研制，2006 年首台车下线，2007 年起批量投入运用。此后派生出 HXD3B（9,600 kW 六轴）、HXD3C（客运型，带列车供电）、HXD3D（客运型）等型号。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg/500px-%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg/1280px-%E5%8D%97%E4%BB%93%E7%AB%99%E7%BC%96%E7%BB%84%E5%9C%BA%E5%86%85%E7%9A%84%E6%9C%BA%E8%BD%A6%EF%BC%8820190806%EF%BC%89.jpg",
+    "ms": [
+      "hxd3"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

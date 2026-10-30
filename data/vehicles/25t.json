@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "25t",
+    "c": "25T",
+    "n": "25T 型铁路客车",
+    "e": "Type 25T Passenger Coach",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆（按编组连挂运用）",
+    "iy": 2004,
+    "pf": null,
+    "sm": "25 型客车中的 160 km/h 级子型，配合 DF11G、SS9 等机车担当直达特快列车，是中国铁路普速客运的高端车种。",
+    "ov": "25T 型客车是按 160 km/h 构造速度设计的 25 型客车子型，采用 SW-220K、CW-200K 等高速转向架与密接式车钩，主要用于直达特快与特快旅客列车。",
+    "dv": "为配合 2004 年铁路第五次大提速研制，2003 年起生产，2004 年起批量投入运用。车体断面沿用 25 型客车，走行部与制动系统按 160 km/h 运用条件强化。",
+    "ft": "采用 160 km/h 级转向架、盘形制动与电空制动，车体密封性与隔声性能优于 25G。由机车集中供电（DC 600 V），车内配置空调、电热采暖与集中控制的照明系统。",
+    "rl": "属 25 型客车系列中速度等级最高的批量运用子型，与 25K（140 km/h）、25G（120 km/h）形成速度梯度。后续部分运用场景由 CR200J 动力集中动车组替代。",
+    "fam": "25 型铁路客车",
+    "sr": "25t",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-puzhen",
+        "中车南京浦镇车辆有限公司",
+        "中车浦镇",
+        "主要生产单位"
+      ],
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "主要生产单位"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "主要生产单位"
+      ],
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主要生产单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2004
+      ]
+    ],
+    "al": [
+      "25T",
+      "25t",
+      "YZ25T",
+      "直达特快",
+      "25型客车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单辆（按编组连挂运用）"
+      ],
+      "bogie": [
+        "CW-200K / SW-220K"
+      ],
+      "length_mm": [
+        25500
+      ],
+      "width_mm": [
+        3105
+      ],
+      "height_mm": [
+        4433
+      ],
+      "mass_t": [
+        46
+      ],
+      "speed_design": [
+        180
+      ],
+      "speed_operating": [
+        160
+      ],
+      "braking_system": [
+        "104 型空气制动机 + 盘形制动，部分车装电空制动"
+      ],
+      "seats": [
+        "硬座 118／硬卧 66／软卧 36"
+      ],
+      "seat_classes": [
+        "硬座、硬卧、软卧、高级软卧、餐车等"
+      ],
+      "interior": [
+        "按车种分为硬座车、硬卧车、软卧车、餐车、行李车等"
+      ],
+      "accessibility": [
+        "部分车种设无障碍卫生间与轮椅区"
+      ],
+      "facilities": [
+        "空调、真空集便器、集中供电、行车安全监测系统"
+      ],
+      "axle_load_t": [
+        15.5
+      ],
+      "wheel_diameter": [
+        915
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg/1280px-YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg/500px-YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg",
+        "YZ25T 硬座车：YZ25T 350420 at Dongguantou Nanqiao (20241222135204)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350420_at_Dongguantou_Nanqiao_(20241222135204).jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/YZ25T_357229_at_Xinkailu_%2820251003115715%29.jpg/1280px-YZ25T_357229_at_Xinkailu_%2820251003115715%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/YZ25T_357229_at_Xinkailu_%2820251003115715%29.jpg/500px-YZ25T_357229_at_Xinkailu_%2820251003115715%29.jpg",
+        "YZ25T 硬座车：YZ25T 357229 at Xinkailu (20251003115715)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_357229_at_Xinkailu_(20251003115715).jpg",
+        "2025-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/YZ25T_350424_at_Dongguantou_Nanqiao_%2820241222135209%29.jpg/1280px-YZ25T_350424_at_Dongguantou_Nanqiao_%2820241222135209%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/YZ25T_350424_at_Dongguantou_Nanqiao_%2820241222135209%29.jpg/500px-YZ25T_350424_at_Dongguantou_Nanqiao_%2820241222135209%29.jpg",
+        "YZ25T 硬座车：YZ25T 350424 at Dongguantou Nanqiao (20241222135209)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350424_at_Dongguantou_Nanqiao_(20241222135209).jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/YZ25T_350421_at_Dongguantou_Nanqiao_%2820241222135206%29.jpg/1280px-YZ25T_350421_at_Dongguantou_Nanqiao_%2820241222135206%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/YZ25T_350421_at_Dongguantou_Nanqiao_%2820241222135206%29.jpg/500px-YZ25T_350421_at_Dongguantou_Nanqiao_%2820241222135206%29.jpg",
+        "YZ25T 硬座车：YZ25T 350421 at Dongguantou Nanqiao (20241222135206)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350421_at_Dongguantou_Nanqiao_(20241222135206).jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YZ25T_350650_at_Qingta_Weiyuan_%2820231023080223%29.jpg/1280px-YZ25T_350650_at_Qingta_Weiyuan_%2820231023080223%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YZ25T_350650_at_Qingta_Weiyuan_%2820231023080223%29.jpg/500px-YZ25T_350650_at_Qingta_Weiyuan_%2820231023080223%29.jpg",
+        "YZ25T 硬座车：YZ25T 350650 at Qingta Weiyuan (20231023080223)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350650_at_Qingta_Weiyuan_(20231023080223).jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/YZ25T_350424_at_Dongguantou_Nanqiao_%2820250718135225%29.jpg/1280px-YZ25T_350424_at_Dongguantou_Nanqiao_%2820250718135225%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/YZ25T_350424_at_Dongguantou_Nanqiao_%2820250718135225%29.jpg/500px-YZ25T_350424_at_Dongguantou_Nanqiao_%2820250718135225%29.jpg",
+        "YZ25T 硬座车：YZ25T 350424 at Dongguantou Nanqiao (20250718135225)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350424_at_Dongguantou_Nanqiao_(20250718135225).jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/YZ25T_357278%40BJX_%2820260403090139%29.jpg/1280px-YZ25T_357278%40BJX_%2820260403090139%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/YZ25T_357278%40BJX_%2820260403090139%29.jpg/500px-YZ25T_357278%40BJX_%2820260403090139%29.jpg",
+        "YZ25T 硬座车：YZ25T 357278@BJX (20260403090139)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_357278@BJX_(20260403090139).jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/YZ25T_350650_at_Qingta_Weiyuan_%2820231023080219%29.jpg/1280px-YZ25T_350650_at_Qingta_Weiyuan_%2820231023080219%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/YZ25T_350650_at_Qingta_Weiyuan_%2820231023080219%29.jpg/500px-YZ25T_350650_at_Qingta_Weiyuan_%2820231023080219%29.jpg",
+        "YZ25T 硬座车：YZ25T 350650 at Qingta Weiyuan (20231023080219)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350650_at_Qingta_Weiyuan_(20231023080219).jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/YZ25T_350662_at_Qingta_Weiyuan_%2820231023080222%29.jpg/1280px-YZ25T_350662_at_Qingta_Weiyuan_%2820231023080222%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/YZ25T_350662_at_Qingta_Weiyuan_%2820231023080222%29.jpg/500px-YZ25T_350662_at_Qingta_Weiyuan_%2820231023080222%29.jpg",
+        "YZ25T 硬座车：YZ25T 350662 at Qingta Weiyuan (20231023080222)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350662_at_Qingta_Weiyuan_(20231023080222).jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/YZ25T_350661_at_Qingta_Weiyuan_%2820231022080441%29.jpg/1280px-YZ25T_350661_at_Qingta_Weiyuan_%2820231022080441%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/YZ25T_350661_at_Qingta_Weiyuan_%2820231022080441%29.jpg/500px-YZ25T_350661_at_Qingta_Weiyuan_%2820231022080441%29.jpg",
+        "YZ25T 硬座车：YZ25T 350661 at Qingta Weiyuan (20231022080441)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:YZ25T_350661_at_Qingta_Weiyuan_(20231022080441).jpg",
+        "2023-10",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《铁道车辆》期刊",
+        "中车四方车辆研究所",
+        ""
+      ],
+      [
+        "国家铁路局铁路技术标准（TB/T 系列）",
+        "国家铁路局",
+        ""
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2013-10/15/article_F3C4E397DF5943CF8A84F622BC0B0947.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中车长客",
+        "https://www.crrcgc.cc/cccl/2017-11/08/article_B963ADCB0B044ED1A5F22D660C30924B.html"
+      ],
+      [
+        "车型技术资料",
+        "电力机车与城轨车辆",
+        "https://edl.csrzic.com/rc-pub/front/front-article/download/112431511/lowqualitypdf/%E8%80%83%E8%99%91%E5%87%8F%E6%8C%AF%E5%99%A8%E8%8A%82%E7%82%B9%E5%88%9A%E5%BA%A6%E7%9A%84%E5%8D%8A%E4%B8%BB%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%AF%B925T%E5%9E%8B%E5%AE%A2%E8%BD%A6%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%80%A7%E8%83%BD%E7%9A%84%E5%BD%B1%E5%93%8D.pdf"
+      ]
+    ],
+    "rel": [
+      "25g",
+      "25k"
+    ]
+  },
+  "series": {
+    "s": "25t",
+    "n": "25T 型铁路客车",
+    "e": "Type 25T Passenger Coach",
+    "cn": "中国",
+    "cat": "铁路客车",
+    "sm": "25 型客车中的 160 km/h 级子型，配合 DF11G、SS9 等机车担当直达特快列车，是中国铁路普速客运的高端车种。",
+    "hi": "为配合 2004 年铁路第五次大提速研制，2003 年起生产，2004 年起批量投入运用。车体断面沿用 25 型客车，走行部与制动系统按 160 km/h 运用条件强化。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg/500px-YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg/1280px-YZ25T_350420_at_Dongguantou_Nanqiao_%2820241222135204%29.jpg",
+    "ms": [
+      "25t"
+    ],
+    "ft": false,
+    "family": "coach-25",
+    "familyNames": [
+      "25 型客车系列",
+      "Type 25 Coach Series"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://railatlas.local/schemas/vehicle-v1.json",
+  "title": "RailAtlas vehicle source v1",
+  "type": "object",
+  "required": ["schemaVersion", "model", "series"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "model": {
+      "type": "object",
+      "required": ["s","sr","c","n","e","cat","pw","st","sm","ov","ct","mf","op","al","sp","md","sc","rel"],
+      "properties": {
+        "s": {"type":"string","pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "sr": {"type":"string"},
+        "c": {"type":"string","minLength":1},
+        "n": {"type":"string","minLength":1},
+        "e": {"type":"string","minLength":1},
+        "cat": {"type":"string"},
+        "pw": {"type":"string"},
+        "st": {"type":"string"},
+        "sp": {"type":"object","additionalProperties":{"type":"array","minItems":1}},
+        "md": {"type":"array","items":{"type":"array","minItems":9}},
+        "sc": {"type":"array","items":{"type":"array","minItems":3}},
+        "rel": {"type":"array","items":{"type":"string"}},
+        "specSources": {"type":"object","additionalProperties":{"type":"array","minItems":1,"items":{"type":"string","format":"uri"}}},
+        "i18n": {"type":"object","additionalProperties":{"type":"object"}}
+      },
+      "additionalProperties": true
+    },
+    "series": {
+      "type":"object",
+      "required":["s","n","e","cn","cat","sm","ms","ft"],
+      "properties": {
+        "s":{"type":"string"},
+        "ms":{"type":"array","minItems":1,"maxItems":1,"items":{"type":"string"}},
+        "ft":{"type":"boolean"}
+      },
+      "additionalProperties":true
+    },
+    "entities":{"type":"object"}
+  },
+  "additionalProperties":true,
+  "$comment":"Editor aid. scripts/database.py is the enforced validator, including cross-file identities, permissions, references and legacy exceptions."
+}

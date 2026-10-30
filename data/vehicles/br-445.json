@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-445",
+    "c": "BR 445",
+    "n": "BR 445 型双层区域动车组（Twindexx Vario）",
+    "e": "DB Class 445 Twindexx Vario",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "4／6 辆编组",
+    "iy": 2017,
+    "pf": null,
+    "sm": "庞巴迪 Twindexx Vario 双层动车组，最高运营速度 160 km/h，用于客流密集的 RE 线路。",
+    "ov": "BR 445 是庞巴迪 Twindexx Vario 平台的双层动车组，采用双层车体以提高定员，动力分散布置，主要用于客流密集的区域快车线路。",
+    "dv": "Twindexx Vario 动力端车于 2010 年代研制，2017 年起陆续投入德国区域客运。慕尼黑地区的四辆、六辆编组于 2018 年投入服务；列车可通过自动车钩重联和拆分。",
+    "ft": "列车为双层结构，设楼梯与中部通道，具备再生制动与列车供电；车内设一等座、二等座、多功能区与自行车位，部分编组设无障碍卫生间。",
+    "rl": "与 BR 442 同属区域动车组，采用双层车体；与机车牵引的双层客车（IC2）在运用场景上互补。",
+    "fam": "德国区域动车组",
+    "sr": "br-445",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2017
+      ]
+    ],
+    "al": [
+      "BR 445",
+      "Twindexx",
+      "双层动车组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "两辆动力端车，中间连接 2 或 4 辆客车"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB / ETCS"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "accessibility": [
+        "2 个轮椅席位及陪同座位"
+      ],
+      "interior": [
+        "双层客室、安静区、亲子区、两处多用途区域"
+      ],
+      "facilities": [
+        "空调、旅客信息屏、座位电源、阅读灯、餐桌、视频监控"
+      ],
+      "cars": [
+        "4／6"
+      ],
+      "length_mm": [
+        "动力端车：25900／中间车：26800"
+      ],
+      "width_mm": [
+        "中间车：约 2800"
+      ],
+      "height_mm": [
+        "中间车：约 4600"
+      ],
+      "mass_t": [
+        "动力端车：66／中间车：50"
+      ],
+      "power_unit": [
+        "动力端车短时功率：2300"
+      ],
+      "power_total": [
+        "双动力端车短时总功率：4600"
+      ],
+      "acceleration": [
+        "4 辆编组：1.2"
+      ],
+      "seats": [
+        "动力端车：91／中间车：121"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/1280px-445-018-Twindexx.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/500px-445-018-Twindexx.jpg",
+        "445-018-Twindexx",
+        "Regionalbahn 77",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:445-018-Twindexx.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg/1280px-Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg/500px-Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg",
+        "Abgestellte DB-BR 445 (Twindexx) Neustrelitz",
+        "UMO1",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Abgestellte_DB-BR_445_(Twindexx)_Neustrelitz.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg/1280px-Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg/500px-Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg",
+        "Bombardier Twindexx, Osterrönfeld (P1100565)",
+        "Matti Blume",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bombardier_Twindexx,_Osterr%C3%B6nfeld_(P1100565).jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg/1280px-Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg/500px-Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg",
+        "Bombardier Twindexx & Siemens Vectron AC in Ffm Hbf (2022)",
+        "JoachimKohler-HB",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_(2022).jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg/1280px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg/500px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+        "Class 445 Twindexx at Munchen Hauptbahnhof 01",
+        "Wilfredor",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg/1280px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg/500px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+        "Class 445 Twindexx at Munchen Hauptbahnhof 02",
+        "Wilfredor",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg/1280px-Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg/500px-Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+        "Hamburg Hbf NAH.SH Twindexx 445 017 01",
+        "[[User:Ad Meskens|Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad Meskens / Wikimedia Commons\n  If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated.\n\n\tThis image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.\n\n]]",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg/1280px-J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg/500px-J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg",
+        "J36 202 Bf Nürnberg Hbf, 445 089",
+        "Falk2",
+        "CC BY-SA 3.0 de",
+        "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "https://commons.wikimedia.org/wiki/File:J36_202_Bf_N%C3%BCrnberg_Hbf,_445_089.jpg",
+        null,
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Twindexx_ET_445_SH.jpg/1280px-Twindexx_ET_445_SH.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Twindexx_ET_445_SH.jpg/500px-Twindexx_ET_445_SH.jpg",
+        "Twindexx ET 445 SH",
+        "TrainspottersWorld",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Twindexx_ET_445_SH.jpg",
+        null,
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Netz Mitte：Twindexx 车辆设施",
+        "DB Regio AG",
+        "https://www.s-bahn-mitteldeutschland.de/regional-de/regionen/schleswig-holstein/ueb/netz-mitte/netz-mitte-fahrzeuge"
+      ],
+      [
+        "Münchner Schiene 94：BR 445 技术资料",
+        "EVG Region Bayern",
+        "https://www.evg-online.org/fileadmin/Regionen/Sued_Bayern/2018/MS-94-int.pdf"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-612",
+      "br-620",
+      "br-622",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-445",
+    "n": "BR 445 型双层区域动车组（Twindexx Vario）",
+    "e": "DB Class 445 Twindexx Vario",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "庞巴迪 Twindexx Vario 双层动车组，最高运营速度 160 km/h，用于客流密集的 RE 线路。",
+    "hi": "Twindexx Vario 动力端车于 2010 年代研制，2017 年起陆续投入德国区域客运。慕尼黑地区的四辆、六辆编组于 2018 年投入服务；列车可通过自动车钩重联和拆分。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/500px-445-018-Twindexx.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/1280px-445-018-Twindexx.jpg",
+    "ms": [
+      "br-445"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

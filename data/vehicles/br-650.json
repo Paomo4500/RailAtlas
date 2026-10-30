@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-650",
+    "c": "BR 650",
+    "n": "BR 650 型区域动车组（Regio-Shuttle RS1）",
+    "e": "DB Class 650 Regio-Shuttle RS1",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1996,
+    "pf": null,
+    "sm": "单节柴油动车组，最高运营速度 120 km/h，用于客流较小的支线与“火车巴士”式线路。",
+    "ov": "BR 650 是 Adtranz（后庞巴迪）Regio-Shuttle RS1 平台的单节柴油动车组，车体短小、转弯半径小，适合客流较小的支线与乡村线路。",
+    "dv": "1996 年起投入运用，是德国区域运输改革后首批新型柴油动车组之一。大量车辆配属 DB Regio 及私营运营商，至今仍在广泛运用。",
+    "ft": "列车为单节结构，装用柴油机与液力或机械传动，具备低地板入口与多功能区；车内以二等座为主，可设自行车位与无障碍区。",
+    "rl": "与 BR 642、BR 648 同为支线柴油动车组；因编组最短，常用于低客流线路。",
+    "fam": "德国区域动车组",
+    "sr": "br-650",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原 Adtranz/庞巴迪）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1996
+      ]
+    ],
+    "al": [
+      "BR 650",
+      "Regio-Shuttle",
+      "RS1"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节"
+      ],
+      "cars": [
+        1
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油机械传动，Voith DIWA D864 四挡变速箱及缓速器"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "无障碍客室区域、1 间无障碍卫生间、各门口设缝隙搭桥装置"
+      ],
+      "length_mm": [
+        25500
+      ],
+      "mass_t": [
+        "ODEG 配置：约42"
+      ],
+      "power_total": [
+        "ODEG 2002／2004 年车：514；2008／2011 年车：530"
+      ],
+      "acceleration": [
+        "HEROS 首批车 0–50 km/h 平均：1.2／ODEG 配置：0.82"
+      ],
+      "seats": [
+        "ODEG：72 个座席、105 个站位"
+      ],
+      "width_mm": [
+        2900
+      ],
+      "height_mm": [
+        "车体 3700／ODEG 整车 4041"
+      ],
+      "wheel_diameter": [
+        770
+      ],
+      "axle_arrangement": [
+        "B′B′"
+      ],
+      "diesel_engine": [
+        "HEROS 首批车：2 × MAN D 2866 LUH 21"
+      ],
+      "power_unit": [
+        "ODEG 2002／2004 年车：514；2008／2011 年车：530"
+      ],
+      "safety_system": [
+        "PZB 90 / I60R"
+      ],
+      "interior": [
+        "舒适座椅与宽敞多用途区域，每侧 2 个客门"
+      ],
+      "facilities": [
+        "空调、语音及屏幕旅客信息、视频监控、紧急对讲、8 个自行车位"
+      ],
+      "bogie": [
+        "两台两轴动力转向架，固定轴距 1800 mm，二系空气弹簧"
+      ],
+      "axle_load_t": [
+        "HEROS 首批车：14"
+      ],
+      "braking_system": [
+        "HEROS 首批车：KBGM-P（KC-P-H-D-A-Mg-el），带液力缓速器"
+      ],
+      "seat_classes": [
+        "二等座"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经机械传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油机械传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg/1280px-Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg/400px-Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg",
+        "Bahnhof Pfäffingen Ammertalbahn",
+        "Siebtra",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bahnhof_Wendlingen_am_Neckar_92.jpg/1280px-Bahnhof_Wendlingen_am_Neckar_92.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bahnhof_Wendlingen_am_Neckar_92.jpg/400px-Bahnhof_Wendlingen_am_Neckar_92.jpg",
+        "Bahnhof Wendlingen am Neckar 92",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Wendlingen_am_Neckar_92.jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnhof_Wendlingen_am_Neckar_103.jpg/1280px-Bahnhof_Wendlingen_am_Neckar_103.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnhof_Wendlingen_am_Neckar_103.jpg/400px-Bahnhof_Wendlingen_am_Neckar_103.jpg",
+        "Bahnhof Wendlingen am Neckar 103",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Wendlingen_am_Neckar_103.jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bahnhof_Altingen_02.jpg/1280px-Bahnhof_Altingen_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bahnhof_Altingen_02.jpg/400px-Bahnhof_Altingen_02.jpg",
+        "Bahnhof Altingen 02",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Altingen_02.jpg",
+        "2019-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bahnhof_Altingen_03.jpg/1280px-Bahnhof_Altingen_03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bahnhof_Altingen_03.jpg/400px-Bahnhof_Altingen_03.jpg",
+        "Bahnhof Altingen 03",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Altingen_03.jpg",
+        "2019-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bahnhof_Altingen_04.jpg/1280px-Bahnhof_Altingen_04.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bahnhof_Altingen_04.jpg/400px-Bahnhof_Altingen_04.jpg",
+        "Bahnhof Altingen 04",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Altingen_04.jpg",
+        "2019-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ansichten_von_Calw_im_Winter_14.jpg/1280px-Ansichten_von_Calw_im_Winter_14.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ansichten_von_Calw_im_Winter_14.jpg/400px-Ansichten_von_Calw_im_Winter_14.jpg",
+        "Ansichten von Calw im Winter 14",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Ansichten_von_Calw_im_Winter_14.jpg",
+        "2019-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ansichten_von_Calw_im_Winter_15.jpg/1280px-Ansichten_von_Calw_im_Winter_15.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ansichten_von_Calw_im_Winter_15.jpg/400px-Ansichten_von_Calw_im_Winter_15.jpg",
+        "Ansichten von Calw im Winter 15",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Ansichten_von_Calw_im_Winter_15.jpg",
+        "2019-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bahnhof_Pf%C3%A4ffingen_23.jpg/1280px-Bahnhof_Pf%C3%A4ffingen_23.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bahnhof_Pf%C3%A4ffingen_23.jpg/400px-Bahnhof_Pf%C3%A4ffingen_23.jpg",
+        "Bahnhof Pfäffingen 23",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Pf%C3%A4ffingen_23.jpg",
+        "2022-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bahn%C3%BCbergang_Schlo%C3%9Fstra%C3%9Fe_G%C3%BCltstein_06.jpg/1280px-Bahn%C3%BCbergang_Schlo%C3%9Fstra%C3%9Fe_G%C3%BCltstein_06.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bahn%C3%BCbergang_Schlo%C3%9Fstra%C3%9Fe_G%C3%BCltstein_06.jpg/400px-Bahn%C3%BCbergang_Schlo%C3%9Fstra%C3%9Fe_G%C3%BCltstein_06.jpg",
+        "Bahnübergang Schloßstraße Gültstein 06",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahn%C3%BCbergang_Schlo%C3%9Fstra%C3%9Fe_G%C3%BCltstein_06.jpg",
+        "2022-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "S-Bahn Stuttgart",
+        "https://www.s-bahn-stuttgart.de/s-stuttgart/ueber_uns/Unsere_Fahrzeuge-7553244"
+      ],
+      [
+        "Regio-Shuttle RS1 技术参数",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=3&lid=78"
+      ],
+      [
+        "RegioShuttle RS1 车型与技术资料",
+        "ODEG",
+        "https://www.odeg.de/unternehmen/fahrzeugflotte/regioshuttle"
+      ],
+      [
+        "RegioShuttle RS1 Bauserie 1 技术资料",
+        "HEROS Helvetic Rolling Stock",
+        "https://heros-rail.com/de/triebzuege/regioshuttle-rs1-bauserie-1-fuer-regionalverkehr.html"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622"
+    ]
+  },
+  "series": {
+    "s": "br-650",
+    "n": "BR 650 型区域动车组（Regio-Shuttle RS1）",
+    "e": "DB Class 650 Regio-Shuttle RS1",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "单节柴油动车组，最高运营速度 120 km/h，用于客流较小的支线与“火车巴士”式线路。",
+    "hi": "1996 年起投入运用，是德国区域运输改革后首批新型柴油动车组之一。大量车辆配属 DB Regio 及私营运营商，至今仍在广泛运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg/400px-Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg/1280px-Bahnhof_Pf%C3%A4ffingen_Ammertalbahn.jpg",
+    "ms": [
+      "br-650"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-490",
+    "c": "BR 490",
+    "n": "BR 490 型 S-Bahn 动车组",
+    "e": "DB Class 490 S-Bahn EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "3 辆编组",
+    "iy": 2023,
+    "pf": null,
+    "sm": "汉堡 S-Bahn 新一代三节动车组，分单制式与双制式版本，最高速度分别为 100 和 140 km/h。",
+    "ov": "BR 490 是汉堡 S-Bahn 的三节动车组。单制式车使用第三轨，双制式车可在第三轨和交流接触网供电线路运行。",
+    "dv": "2018 年起制造，2023 年起分批投入汉堡 S-Bahn 网络。交付初期因软件与车门问题出现延期，后续逐步扩大运用范围。",
+    "ft": "三辆编组、车厢贯通，采用第三轨受流；双制式车还可使用接触网供电。车内设空调、旅客信息显示及多用途区域。",
+    "rl": "为汉堡 BR 474 的换代车型；与柏林 BR 483/484 同为德国近年交付的 S-Bahn 新车。",
+    "fam": "S-Bahn 城市快速铁路车辆",
+    "sr": "br-490",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2023
+      ]
+    ],
+    "al": [
+      "BR 490",
+      "Hamburg S-Bahn",
+      "490 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "3 辆编组"
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_supply": [
+        "DC 1200 V；双制式车兼容 AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "第三轨；双制式车兼备受电弓"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍区"
+      ],
+      "facilities": [
+        "空调、乘客信息显示屏"
+      ],
+      "cars": [
+        3
+      ],
+      "length_mm": [
+        66000
+      ],
+      "seats": [
+        190
+      ],
+      "traction_motor": [
+        "8 台牵引电动机"
+      ],
+      "interior": [
+        "车厢贯通、多用途区域"
+      ],
+      "mass_t": [
+        "单制式：127.4／双制式：134.2"
+      ],
+      "seat_classes": [
+        "二等座"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/1280px-S-Bahn_BR_490_pickup_shoe.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/400px-S-Bahn_BR_490_pickup_shoe.jpg",
+        "S-Bahn BR 490 pickup shoe",
+        "Sebastian Koppehel",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_BR_490_pickup_shoe.jpg",
+        "2017-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/DBAG_490_511_Billwerder-Moorfleet_02.jpg/1280px-DBAG_490_511_Billwerder-Moorfleet_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/DBAG_490_511_Billwerder-Moorfleet_02.jpg/400px-DBAG_490_511_Billwerder-Moorfleet_02.jpg",
+        "DBAG 490 511 Billwerder-Moorfleet 02",
+        "Sebastian Koppehel",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:DBAG_490_511_Billwerder-Moorfleet_02.jpg",
+        "2019-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/S-Bahn_BR_490_destination_display.jpg/1280px-S-Bahn_BR_490_destination_display.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/S-Bahn_BR_490_destination_display.jpg/500px-S-Bahn_BR_490_destination_display.jpg",
+        "S-Bahn BR 490 destination display",
+        "Sebastian Koppehel",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_BR_490_destination_display.jpg",
+        "2017-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hamburg_Elbbrucken_pociag_490.jpg/1280px-Hamburg_Elbbrucken_pociag_490.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hamburg_Elbbrucken_pociag_490.jpg/500px-Hamburg_Elbbrucken_pociag_490.jpg",
+        "Hamburg Elbbrucken pociag 490",
+        "Andrzej Otrębski",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Hamburg_Elbbrucken_pociag_490.jpg",
+        "2023-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/DB-490_151_Dresden_Hauptbahnhof_06_26.jpg/1280px-DB-490_151_Dresden_Hauptbahnhof_06_26.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/DB-490_151_Dresden_Hauptbahnhof_06_26.jpg/500px-DB-490_151_Dresden_Hauptbahnhof_06_26.jpg",
+        "DB-490 151 Dresden Hauptbahnhof 06 26",
+        "Rainerhaufe",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:DB-490_151_Dresden_Hauptbahnhof_06_26.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/490_002_am_Hamburger_Hauptbahnhof.jpg/1280px-490_002_am_Hamburger_Hauptbahnhof.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/490_002_am_Hamburger_Hauptbahnhof.jpg/500px-490_002_am_Hamburger_Hauptbahnhof.jpg",
+        "490 002 am Hamburger Hauptbahnhof",
+        "Bahnatiker This photo was taken with Canon EOS 6D",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:490_002_am_Hamburger_Hauptbahnhof.jpg",
+        "2018",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/DBAG_490_511_Billwerder-Moorfleet_01.jpg/1280px-DBAG_490_511_Billwerder-Moorfleet_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/DBAG_490_511_Billwerder-Moorfleet_01.jpg/500px-DBAG_490_511_Billwerder-Moorfleet_01.jpg",
+        "DBAG 490 511 Billwerder-Moorfleet 01",
+        "Sebastian Koppehel",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:DBAG_490_511_Billwerder-Moorfleet_01.jpg",
+        "2019-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/490_505_S21_Hamburg-Billwerder-Moorfleet.jpg/1280px-490_505_S21_Hamburg-Billwerder-Moorfleet.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/490_505_S21_Hamburg-Billwerder-Moorfleet.jpg/500px-490_505_S21_Hamburg-Billwerder-Moorfleet.jpg",
+        "490 505 S21 Hamburg-Billwerder-Moorfleet",
+        "Jacek Rużyczka",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:490_505_S21_Hamburg-Billwerder-Moorfleet.jpg",
+        "2019",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnbetriebshof_S-Bahn_Hamburg-Ohlsdorf_%282%29.jpg/1280px-Bahnbetriebshof_S-Bahn_Hamburg-Ohlsdorf_%282%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnbetriebshof_S-Bahn_Hamburg-Ohlsdorf_%282%29.jpg/500px-Bahnbetriebshof_S-Bahn_Hamburg-Ohlsdorf_%282%29.jpg",
+        "Bahnbetriebshof S-Bahn Hamburg-Ohlsdorf (2)",
+        "Vitavia",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnbetriebshof_S-Bahn_Hamburg-Ohlsdorf_(2).jpg",
+        "2021-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/DB_490117_Near_Harburg.jpg/1280px-DB_490117_Near_Harburg.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/DB_490117_Near_Harburg.jpg/500px-DB_490117_Near_Harburg.jpg",
+        "DB 490117 Near Harburg",
+        "Superalbs",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_490117_Near_Harburg.jpg",
+        "2020-08",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "S-Bahn Hamburg",
+        "https://www.s-bahn-hamburg.de/magazin/Betrieb/unsere-zuege--et-490-und-et-474"
+      ],
+      [
+        "车辆配置与供电",
+        "S-Bahn Hamburg",
+        "https://www.s-bahn-hamburg.de/wir/fahrzeuge"
+      ]
+    ],
+    "rel": [
+      "br-423",
+      "br-481",
+      "br-483"
+    ]
+  },
+  "series": {
+    "s": "br-490",
+    "n": "BR 490 型 S-Bahn 动车组",
+    "e": "DB Class 490 S-Bahn EMU",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "汉堡 S-Bahn 新一代三节动车组，分单制式与双制式版本，最高速度分别为 100 和 140 km/h。",
+    "hi": "2018 年起制造，2023 年起分批投入汉堡 S-Bahn 网络。交付初期因软件与车门问题出现延期，后续逐步扩大运用范围。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/400px-S-Bahn_BR_490_pickup_shoe.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/1280px-S-Bahn_BR_490_pickup_shoe.jpg",
+    "ms": [
+      "br-490"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

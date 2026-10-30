@@ -1,2 +1,9 @@
 .DS_Store
 __pycache__/
+*.pyc
+/data.json
+/dist/
+/reports/
+/releases/
+/.openai/
+/node_modules/

@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cr200j",
+    "c": "CR200J",
+    "n": "复兴号 CR200J 型动力集中动车组",
+    "e": "CR200J Fuxing Power-Concentrated EMU",
+    "cat": "power-concentrated-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "长编 18 辆 / 短编 9 辆（两端为动力车与控制车）",
+    "iy": 2019,
+    "pf": null,
+    "sm": "160 km/h 级动力集中动车组，用动车组形式替代传统机车牵引的普速旅客列车，可在既有线路上运行。",
+    "ov": "CR200J 是复兴号家族中的动力集中动车组，采用“动力车 + 若干拖车 + 控制车”的编组形式，最高运营速度 160 km/h。它使普速旅客列车具备动车组的集中控制、整体服务与外观特征，同时保持对既有线路的兼容性。",
+    "dv": "2018 年起研制，2019 年 1 月起陆续在既有线投入运用，最初用于替代部分直达特快与快速旅客列车。后续发展出长编组、短编组以及高原型、鼓形车体改进型等配置。",
+    "ft": "动力车基于电力机车平台研制，具备列车供电能力；拖车沿用 25T 型客车断面并作动车组化改造，采用密接式车钩与集中控制。车内设一等座、二等座，部分编组设卧铺。",
+    "rl": "属复兴号品牌下的动力集中动车组系列，与 CR400 系列（动力分散）技术路线不同。动力车由中车株洲研制，拖车由中车唐山、中车浦镇等企业生产。",
+    "fam": "复兴号 CR200J 系列",
+    "sr": "cr200j",
+    "up": "2026-10-28T14:29:59.925Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-puzhen",
+        "中车南京浦镇车辆有限公司",
+        "中车浦镇",
+        "拖车生产"
+      ],
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "拖车与控制车研制"
+      ],
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "动力车研制"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2019
+      ]
+    ],
+    "al": [
+      "复兴号",
+      "CR200J",
+      "cr200j",
+      "绿巨人",
+      "动力集中动车组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "长编 18 辆 / 短编 9 辆（两端为动力车与控制车）"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_total": [
+        5600
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "control_system": [
+        "CTCS-2 / LKJ2000（视线路条件）"
+      ],
+      "safety_system": [
+        "列车自动防护（ATP）"
+      ],
+      "train_supply": [
+        "动力车向全列供电"
+      ],
+      "seat_classes": [
+        "一等座、二等座（部分编组设卧铺）"
+      ],
+      "interior": [
+        "拖车沿用 25T 型客车断面并作动车组化改造"
+      ],
+      "accessibility": [
+        "设无障碍卫生间与轮椅存放区"
+      ],
+      "facilities": [
+        "车载 WiFi、座椅充电插座"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/CR200J-6002_at_Shanghai_Railway_Station.jpg/1280px-CR200J-6002_at_Shanghai_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/CR200J-6002_at_Shanghai_Railway_Station.jpg/500px-CR200J-6002_at_Shanghai_Railway_Station.jpg",
+        "CR200J-6002 at Shanghai Railway Station",
+        "Antigng",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-6002_at_Shanghai_Railway_Station.jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Board_of_C4116_20260214.jpg/1280px-Board_of_C4116_20260214.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Board_of_C4116_20260214.jpg/500px-Board_of_C4116_20260214.jpg",
+        "Board of C4116 20260214",
+        "Tim Wu",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Board_of_C4116_20260214.jpg",
+        "2026-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/C191%E5%88%97%E8%BD%A6%E8%BF%9B%E5%85%A5%E8%A5%BF%E5%AE%89%E7%AB%99.jpg/1280px-C191%E5%88%97%E8%BD%A6%E8%BF%9B%E5%85%A5%E8%A5%BF%E5%AE%89%E7%AB%99.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/C191%E5%88%97%E8%BD%A6%E8%BF%9B%E5%85%A5%E8%A5%BF%E5%AE%89%E7%AB%99.jpg/500px-C191%E5%88%97%E8%BD%A6%E8%BF%9B%E5%85%A5%E8%A5%BF%E5%AE%89%E7%AB%99.jpg",
+        "C191列车进入西安站",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:C191%E5%88%97%E8%BD%A6%E8%BF%9B%E5%85%A5%E8%A5%BF%E5%AE%89%E7%AB%99.jpg",
+        "2021-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CR200J-1009_at_Chongqingbei_Railway_Station.jpg/1280px-CR200J-1009_at_Chongqingbei_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CR200J-1009_at_Chongqingbei_Railway_Station.jpg/500px-CR200J-1009_at_Chongqingbei_Railway_Station.jpg",
+        "CR200J-1009 at Chongqingbei Railway Station",
+        "Junyi Lou",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-1009_at_Chongqingbei_Railway_Station.jpg",
+        "2019-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CR200J_%E6%98%86%E6%98%8E%E7%AB%99_2025-09-17.jpg/1280px-CR200J_%E6%98%86%E6%98%8E%E7%AB%99_2025-09-17.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CR200J_%E6%98%86%E6%98%8E%E7%AB%99_2025-09-17.jpg/500px-CR200J_%E6%98%86%E6%98%8E%E7%AB%99_2025-09-17.jpg",
+        "CR200J 昆明站 2025-09-17",
+        "Kcx36",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J_%E6%98%86%E6%98%8E%E7%AB%99_2025-09-17.jpg",
+        "2025-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/CR200J-3_002%40BCR_%2820170927152741%29.jpg/1280px-CR200J-3_002%40BCR_%2820170927152741%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/CR200J-3_002%40BCR_%2820170927152741%29.jpg/500px-CR200J-3_002%40BCR_%2820170927152741%29.jpg",
+        "CR200J-3 002@BCR (20170927152741)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-3_002@BCR_(20170927152741).jpg",
+        "2017-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/400101%40BCR_%2820170927153007%29.jpg/1280px-400101%40BCR_%2820170927153007%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/400101%40BCR_%2820170927153007%29.jpg/500px-400101%40BCR_%2820170927153007%29.jpg",
+        "400101@BCR (20170927153007)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:400101@BCR_(20170927153007).jpg",
+        "2017-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/400101%40BCR_%2820170927151710%29.jpg/1280px-400101%40BCR_%2820170927151710%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/400101%40BCR_%2820170927151710%29.jpg/500px-400101%40BCR_%2820170927151710%29.jpg",
+        "400101@BCR (20170927151710)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:400101@BCR_(20170927151710).jpg",
+        "2017-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-10-09_D777_entering_Yan%27an_Railway_Station_01.jpg/1280px-2023-10-09_D777_entering_Yan%27an_Railway_Station_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-10-09_D777_entering_Yan%27an_Railway_Station_01.jpg/500px-2023-10-09_D777_entering_Yan%27an_Railway_Station_01.jpg",
+        "2023-10-09 D777 entering Yan'an Railway Station 01",
+        "源義信",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2023-10-09_D777_entering_Yan%27an_Railway_Station_01.jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2023-10-09_D777_entering_Yan%27an_Railway_Station_02.jpg/1280px-2023-10-09_D777_entering_Yan%27an_Railway_Station_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2023-10-09_D777_entering_Yan%27an_Railway_Station_02.jpg/500px-2023-10-09_D777_entering_Yan%27an_Railway_Station_02.jpg",
+        "2023-10-09 D777 entering Yan'an Railway Station 02",
+        "源義信",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2023-10-09_D777_entering_Yan%27an_Railway_Station_02.jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR200J-2015_at_Taicangnan_Railway_Station_20251026.jpg/1280px-CR200J-2015_at_Taicangnan_Railway_Station_20251026.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR200J-2015_at_Taicangnan_Railway_Station_20251026.jpg/500px-CR200J-2015_at_Taicangnan_Railway_Station_20251026.jpg",
+        "CR200J-2015 at Taicangnan Railway Station 20251026",
+        "4084470 0.smil",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-2015_at_Taicangnan_Railway_Station_20251026.jpg",
+        "2025-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/CR200J-2039_at_Jinhua_Railway_Station.jpg/1280px-CR200J-2039_at_Jinhua_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/CR200J-2039_at_Jinhua_Railway_Station.jpg/500px-CR200J-2039_at_Jinhua_Railway_Station.jpg",
+        "CR200J-2039 at Jinhua Railway Station",
+        "TNLHK",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-2039_at_Jinhua_Railway_Station.jpg",
+        "2026",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_CR200J_Bound_For_Lanzhou_Railway_Station.jpg/1280px-A_CR200J_Bound_For_Lanzhou_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_CR200J_Bound_For_Lanzhou_Railway_Station.jpg/500px-A_CR200J_Bound_For_Lanzhou_Railway_Station.jpg",
+        "A CR200J Bound For Lanzhou Railway Station",
+        "TheMaxSpell",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:A_CR200J_Bound_For_Lanzhou_Railway_Station.jpg",
+        "2024-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/CR200J-6002_at_Beijing_South_Railway_Station.jpg/1280px-CR200J-6002_at_Beijing_South_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/CR200J-6002_at_Beijing_South_Railway_Station.jpg/500px-CR200J-6002_at_Beijing_South_Railway_Station.jpg",
+        "CR200J-6002 at Beijing South Railway Station",
+        "Antigng",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR200J-6002_at_Beijing_South_Railway_Station.jpg",
+        "2019-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Car_6_interior_of_CR200J3-B-1061_%2820240719072617%29.jpg/1280px-Car_6_interior_of_CR200J3-B-1061_%2820240719072617%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Car_6_interior_of_CR200J3-B-1061_%2820240719072617%29.jpg/500px-Car_6_interior_of_CR200J3-B-1061_%2820240719072617%29.jpg",
+        "Car 6 interior of CR200J3-B-1061 (20240719072617)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Car_6_interior_of_CR200J3-B-1061_(20240719072617).jpg",
+        "2024-07",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Car_6_interior_of_CR200J3-B-1061_%2820240719072526%29.jpg/1280px-Car_6_interior_of_CR200J3-B-1061_%2820240719072526%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Car_6_interior_of_CR200J3-B-1061_%2820240719072526%29.jpg/500px-Car_6_interior_of_CR200J3-B-1061_%2820240719072526%29.jpg",
+        "Car 6 interior of CR200J3-B-1061 (20240719072526)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Car_6_interior_of_CR200J3-B-1061_(20240719072526).jpg",
+        "2024-07",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interiors_of_CR200J_second_class_coach_20190218.jpg/1280px-Interiors_of_CR200J_second_class_coach_20190218.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interiors_of_CR200J_second_class_coach_20190218.jpg/500px-Interiors_of_CR200J_second_class_coach_20190218.jpg",
+        "Interiors of CR200J second class coach 20190218",
+        "Arnie97",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Interiors_of_CR200J_second_class_coach_20190218.jpg",
+        "2019-02",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Washstands_in_the_second_class_coach_of_CR200J_20190218.jpg/1280px-Washstands_in_the_second_class_coach_of_CR200J_20190218.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Washstands_in_the_second_class_coach_of_CR200J_20190218.jpg/500px-Washstands_in_the_second_class_coach_of_CR200J_20190218.jpg",
+        "Washstands in the second class coach of CR200J 20190218",
+        "Arnie97",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Washstands_in_the_second_class_coach_of_CR200J_20190218.jpg",
+        "2019-02",
+        "interior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "维基百科相关条目（仅作线索）",
+        "Wikipedia",
+        "https://zh.wikipedia.org"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "cr200j",
+    "n": "复兴号 CR200J 型动力集中动车组",
+    "e": "CR200J Fuxing Power-Concentrated EMU",
+    "cn": "中国",
+    "cat": "动力集中动车组",
+    "sm": "160 km/h 级动力集中动车组，用动车组形式替代传统机车牵引的普速旅客列车，可在既有线路上运行。",
+    "hi": "2018 年起研制，2019 年 1 月起陆续在既有线投入运用，最初用于替代部分直达特快与快速旅客列车。后续发展出长编组、短编组以及高原型、鼓形车体改进型等配置。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/CR200J-6002_at_Shanghai_Railway_Station.jpg/500px-CR200J-6002_at_Shanghai_Railway_Station.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/CR200J-6002_at_Shanghai_Railway_Station.jpg/1280px-CR200J-6002_at_Shanghai_Railway_Station.jpg",
+    "ms": [
+      "cr200j"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

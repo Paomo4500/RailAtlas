@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "df4d",
+    "c": "DF4D",
+    "n": "东风 4D 型内燃机车",
+    "e": "DF4D Diesel Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节六轴（Co-Co）",
+    "iy": 1997,
+    "pf": null,
+    "sm": "东风 4 系列中的提速型内燃机车，装车功率 2,940 kW，含客运型、货运型与调车型，是国内保有量最大的内燃机车系列之一。",
+    "ov": "DF4D 型内燃机车是在东风 4B 基础上发展的提速型机车，由中车大连主持研制、中车戚墅堰参与生产。按用途分为客运型（最高速度 145 km/h）、货运型与调车型，本条目参数以客运型为准。",
+    "dv": "20 世纪 90 年代中期研制，用于满足干线客货列车提速需求，1997 年前后投入运用。此后在 DF4D 基础上发展了径向转向架型、高原型等配置，并与 DF4B、DF4C 共同构成东风 4 系列。",
+    "ft": "装用 16V240ZJD 型柴油机，采用交—直流电传动、Co-Co 转向架与整体承载式车体。客运型设列车供电装置，可向客车供电。",
+    "rl": "属东风 4 系列，与 DF4B（基本型）、DF4C（货运型）并列。系列内不同子型的功率、速度与传动配置差异明显，引用参数时需注明子型。",
+    "fam": "东风 4D 型内燃机车",
+    "sr": "df4d",
+    "up": "2026-10-28T14:29:59.925Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "主研制单位"
+      ],
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "参与生产"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1997
+      ]
+    ],
+    "al": [
+      "东风",
+      "DF4D",
+      "df4d",
+      "东风4D",
+      "东风4"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴"
+      ],
+      "axle_arrangement": [
+        "Co-Co"
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        145
+      ],
+      "speed_operating": [
+        145
+      ],
+      "power_total": [
+        "柴油机最大运用功率 2940／机车标称功率 2425"
+      ],
+      "braking_system": [
+        "电阻制动 + 空气制动"
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "diesel_engine": [
+        "16V240ZJD 型柴油机"
+      ],
+      "control_system": [
+        "LKJ2000"
+      ],
+      "safety_system": [
+        "机车信号、列车运行监控装置"
+      ],
+      "train_supply": [
+        "客运型可向客车供电"
+      ],
+      "bogie": [
+        "两台三轴转向架；牵引电动机采用滚动抱轴承悬挂"
+      ],
+      "wheel_diameter": [
+        1050
+      ],
+      "length_mm": [
+        21100
+      ],
+      "width_mm": [
+        3309
+      ],
+      "height_mm": [
+        4755
+      ],
+      "tractive_effort_start": [
+        302.6
+      ],
+      "tractive_effort_cont": [
+        214.8
+      ],
+      "power_unit": [
+        "柴油机最大运用功率 2940／机车标称功率 2425"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/China_Railways_DF4D_0412_20210205.jpg/1280px-China_Railways_DF4D_0412_20210205.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/China_Railways_DF4D_0412_20210205.jpg/500px-China_Railways_DF4D_0412_20210205.jpg",
+        "China Railways DF4D 0412 20210205",
+        "Lhy123456",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_DF4D_0412_20210205.jpg",
+        "2021-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/201607_T326_passes_Yuejiang_Yard_of_Hangzhounan_Station.jpg/1280px-201607_T326_passes_Yuejiang_Yard_of_Hangzhounan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/201607_T326_passes_Yuejiang_Yard_of_Hangzhounan_Station.jpg/500px-201607_T326_passes_Yuejiang_Yard_of_Hangzhounan_Station.jpg",
+        "201607 T326 passes Yuejiang Yard of Hangzhounan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201607_T326_passes_Yuejiang_Yard_of_Hangzhounan_Station.jpg",
+        "2016-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/201609_DF4D-0558_at_Lianjiangkou_Station.jpg/1280px-201609_DF4D-0558_at_Lianjiangkou_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/201609_DF4D-0558_at_Lianjiangkou_Station.jpg/500px-201609_DF4D-0558_at_Lianjiangkou_Station.jpg",
+        "201609 DF4D-0558 at Lianjiangkou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_DF4D-0558_at_Lianjiangkou_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/201609_DF4D-0220_at_Guangzhoubei_Station.jpg/1280px-201609_DF4D-0220_at_Guangzhoubei_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/201609_DF4D-0220_at_Guangzhoubei_Station.jpg/500px-201609_DF4D-0220_at_Guangzhoubei_Station.jpg",
+        "201609 DF4D-0220 at Guangzhoubei Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_DF4D-0220_at_Guangzhoubei_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/201705_DF4D-0127_at_Bengbu_Station.jpg/1280px-201705_DF4D-0127_at_Bengbu_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/201705_DF4D-0127_at_Bengbu_Station.jpg/500px-201705_DF4D-0127_at_Bengbu_Station.jpg",
+        "201705 DF4D-0127 at Bengbu Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_DF4D-0127_at_Bengbu_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/201708_DF4D-0411_at_Zhangping_Station.jpg/1280px-201708_DF4D-0411_at_Zhangping_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/201708_DF4D-0411_at_Zhangping_Station.jpg/500px-201708_DF4D-0411_at_Zhangping_Station.jpg",
+        "201708 DF4D-0411 at Zhangping Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201708_DF4D-0411_at_Zhangping_Station.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/201610_DF4D-0160_hauls_K466_at_Hangzhou_Station.jpg/1280px-201610_DF4D-0160_hauls_K466_at_Hangzhou_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/201610_DF4D-0160_hauls_K466_at_Hangzhou_Station.jpg/500px-201610_DF4D-0160_hauls_K466_at_Hangzhou_Station.jpg",
+        "201610 DF4D-0160 hauls K466 at Hangzhou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201610_DF4D-0160_hauls_K466_at_Hangzhou_Station.jpg",
+        "2016-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/201806_DF4D-0409_at_Guangze_Station.jpg/1280px-201806_DF4D-0409_at_Guangze_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/201806_DF4D-0409_at_Guangze_Station.jpg/500px-201806_DF4D-0409_at_Guangze_Station.jpg",
+        "201806 DF4D-0409 at Guangze Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201806_DF4D-0409_at_Guangze_Station.jpg",
+        "2018-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/201806_DF4D-0388_at_Shunchang_Station.jpg/1280px-201806_DF4D-0388_at_Shunchang_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/201806_DF4D-0388_at_Shunchang_Station.jpg/500px-201806_DF4D-0388_at_Shunchang_Station.jpg",
+        "201806 DF4D-0388 at Shunchang Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201806_DF4D-0388_at_Shunchang_Station.jpg",
+        "2018-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/China_Railways_passenger_train_K169_on_Southern_Xinjiang_railway_20120804.jpg/1280px-China_Railways_passenger_train_K169_on_Southern_Xinjiang_railway_20120804.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/China_Railways_passenger_train_K169_on_Southern_Xinjiang_railway_20120804.jpg/500px-China_Railways_passenger_train_K169_on_Southern_Xinjiang_railway_20120804.jpg",
+        "China Railways passenger train K169 on Southern Xinjiang railway 20120804",
+        "xue siyang (df45086)",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_passenger_train_K169_on_Southern_Xinjiang_railway_20120804.jpg",
+        "2012",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/20250602-DF4D7015%E7%89%B5%E5%BC%95%E8%B4%A7%E7%89%A9%E5%88%97%E8%BD%A6%E9%80%9A%E8%BF%87%E8%A1%A1%E9%98%B3%E6%B9%98%E6%B1%9F%E5%85%AC%E9%93%81%E5%A4%A7%E6%A1%A5.jpg/1280px-20250602-DF4D7015%E7%89%B5%E5%BC%95%E8%B4%A7%E7%89%A9%E5%88%97%E8%BD%A6%E9%80%9A%E8%BF%87%E8%A1%A1%E9%98%B3%E6%B9%98%E6%B1%9F%E5%85%AC%E9%93%81%E5%A4%A7%E6%A1%A5.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/20250602-DF4D7015%E7%89%B5%E5%BC%95%E8%B4%A7%E7%89%A9%E5%88%97%E8%BD%A6%E9%80%9A%E8%BF%87%E8%A1%A1%E9%98%B3%E6%B9%98%E6%B1%9F%E5%85%AC%E9%93%81%E5%A4%A7%E6%A1%A5.jpg/500px-20250602-DF4D7015%E7%89%B5%E5%BC%95%E8%B4%A7%E7%89%A9%E5%88%97%E8%BD%A6%E9%80%9A%E8%BF%87%E8%A1%A1%E9%98%B3%E6%B9%98%E6%B1%9F%E5%85%AC%E9%93%81%E5%A4%A7%E6%A1%A5.jpg",
+        "20250602-DF4D7015牵引货物列车通过衡阳湘江公铁大桥",
+        "Saigyouji-Noriko",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250602-DF4D7015%E7%89%B5%E5%BC%95%E8%B4%A7%E7%89%A9%E5%88%97%E8%BD%A6%E9%80%9A%E8%BF%87%E8%A1%A1%E9%98%B3%E6%B9%98%E6%B1%9F%E5%85%AC%E9%93%81%E5%A4%A7%E6%A1%A5.jpg",
+        "2025-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/201812_DF4D-0127_hauls_K1049_enters_into_Hangzhou_Station.jpg/1280px-201812_DF4D-0127_hauls_K1049_enters_into_Hangzhou_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/201812_DF4D-0127_hauls_K1049_enters_into_Hangzhou_Station.jpg/500px-201812_DF4D-0127_hauls_K1049_enters_into_Hangzhou_Station.jpg",
+        "201812 DF4D-0127 hauls K1049 enters into Hangzhou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201812_DF4D-0127_hauls_K1049_enters_into_Hangzhou_Station.jpg",
+        "2018-12",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "东风4D型内燃机车技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2016-01/19/article_D386F51537E249AA9F843FAC85899A54.html"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "df4d",
+    "n": "东风 4D 型内燃机车",
+    "e": "DF4D Diesel Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "东风 4 系列中的提速型内燃机车，装车功率 2,940 kW，含客运型、货运型与调车型，是国内保有量最大的内燃机车系列之一。",
+    "hi": "20 世纪 90 年代中期研制，用于满足干线客货列车提速需求，1997 年前后投入运用。此后在 DF4D 基础上发展了径向转向架型、高原型等配置，并与 DF4B、DF4C 共同构成东风 4 系列。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/China_Railways_DF4D_0412_20210205.jpg/500px-China_Railways_DF4D_0412_20210205.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/China_Railways_DF4D_0412_20210205.jpg/1280px-China_Railways_DF4D_0412_20210205.jpg",
+    "ms": [
+      "df4d"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

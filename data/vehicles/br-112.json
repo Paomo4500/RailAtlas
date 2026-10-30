@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-112",
+    "c": "BR 112",
+    "n": "BR 112 型电力机车",
+    "e": "DB Class 112 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1992,
+    "pf": null,
+    "sm": "原东德 DR 212 型客运电力机车，最高运营速度 160 km/h，统一后成为德国区域快速列车的主力之一。",
+    "ov": "BR 112 源于东德铁路的 DR 212 型，是在 DR 243（后 BR 143）基础上提高传动比与最高速度的客运型，最高速度 160 km/h，适用于区域快速与城际接驳列车。",
+    "dv": "1990 年起制造，1992 年起以 BR 112 编号投入德国铁路运用。两德统一后主要配属东部与北部地区，承担区域快车与部分长途列车牵引。",
+    "ft": "机车持续功率 3,820 kW，采用 Bo-Bo 轴式与交—直传动，具备再生制动与列车供电能力。车体结构与 BR 143 相近，但走行部与传动配置按 160 km/h 运用优化。",
+    "rl": "与 BR 143 同属 DR 243 系列衍生车型，速度等级更高；与 BR 111 共同承担 160 km/h 级客运任务。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-112",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "lew-hennigsdorf",
+        "黑尼格斯多夫电力机车厂",
+        "LEW",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1992
+      ]
+    ],
+    "al": [
+      "BR 112",
+      "DR 212",
+      "112 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        19200
+      ],
+      "mass_t": [
+        84
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_unit": [
+        3820
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "transmission": [
+        "交—直传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "power_total": [
+        3820
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bf_Leipzig_Hbf%2C_112_012.jpg/1280px-Bf_Leipzig_Hbf%2C_112_012.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bf_Leipzig_Hbf%2C_112_012.jpg/500px-Bf_Leipzig_Hbf%2C_112_012.jpg",
+        "Bf Leipzig Hbf, 112 012",
+        "Falk2",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bf_Leipzig_Hbf,_112_012.jpg",
+        "1992",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/04_646_Bf_Bln_Osb%2C_112_025.jpg/1280px-04_646_Bf_Bln_Osb%2C_112_025.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/04_646_Bf_Bln_Osb%2C_112_025.jpg/500px-04_646_Bf_Bln_Osb%2C_112_025.jpg",
+        "04 646 Bf Bln Osb, 112 025",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:04_646_Bf_Bln_Osb,_112_025.jpg",
+        "1993-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WFL_114_006_Dresden_Hauptbahnhof_06_26_1.jpg/1280px-WFL_114_006_Dresden_Hauptbahnhof_06_26_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WFL_114_006_Dresden_Hauptbahnhof_06_26_1.jpg/500px-WFL_114_006_Dresden_Hauptbahnhof_06_26_1.jpg",
+        "WFL 114 006 Dresden Hauptbahnhof 06 26 1",
+        "Rainerhaufe",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:WFL_114_006_Dresden_Hauptbahnhof_06_26_1.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DR_112_036_Bremen_Hauptbahnhof.png/1280px-DR_112_036_Bremen_Hauptbahnhof.png",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DR_112_036_Bremen_Hauptbahnhof.png/500px-DR_112_036_Bremen_Hauptbahnhof.png",
+        "DR 112 036 Bremen Hauptbahnhof",
+        "Rainerhaufe",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DR_112_036_Bremen_Hauptbahnhof.png",
+        "1993-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Regio",
+        "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-120",
+      "br-143",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-112",
+    "n": "BR 112 型电力机车",
+    "e": "DB Class 112 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "原东德 DR 212 型客运电力机车，最高运营速度 160 km/h，统一后成为德国区域快速列车的主力之一。",
+    "hi": "1990 年起制造，1992 年起以 BR 112 编号投入德国铁路运用。两德统一后主要配属东部与北部地区，承担区域快车与部分长途列车牵引。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bf_Leipzig_Hbf%2C_112_012.jpg/500px-Bf_Leipzig_Hbf%2C_112_012.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bf_Leipzig_Hbf%2C_112_012.jpg/1280px-Bf_Leipzig_Hbf%2C_112_012.jpg",
+    "ms": [
+      "br-112"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

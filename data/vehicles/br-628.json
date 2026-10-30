@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-628",
+    "c": "BR 628",
+    "n": "BR 628 型内燃动车组",
+    "e": "DB Class 628 Diesel Multiple Unit",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "2 节编组",
+    "iy": 1987,
+    "pf": null,
+    "sm": "德国铁路 1980 年代的两节柴油动车组，最高运营速度 120 km/h，曾是支线运输的标准车型。",
+    "ov": "BR 628 是德国联邦铁路 1980 年代研制的两节柴油动车组，采用低地板入口与宽敞客室，替代老式机车牵引的支线列车，最高速度 120 km/h。",
+    "dv": "1986 年起交付，1987 年投入运用，共制造数百台。2000 年代后逐步被 BR 642、BR 648 等新车替代，但仍有部分车辆在区域线路与私营运营商处运用。",
+    "ft": "列车为两节编组，采用柴油液力传动，设卫生间和轮椅、婴儿车及自行车多用途区域。",
+    "rl": "上承老式机车牵引的支线列车，下接 BR 642、BR 648 等新一代柴油动车组。",
+    "fam": "德国区域动车组",
+    "sr": "br-628",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "henschel",
+        "亨舍尔",
+        "Henschel",
+        "参与制造"
+      ],
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1987
+      ]
+    ],
+    "al": [
+      "BR 628",
+      "628 型",
+      "柴油动车组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 节编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "628.2：Voith T 320 rz 液力传动"
+      ],
+      "braking_system": [
+        "628.2：KE-P-A-Mg 空气盘式制动及磁轨制动"
+      ],
+      "control_system": [
+        "MICAS 列车控制；PZB 列车防护"
+      ],
+      "accessibility": [
+        "轮椅和婴儿车区域"
+      ],
+      "power_total": [
+        "BR 628.2：410／BR 628.4：485"
+      ],
+      "seats": [
+        "BR 628.2：143／BR 628.4：146"
+      ],
+      "facilities": [
+        "628.4：两端多用途区域，放置轮椅、童车和自行车；中部卫生间、强制通风、IBIS 旅客信息系统"
+      ],
+      "axle_arrangement": [
+        "628.2：2′B′+2′2′"
+      ],
+      "bogie": [
+        "628.2：两轴转向架，固定轴距 1900 mm，二系空气弹簧"
+      ],
+      "wheel_diameter": [
+        "628.2 新轮：770"
+      ],
+      "length_mm": [
+        "628.2：45400"
+      ],
+      "width_mm": [
+        "628.2：2850"
+      ],
+      "height_mm": [
+        "628.2 车体：4154"
+      ],
+      "mass_t": [
+        "628.2：67"
+      ],
+      "axle_load_t": [
+        "628.2：≤11.6"
+      ],
+      "power_unit": [
+        "628.2：410／628.4：485"
+      ],
+      "interior": [
+        "628.2：10 个一等座、112 个二等座、21 个折叠座"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经液力传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油液力传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg/1280px-25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg/500px-25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg",
+        "25.08.24 La Malbaie 2198 and 2195 (54057020659)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:25.08.24_La_Malbaie_2198_and_2195_(54057020659).jpg",
+        "2024-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/25.08.24_Chute_Montmorency_2195_%2854057020519%29.jpg/1280px-25.08.24_Chute_Montmorency_2195_%2854057020519%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/25.08.24_Chute_Montmorency_2195_%2854057020519%29.jpg/500px-25.08.24_Chute_Montmorency_2195_%2854057020519%29.jpg",
+        "25.08.24 Chute Montmorency 2195 (54057020519)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:25.08.24_Chute_Montmorency_2195_(54057020519).jpg",
+        "2024-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/25.08.24_La_Malbaie_2195_and_2198_%2854057020474%29.jpg/1280px-25.08.24_La_Malbaie_2195_and_2198_%2854057020474%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/25.08.24_La_Malbaie_2195_and_2198_%2854057020474%29.jpg/500px-25.08.24_La_Malbaie_2195_and_2198_%2854057020474%29.jpg",
+        "25.08.24 La Malbaie 2195 and 2198 (54057020474)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:25.08.24_La_Malbaie_2195_and_2198_(54057020474).jpg",
+        "2024-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bibliser_Bahnhof-_DB-Baureihe_628-_Interieur_12.11.2013.JPG/1280px-Bibliser_Bahnhof-_DB-Baureihe_628-_Interieur_12.11.2013.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bibliser_Bahnhof-_DB-Baureihe_628-_Interieur_12.11.2013.JPG/500px-Bibliser_Bahnhof-_DB-Baureihe_628-_Interieur_12.11.2013.JPG",
+        "Bibliser Bahnhof- DB-Baureihe 628- Interieur 12.11.2013",
+        "Wikimedia-User Jivee Blau",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bibliser_Bahnhof-_DB-Baureihe_628-_Interieur_12.11.2013.JPG",
+        "2013-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Eisenbahnmuseum_Neustadt-Weinstrasse_038_%2815955498708%29.jpg/1280px-Eisenbahnmuseum_Neustadt-Weinstrasse_038_%2815955498708%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Eisenbahnmuseum_Neustadt-Weinstrasse_038_%2815955498708%29.jpg/500px-Eisenbahnmuseum_Neustadt-Weinstrasse_038_%2815955498708%29.jpg",
+        "Eisenbahnmuseum Neustadt-Weinstrasse 038 (15955498708)",
+        "Klaus Nahr from Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Eisenbahnmuseum_Neustadt-Weinstrasse_038_(15955498708).jpg",
+        "2013-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2025-09-12_D500-0618_Achim-Lammerts_W%C3%B6rth-Bahnhof-Bahnsteige-928-916.jpg/1280px-2025-09-12_D500-0618_Achim-Lammerts_W%C3%B6rth-Bahnhof-Bahnsteige-928-916.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2025-09-12_D500-0618_Achim-Lammerts_W%C3%B6rth-Bahnhof-Bahnsteige-928-916.jpg/500px-2025-09-12_D500-0618_Achim-Lammerts_W%C3%B6rth-Bahnhof-Bahnsteige-928-916.jpg",
+        "2025-09-12 D500-0618 Achim-Lammerts Wörth-Bahnhof-Bahnsteige-928-916",
+        "Achim Lammerts (Syntaxys)",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2025-09-12_D500-0618_Achim-Lammerts_W%C3%B6rth-Bahnhof-Bahnsteige-928-916.jpg",
+        "2025",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bahnhof_T%C3%BCrkism%C3%BChle_2013.jpg/1280px-Bahnhof_T%C3%BCrkism%C3%BChle_2013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bahnhof_T%C3%BCrkism%C3%BChle_2013.jpg/500px-Bahnhof_T%C3%BCrkism%C3%BChle_2013.jpg",
+        "Bahnhof Türkismühle 2013",
+        "Maju43",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_T%C3%BCrkism%C3%BChle_2013.jpg",
+        "2013-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Cluj_Napoca_locomotive.jpg/1280px-Cluj_Napoca_locomotive.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Cluj_Napoca_locomotive.jpg/500px-Cluj_Napoca_locomotive.jpg",
+        "Cluj Napoca locomotive",
+        "MOs810",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Cluj_Napoca_locomotive.jpg",
+        "2022-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/BS_Bhf_Wenden_Bechtsbuettel.JPG/1280px-BS_Bhf_Wenden_Bechtsbuettel.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/BS_Bhf_Wenden_Bechtsbuettel.JPG/500px-BS_Bhf_Wenden_Bechtsbuettel.JPG",
+        "BS Bhf Wenden Bechtsbuettel",
+        "TeWeBs",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:BS_Bhf_Wenden_Bechtsbuettel.JPG",
+        "2014-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Friedrichshafen_stadt_station_III.jpg/1280px-Friedrichshafen_stadt_station_III.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Friedrichshafen_stadt_station_III.jpg/500px-Friedrichshafen_stadt_station_III.jpg",
+        "Friedrichshafen stadt station III",
+        "Smiley.toerist",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Friedrichshafen_stadt_station_III.jpg",
+        "2013-09",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Regio",
+        "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+      ],
+      [
+        "Technische Daten Dieseltriebwagen VT628.2",
+        "HEROS Helvetic Rolling Stock",
+        "https://heros-rail.com/images/PDFs_DE/Datenblatt_VT628_2.pdf"
+      ],
+      [
+        "DB Regio Geschäftsbericht 2004，车型资料",
+        "DB Regio",
+        "https://www1.deutschebahn.com/resource/blob/1045420/58906c5dd6af3d280838c2bc1fc74e6b/2004_gb_dbregio_de-data.pdf"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622"
+    ]
+  },
+  "series": {
+    "s": "br-628",
+    "n": "BR 628 型内燃动车组",
+    "e": "DB Class 628 Diesel Multiple Unit",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "德国铁路 1980 年代的两节柴油动车组，最高运营速度 120 km/h，曾是支线运输的标准车型。",
+    "hi": "1986 年起交付，1987 年投入运用，共制造数百台。2000 年代后逐步被 BR 642、BR 648 等新车替代，但仍有部分车辆在区域线路与私营运营商处运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg/500px-25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg/1280px-25.08.24_La_Malbaie_2198_and_2195_%2854057020659%29.jpg",
+    "ms": [
+      "br-628"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

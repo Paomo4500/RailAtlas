@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-146",
+    "c": "BR 146",
+    "n": "BR 146 型电力机车",
+    "e": "DB Class 146 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 2000,
+    "pf": null,
+    "sm": "BR 145 的客运版本，最高运营速度 160 km/h，用于牵引区域快车与双层客车。",
+    "ov": "BR 146 是在 BR 145 货运机车基础上发展的客运型，最高速度提高到 160 km/h，并强化了列车供电能力，主要用于 DB Regio 的区域快车与双层客车编组。",
+    "dv": "2000 年起交付，首批用于北威州与巴伐利亚的区域运输。后续发展出 BR 146.2 等改进型，配合双层客车构成德国区域运输的主力编组。",
+    "ft": "采用 IGBT 变流器与异步牵引电机，具备再生制动与列车供电，支持推挽运行。",
+    "rl": "与 BR 145 同平台；常与双层区域客车组成推挽编组，替代 BR 111、BR 143 等老式机车。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-146",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "adtranz",
+        "Adtranz（已并入庞巴迪）",
+        "Adtranz",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2000
+      ]
+    ],
+    "al": [
+      "BR 146",
+      "146 型",
+      "Baureihe 146"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        18900
+      ],
+      "mass_t": [
+        84
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_unit": [
+        "BR 146.0：4200／BR 146.1 / 146.2：5600"
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "BR 146.1 / 146.2：900 kVA"
+      ],
+      "control_system": [
+        "PZB / LZB"
+      ],
+      "power_total": [
+        "BR 146.0：4200／BR 146.1 / 146.2：5600"
+      ],
+      "width_mm": [
+        2978
+      ],
+      "tractive_effort_start": [
+        "BR 146.1 / 146.2：300"
+      ],
+      "tractive_effort_cont": [
+        "BR 146.1 / 146.2：265"
+      ],
+      "safety_system": [
+        "BR 146.1 / 146.2：Sifa、LZB、PZB 90"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zugverkehr_Lorch_2.jpg/1280px-Zugverkehr_Lorch_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zugverkehr_Lorch_2.jpg/500px-Zugverkehr_Lorch_2.jpg",
+        "Zugverkehr Lorch 2",
+        "Joschi71",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Zugverkehr_Lorch_2.jpg",
+        "2022-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/20240430.Bw_Dresden_Altstadt.-013.jpg/1280px-20240430.Bw_Dresden_Altstadt.-013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/20240430.Bw_Dresden_Altstadt.-013.jpg/500px-20240430.Bw_Dresden_Altstadt.-013.jpg",
+        "20240430.Bw Dresden Altstadt.-013",
+        "Bybbisch94",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:20240430.Bw_Dresden_Altstadt.-013.jpg",
+        "2024-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/M%C3%BCnchen_Hauptbahnhof_signal_control_tower_May_2025_2.jpg/1280px-M%C3%BCnchen_Hauptbahnhof_signal_control_tower_May_2025_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/M%C3%BCnchen_Hauptbahnhof_signal_control_tower_May_2025_2.jpg/500px-M%C3%BCnchen_Hauptbahnhof_signal_control_tower_May_2025_2.jpg",
+        "München Hauptbahnhof signal control tower May 2025 2",
+        "4300streetcar",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Hauptbahnhof_signal_control_tower_May_2025_2.jpg",
+        "2025-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/20260708.Bw_Dresden_Altstadt.-013.jpg/1280px-20260708.Bw_Dresden_Altstadt.-013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/20260708.Bw_Dresden_Altstadt.-013.jpg/500px-20260708.Bw_Dresden_Altstadt.-013.jpg",
+        "20260708.Bw Dresden Altstadt.-013",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260708.Bw_Dresden_Altstadt.-013.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/20260708.Bw_Dresden_Altstadt.-012.jpg/1280px-20260708.Bw_Dresden_Altstadt.-012.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/20260708.Bw_Dresden_Altstadt.-012.jpg/500px-20260708.Bw_Dresden_Altstadt.-012.jpg",
+        "20260708.Bw Dresden Altstadt.-012",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260708.Bw_Dresden_Altstadt.-012.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20260708.Bw_Dresden_Altstadt.-011.jpg/1280px-20260708.Bw_Dresden_Altstadt.-011.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20260708.Bw_Dresden_Altstadt.-011.jpg/500px-20260708.Bw_Dresden_Altstadt.-011.jpg",
+        "20260708.Bw Dresden Altstadt.-011",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260708.Bw_Dresden_Altstadt.-011.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bad_Vilbel_-_RE20_DoSto.jpg/1280px-Bad_Vilbel_-_RE20_DoSto.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bad_Vilbel_-_RE20_DoSto.jpg/500px-Bad_Vilbel_-_RE20_DoSto.jpg",
+        "Bad Vilbel - RE20 DoSto",
+        "ManuelB701",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bad_Vilbel_-_RE20_DoSto.jpg",
+        "2024",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bahnhof_%28Freising%29_-2025-04_-_p4.jpg/1280px-Bahnhof_%28Freising%29_-2025-04_-_p4.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bahnhof_%28Freising%29_-2025-04_-_p4.jpg/500px-Bahnhof_%28Freising%29_-2025-04_-_p4.jpg",
+        "Bahnhof (Freising) -2025-04 - p4",
+        "Vuxi",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_(Freising)_-2025-04_-_p4.jpg",
+        "2025-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bad_Schandau_transfer_S1_-_U28.jpg/1280px-Bad_Schandau_transfer_S1_-_U28.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bad_Schandau_transfer_S1_-_U28.jpg/500px-Bad_Schandau_transfer_S1_-_U28.jpg",
+        "Bad Schandau transfer S1 - U28",
+        "Robot8A",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bad_Schandau_transfer_S1_-_U28.jpg",
+        "2021-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/146_118_mit_Regionalbahn_im_Haltepunkt_Darmstadt_S%C3%BCd.jpg/1280px-146_118_mit_Regionalbahn_im_Haltepunkt_Darmstadt_S%C3%BCd.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/146_118_mit_Regionalbahn_im_Haltepunkt_Darmstadt_S%C3%BCd.jpg/500px-146_118_mit_Regionalbahn_im_Haltepunkt_Darmstadt_S%C3%BCd.jpg",
+        "146 118 mit Regionalbahn im Haltepunkt Darmstadt Süd",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:146_118_mit_Regionalbahn_im_Haltepunkt_Darmstadt_S%C3%BCd.jpg",
+        "2011-01",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Regio",
+        "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+      ],
+      [
+        "车型技术资料",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/regiolok-br-146-/-147.html"
+      ],
+      [
+        "车型技术资料",
+        "Deutsche Bahn",
+        "https://users.fini.net/~bersano/Allemand-German/Baureihe%20146.1%20und%20146.2%20%28Deutsche%20Bahn%20DB%20German%20railways%20manual%20Microsoft%20Train%20Simulator%20MSTS%20Trainz%20Loksim%20ProTrain%20Zusi%20Eisenbahn.exe%29.pdf"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-143"
+    ]
+  },
+  "series": {
+    "s": "br-146",
+    "n": "BR 146 型电力机车",
+    "e": "DB Class 146 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "BR 145 的客运版本，最高运营速度 160 km/h，用于牵引区域快车与双层客车。",
+    "hi": "2000 年起交付，首批用于北威州与巴伐利亚的区域运输。后续发展出 BR 146.2 等改进型，配合双层客车构成德国区域运输的主力编组。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zugverkehr_Lorch_2.jpg/500px-Zugverkehr_Lorch_2.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zugverkehr_Lorch_2.jpg/1280px-Zugverkehr_Lorch_2.jpg",
+    "ms": [
+      "br-146"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

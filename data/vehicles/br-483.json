@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-483",
+    "c": "BR 483 / 484",
+    "n": "BR 483/484 型 S-Bahn 动车组",
+    "e": "DB Class 483/484 S-Bahn EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "BR 483：2 辆／BR 484：4 辆",
+    "iy": 2021,
+    "pf": null,
+    "sm": "柏林 S-Bahn 的新一代动车组，最高运营速度 100 km/h，替代老旧的 BR 481。",
+    "ov": "BR 483 与 BR 484 是柏林 S-Bahn 的新一代第三轨动车组，分别采用 2 辆和 4 辆编组，最高速度 100 km/h，车内设空调、旅客信息系统与多用途区域。",
+    "dv": "2019 年起制造，2021 年起分批投入柏林 S-Bahn 网络。由于交付与调试进度，替换 BR 481 的过程持续数年。",
+    "ft": "采用贯通式车厢、侧面接触式第三轨受流和三相异步牵引系统，配有电制动、空气制动及磁轨制动。",
+    "rl": "为 BR 481 的换代车型；与汉堡 BR 490 同为德国近年交付的 S-Bahn 新车。",
+    "fam": "S-Bahn 城市快速铁路车辆",
+    "sr": "br-483",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2021
+      ]
+    ],
+    "al": [
+      "BR 483",
+      "BR 484",
+      "Berlin S-Bahn"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "BR 483：2 辆／BR 484：4 辆"
+      ],
+      "speed_design": [
+        100
+      ],
+      "speed_operating": [
+        100
+      ],
+      "power_supply": [
+        "DC 750 V"
+      ],
+      "current_collection": [
+        "侧面接触式第三轨受流"
+      ],
+      "braking_system": [
+        "电制动、空气制动、磁轨制动"
+      ],
+      "control_system": [
+        "柏林 S-Bahn 信号制式"
+      ],
+      "accessibility": [
+        "全列地板高度 1000 mm；无障碍入口，司机室附近设专用轮椅区域"
+      ],
+      "facilities": [
+        "空调、车厢监控、旅客信息系统、多用途区"
+      ],
+      "width_mm": [
+        3140
+      ],
+      "height_mm": [
+        3600
+      ],
+      "wheel_diameter": [
+        820
+      ],
+      "acceleration": [
+        1.0
+      ],
+      "cars": [
+        "BR 483：2／BR 484：4"
+      ],
+      "length_mm": [
+        "BR 483：36800／BR 484：73600"
+      ],
+      "mass_t": [
+        "BR 483：68.9／BR 484：133.6"
+      ],
+      "seats": [
+        "BR 483：82／BR 484：190"
+      ],
+      "power_total": [
+        "BR 483：840／BR 484：1680"
+      ],
+      "tractive_effort_start": [
+        "BR 483：104／BR 484：208"
+      ],
+      "axle_arrangement": [
+        "BR 483：(1A)Bo′ + Bo′(A1)；BR 484：由两组相同轴式组成"
+      ],
+      "bogie": [
+        "两轴动力／混合动力转向架，固定轴距 2100 mm"
+      ],
+      "power_unit": [
+        "每辆车 3 × 140 = 420"
+      ],
+      "traction_motor": [
+        "每辆车 3 台牵引电机，单台 140 kW"
+      ],
+      "interior": [
+        "全列贯通、对坐式座椅、可折叠座椅、儿童推车及自行车多用途区域"
+      ],
+      "safety_system": [
+        "内外摄像头，司机室可查看图像"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bahnhof_Berlin-Pankow_2024.jpg/1280px-Bahnhof_Berlin-Pankow_2024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bahnhof_Berlin-Pankow_2024.jpg/400px-Bahnhof_Berlin-Pankow_2024.jpg",
+        "Bahnhof Berlin-Pankow 2024",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin-Pankow_2024.jpg",
+        "2024-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/S-Bahn_Berlin_Baureihe_483_Testfahrt_.jpg/1280px-S-Bahn_Berlin_Baureihe_483_Testfahrt_.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/S-Bahn_Berlin_Baureihe_483_Testfahrt_.jpg/400px-S-Bahn_Berlin_Baureihe_483_Testfahrt_.jpg",
+        "S-Bahn Berlin Baureihe 483 Testfahrt",
+        "Mirkone",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_Berlin_Baureihe_483_Testfahrt_.jpg",
+        "2020",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Baureihe_483-484_der_S-Bahn_Berlin.jpg/1280px-Baureihe_483-484_der_S-Bahn_Berlin.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Baureihe_483-484_der_S-Bahn_Berlin.jpg/400px-Baureihe_483-484_der_S-Bahn_Berlin.jpg",
+        "Baureihe 483-484 der S-Bahn Berlin",
+        "Mirkone",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Baureihe_483-484_der_S-Bahn_Berlin.jpg",
+        "2021",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Berlin_S-Bahn_Bhf_Tempelhof_%28S41_1748%29.jpg/1280px-Berlin_S-Bahn_Bhf_Tempelhof_%28S41_1748%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Berlin_S-Bahn_Bhf_Tempelhof_%28S41_1748%29.jpg/400px-Berlin_S-Bahn_Bhf_Tempelhof_%28S41_1748%29.jpg",
+        "Berlin S-Bahn Bhf Tempelhof (S41 1748)",
+        "Michael.F.H.Barth",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Berlin_S-Bahn_Bhf_Tempelhof_(S41_1748).jpg",
+        "2022-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Willkommenszug_BR483_BR484_der_S-Bahn_Berlin_in_Baumschulenweg.jpg/1280px-Willkommenszug_BR483_BR484_der_S-Bahn_Berlin_in_Baumschulenweg.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Willkommenszug_BR483_BR484_der_S-Bahn_Berlin_in_Baumschulenweg.jpg/400px-Willkommenszug_BR483_BR484_der_S-Bahn_Berlin_in_Baumschulenweg.jpg",
+        "Willkommenszug BR483 BR484 der S-Bahn Berlin in Baumschulenweg",
+        "Mirkone",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Willkommenszug_BR483_BR484_der_S-Bahn_Berlin_in_Baumschulenweg.jpg",
+        "2021",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Baureihe_483_Sonderbeklebung.jpg/1280px-Baureihe_483_Sonderbeklebung.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Baureihe_483_Sonderbeklebung.jpg/400px-Baureihe_483_Sonderbeklebung.jpg",
+        "Baureihe 483 Sonderbeklebung",
+        "OliverMi1",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Baureihe_483_Sonderbeklebung.jpg",
+        "2023-11",
+        "livery"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bahnhof_Berlin_Neuk%C3%B6lln_S47.jpg/1280px-Bahnhof_Berlin_Neuk%C3%B6lln_S47.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bahnhof_Berlin_Neuk%C3%B6lln_S47.jpg/400px-Bahnhof_Berlin_Neuk%C3%B6lln_S47.jpg",
+        "Bahnhof Berlin Neukölln S47",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin_Neuk%C3%B6lln_S47.jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_1.jpg/1280px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_1.jpg/400px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_1.jpg",
+        "S-Bahn BR 483-484 Bf Hermannstraße, 02-06-2022, 1",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe,_02-06-2022,_1.jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_3.jpg/1280px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_3.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_3.jpg/400px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_3.jpg",
+        "S-Bahn BR 483-484 Bf Hermannstraße, 02-06-2022, 3",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe,_02-06-2022,_3.jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_2.jpg/1280px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_2.jpg/400px-S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe%2C_02-06-2022%2C_2.jpg",
+        "S-Bahn BR 483-484 Bf Hermannstraße, 02-06-2022, 2",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:S-Bahn_BR_483-484_Bf_Hermannstra%C3%9Fe,_02-06-2022,_2.jpg",
+        "2022-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "S-Bahn Berlin",
+        "https://sbahn.berlin/das-unternehmen/fahrzeugpark/die-neue-s-bahn/"
+      ],
+      [
+        "Neue S-Bahnzüge für Berlin – 厂家技术数据表",
+        "Stadler／Siemens",
+        "https://www.deutschebahn.com/resource/blob/266028/a9e562e15ec502ad693aba620037470f/S-Bahn-Berlin-Faktenblatt-Stadler-Siemens--2--data.pdf"
+      ]
+    ],
+    "rel": [
+      "br-423",
+      "br-481",
+      "br-490"
+    ]
+  },
+  "series": {
+    "s": "br-483",
+    "n": "BR 483/484 型 S-Bahn 动车组",
+    "e": "DB Class 483/484 S-Bahn EMU",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "柏林 S-Bahn 的新一代动车组，最高运营速度 100 km/h，替代老旧的 BR 481。",
+    "hi": "2019 年起制造，2021 年起分批投入柏林 S-Bahn 网络。由于交付与调试进度，替换 BR 481 的过程持续数年。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bahnhof_Berlin-Pankow_2024.jpg/400px-Bahnhof_Berlin-Pankow_2024.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bahnhof_Berlin-Pankow_2024.jpg/1280px-Bahnhof_Berlin-Pankow_2024.jpg",
+    "ms": [
+      "br-483"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

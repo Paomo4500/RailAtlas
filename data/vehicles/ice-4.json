@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-4",
+    "c": "BR 412",
+    "n": "ICE 4 城际特快动车组",
+    "e": "ICE 4 High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "12 辆编组（6 辆动力车）",
+    "iy": 2017,
+    "pf": null,
+    "sm": "德国新一代长途动车组，本条目采用 12 辆编组配置，最高运营速度 265 km/h，设 830 个座位。",
+    "ov": "ICE 4 是德国铁路迄今数量最大的长途列车采购项目，采用动力分散布局与标准化模块设计，强调定员、能耗与全寿命成本。12 节编组定员约 830 人，另有两种 7 节短编组用于客流较小的线路。",
+    "dv": "2011 年下单，2014 年起制造，2017 年 12 月投入运营。初期因交付延迟与软件问题推迟上线，后续逐步替换 ICE 1、ICE 2 与 locomotive-hauled IC 列车。",
+    "ft": "每辆动力车集成变压器、牵引变流器、冷却系统和四台牵引电动机。车内设一等座、二等座、餐车、家庭区域、自行车位与无障碍设施。",
+    "rl": "属 ICE 系列第四代，与 ICE T 同为动力分散但速度等级不同；短编组版本用于替代 IC 客车。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-4",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "参与车体制造"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        2017
+      ]
+    ],
+    "al": [
+      "ICE 4",
+      "BR 412",
+      "ICE 4 短编组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "12 辆编组，6 辆动力车"
+      ],
+      "cars": [
+        12
+      ],
+      "speed_design": [
+        265
+      ],
+      "speed_operating": [
+        265
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "每辆动力车 4 台牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动、空气制动、磁轨制动"
+      ],
+      "control_system": [
+        "LZB、PZB、ETCS"
+      ],
+      "seats": [
+        830
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐车"
+      ],
+      "length_mm": [
+        346000
+      ],
+      "width_mm": [
+        2852
+      ],
+      "mass_t": [
+        670
+      ],
+      "loaded_mass_t": [
+        745
+      ],
+      "axle_load_t": [
+        18
+      ],
+      "power_total": [
+        9900
+      ],
+      "acceleration": [
+        0.53
+      ],
+      "accessibility": [
+        "4 个轮椅席位、2 部升降设备、触觉导向系统"
+      ],
+      "facilities": [
+        "Wi-Fi、自行车位、行李架、餐车、家庭区域"
+      ],
+      "bogie": [
+        "动力转向架 SF 500 系列／无动力转向架 FLEXX Eco"
+      ],
+      "power_unit": [
+        1650
+      ],
+      "converter": [
+        "动力车牵引变流器"
+      ],
+      "interior": [
+        "一等及二等座客室、餐饮区、家庭区域、地板高度行李空间"
+      ],
+      "axle_arrangement": [
+        "12 辆编组：48 轴，其中 24 轴驱动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bischleben-E%C3%9C-Geratal-2019.jpg/1280px-Bischleben-E%C3%9C-Geratal-2019.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bischleben-E%C3%9C-Geratal-2019.jpg/500px-Bischleben-E%C3%9C-Geratal-2019.jpg",
+        "Bischleben-EÜ-Geratal-2019",
+        "Störfix",
+        "CC BY-SA 3.0 de",
+        "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bischleben-E%C3%9C-Geratal-2019.jpg",
+        "2019",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bahnhof_Hasbergen_von_%C3%9Cberf%C3%BChrung.jpg/1280px-Bahnhof_Hasbergen_von_%C3%9Cberf%C3%BChrung.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bahnhof_Hasbergen_von_%C3%9Cberf%C3%BChrung.jpg/500px-Bahnhof_Hasbergen_von_%C3%9Cberf%C3%BChrung.jpg",
+        "Bahnhof Hasbergen von Überführung",
+        "Tohma ( talk )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Hasbergen_von_%C3%9Cberf%C3%BChrung.jpg",
+        "2026-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Clp_20260226_Hp_Dortmund-Marten_S%C3%BCd_Bstg%2BICE.jpg/1280px-Clp_20260226_Hp_Dortmund-Marten_S%C3%BCd_Bstg%2BICE.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Clp_20260226_Hp_Dortmund-Marten_S%C3%BCd_Bstg%2BICE.jpg/500px-Clp_20260226_Hp_Dortmund-Marten_S%C3%BCd_Bstg%2BICE.jpg",
+        "Clp 20260226 Hp Dortmund-Marten Süd Bstg+ICE",
+        "Platte",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Clp_20260226_Hp_Dortmund-Marten_S%C3%BCd_Bstg%2BICE.jpg",
+        "2026-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_03.jpg/1280px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_03.jpg/500px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_03.jpg",
+        "20240107 153756 ICE 1913 von Kiel nach Frankfurt in Osnabrück 03",
+        "Ramsch",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_03.jpg",
+        "2024-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_02.jpg/1280px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_02.jpg/500px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_02.jpg",
+        "20240107 153756 ICE 1913 von Kiel nach Frankfurt in Osnabrück 02",
+        "Ramsch",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_02.jpg",
+        "2024-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_04.jpg/1280px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_04.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_04.jpg/500px-20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_04.jpg",
+        "20240107 153756 ICE 1913 von Kiel nach Frankfurt in Osnabrück 04",
+        "Ramsch",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20240107_153756_ICE_1913_von_Kiel_nach_Frankfurt_in_Osnabr%C3%BCck_04.jpg",
+        "2024-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_02.jpg/1280px-Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_02.jpg/500px-Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_02.jpg",
+        "Bahnhof Berlin-Südkreuz Berlin-Schöneberg 2026-04-04 02",
+        "Leonhard Lenz",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_02.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_03.jpg/1280px-Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_03.jpg/500px-Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_03.jpg",
+        "Bahnhof Berlin-Südkreuz Berlin-Schöneberg 2026-04-04 03",
+        "Leonhard Lenz",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin-S%C3%BCdkreuz_Berlin-Sch%C3%B6neberg_2026-04-04_03.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bahnhof-Probstzella-ICE4.jpg/1280px-Bahnhof-Probstzella-ICE4.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bahnhof-Probstzella-ICE4.jpg/500px-Bahnhof-Probstzella-ICE4.jpg",
+        "Bahnhof-Probstzella-ICE4",
+        "Störfix",
+        "CC BY-SA 3.0 de",
+        "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof-Probstzella-ICE4.jpg",
+        "2019",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bahnhof_Nierstein_-_Mireo_%C3%BCberholt_ICE_4.jpg/1280px-Bahnhof_Nierstein_-_Mireo_%C3%BCberholt_ICE_4.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bahnhof_Nierstein_-_Mireo_%C3%BCberholt_ICE_4.jpg/500px-Bahnhof_Nierstein_-_Mireo_%C3%BCberholt_ICE_4.jpg",
+        "Bahnhof Nierstein - Mireo überholt ICE 4",
+        "ManuelB701",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Nierstein_-_Mireo_%C3%BCberholt_ICE_4.jpg",
+        "2024",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Siemens Mobility：ICE 高速列车产品资料",
+        "Siemens Mobility GmbH",
+        "https://www.mobility.siemens.com/global/en/portfolio/rail/rolling-stock/high-speed-trains.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "Deutsche Bahn",
+        "https://www.deutschebahn.com/de/ice4_technische_daten-6876756"
+      ],
+      [
+        "车型介绍与技术参数",
+        "DB Fernverkehr",
+        "https://www.bahn.de/service/ueber-uns/zugtypen/ice-4"
+      ],
+      [
+        "ICE 4 产品与动力配置",
+        "Siemens Mobility",
+        "https://www.mobility.siemens.com/global/en/portfolio/rolling-stock/high-speed-and-intercity-trains/ice-4.html"
+      ],
+      [
+        "车型技术资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:0bdbc6b6-5607-440b-9c3d-3b8c0737b0e2/datenblatt-ice4-d.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-td"
+    ]
+  },
+  "series": {
+    "s": "ice-4",
+    "n": "ICE 4 城际特快动车组",
+    "e": "ICE 4 High-Speed Train",
+    "cn": "德国",
+    "cat": "高速动车组",
+    "sm": "德国新一代长途动车组，本条目采用 12 辆编组配置，最高运营速度 265 km/h，设 830 个座位。",
+    "hi": "2011 年下单，2014 年起制造，2017 年 12 月投入运营。初期因交付延迟与软件问题推迟上线，后续逐步替换 ICE 1、ICE 2 与 locomotive-hauled IC 列车。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bischleben-E%C3%9C-Geratal-2019.jpg/500px-Bischleben-E%C3%9C-Geratal-2019.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bischleben-E%C3%9C-Geratal-2019.jpg/1280px-Bischleben-E%C3%9C-Geratal-2019.jpg",
+    "ms": [
+      "ice-4"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

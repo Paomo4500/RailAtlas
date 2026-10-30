@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-642",
+    "c": "BR 642",
+    "n": "BR 642 型区域动车组（Desiro）",
+    "e": "DB Class 642 Desiro",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "2 节编组",
+    "iy": 2000,
+    "pf": null,
+    "sm": "西门子 Desiro 平台的柴油动车组，最高运营速度 120 km/h，是德国支线运输的常见车型。",
+    "ov": "BR 642 是西门子 Desiro 平台的柴油动车组，2 节编组，采用低地板车体与模块化内装，主要用于非电气化支线的 RB 运输。",
+    "dv": "1999 年起交付，2000 年起投入运用，是德国区域运输改革后首批大批量采购的柴油动车组之一，广泛配属各地 DB Regio 网络。",
+    "ft": "采用柴油机械传动，具备低地板入口、无障碍卫生间与多用途区域。",
+    "rl": "与 BR 648、BR 650 同为德国支线柴油动车组；与 BR 440 等电力动车组形成电气化与非电气化线路的搭配。",
+    "fam": "德国区域动车组",
+    "sr": "br-642",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2000
+      ]
+    ],
+    "al": [
+      "BR 642",
+      "Desiro",
+      "642 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 节编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油机械传动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍卫生间"
+      ],
+      "axle_arrangement": [
+        "B′2′B′"
+      ],
+      "length_mm": [
+        41700
+      ],
+      "width_mm": [
+        2830
+      ],
+      "mass_t": [
+        "vlexx：69／ODEG：69.5"
+      ],
+      "seats": [
+        "vlexx：129／ODEG：124"
+      ],
+      "power_total": [
+        "DB：550／vlexx：630／ODEG：672"
+      ],
+      "height_mm": [
+        "ODEG：4229"
+      ],
+      "acceleration": [
+        "ODEG：0–50 km/h 平均 0.55"
+      ],
+      "power_unit": [
+        "DB：275／vlexx：315／ODEG：336"
+      ],
+      "interior": [
+        "贯通式低地板客室、多用途区域"
+      ],
+      "facilities": [
+        "空调、旅客信息显示屏及广播、视频监控、紧急通话装置"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "bogie": [
+        "Siemens SF4000 TDG 动力转向架／SF4000 JLDG 雅各布式拖车转向架"
+      ],
+      "wheel_diameter": [
+        "新轮 770／磨耗轮 710"
+      ],
+      "braking_system": [
+        "动力转向架采用轴装盘式制动，雅各布式转向架采用轮盘制动，可配磁轨制动"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经液力传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油液力传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20250117.Bahnhof_Bad_Doberan.-016.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-016.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20250117.Bahnhof_Bad_Doberan.-016.jpg/500px-20250117.Bahnhof_Bad_Doberan.-016.jpg",
+        "20250117.Bahnhof Bad Doberan.-016",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-016.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20250117.Bahnhof_Bad_Doberan.-017.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-017.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20250117.Bahnhof_Bad_Doberan.-017.jpg/500px-20250117.Bahnhof_Bad_Doberan.-017.jpg",
+        "20250117.Bahnhof Bad Doberan.-017",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-017.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20250117.Bahnhof_Bad_Doberan.-019.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-019.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20250117.Bahnhof_Bad_Doberan.-019.jpg/500px-20250117.Bahnhof_Bad_Doberan.-019.jpg",
+        "20250117.Bahnhof Bad Doberan.-019",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-019.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20250117.Bahnhof_Bad_Doberan.-018.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-018.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20250117.Bahnhof_Bad_Doberan.-018.jpg/500px-20250117.Bahnhof_Bad_Doberan.-018.jpg",
+        "20250117.Bahnhof Bad Doberan.-018",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-018.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/20250117.Bahnhof_Bad_Doberan.-022.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-022.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/20250117.Bahnhof_Bad_Doberan.-022.jpg/500px-20250117.Bahnhof_Bad_Doberan.-022.jpg",
+        "20250117.Bahnhof Bad Doberan.-022",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-022.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/20250117.Bahnhof_Bad_Doberan.-023.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-023.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/20250117.Bahnhof_Bad_Doberan.-023.jpg/500px-20250117.Bahnhof_Bad_Doberan.-023.jpg",
+        "20250117.Bahnhof Bad Doberan.-023",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-023.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20250117.Bahnhof_Bad_Doberan.-021.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-021.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20250117.Bahnhof_Bad_Doberan.-021.jpg/500px-20250117.Bahnhof_Bad_Doberan.-021.jpg",
+        "20250117.Bahnhof Bad Doberan.-021",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-021.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20250117.Bahnhof_Bad_Doberan.-025.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-025.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20250117.Bahnhof_Bad_Doberan.-025.jpg/400px-20250117.Bahnhof_Bad_Doberan.-025.jpg",
+        "20250117.Bahnhof Bad Doberan.-025",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-025.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/20250117.Bahnhof_Bad_Doberan.-024.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/20250117.Bahnhof_Bad_Doberan.-024.jpg/400px-20250117.Bahnhof_Bad_Doberan.-024.jpg",
+        "20250117.Bahnhof Bad Doberan.-024",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-024.jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/20250117.Bahnhof_Bad_Doberan.-026.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-026.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/20250117.Bahnhof_Bad_Doberan.-026.jpg/400px-20250117.Bahnhof_Bad_Doberan.-026.jpg",
+        "20250117.Bahnhof Bad Doberan.-026",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250117.Bahnhof_Bad_Doberan.-026.jpg",
+        "2025-01",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-644-talent-1.html"
+      ],
+      [
+        "车型技术资料",
+        "Siemens",
+        "https://www.hoellennetz.de/download/141D6180_d.pdf"
+      ],
+      [
+        "Desiro Classic 车辆数据",
+        "Ostdeutsche Eisenbahn GmbH",
+        "https://www.odeg.de/unternehmen/fahrzeugflotte/desiro-classic"
+      ],
+      [
+        "Desiro Classic 车辆技术数据表",
+        "vlexx GmbH",
+        "https://www.vlexx.de/media/vlexx/downloads/ens/Datenblatt_Desiro_lr.pdf"
+      ],
+      [
+        "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+        "Siemens Transportation Systems Graz",
+        "https://studylib.net/doc/25572395/bogies-catalog-de"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622"
+    ]
+  },
+  "series": {
+    "s": "br-642",
+    "n": "BR 642 型区域动车组（Desiro）",
+    "e": "DB Class 642 Desiro",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "西门子 Desiro 平台的柴油动车组，最高运营速度 120 km/h，是德国支线运输的常见车型。",
+    "hi": "1999 年起交付，2000 年起投入运用，是德国区域运输改革后首批大批量采购的柴油动车组之一，广泛配属各地 DB Regio 网络。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20250117.Bahnhof_Bad_Doberan.-016.jpg/500px-20250117.Bahnhof_Bad_Doberan.-016.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20250117.Bahnhof_Bad_Doberan.-016.jpg/1280px-20250117.Bahnhof_Bad_Doberan.-016.jpg",
+    "ms": [
+      "br-642"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

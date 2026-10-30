@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-101",
+    "c": "BR 101",
+    "n": "BR 101 型电力机车",
+    "e": "DB Class 101 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1996,
+    "pf": null,
+    "sm": "德国铁路 1990 年代的标准客运电力机车，最高运营速度 220 km/h，长期承担 IC 与 EC 列车牵引。",
+    "ov": "BR 101 是德国铁路为替代 BR 103、BR 120 牵引城际列车而订购的通用客运电力机车，采用三相交流传动与 Bo-Bo 轴式，最高速度 220 km/h，共制造 145 台。",
+    "dv": "1995 年起由 Adtranz 在卡塞尔工厂制造，1996 年投入运用。两德统一后，它同时替代了西德的 BR 103 与东德的 BR 112 等客运机车，成为 2000 年代德国长途客运的主力。随着 ICE 与 IC2 的扩充，部分车辆转向区域与货运运用。",
+    "ft": "车体为整体承载钢结构，两端设司机室；牵引变流器采用 GTO 元件（后期部分改造为 IGBT），具备再生制动与列车供电能力，可向客车提供 1,000 V 级列车供电。",
+    "rl": "与 BR 145/146 同属 Adtranz 平台衍生车型；上承 BR 103 的客运任务，下接 BR 147 等后续型号。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-101",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "adtranz",
+        "Adtranz（已并入庞巴迪）",
+        "Adtranz",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1996
+      ]
+    ],
+    "al": [
+      "BR 101",
+      "101 型",
+      "Baureihe 101"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        19100
+      ],
+      "width_mm": [
+        3080
+      ],
+      "mass_t": [
+        84
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        220
+      ],
+      "speed_operating": [
+        220
+      ],
+      "power_unit": [
+        6400
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "transmission": [
+        "交—直—交电传动"
+      ],
+      "braking_system": [
+        "再生制动、盘形空气制动、弹簧停放制动"
+      ],
+      "train_supply": [
+        "列车供电（1,000 V 级）"
+      ],
+      "control_system": [
+        "LZB / PZB"
+      ],
+      "power_total": [
+        6400
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "tractive_effort_cont": [
+        250
+      ],
+      "safety_system": [
+        "PZB 90、LZB I80、紧急制动旁路"
+      ],
+      "converter": [
+        "GTO 牵引变流器，配 ABB GV A587 门极驱动单元"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG/1280px-101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG/500px-101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG",
+        "101 008-1 Köln Hbf 2015-09-30",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/101_024-8_K%C3%B6ln_Hbf_2015-09-30-1.JPG/1280px-101_024-8_K%C3%B6ln_Hbf_2015-09-30-1.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/101_024-8_K%C3%B6ln_Hbf_2015-09-30-1.JPG/500px-101_024-8_K%C3%B6ln_Hbf_2015-09-30-1.JPG",
+        "101 024-8 Köln Hbf 2015-09-30-1",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_024-8_K%C3%B6ln_Hbf_2015-09-30-1.JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_012-3_K%C3%B6ln_Hauptbahnhof_2015-10-02.JPG/1280px-101_012-3_K%C3%B6ln_Hauptbahnhof_2015-10-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_012-3_K%C3%B6ln_Hauptbahnhof_2015-10-02.JPG/500px-101_012-3_K%C3%B6ln_Hauptbahnhof_2015-10-02.JPG",
+        "101 012-3 Köln Hauptbahnhof 2015-10-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_012-3_K%C3%B6ln_Hauptbahnhof_2015-10-02.JPG",
+        "2015-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/101_030-5_K%C3%B6ln_Hauptbahnhof_2015-12-26-03.JPG/1280px-101_030-5_K%C3%B6ln_Hauptbahnhof_2015-12-26-03.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/101_030-5_K%C3%B6ln_Hauptbahnhof_2015-12-26-03.JPG/500px-101_030-5_K%C3%B6ln_Hauptbahnhof_2015-12-26-03.JPG",
+        "101 030-5 Köln Hauptbahnhof 2015-12-26-03",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_030-5_K%C3%B6ln_Hauptbahnhof_2015-12-26-03.JPG",
+        "2015-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/101_022-2_K%C3%B6ln-Deutz_2016-04-15-02.JPG/1280px-101_022-2_K%C3%B6ln-Deutz_2016-04-15-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/101_022-2_K%C3%B6ln-Deutz_2016-04-15-02.JPG/500px-101_022-2_K%C3%B6ln-Deutz_2016-04-15-02.JPG",
+        "101 022-2 Köln-Deutz 2016-04-15-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_022-2_K%C3%B6ln-Deutz_2016-04-15-02.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/101_022-2_K%C3%B6ln-Deutz_2016-04-15-03.JPG/1280px-101_022-2_K%C3%B6ln-Deutz_2016-04-15-03.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/101_022-2_K%C3%B6ln-Deutz_2016-04-15-03.JPG/500px-101_022-2_K%C3%B6ln-Deutz_2016-04-15-03.JPG",
+        "101 022-2 Köln-Deutz 2016-04-15-03",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_022-2_K%C3%B6ln-Deutz_2016-04-15-03.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/101_023-0_%28Flickr_28512982476%29.jpg/1280px-101_023-0_%28Flickr_28512982476%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/101_023-0_%28Flickr_28512982476%29.jpg/500px-101_023-0_%28Flickr_28512982476%29.jpg",
+        "101 023-0 (Flickr 28512982476)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:101_023-0_(Flickr_28512982476).jpg",
+        "2016-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/101_030-5_K%C3%B6ln-Deutz_2015-11-02.JPG/1280px-101_030-5_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/101_030-5_K%C3%B6ln-Deutz_2015-11-02.JPG/500px-101_030-5_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "101 030-5 Köln-Deutz 2015-11-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_030-5_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/101_024-8_K%C3%B6ln_Hbf_2015-09-30-2.JPG/1280px-101_024-8_K%C3%B6ln_Hbf_2015-09-30-2.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/101_024-8_K%C3%B6ln_Hbf_2015-09-30-2.JPG/500px-101_024-8_K%C3%B6ln_Hbf_2015-09-30-2.JPG",
+        "101 024-8 Köln Hbf 2015-09-30-2",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_024-8_K%C3%B6ln_Hbf_2015-09-30-2.JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/101_008-1_Mediapark_K%C3%B6ln_2015-12-28-02.JPG/1280px-101_008-1_Mediapark_K%C3%B6ln_2015-12-28-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/101_008-1_Mediapark_K%C3%B6ln_2015-12-28-02.JPG/500px-101_008-1_Mediapark_K%C3%B6ln_2015-12-28-02.JPG",
+        "101 008-1 Mediapark Köln 2015-12-28-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:101_008-1_Mediapark_K%C3%B6ln_2015-12-28-02.JPG",
+        "2015",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Fernverkehr",
+        "https://scbist.com/scb/uploaded/1_1388496392.pdf"
+      ],
+      [
+        "Traction Products Reference List，2005",
+        "ABB",
+        "https://library.e.abb.com/public/a0f98611cd42b0afc1257b130056e296/Traction%20Products%20Reference%20List%20January%202005.pdf"
+      ]
+    ],
+    "rel": [
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-143",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-101",
+    "n": "BR 101 型电力机车",
+    "e": "DB Class 101 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "德国铁路 1990 年代的标准客运电力机车，最高运营速度 220 km/h，长期承担 IC 与 EC 列车牵引。",
+    "hi": "1995 年起由 Adtranz 在卡塞尔工厂制造，1996 年投入运用。两德统一后，它同时替代了西德的 BR 103 与东德的 BR 112 等客运机车，成为 2000 年代德国长途客运的主力。随着 ICE 与 IC2 的扩充，部分车辆转向区域与货运运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG/500px-101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG/1280px-101_008-1_K%C3%B6ln_Hbf_2015-09-30.JPG",
+    "ms": [
+      "br-101"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "n-wagen",
+    "c": "n-Wagen",
+    "n": "n 型客车（“银鱼”客车）",
+    "e": "DB n-Wagen (Silberling)",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "limited",
+    "fm": "单节（按编组连挂）",
+    "iy": 1961,
+    "pf": null,
+    "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度依车型为 120 或 140 km/h，因银色车体被称为“银鱼”。",
+    "ov": "n 型客车是德国联邦铁路 1958 年起制造的区域客运客车，采用不锈钢车体与 2+2 座布局，最高运行速度依车型为 120 或 140 km/h，曾覆盖西德大部分区域线路。",
+    "dv": "1958 年起制造，1961 年起大批投入运用，总数超过 5,000 节。2000 年代后逐步被动车组替代，目前仅在少量区域线路与旅游列车中运用。",
+    "ft": "车体为不锈钢结构，设手动或自动车门、2+2 座布局与宽敞的站立区；部分车辆改造为控制车，用于推挽编组。",
+    "rl": "上承 1930—1950 年代的客车，下接 BR 440、BR 442 等动车组；是德国区域运输的过渡性主力车辆。",
+    "fam": "德国铁路客车",
+    "sr": "n-wagen",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "henschel",
+        "亨舍尔",
+        "Henschel",
+        "参与制造"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "车体制造（原 Linke-Hofmann-Busch）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1961
+      ]
+    ],
+    "al": [
+      "n-Wagen",
+      "Silberling",
+      "银鱼客车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "length_mm": [
+        26400
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "seat_classes": [
+        "二等座（部分编组含一等座车）"
+      ],
+      "interior": [
+        "Bnrz：3 段中央通道客室，2+2 对坐布局"
+      ],
+      "mass_t": [
+        "Bnrz：29–33"
+      ],
+      "bogie": [
+        "Bnrz：Minden-Deutz 43（MD43）"
+      ],
+      "wheel_diameter": [
+        "Bnrz 新轮 950／磨耗轮 900"
+      ],
+      "width_mm": [
+        2825
+      ],
+      "height_mm": [
+        4050
+      ],
+      "braking_system": [
+        "Bnrz：随载荷调节的空气盘式制动，R KE-GPR-A（D）"
+      ],
+      "seats": [
+        "Bnrz：96 个固定座椅、4 个折叠座椅"
+      ],
+      "facilities": [
+        "Bnrz：1 间真空式或直排式卫生间、荧光照明、固定窗及滑窗"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/1280px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/500px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
+        "22-34 001 Bnrz 446.0 der Train Rental International",
+        "InterCity 2063",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
+        "2024-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/DB_111-158_B%C3%B6singhoven_%28D%29_9-5-2025_%2855419083752%29.jpg/1280px-DB_111-158_B%C3%B6singhoven_%28D%29_9-5-2025_%2855419083752%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/DB_111-158_B%C3%B6singhoven_%28D%29_9-5-2025_%2855419083752%29.jpg/500px-DB_111-158_B%C3%B6singhoven_%28D%29_9-5-2025_%2855419083752%29.jpg",
+        "DB 111-158 Bösinghoven (D) 9-5-2025 (55419083752)",
+        "Mathijs Verweij",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_111-158_B%C3%B6singhoven_(D)_9-5-2025_(55419083752).jpg",
+        "2025-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/111_120-2_%28Flickr_9502316281%29.jpg/1280px-111_120-2_%28Flickr_9502316281%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/111_120-2_%28Flickr_9502316281%29.jpg/500px-111_120-2_%28Flickr_9502316281%29.jpg",
+        "111 120-2 (Flickr 9502316281)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_120-2_(Flickr_9502316281).jpg",
+        "2013-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Angermund_111_093_met_Rotlinge_als_RB35_Wesel_%2813558308444%29.jpg/1280px-Angermund_111_093_met_Rotlinge_als_RB35_Wesel_%2813558308444%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Angermund_111_093_met_Rotlinge_als_RB35_Wesel_%2813558308444%29.jpg/500px-Angermund_111_093_met_Rotlinge_als_RB35_Wesel_%2813558308444%29.jpg",
+        "Angermund 111 093 met Rotlinge als RB35 Wesel (13558308444)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_111_093_met_Rotlinge_als_RB35_Wesel_(13558308444).jpg",
+        "2014-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/111_214-3_N%C3%BCrnberg_Hbf%2C_2013.jpg/1280px-111_214-3_N%C3%BCrnberg_Hbf%2C_2013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/111_214-3_N%C3%BCrnberg_Hbf%2C_2013.jpg/500px-111_214-3_N%C3%BCrnberg_Hbf%2C_2013.jpg",
+        "111 214-3 Nürnberg Hbf, 2013",
+        "Lars Steffens",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_214-3_N%C3%BCrnberg_Hbf,_2013.jpg",
+        "2013-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Abgestellte_n-Wagen_in_Ulm_Hbf.jpg/1280px-Abgestellte_n-Wagen_in_Ulm_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Abgestellte_n-Wagen_in_Ulm_Hbf.jpg/500px-Abgestellte_n-Wagen_in_Ulm_Hbf.jpg",
+        "Abgestellte n-Wagen in Ulm Hbf",
+        "Altsprachenfreund",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Abgestellte_n-Wagen_in_Ulm_Hbf.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/111_166-5_mit_n-Wagen_in_Aalen.jpg/1280px-111_166-5_mit_n-Wagen_in_Aalen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/111_166-5_mit_n-Wagen_in_Aalen.jpg/500px-111_166-5_mit_n-Wagen_in_Aalen.jpg",
+        "111 166-5 mit n-Wagen in Aalen",
+        "Simon Scharfenberger ( Altsprachenfreund )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:111_166-5_mit_n-Wagen_in_Aalen.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Blick_von_S%C3%BCdost_%C3%BCber_BPA.jpg/1280px-Blick_von_S%C3%BCdost_%C3%BCber_BPA.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Blick_von_S%C3%BCdost_%C3%BCber_BPA.jpg/500px-Blick_von_S%C3%BCdost_%C3%BCber_BPA.jpg",
+        "Blick von Südost über BPA",
+        "SirJannikSon",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Blick_von_S%C3%BCdost_%C3%BCber_BPA.jpg",
+        "2022",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/111_mit_n-Wagen_als_Meridian-Ersatzzug.JPG/1280px-111_mit_n-Wagen_als_Meridian-Ersatzzug.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/111_mit_n-Wagen_als_Meridian-Ersatzzug.JPG/500px-111_mit_n-Wagen_als_Meridian-Ersatzzug.JPG",
+        "111 mit n-Wagen als Meridian-Ersatzzug",
+        "Flummi-2011",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:111_mit_n-Wagen_als_Meridian-Ersatzzug.JPG",
+        "2014-01",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Bnb 723 车辆技术资料",
+        "Eurovapor",
+        "https://www.eurovapor.ch/fahrzeuge/silberlinge-bn-723/2/"
+      ],
+      [
+        "Technische Daten Regionalzugwagen Bnrz",
+        "HEROS Helvetic Rolling Stock",
+        "https://heros-rail.com/images/PDFs_DE/Datenblatt_Bnrz.pdf"
+      ]
+    ],
+    "rel": [
+      "ic-coach",
+      "ic2"
+    ]
+  },
+  "series": {
+    "s": "n-wagen",
+    "n": "n 型客车（“银鱼”客车）",
+    "e": "DB n-Wagen (Silberling)",
+    "cn": "德国",
+    "cat": "铁路客车",
+    "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度依车型为 120 或 140 km/h，因银色车体被称为“银鱼”。",
+    "hi": "1958 年起制造，1961 年起大批投入运用，总数超过 5,000 节。2000 年代后逐步被动车组替代，目前仅在少量区域线路与旅游列车中运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/500px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/1280px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
+    "ms": [
+      "n-wagen"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

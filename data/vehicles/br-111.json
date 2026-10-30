@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-111",
+    "c": "BR 111",
+    "n": "BR 111 型电力机车",
+    "e": "DB Class 111 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1974,
+    "pf": null,
+    "sm": "德国联邦铁路 1970 年代的多用途客运电力机车，最高运营速度 160 km/h，曾广泛用于区域与 S-Bahn 运用。",
+    "ov": "BR 111 是德国联邦铁路为取代老式 E 10/E 40 系列而订购的通用客运电力机车，采用 Bo-Bo 轴式与交—直传动，最高速度 160 km/h，共制造 227 台。",
+    "dv": "1974 年起交付并投入运用，长期承担区域列车、S-Bahn 与部分长途列车牵引。两德统一后，部分车辆转入 DB Regio 继续运用，至今仍有少量在役。",
+    "ft": "机车持续功率 3,720 kW，具备列车供电能力，可牵引双层客车与 S-Bahn 编组；车体为钢结构，两端设司机室。",
+    "rl": "与 BR 112、BR 143 同为德国 160 km/h 级客运机车；上承 E 10 系列，下接 BR 146。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-111",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "电气设备"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1974
+      ]
+    ],
+    "al": [
+      "BR 111",
+      "111 型",
+      "Baureihe 111"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        18400
+      ],
+      "mass_t": [
+        83
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_unit": [
+        3720
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "transmission": [
+        "交—直传动"
+      ],
+      "braking_system": [
+        "电阻制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB / LZB"
+      ],
+      "power_total": [
+        3720
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/260424-6566_-_111_074_-_Dessau_Hbf.jpg/1280px-260424-6566_-_111_074_-_Dessau_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/260424-6566_-_111_074_-_Dessau_Hbf.jpg/500px-260424-6566_-_111_074_-_Dessau_Hbf.jpg",
+        "260424-6566 - 111 074 - Dessau Hbf",
+        "Bahnfreund21",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:260424-6566_-_111_074_-_Dessau_Hbf.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/DB_BR_111_024-6_%28ADAC-Beklebung%29_mit_Dosto%27s_-_%28DE%29_Solnhofen_-_13.04.2014_%2813830594053%29.jpg/1280px-DB_BR_111_024-6_%28ADAC-Beklebung%29_mit_Dosto%27s_-_%28DE%29_Solnhofen_-_13.04.2014_%2813830594053%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/DB_BR_111_024-6_%28ADAC-Beklebung%29_mit_Dosto%27s_-_%28DE%29_Solnhofen_-_13.04.2014_%2813830594053%29.jpg/500px-DB_BR_111_024-6_%28ADAC-Beklebung%29_mit_Dosto%27s_-_%28DE%29_Solnhofen_-_13.04.2014_%2813830594053%29.jpg",
+        "DB BR 111 024-6 (ADAC-Beklebung) mit Dosto's - (DE) Solnhofen - 13.04.2014 (13830594053)",
+        "HintenRum",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_BR_111_024-6_(ADAC-Beklebung)_mit_Dosto%27s_-_(DE)_Solnhofen_-_13.04.2014_(13830594053).jpg",
+        "2014-04",
+        "livery"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/DB_BR_111_039-4_%26_n-Wagen%2C_DB_regio_-_%28DE%29_Donauw%C3%B6rth_-_01.05.2014_%2814257957177%29.jpg/1280px-DB_BR_111_039-4_%26_n-Wagen%2C_DB_regio_-_%28DE%29_Donauw%C3%B6rth_-_01.05.2014_%2814257957177%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/DB_BR_111_039-4_%26_n-Wagen%2C_DB_regio_-_%28DE%29_Donauw%C3%B6rth_-_01.05.2014_%2814257957177%29.jpg/500px-DB_BR_111_039-4_%26_n-Wagen%2C_DB_regio_-_%28DE%29_Donauw%C3%B6rth_-_01.05.2014_%2814257957177%29.jpg",
+        "DB BR 111 039-4 & n-Wagen, DB regio - (DE) Donauwörth - 01.05.2014 (14257957177)",
+        "HintenRum",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_BR_111_039-4_%26_n-Wagen,_DB_regio_-_(DE)_Donauw%C3%B6rth_-_01.05.2014_(14257957177).jpg",
+        "2014-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/111_017-0_%28Flickr_5445700506%29.jpg/1280px-111_017-0_%28Flickr_5445700506%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/111_017-0_%28Flickr_5445700506%29.jpg/500px-111_017-0_%28Flickr_5445700506%29.jpg",
+        "111 017-0 (Flickr 5445700506)",
+        "Christian Allinger from Oberau, Deutschland",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_017-0_(Flickr_5445700506).jpg",
+        "2011-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/111_039-4_%28Flickr_5974701028%29.jpg/1280px-111_039-4_%28Flickr_5974701028%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/111_039-4_%28Flickr_5974701028%29.jpg/500px-111_039-4_%28Flickr_5974701028%29.jpg",
+        "111 039-4 (Flickr 5974701028)",
+        "Christian Allinger from Oberau, Deutschland",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_039-4_(Flickr_5974701028).jpg",
+        "2011-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/111_039-4_%28Flickr_5876540972%29.jpg/1280px-111_039-4_%28Flickr_5876540972%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/111_039-4_%28Flickr_5876540972%29.jpg/500px-111_039-4_%28Flickr_5876540972%29.jpg",
+        "111 039-4 (Flickr 5876540972)",
+        "Christian Allinger from Oberau, Deutschland",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_039-4_(Flickr_5876540972).jpg",
+        "2011-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DB_111_017-0.jpg/1280px-DB_111_017-0.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DB_111_017-0.jpg/500px-DB_111_017-0.jpg",
+        "DB 111 017-0",
+        "ANKAWÜ",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DB_111_017-0.jpg",
+        "2012-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bahnhof_Weilheim_RE.JPG/1280px-Bahnhof_Weilheim_RE.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bahnhof_Weilheim_RE.JPG/500px-Bahnhof_Weilheim_RE.JPG",
+        "Bahnhof Weilheim RE",
+        "Flummi-2011",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Weilheim_RE.JPG",
+        "2013-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/111_100-4_1997-05-25_11-07_Erfurt_Hbf_IC_651_Saarbr%C3%BCcken_-_Dresden_%2B_213_336-1.jpg/1280px-111_100-4_1997-05-25_11-07_Erfurt_Hbf_IC_651_Saarbr%C3%BCcken_-_Dresden_%2B_213_336-1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/111_100-4_1997-05-25_11-07_Erfurt_Hbf_IC_651_Saarbr%C3%BCcken_-_Dresden_%2B_213_336-1.jpg/500px-111_100-4_1997-05-25_11-07_Erfurt_Hbf_IC_651_Saarbr%C3%BCcken_-_Dresden_%2B_213_336-1.jpg",
+        "111 100-4 1997-05-25 11-07 Erfurt Hbf IC 651 Saarbrücken - Dresden + 213 336-1",
+        "Christian Schulz",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:111_100-4_1997-05-25_11-07_Erfurt_Hbf_IC_651_Saarbr%C3%BCcken_-_Dresden_%2B_213_336-1.jpg",
+        "1997-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/F%C3%BChrerstand_Baureihe_111.jpg/1280px-F%C3%BChrerstand_Baureihe_111.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/F%C3%BChrerstand_Baureihe_111.jpg/500px-F%C3%BChrerstand_Baureihe_111.jpg",
+        "Führerstand Baureihe 111",
+        "www.commons.wikimedia.org User: Master-davinci",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:F%C3%BChrerstand_Baureihe_111.jpg",
+        "2011-11",
+        "cab"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-112",
+      "br-120",
+      "br-143",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-111",
+    "n": "BR 111 型电力机车",
+    "e": "DB Class 111 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "德国联邦铁路 1970 年代的多用途客运电力机车，最高运营速度 160 km/h，曾广泛用于区域与 S-Bahn 运用。",
+    "hi": "1974 年起交付并投入运用，长期承担区域列车、S-Bahn 与部分长途列车牵引。两德统一后，部分车辆转入 DB Regio 继续运用，至今仍有少量在役。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/260424-6566_-_111_074_-_Dessau_Hbf.jpg/500px-260424-6566_-_111_074_-_Dessau_Hbf.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/260424-6566_-_111_074_-_Dessau_Hbf.jpg/1280px-260424-6566_-_111_074_-_Dessau_Hbf.jpg",
+    "ms": [
+      "br-111"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

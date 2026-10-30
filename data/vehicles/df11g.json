@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "df11g",
+    "c": "DF11G",
+    "n": "东风 11G 型内燃机车",
+    "e": "DF11G Diesel Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "双节固定重联（Co-Co + Co-Co）",
+    "iy": 2004,
+    "pf": null,
+    "sm": "双节固定重联的准高速客运内燃机车，柴油机装车功率合计 7,220 kW，最高速度 170 km/h。",
+    "ov": "DF11G 型内燃机车由中车戚墅堰研制，采用双节重联与交—直流电传动，每节装用一台 16V280ZJA 型柴油机，装车功率 3,610 kW，配备独立的辅助柴油发电机组向旅客列车供电。",
+    "dv": "为满足 160 km/h 级直达特快旅客列车的牵引与列车供电需求，在 DF11 基础上研制，2004 年起投入运用，主要担当京沪、京广等干线的直达特快列车牵引任务。",
+    "ft": "两节机车固定重联、同步控制，具备向 25T 型客车提供 DC 600 V 列车供电的能力。采用 Co-Co 转向架与交—直流电传动，车体两端设司机室。",
+    "rl": "属东风 11 系列，与单节运用的 DF11 相比增加了固定重联与列车供电配置，专用于长编组准高速客运列车。",
+    "fam": "东风 11G 型内燃机车",
+    "sr": "df11g",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2004
+      ]
+    ],
+    "al": [
+      "东风",
+      "DF11G",
+      "df11g",
+      "东风11G",
+      "东风11"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双节重联"
+      ],
+      "axle_arrangement": [
+        "2（Co-Co）"
+      ],
+      "mass_t": [
+        276
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        170
+      ],
+      "speed_operating": [
+        170
+      ],
+      "power_total": [
+        7220
+      ],
+      "power_unit": [
+        3610
+      ],
+      "braking_system": [
+        "踏面制动、电阻制动、电空制动"
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "diesel_engine": [
+        "2 × 16V280ZJA"
+      ],
+      "control_system": [
+        "LonWorks 网络控制系统"
+      ],
+      "safety_system": [
+        "机车信号、列车运行监控装置"
+      ],
+      "train_supply": [
+        "辅助柴油发电机组集中供电"
+      ],
+      "length_mm": [
+        44400
+      ],
+      "traction_motor": [
+        "ZD106E"
+      ],
+      "tractive_effort_start": [
+        386
+      ],
+      "tractive_effort_cont": [
+        250
+      ],
+      "converter": [
+        "JF204D 交流主发电机、整流装置"
+      ],
+      "wheel_diameter": [
+        1050
+      ],
+      "width_mm": [
+        3304
+      ],
+      "height_mm": [
+        4736
+      ],
+      "bogie": [
+        "准高速三轴转向架，轮对空心轴弹性驱动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg/1280px-DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg/500px-DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg",
+        "DF11G 0009-0010 with S612 at Beitaishang (20200630173728)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0009-0010_with_S612_at_Beitaishang_(20200630173728).jpg",
+        "2020-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/DF11G_0005-0006_with_Y962%40BJI_%2820250817161753%29.jpg/1280px-DF11G_0005-0006_with_Y962%40BJI_%2820250817161753%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/DF11G_0005-0006_with_Y962%40BJI_%2820250817161753%29.jpg/500px-DF11G_0005-0006_with_Y962%40BJI_%2820250817161753%29.jpg",
+        "DF11G 0005-0006 with Y962@BJI (20250817161753)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0005-0006_with_Y962@BJI_(20250817161753).jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DF11G_0012-0011_with_Z84_at_Shuinanzhuang_%2820250707075409%29.jpg/1280px-DF11G_0012-0011_with_Z84_at_Shuinanzhuang_%2820250707075409%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DF11G_0012-0011_with_Z84_at_Shuinanzhuang_%2820250707075409%29.jpg/500px-DF11G_0012-0011_with_Z84_at_Shuinanzhuang_%2820250707075409%29.jpg",
+        "DF11G 0012-0011 with Z84 at Shuinanzhuang (20250707075409)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0012-0011_with_Z84_at_Shuinanzhuang_(20250707075409).jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/DF11G_0009_at_Beitaishang_%2820200630173732%29.jpg/1280px-DF11G_0009_at_Beitaishang_%2820200630173732%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/DF11G_0009_at_Beitaishang_%2820200630173732%29.jpg/500px-DF11G_0009_at_Beitaishang_%2820200630173732%29.jpg",
+        "DF11G 0009 at Beitaishang (20200630173732)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0009_at_Beitaishang_(20200630173732).jpg",
+        "2020-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/DF11G_0008-0007_with_Z226%40NXH_%2820251230073528%29.jpg/1280px-DF11G_0008-0007_with_Z226%40NXH_%2820251230073528%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/DF11G_0008-0007_with_Z226%40NXH_%2820251230073528%29.jpg/500px-DF11G_0008-0007_with_Z226%40NXH_%2820251230073528%29.jpg",
+        "DF11G 0008-0007 with Z226@NXH (20251230073528)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0008-0007_with_Z226@NXH_(20251230073528).jpg",
+        "2025-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DF11G_0005-0006_with_Z226%40NXH_%2820251011073903%29.jpg/1280px-DF11G_0005-0006_with_Z226%40NXH_%2820251011073903%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DF11G_0005-0006_with_Z226%40NXH_%2820251011073903%29.jpg/500px-DF11G_0005-0006_with_Z226%40NXH_%2820251011073903%29.jpg",
+        "DF11G 0005-0006 with Z226@NXH (20251011073903)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0005-0006_with_Z226@NXH_(20251011073903).jpg",
+        "2025-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DF11G-0013%2814%29_in_Beijing_Railway_Station.JPG/1280px-DF11G-0013%2814%29_in_Beijing_Railway_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DF11G-0013%2814%29_in_Beijing_Railway_Station.JPG/500px-DF11G-0013%2814%29_in_Beijing_Railway_Station.JPG",
+        "DF11G-0013(14) in Beijing Railway Station",
+        "Siyuwj",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G-0013(14)_in_Beijing_Railway_Station.JPG",
+        "2014-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/201604_DF11G_with_Z4021_enters_into_Suzhou_Station.JPG/1280px-201604_DF11G_with_Z4021_enters_into_Suzhou_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/201604_DF11G_with_Z4021_enters_into_Suzhou_Station.JPG/500px-201604_DF11G_with_Z4021_enters_into_Suzhou_Station.JPG",
+        "201604 DF11G with Z4021 enters into Suzhou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_DF11G_with_Z4021_enters_into_Suzhou_Station.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/DF11G_0002-0001_with_Z226%40NXH_%2820251014073113%29.jpg/1280px-DF11G_0002-0001_with_Z226%40NXH_%2820251014073113%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/DF11G_0002-0001_with_Z226%40NXH_%2820251014073113%29.jpg/500px-DF11G_0002-0001_with_Z226%40NXH_%2820251014073113%29.jpg",
+        "DF11G 0002-0001 with Z226@NXH (20251014073113)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DF11G_0002-0001_with_Z226@NXH_(20251014073113).jpg",
+        "2025-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/201604_DF11G-0032_at_Shanghai_Station.JPG/1280px-201604_DF11G-0032_at_Shanghai_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/201604_DF11G-0032_at_Shanghai_Station.JPG/500px-201604_DF11G-0032_at_Shanghai_Station.JPG",
+        "201604 DF11G-0032 at Shanghai Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_DF11G-0032_at_Shanghai_Station.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/201606_DF11G_and_CRH5G_at_Beijing_Station.jpg/1280px-201606_DF11G_and_CRH5G_at_Beijing_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/201606_DF11G_and_CRH5G_at_Beijing_Station.jpg/500px-201606_DF11G_and_CRH5G_at_Beijing_Station.jpg",
+        "201606 DF11G and CRH5G at Beijing Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_DF11G_and_CRH5G_at_Beijing_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/201606_DF11G-0025%2C0026_at_Beijing_Station.jpg/1280px-201606_DF11G-0025%2C0026_at_Beijing_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/201606_DF11G-0025%2C0026_at_Beijing_Station.jpg/500px-201606_DF11G-0025%2C0026_at_Beijing_Station.jpg",
+        "201606 DF11G-0025,0026 at Beijing Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_DF11G-0025,0026_at_Beijing_Station.jpg",
+        "2016-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2015-12/04/article_3F676320356943F4A99F4F1B2CCE0019.html"
+      ],
+      [
+        "DF11G Quasi-high Speed Passenger Diesel Locomotive",
+        "中车戚墅堰",
+        "https://www.crrcgc.cc/qsyen/2013-12/29/article_7B8A48693E7D4FB8AFD1EFED5960A152.html"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "df11g",
+    "n": "东风 11G 型内燃机车",
+    "e": "DF11G Diesel Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "双节固定重联的准高速客运内燃机车，柴油机装车功率合计 7,220 kW，最高速度 170 km/h。",
+    "hi": "为满足 160 km/h 级直达特快旅客列车的牵引与列车供电需求，在 DF11 基础上研制，2004 年起投入运用，主要担当京沪、京广等干线的直达特快列车牵引任务。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg/500px-DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg/1280px-DF11G_0009-0010_with_S612_at_Beitaishang_%2820200630173728%29.jpg",
+    "ms": [
+      "df11g"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}
