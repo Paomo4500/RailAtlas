@@ -8,17 +8,17 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "in_service",
-    "fm": "7 辆固定编组",
-    "iy": null,
+    "fm": "7 辆编组（4 动 3 拖）",
+    "iy": 2009,
     "pf": null,
     "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
-    "ov": "ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。",
-    "dv": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
-    "ft": "SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。",
-    "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
-    "fam": "New Pendolino",
+    "ov": "2006 年与 ETR 600 同期推出；7 辆编组、主动摆式（8°）；支持 1.5 / 3 kV 直流、25 kV 50 Hz、15 kV 16.7 Hz 四种供电，并配备多国信号系统。 ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。 原始型号技术资料长 187.4 m，SBB 车队页以约 187 m 表示；定员随运营商及改造年份变化。",
+    "dv": "与 ETR 600 同期开发；首列于 2007 年底试验，2009 年开始收入服务。Cisalpino 结束运营后分别归入 Trenitalia 和 SBB；SBB 后续追加采购，并以 RABe 503 / Astoro 名称运营。",
+    "ft": "四电流制、电液主动摆式、三相异步牵引电机 6FJA 3257、多国列控（ETCS L2 + SCMT / ZUB / LZB / Integra-Signum）。 SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。 通用 New Pendolino 平台空重 387 t、满载 421 t 不直接移植到本车型；运行质量单列，避免混淆。",
+    "rl": "ETR 600 的跨国升级版，共享平台；区别于 ETR 600 在于增加 15 kV 16.7 Hz 与多国信号。",
+    "fam": "New Pendolino（Pendolino 第四代）",
     "sr": "it-etr-610",
-    "up": "2026-10-30",
+    "up": "2026-10-31",
     "ct": [
       [
         "IT",
@@ -47,12 +47,18 @@
       ],
       [
         "sbb"
+      ],
+      [
+        "cisalpino",
+        null,
+        "历史运营商"
       ]
     ],
     "al": [
       "ETR610",
       "RABe 503",
-      "Astoro"
+      "Astoro",
+      "Cisalpino Due"
     ],
     "sp": {
       "cars": [
@@ -62,7 +68,7 @@
         250
       ],
       "seats": [
-        "最多 430（SBB 配置，Alstom 2017）"
+        "402（SBB 现行 Astoro）；最多 430（Alstom 2017 配置）；390 为意大利二手资料历史配置"
       ],
       "braking_system": [
         "电制动；制动能量反馈接触网（SBB 第二批）"
@@ -71,13 +77,124 @@
         "ERTMS / Alstom Atlas（SBB 第二批）"
       ],
       "facilities": [
-        "阅读灯、电源插座（SBB）；Trenitalia 列车设 Bar-Bistrò"
+        "餐厅、家庭区、插座、WLAN、移动信号增强器、电子座位预订显示、自行车及行李存放空间（SBB 现行配置）"
       ],
       "accessibility": [
-        "宽通道；Trenitalia 配置设无障碍座位与卫生间"
+        "优先座位、轮椅空间、无障碍卫生间；无低地板入口（SBB）"
       ],
       "seat_classes": [
         "一等、二等（Trenitalia EuroCity）"
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "7 辆编组（4 动 3 拖）"
+      ],
+      "axle_arrangement": [
+        null
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        890
+      ],
+      "length_mm": [
+        187000
+      ],
+      "width_mm": [
+        2830
+      ],
+      "height_mm": [
+        4100
+      ],
+      "mass_t": [
+        null
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        null
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_test": [
+        null
+      ],
+      "power_total": [
+        5500
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        null
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "transmission": [
+        "交—直—交（VVVF + 三相异步电机）"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "1.5 kV 直流、3 kV 直流、25 kV 50 Hz 交流、15 kV 16⅔ Hz 交流（四电流制，it.wikipedia Cisalpino）"
+      ],
+      "current_collection": [
+        "受电弓（Pantograph）"
+      ],
+      "traction_motor": [
+        "asincrono trifase 6FJA 3257（三相异步电机，it.wikipedia）"
+      ],
+      "converter": [
+        null
+      ],
+      "safety_system": [
+        "多国信号兼容（上述）"
+      ],
+      "interior": [
+        "7 辆编组，第 3 节设餐厅"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "operating_mass_t": [
+        450
+      ],
+      "bogie_wheelbase": [
+        2700
+      ],
+      "construction_years": [
+        "2006–2011（首批）"
+      ],
+      "tilt_angle": [
+        8
       ]
     },
     "sc": [
@@ -95,6 +212,26 @@
         "Eurocity ETR 610",
         "Trenitalia",
         "https://www.trenitalia.com/it/eurocity/etr-610.html"
+      ],
+      [
+        "Elettrotreno Cisalpino ETR.610 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      [
+        "New Pendolino — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      [
+        "FS Class ETR 600 — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      [
+        "Astoro: train characteristics and services",
+        "SBB",
+        "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
       ]
     ],
     "specSources": {
@@ -105,7 +242,9 @@
         "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
       ],
       "seats": [
-        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+        "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html",
+        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
       ],
       "braking_system": [
         "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
@@ -114,26 +253,110 @@
         "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
       ],
       "facilities": [
-        "https://www.trenitalia.com/it/eurocity/etr-610.html",
-        "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+        "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
       ],
       "accessibility": [
-        "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
       ],
       "seat_classes": [
         "https://www.trenitalia.com/it/eurocity/etr-610.html"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "length_mm": [
+        "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
+      ],
+      "width_mm": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "height_mm": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "power_total": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "power_supply": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "traction_motor": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "safety_system": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      "operating_mass_t": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "bogie_wheelbase": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "construction_years": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+      ],
+      "tilt_angle": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610",
+        "https://en.wikipedia.org/wiki/New_Pendolino",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
       ]
     },
     "md": [
       [
         "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
-        "ETR 610 新潘多利诺跨国摆式动车组：瑞士 Salgesch，SBB 配置",
-        "Kabelleger / David Gubler",
+        "ETR 610，SBB，Salgesch",
+        "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
         "CC BY-SA 3.0",
-        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://creativecommons.org/licenses/by-sa/3.0",
         "https://commons.wikimedia.org/wiki/File:SBB_ETR_610_Salgesch.jpg",
         "2011-08-20",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9f/CIS_ETR610_interior_2nd_class_291109.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9f/CIS_ETR610_interior_2nd_class_291109.jpg",
+        "ETR 610 二等客室，Cisalpino 历史配置",
+        "NAC",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CIS_ETR610_interior_2nd_class_291109.jpg",
+        "2009-11-29",
+        "interior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/ETR_610-006_%28Januar_2010_in_Brig%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/ETR_610-006_%28Januar_2010_in_Brig%29.jpg",
+        "ETR 610.006，SBB，Brig",
+        "Markus Giger",
+        "CC BY-SA 2.5 ch",
+        "https://creativecommons.org/licenses/by-sa/2.5/ch/deed.en",
+        "https://commons.wikimedia.org/wiki/File:ETR_610-006_(Januar_2010_in_Brig).jpg",
+        "2010-01-14",
         "exterior"
       ]
     ],
@@ -148,7 +371,7 @@
     "cn": "意大利 / 瑞士 / 德国",
     "cat": "高速动车组",
     "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
-    "hi": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+    "hi": "与 ETR 600 同期开发；首列于 2007 年底试验，2009 年开始收入服务。Cisalpino 结束运营后分别归入 Trenitalia 和 SBB；SBB 后续追加采购，并以 RABe 503 / Astoro 名称运营。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
     "ms": [
@@ -166,6 +389,48 @@
       {
         "s": "sbb",
         "n": "SBB CFF FFS"
+      },
+      {
+        "s": "cisalpino",
+        "n": "Cisalpino"
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      },
+      {
+        "k": "bogie_wheelbase",
+        "n": "转向架轴距",
+        "u": "mm",
+        "g": "basic",
+        "a": "emu",
+        "o": 180,
+        "t": "number"
+      },
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
       }
     ]
   }

@@ -8,20 +8,24 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "in_service",
-    "fm": "8 辆固定编组，动力分散",
+    "fm": "4M4T",
     "iy": 2015,
     "pf": null,
     "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
-    "ov": "Frecciarossa 1000 是 Trenitalia 的高速电力动车组，早期由 AnsaldoBreda 与 Bombardier 合作研制。本条收录意大利列车，西班牙同平台车辆不作为同一运营配置处理。",
-    "dv": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
-    "ft": "采用分布式牵引，设 16 台电机和 ERTMS/ETCS 列控。设计速度采用 FS 2019 技术说明的 360 km/h 口径；运营速度单独记录为 300 km/h。",
-    "rl": "与 ETR 500 分别建档；ETR 600/610 是不同的摆式平台，不能按速度视为 ETR 1000 子型号。",
-    "fam": "Frecciarossa 1000",
+    "ov": "ETR 1000 是八辆编组、动力分散式非摆式高速动车组。制造商列出的工程最高速度为 400 km/h，商业设计速度为 360 km/h；意大利运营最高速度为 300 km/h。基于 Zefiro V300 平台，由原 AnsaldoBreda 与 Bombardier 联合研制，后续以 Hitachi Rail 品牌生产。西班牙 Iryo 使用同平台车辆，ETR 600/610 属于另一摆式平台。",
+    "dv": "2008 年启动设计；2013 年首列车亮相；2015 年 6 月 14 日于 Expo 2015 投入商业运营；2016 年 2 月 26 日创意大利铁路速度纪录 393.8 km/h；2018 年 5 月 28 日意基础设施与交通部 / ANSF 决定不再进行 350 km/h 提速测试，运营限速维持 300 km/h。后续继续追加采购。",
+    "ft": "16 台三相异步电机和水冷 IGBT 逆变器；轻合金车体，多电流制配置。15 kV 交流能力在制造商说明中为可选方案，不能解释为所有列车均已激活所有电网和列控系统。",
+    "rl": "为 ETR 500 的后继车型；西班牙 Iryo 使用同型车（Serie 109）；ETR 600 / 610 虽同挂 Frecciarossa 品牌，但技术平台与最高速度不同，并非其子类（详见附录 B）。",
+    "fam": "Bombardier / Hitachi Zefiro V300 平台",
     "sr": "it-etr-1000",
-    "up": "2026-10-30",
+    "up": "2026-10-31",
     "ct": [
       [
         "IT",
+        1
+      ],
+      [
+        "ES",
         1
       ]
     ],
@@ -37,18 +41,31 @@
         "Bombardier Transportation",
         "Bombardier",
         "早期研制与制造合作方"
+      ],
+      [
+        "hitachi-rail",
+        "Hitachi Rail",
+        "Hitachi Rail",
+        "后续制造商"
       ]
     ],
     "op": [
       [
         "trenitalia",
         2015
+      ],
+      [
+        "iryo",
+        null
       ]
     ],
     "al": [
       "Frecciarossa 1000",
       "ETR1000",
-      "V300 Zefiro"
+      "V300 Zefiro",
+      "Zefiro V300",
+      "Iryo S 109",
+      "Serie 109"
     ],
     "sp": {
       "cars": [
@@ -58,13 +75,13 @@
         300
       ],
       "speed_design": [
-        360
+        400
       ],
       "seats": [
         "455 座及 2 个行动不便旅客位置（FS 2019 配置）"
       ],
       "traction_motor": [
-        "16 台牵引电机，动力分散布置"
+        "16 台三相异步电机，50% 车轴为动轴"
       ],
       "control_system": [
         "ERTMS / ETCS"
@@ -77,6 +94,105 @@
       ],
       "accessibility": [
         "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置"
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆，动力分散式 4M4T；DM1–TT2–M3–T4–T5–M6–TT7–DM8"
+      ],
+      "axle_arrangement": [
+        "UIC 分类 B′o B′o + 2′2′ + B′o B′o + 2′2′ + 2′2′ + B′o B′o + 2′2′ + B′o B′o"
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        920
+      ],
+      "length_mm": [
+        202000
+      ],
+      "width_mm": [
+        2924
+      ],
+      "height_mm": [
+        4080
+      ],
+      "mass_t": [
+        500
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        17
+      ],
+      "speed_test": [
+        "393.8（2016-02-26 都灵–米兰线，意大利铁路速度纪录）；389（2015-11-26 测试）"
+      ],
+      "power_total": [
+        9800
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        null
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        0.7
+      ],
+      "braking_system": [
+        "再生制动 + 动力（电阻）制动 + 电空制动"
+      ],
+      "transmission": [
+        "水冷 IGBT-VVVF 逆变器 + 三相交流异步电机（牵引系统）"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "25 kV 50 Hz AC、3 kV DC、1.5 kV DC；15 kV AC 为选装方案"
+      ],
+      "current_collection": [
+        "受电弓（架空接触网）"
+      ],
+      "converter": [
+        "16 台水冷 IGBT 牵引逆变器"
+      ],
+      "safety_system": [
+        "SCMT、ETCS、ERTMS"
+      ],
+      "interior": [
+        "FS 2019 配置：Executive 10 座、Business 69 座、Premium 76 座、Standard 300 座；另设 2 个行动不便旅客位置"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "bogie_wheelbase": [
+        2850
       ]
     },
     "sc": [
@@ -99,6 +215,31 @@
         "Frecciarossa1000 roadshow（2013）",
         "FS Italiane",
         "https://www.fsitaliane.it/en/media/events/2013/4/11/Frecciarossa1000-roadshow.html"
+      ],
+      [
+        "Frecciarossa 1000 — Wikipedia (English)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      [
+        "Nouveau Frecciarossa 1000（官方介绍页）",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/frecciarossa/nuovo-frecciarossa-1000.html"
+      ],
+      [
+        "Trenitalia orders more Frecciarossa high-speed trains",
+        "Trenitalia",
+        "https://www.railtech.com/rolling-stock/2019/06/04/trenitalia-orders-more-frecciarossa-high-speed-trains/"
+      ],
+      [
+        "The top 10 fastest high-speed trains in Europe",
+        "铁路专业媒体",
+        "https://www.railway-technology.com/features/the-top-10-fastest-high-speed-trains-in-europe/"
+      ],
+      [
+        "ETR1000 – Frecciarossa: Technical Outline",
+        "Hitachi Rail",
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
       ]
     ],
     "specSources": {
@@ -109,13 +250,13 @@
         "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
       ],
       "speed_design": [
-        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
       ],
       "seats": [
         "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
       ],
       "traction_motor": [
-        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
       ],
       "control_system": [
         "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
@@ -128,6 +269,66 @@
       ],
       "accessibility": [
         "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "formation": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "axle_arrangement": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "wheel_diameter": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "length_mm": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "speed_test": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "power_total": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "acceleration": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "braking_system": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "power_supply": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "converter": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+      ],
+      "safety_system": [
+        "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+      ],
+      "interior": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "bogie_wheelbase": [
+        "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
       ]
     },
     "md": [
@@ -141,10 +342,67 @@
         "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_nuova_livrea.jpg",
         "",
         "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/93/ETR_1000.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/93/ETR_1000.jpg",
+        "ETR 1000，ILSA 车辆",
+        "ILSA",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:ETR_1000.jpg",
+        "2020-09-19",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/8/8e/Frecciarossa_1000_at_InnoTrans_2014.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8e/Frecciarossa_1000_at_InnoTrans_2014.jpg",
+        "ETR 1000，InnoTrans 2014 展示车辆",
+        "Björn König",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_at_InnoTrans_2014.jpg",
+        "2014-09-27",
+        "history"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/b/bf/AnsaldoBreda_ETR_1000_%2815358738200%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bf/AnsaldoBreda_ETR_1000_%2815358738200%29.jpg",
+        "ETR 1000，2014 年展会",
+        "julienghien1 from Enghien, Belgique",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:AnsaldoBreda_ETR_1000_(15358738200).jpg",
+        "2014-09-28",
+        "history"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_-_Milano_Centrale.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_-_Milano_Centrale.jpg",
+        "两列 ETR 1000，米兰 Centrale",
+        "Sabas88",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_-_Milano_Centrale.jpg",
+        "2018-05-27",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/2/24/Frecciarossa_1000_Business_Class.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/24/Frecciarossa_1000_Business_Class.jpg",
+        "ETR 1000 Business 客室，2024 年配置",
+        "MaxEmanuel",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_Business_Class.jpg",
+        "2024-03-25",
+        "interior"
       ]
     ],
     "rel": [
-      "it-etr-500"
+      "it-etr-500",
+      "it-etr-600",
+      "it-etr-610"
     ]
   },
   "series": {
@@ -154,7 +412,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
-    "hi": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+    "hi": "2008 年启动设计；2013 年首列车亮相；2015 年 6 月 14 日于 Expo 2015 投入商业运营；2016 年 2 月 26 日创意大利铁路速度纪录 393.8 km/h；2018 年 5 月 28 日意基础设施与交通部 / ANSF 决定不再进行 350 km/h 提速测试，运营限速维持 300 km/h。后续继续追加采购。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
     "ms": [
@@ -179,6 +437,36 @@
         "n": "Bombardier Transportation",
         "a": "Bombardier",
         "c": null
+      },
+      {
+        "s": "hitachi-rail",
+        "n": "Hitachi Rail",
+        "a": "Hitachi Rail",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "bogie_wheelbase",
+        "n": "转向架轴距",
+        "u": "mm",
+        "g": "basic",
+        "a": "emu",
+        "o": 180,
+        "t": "number"
+      }
+    ],
+    "countries": [
+      {
+        "c": "ES",
+        "n": "西班牙",
+        "o": 110
+      }
+    ],
+    "operators": [
+      {
+        "s": "iryo",
+        "n": "Iryo"
       }
     ]
   }

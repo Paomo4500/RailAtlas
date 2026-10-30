@@ -8,17 +8,17 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "in_service",
-    "fm": "7 辆固定编组",
-    "iy": null,
+    "fm": "7 辆编组（4 动 3 拖）",
+    "iy": 2008,
     "pf": null,
     "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
-    "ov": "ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。",
-    "dv": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
-    "ft": "主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。",
-    "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
-    "fam": "New Pendolino",
+    "ov": "2006 年设计，2007–2008 年建造；7 辆编组、主动摆式（最大 8°），可用 3 kV DC 与 25 kV 50 Hz AC 双电流制。 ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。政府技术评估列整列约 187 m，意大利型号资料给出 187400 mm；本记录保留政府资料长度口径。",
+    "dv": "Trenitalia 订购，2008 年中交付，2008 年 12 月首发；2008 年 11 月 13 日公布 Frecciargento 新涂装。",
+    "ft": "铝挤出型材车体，电液主动摆式，三相异步牵引电机，双电流制。 主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。 通用 New Pendolino 平台空重 387 t、满载 421 t 不直接移植到本车型；运行质量单列，避免混淆。",
+    "rl": "与 ETR 610 同平台，ETR 610 增加 15 kV 16.7 Hz 跨国供电与多国信号系统。",
+    "fam": "New Pendolino（Pendolino 第四代）",
     "sr": "it-etr-600",
-    "up": "2026-10-30",
+    "up": "2026-10-31",
     "ct": [
       [
         "IT",
@@ -57,6 +57,129 @@
       ],
       "seat_classes": [
         "Business、Premium、Standard（现行运营商页面）"
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "7 辆编组（4 动 3 拖）"
+      ],
+      "axle_arrangement": [
+        "(1A)(A1)+(1A)(A1)+2′2′+2′2′+2′2′+(1A)(A1)+(1A)(A1)（it.wikipedia \"Rodiggio\"）"
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        890
+      ],
+      "width_mm": [
+        2830
+      ],
+      "height_mm": [
+        4100
+      ],
+      "mass_t": [
+        null
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        null
+      ],
+      "speed_design": [
+        280
+      ],
+      "speed_test": [
+        "280（试验中达到，en.wikipedia \"280 km/h reached during test drives\"）"
+      ],
+      "power_total": [
+        "5664（意大利资料持续功率）；平台资料另记 5500，口径未统一"
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        null
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        null
+      ],
+      "transmission": [
+        "交—直—交（VVVF 逆变器 + 三相异步牵引电机）"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "3 kV 直流 及 25 kV 50 Hz 交流（双电流制，politensione e policorrente）"
+      ],
+      "current_collection": [
+        "受电弓（Pantograph）"
+      ],
+      "traction_motor": [
+        "三相异步 6 FJA 3257 A；单台 708 kW；不以总功率倒算并填入单节功率"
+      ],
+      "converter": [
+        null
+      ],
+      "control_system": [
+        null
+      ],
+      "safety_system": [
+        null
+      ],
+      "interior": [
+        "7 辆编组，第 3 节设酒吧 / 自助（bar / self service）"
+      ],
+      "accessibility": [
+        "2 个轮椅位（Business 区）"
+      ],
+      "facilities": [
+        "餐吧车、品牌化座席等级"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "operating_mass_t": [
+        400
+      ],
+      "bogie_wheelbase": [
+        2700
+      ],
+      "construction_years": [
+        "2006–2008"
+      ],
+      "tilt_angle": [
+        8
+      ],
+      "traction_motor_power": [
+        708
       ]
     },
     "sc": [
@@ -69,6 +192,21 @@
         "Istruttoria tecnico economica — ETR.600/610（2014）",
         "意大利经济发展部",
         "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+      ],
+      [
+        "FS Class ETR 600 — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+      ],
+      [
+        "Elettrotreno FS ETR.600 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      [
+        "New Pendolino — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
       ]
     ],
     "specSources": {
@@ -86,6 +224,82 @@
       ],
       "seat_classes": [
         "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "axle_arrangement": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "width_mm": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "height_mm": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "speed_design": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "speed_test": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "traction_motor": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "operating_mass_t": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "bogie_wheelbase": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "construction_years": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+      ],
+      "tilt_angle": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600",
+        "https://en.wikipedia.org/wiki/New_Pendolino"
+      ],
+      "traction_motor_power": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
       ]
     },
     "md": [
@@ -98,6 +312,28 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:I08_495_Bf_Venezia_S.L.,_ETR_600.jpg",
         "2011-10-15",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d7/I08_494_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d7/I08_494_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+        "ETR 600，威尼斯 Santa Lucia",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:I08_494_Bf_Venezia_S.L.,_ETR_600.jpg",
+        "2011-10-15",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0a/Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_%2810668443663%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0a/Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_%2810668443663%29.jpg",
+        "ETR 600.11A，威尼斯；远侧另有 ETR 485，不属于同一编组",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_(10668443663).jpg",
+        "2012-08-25",
         "exterior"
       ]
     ],
@@ -112,7 +348,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
-    "hi": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+    "hi": "Trenitalia 订购，2008 年中交付，2008 年 12 月首发；2008 年 11 月 13 日公布 Frecciargento 新涂装。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
     "ms": [
@@ -123,6 +359,55 @@
     "familyNames": [
       "New Pendolino",
       "Pendolino"
+    ]
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      },
+      {
+        "k": "bogie_wheelbase",
+        "n": "转向架轴距",
+        "u": "mm",
+        "g": "basic",
+        "a": "emu",
+        "o": 180,
+        "t": "number"
+      },
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
+      },
+      {
+        "k": "traction_motor_power",
+        "n": "单台牵引电机功率",
+        "u": "kW",
+        "g": "performance",
+        "a": "emu",
+        "o": 170,
+        "t": "number"
+      }
     ]
   }
 }
