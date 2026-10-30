@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "RailAtlas",
-    "version": "0.5.8",
+    "version": "0.5.9",
     "dataVersion": "2026.10",
     "builtAt": "2026-10-30"
   },
@@ -4731,6 +4731,15 @@
         ],
         "tractive_effort_start": [
           300
+        ],
+        "bogie": [
+          "Siemens SF1"
+        ],
+        "wheel_diameter": [
+          "新轮 1150／磨耗轮 1070"
+        ],
+        "transmission": [
+          "三相交流电传动，HAB 高性能驱动及独立制动轴"
         ]
       },
       "md": [
@@ -4849,6 +4858,11 @@
           "车型技术资料",
           "DB Cargo Romania",
           "https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/siemens-ES64U2-Taurus"
+        ],
+        [
+          "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+          "Siemens Transportation Systems Graz",
+          "https://studylib.net/doc/25572395/bogies-catalog-de"
         ]
       ],
       "rel": [
@@ -5416,6 +5430,15 @@
         ],
         "safety_system": [
           "ETCS、LZB、PZB；另配各国列控设备"
+        ],
+        "bogie": [
+          "Siemens SF2"
+        ],
+        "wheel_diameter": [
+          "新轮 1250／磨耗轮 1170"
+        ],
+        "transmission": [
+          "三相交流电传动，抱轴式驱动"
         ]
       },
       "md": [
@@ -5545,6 +5568,11 @@
           "BR 189 ES64F4 技术数据",
           "Akiem",
           "https://www.akiem.com/wp-content/uploads/2020/09/BR-189-ES64F4-Data-Sheet-EN.pdf"
+        ],
+        [
+          "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+          "Siemens Transportation Systems Graz",
+          "https://studylib.net/doc/25572395/bogies-catalog-de"
         ]
       ],
       "rel": [
@@ -9460,7 +9488,7 @@
           "再生制动 + 空气制动"
         ],
         "control_system": [
-          "柏林 S-Bahn 信号制式"
+          "ZBS 列车防护系统"
         ],
         "accessibility": [
           "轮椅与婴儿车区域"
@@ -9494,6 +9522,15 @@
         ],
         "interior": [
           "对坐式座椅、多用途区域"
+        ],
+        "bogie": [
+          "两轴转向架，固定轴距 2200 mm"
+        ],
+        "traction_motor": [
+          "每个两辆编组 6 台牵引电机，单台 97.5 kW"
+        ],
+        "safety_system": [
+          "改造车设视频监控、乘客紧急呼叫和紧急制动装置"
         ]
       },
       "md": [
@@ -9623,6 +9660,11 @@
           "车型介绍与技术参数",
           "S-Bahn Berlin",
           "https://sbahn.berlin/das-unternehmen/fahrzeugpark/baureihe-481/"
+        ],
+        [
+          "ZBS 车辆设备改造情况",
+          "S-Bahn Berlin",
+          "https://sbahn.berlin/das-unternehmen/presse/pressemitteilungen-pressearchiv/pressemitteilungen/puenktlicher-zuverlaessiger-und-schoener/"
         ]
       ],
       "rel": [
@@ -9701,7 +9743,7 @@
           "柏林 S-Bahn 信号制式"
         ],
         "accessibility": [
-          "低地板入口、无障碍区"
+          "全列地板高度 1000 mm；无障碍入口，司机室附近设专用轮椅区域"
         ],
         "facilities": [
           "空调、车厢监控、旅客信息系统、多用途区"
@@ -9735,6 +9777,24 @@
         ],
         "tractive_effort_start": [
           "BR 483：104／BR 484：208"
+        ],
+        "axle_arrangement": [
+          "BR 483：(1A)Bo′ + Bo′(A1)；BR 484：由两组相同轴式组成"
+        ],
+        "bogie": [
+          "两轴动力／混合动力转向架，固定轴距 2100 mm"
+        ],
+        "power_unit": [
+          "每辆车 3 × 140 = 420"
+        ],
+        "traction_motor": [
+          "每辆车 3 台牵引电机，单台 140 kW"
+        ],
+        "interior": [
+          "全列贯通、对坐式座椅、可折叠座椅、儿童推车及自行车多用途区域"
+        ],
+        "safety_system": [
+          "内外摄像头，司机室可查看图像"
         ]
       },
       "md": [
@@ -9864,6 +9924,11 @@
           "车型介绍与技术参数",
           "S-Bahn Berlin",
           "https://sbahn.berlin/das-unternehmen/fahrzeugpark/die-neue-s-bahn/"
+        ],
+        [
+          "Neue S-Bahnzüge für Berlin – 厂家技术数据表",
+          "Stadler／Siemens",
+          "https://www.deutschebahn.com/resource/blob/266028/a9e562e15ec502ad693aba620037470f/S-Bahn-Berlin-Faktenblatt-Stadler-Siemens--2--data.pdf"
         ]
       ],
       "rel": [
@@ -10199,6 +10264,18 @@
         ],
         "seats": [
           195
+        ],
+        "bogie": [
+          "Siemens SF600 TDG／LDG，带主动机电式倾摆机构"
+        ],
+        "wheel_diameter": [
+          "新轮 860／磨耗轮 790"
+        ],
+        "interior": [
+          "4 辆固定编组；客室贯通分布，司机室以玻璃隔墙和玻璃门与客室分隔"
+        ],
+        "current_collection": [
+          "每辆车配独立柴油机，无外部受电装置"
         ]
       },
       "md": [
@@ -10328,6 +10405,16 @@
           "高速列车车型参数汇总",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+          "Siemens Transportation Systems Graz",
+          "https://studylib.net/doc/25572395/bogies-catalog-de"
+        ],
+        [
+          "Einsatzmerkblatt Baureihe 605",
+          "Deutsche Bahn Systemtechnik",
+          "https://www.deutschebahn.com/resource/blob/12723800/df13f327c50205003d19a3919e19cff2/DB-605______04-2006-data.pdf"
         ]
       ],
       "rel": [
@@ -10431,6 +10518,15 @@
         ],
         "interior": [
           "两辆动车固定编组，客室配有空调；车门位于每辆车靠中部区域"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经液力传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油液力传动"
         ]
       },
       "md": [
@@ -10570,6 +10666,11 @@
           "DB Regio Geschäftsbericht 2004，车型资料",
           "DB Regio",
           "https://www1.deutschebahn.com/resource/blob/1045420/58906c5dd6af3d280838c2bc1fc74e6b/2004_gb_dbregio_de-data.pdf"
+        ],
+        [
+          "Einsatzmerkblatt Baureihe 612",
+          "Deutsche Bahn",
+          "https://www.deutschebahn.com/resource/blob/12724088/d31703d851ccdbbde947fe32df0a6447/DB-612______08-2006-data.pdf"
         ]
       ],
       "rel": [
@@ -10686,6 +10787,15 @@
         ],
         "interior": [
           "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经机械传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油机械传动"
         ]
       },
       "md": [
@@ -10941,6 +11051,15 @@
         ],
         "interior": [
           "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经机械传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油机械传动"
         ]
       },
       "md": [
@@ -11228,6 +11347,15 @@
         ],
         "seat_classes": [
           "一等座、二等座"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经液力传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油液力传动"
         ]
       },
       "md": [
@@ -11485,6 +11613,24 @@
         ],
         "seat_classes": [
           "一等座、二等座"
+        ],
+        "bogie": [
+          "Siemens SF4000 TDG 动力转向架／SF4000 JLDG 雅各布式拖车转向架"
+        ],
+        "wheel_diameter": [
+          "新轮 770／磨耗轮 710"
+        ],
+        "braking_system": [
+          "动力转向架采用轴装盘式制动，雅各布式转向架采用轮盘制动，可配磁轨制动"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经液力传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油液力传动"
         ]
       },
       "md": [
@@ -11629,6 +11775,11 @@
           "Desiro Classic 车辆技术数据表",
           "vlexx GmbH",
           "https://www.vlexx.de/media/vlexx/downloads/ens/Datenblatt_Desiro_lr.pdf"
+        ],
+        [
+          "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+          "Siemens Transportation Systems Graz",
+          "https://studylib.net/doc/25572395/bogies-catalog-de"
         ]
       ],
       "rel": [
@@ -12016,6 +12167,15 @@
         ],
         "seat_classes": [
           "二等座"
+        ],
+        "current_collection": [
+          "车载柴油机供能，无外部受电装置"
+        ],
+        "traction_motor": [
+          "无独立电牵引电机，柴油机经机械传动驱动车轴"
+        ],
+        "converter": [
+          "无牵引变流器，采用柴油机械传动"
         ]
       },
       "md": [
@@ -14460,7 +14620,7 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "YJ87A 三相异步牵引电机；YJ87A 额定功率 568 kW"
         ],
         "converter": [
           "IGBT 牵引变流器"
@@ -14698,6 +14858,11 @@
           "中国高速动车组转向架技术发展及展望",
           "中车长客／中国铁路总公司等，机车电传动2023年第2期",
           "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
+        ],
+        [
+          "Type YJ87A Asynchronous Traction Motor",
+          "中国中车",
+          "https://www.crrcgc.cc/en/2013-06/03/article_DF6922EE96904B8595C6D146925A4475.html"
         ]
       ],
       "rel": []
