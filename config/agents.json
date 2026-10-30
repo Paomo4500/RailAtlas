@@ -70,6 +70,23 @@
       "branch": "agents/new",
       "mode": "new",
       "assignedIds": []
+    },
+    "c": {
+      "branch": "agents/frontend",
+      "mode": "frontend",
+      "allowedFiles": [
+        "app.js",
+        "styles.css",
+        "template.html",
+        "build.py"
+      ],
+      "allowedDirectories": [
+        "src/",
+        "assets/",
+        "scripts/frontend/",
+        "tests/frontend/",
+        "docs/architecture/"
+      ]
     }
   }
 }

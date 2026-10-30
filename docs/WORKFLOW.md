@@ -1,4 +1,4 @@
-# 双 Agent 日常工作
+# 三 Agent 日常工作
 
 主项目：`/Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas`，分支 `main`。
 
@@ -7,14 +7,15 @@
 | 集成负责人 | main | `/Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas` |
 | Agent A | agents/existing | `/Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas-agents/agent-a` |
 | Agent B | agents/new | `/Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas-agents/agent-b` |
+| Agent C | agents/frontend | `/Users/ziminggong/Documents/Codex/2026-10-30/RailAtlas-agents/agent-c` |
 
 目录由 Git worktree 管理：文件、HEAD、index 分离，Git 对象历史共享。旧会话目录仍是独立旧项目，今后请只给这两个新工作区分配数据任务，避免旧集中式编辑覆盖新架构。
 
 ## 在 Codex Mac App 中开始
 
-在 Codex 中用“打开/添加文件夹（项目）”分别选择上述 A、B 目录，每个目录开一个新聊天。两者都已是隔离 worktree，按本地目录打开即可，不必再从旧目录创建嵌套 worktree。确认每个聊天的工作目录与分支符合表格。不同版本 App 的按钮名称可能略有不同；核心是聊天绑定两个不同目录，而不是仅开两个共用目录的窗口。官方说明：[Git worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees)。
+在 Codex 中用“打开/添加文件夹（项目）”分别选择上述 A、B、C 目录，每个目录开一个新聊天。三者都已是隔离 worktree，按本地目录打开即可，不必再从旧目录创建嵌套 worktree。确认每个聊天的工作目录与分支符合表格。不同版本 App 的按钮名称可能略有不同；核心是聊天绑定各自不同目录，而不是仅开两个共用目录的窗口。官方说明：[Git worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees)。
 
-本次只配置工作区及启动提示词，未擅自开启车型资料研究或录入真实新车型的长期任务。可将以下提示词分别发到两个新聊天。
+本次只配置工作区及启动提示词，未擅自开启车型资料研究或录入真实新车型的长期任务。可将以下提示词分别发到对应的新聊天。
 
 Agent A：
 
@@ -24,12 +25,16 @@ Agent B：
 
 > 你在 RailAtlas Agent B 工作区，先读取 AGENTS.md 和 config/agents.json，确认分支 agents/new。研究并新增：【填新车型范围】。先检索全部既有 ID、编号、中英文名及别名，使用唯一稳定 ID。只新增 data/vehicles/<id>.json，填写 model 与 series、核实参数及 specSources、可靠来源和有许可图片；新国家/厂家/参数定义放在本文件 entities。不要修改已有文件、共享配置、UI、生成文件，不要合并、生成正式 HTML 或发布。运行只读验证，仅提交新车型文件，报告来源、检查结果与 commit。
 
-两边都可以同时工作。AGENTS.md 是工作规则，真正的集成权限检查在 Merge 脚本；它不是操作系统级文件沙箱。
+Agent C：
+
+> 你在 RailAtlas Agent C 工作区。先读取 AGENTS.md 与 config/agents.json，确认分支 agents/frontend。负责我本次指定的网站架构和前端任务：【填写任务】。只修改 C 白名单中的源码，保持纯黑/炭黑/灰/白中性色、现有数据契约、稳定 ID、旧链接和收藏/对比兼容。不得修改车型、共享数据和治理/合并/验证规则，不得提交生成文件或部署。允许本地构建预览；完成后跑 build.py、tests/test_pipeline.py 和针对性前端测试，逐项提交允许的源码，报告实现、验证结果和 commit。
+
+三边都可以同时工作。AGENTS.md 是工作规则，真正的集成权限检查在 Merge 脚本；它不是操作系统级文件沙箱。
 
 ## 合并与更新本地网站
 
-1. 两个 Agent 各自在自己的目录完成并提交。未提交的工作不自动 stash 或丢弃；Merge 会停止并指出目录。
-2. 在主目录双击 `Merge.command`。它验证每个分支的累计改动范围，在临时 worktree 合并，校验数据与引用，跑 22 原功能 +12 扩展检查。遇到两个分支触碰同车型、主分支同车型变更、重复编号/名字/新增别名碰撞、格式错误等情况立即停止；不会覆盖主项目。
+1. 各 Agent 在自己的目录完成并提交。未提交的工作不自动 stash 或丢弃；Merge 会停止并指出目录。
+2. 在主目录双击 `Merge.command`。它验证每个分支的累计改动范围，在临时 worktree 合并，校验数据与引用，跑 22 原功能 +12 扩展检查；涉及 C 时还执行候选构建和 tests/frontend/*.test.mjs。遇到两个分支触碰同车型、主分支同车型变更、重复编号/名字/新增别名碰撞、格式错误等情况立即停止；不会覆盖主项目。
 3. 成功后自动更新主分支和汇总 `data.json`。双击 `Build.command` 生成已验证的 `dist/index.html`、`dist/data.json`、`dist/manifest.json`。
 4. 双击 `Sync-Agents.command` 为下一轮同步。它要求所有已提交成果都已集成、工作区干净；只 fast-forward，不 reset、不覆盖未提交修改。
 
@@ -42,7 +47,7 @@ python3 build.py
 python3 scripts/workflow.py sync
 ```
 
-也可只合并一个 Agent：`python3 scripts/workflow.py merge a` 或 `merge b`。重复运行无新提交时会安全提示无待合并内容。
+也可只合并一个 Agent：`python3 scripts/workflow.py merge a` 或 `merge b` 或 `merge c`。重复运行无新提交时会安全提示无待合并内容。
 
 本地预览：
 
@@ -85,4 +90,4 @@ python3 scripts/workflow.py recover railatlas/pre-modular-20261030
 
 ## 维护与更多 Agent
 
-负责人在 main 审查更新 `config/agents.json`，新角色配置独立分支、mode=existing/new 及 assignedIds，然后提交、运行 `python3 scripts/workflow.py setup`。目前一键 Merge 默认包含 A/B；更多 Agent 可显式传 key，如 `python3 scripts/workflow.py merge a b c`。避免分配重叠；工作区同步需所有受管角色无未合并提交。脚本运行前应先确保项目文件已提交，初始化不会自动提交用户修改。
+负责人在 main 审查更新 `config/agents.json`，新角色配置独立分支、mode=existing/new 及 assignedIds，然后提交、运行 `python3 scripts/workflow.py setup`。目前一键 Merge 默认包含所有已配置 Agent；也可显式传 key，如 `python3 scripts/workflow.py merge a b c`。避免分配重叠；工作区同步需所有受管角色无未合并提交。脚本运行前应先确保项目文件已提交，初始化不会自动提交用户修改。

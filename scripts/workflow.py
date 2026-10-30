@@ -47,6 +47,15 @@ def changed(root, base, tip):
 def check_permissions(root, base, tip, role):
     changes = changed(root,base,tip)
     for status, path in changes:
+        if role['mode'] == 'frontend':
+            allowed = path in role['allowedFiles'] or any(path.startswith(prefix) for prefix in role['allowedDirectories'])
+            require(allowed, f'Agent C: forbidden data/config/generated/governance file: {path}')
+            require(status in ('A','M','D'), f'Agent C: unsupported change {status} {path}')
+            require(not (status == 'D' and path in role['allowedFiles']), f'Agent C: cannot delete required entry point {path}')
+            if status != 'D':
+                filemode = git('ls-tree',tip,'--',path,cwd=root).split()[0]
+                require(filemode in ('100644','100755'), f'Agent C: symlink/submodule forbidden: {path}')
+            continue
         require(path.startswith('data/vehicles/') and path.count('/')==2 and path.endswith('.json'),f'{role["mode"]}: forbidden shared/generated/UI file: {path}')
         mid=Path(path).stem
         if role['mode']=='existing':
@@ -110,9 +119,9 @@ def merge(root, keys):
             require(base,'No common ancestor')
             paths=check_permissions(root,base,tip,role)
             if not paths:continue
-            require(not(paths & seen),f'Two agents touched the same vehicle: {sorted(paths & seen)}')
+            require(not(paths & seen),f'Two agents touched the same file: {sorted(paths & seen)}')
             main_paths={p for _,p in changed(root,base,main)}
-            require(not(paths & main_paths),f'Vehicle changed on main too; manual review required: {sorted(paths & main_paths)}')
+            require(not(paths & main_paths),f'File changed on main too; manual review required: {sorted(paths & main_paths)}')
             seen |= paths; targets.append((key,branch,tip))
         if not targets:
             print('No committed agent changes to merge.');return
@@ -126,6 +135,10 @@ def merge(root, keys):
             subprocess.run(['node','--check','app.js'],cwd=checkout,check=True)
             subprocess.run(['node','check.mjs'],cwd=checkout,check=True)
             subprocess.run(['node','tests/ui-logic.mjs'],cwd=checkout,check=True)
+            if any(config[key]['mode'] == 'frontend' for key,_,_ in targets):
+                subprocess.run([sys.executable,'build.py'],cwd=checkout,check=True)
+                for test in sorted((checkout/'tests/frontend').glob('*.test.mjs')):
+                    subprocess.run(['node','--test',str(test)],cwd=checkout,check=True)
             after=git('rev-parse','HEAD',cwd=checkout)
             # Verify the source branches and all checked-out working directories again.
             require(git('rev-parse','HEAD',cwd=root)==main,'Main changed during validation; retry')
@@ -154,7 +167,7 @@ def sync(root):
         require(p.returncode==0,f'Agent {key} has unmerged commits; merge first')
     for key in read_json(root/'config/agents.json')['agents']:
         git('merge','--ff-only','main',cwd=agent_path(root,key));write_aggregate(agent_path(root,key))
-    print('Both clean agent worktrees synced to main.')
+    print('All clean agent worktrees synced to main.')
 
 def recover(root, ref):
     sha=git('rev-parse','--verify',f'{ref}^{{commit}}',cwd=root)
@@ -165,11 +178,11 @@ def recover(root, ref):
 
 def main():
     parser=argparse.ArgumentParser();sub=parser.add_subparsers(dest='command',required=True)
-    sub.add_parser('setup');p=sub.add_parser('merge');p.add_argument('agents',nargs='*',default=['a','b'])
+    sub.add_parser('setup');p=sub.add_parser('merge');p.add_argument('agents',nargs='*',default=[])
     sub.add_parser('sync');p=sub.add_parser('recover');p.add_argument('ref')
     args=parser.parse_args();root=ROOT
     if args.command=='setup':setup(root)
-    elif args.command=='merge':merge(root,args.agents or ['a','b'])
+    elif args.command=='merge':merge(root,args.agents or list(read_json(root/'config/agents.json')['agents']))
     elif args.command=='sync':sync(root)
     elif args.command=='recover':recover(root,args.ref)
 

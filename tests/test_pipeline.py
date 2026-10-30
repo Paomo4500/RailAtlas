@@ -40,6 +40,9 @@ class PipelineTests(unittest.TestCase):
         save(cls.base/'data/catalog.json',{k:v for k,v in baseline.items() if k not in ('models','series')})
         save(cls.base/'config/identity-lock.json',{'schemaVersion':1,'modelOrder':[m['s'] for m in baseline['models']],'seriesOrder':[s['s'] for s in baseline['series']]})
         save(cls.base/'config/agents.json',{'schemaVersion':1,'agents':{'a':{'branch':'agents/existing','mode':'existing','assignedIds':[m['s'] for m in baseline['models']]},'b':{'branch':'agents/new','mode':'new','assignedIds':[]}}})
+        config=read_json(cls.base/'config/agents.json')
+        config['agents']['c']=read_json(ROOT/'config/agents.json')['agents']['c']
+        save(cls.base/'config/agents.json',config)
         git('init','-b','main',cwd=cls.base)
         git('config','user.name','RailAtlas Test',cwd=cls.base);git('config','user.email','test@example.invalid',cwd=cls.base)
         commit(cls.base)
@@ -61,6 +64,31 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaises((WorkflowError,DataError,subprocess.CalledProcessError)):fn()
         self.assertEqual(before,git('rev-parse','HEAD',cwd=self.root))
         self.assertEqual('',git('status','--porcelain',cwd=self.root))
+    def test_frontend_parallel_merge_and_local_build(self):
+        a,b=self.agents();c=self.case/'RailAtlas-agents/agent-c'
+        self.edit(a);commit(a);new_vehicle(b);commit(b)
+        p=c/'styles.css';p.write_text(p.read_text()+'\n/* test-only frontend change */\n');commit(c)
+        result=subprocess.run([sys.executable,'build.py'],cwd=c,capture_output=True)
+        self.assertEqual(0,result.returncode,result.stderr.decode())
+        merge(self.root,['a','b','c']);self.assertIn('test-only frontend change',(self.root/'styles.css').read_text())
+        self.assertEqual(60,assemble(self.root)[1]['models']);sync(self.root)
+    def test_frontend_cannot_edit_data_or_validation_rules(self):
+        self.agents();c=self.case/'RailAtlas-agents/agent-c'
+        for name in ['data/vehicles/cr400af.json','scripts/database.py','config/agents.json','tests/ui-logic.mjs','AGENTS.md']:
+            p=c/name;original=p.read_text();p.write_text(original+'\n');commit(c)
+            self.stopped(lambda:merge(self.root,['c']))
+            git('revert','--no-edit','HEAD',cwd=c)
+    def test_frontend_same_file_conflict(self):
+        self.agents();c=self.case/'RailAtlas-agents/agent-c'
+        for root in [c,self.root]:
+            p=root/'styles.css';p.write_text(p.read_text()+'\n/* test-only */\n');commit(root)
+        self.stopped(lambda:merge(self.root,['c']))
+    def test_frontend_cannot_delete_entry_or_add_symlink(self):
+        self.agents();c=self.case/'RailAtlas-agents/agent-c'
+        (c/'app.js').unlink();commit(c);self.stopped(lambda:merge(self.root,['c']))
+        git('revert','--no-edit','HEAD',cwd=c)
+        (c/'assets').mkdir();(c/'assets/link').symlink_to('../data/catalog.json');commit(c)
+        self.stopped(lambda:merge(self.root,['c']))
     def test_lossless_migration(self):
         data,report=assemble(self.root);self.assertEqual(read_json(self.root/'tests/fixtures/baseline-data.json'),data)
         self.assertEqual((59,590,279,1210),(report['models'],report['photos'],report['sources'],report['parameters']))

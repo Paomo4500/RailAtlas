@@ -9,7 +9,7 @@ from scripts.database import ROOT, dump, read_json, write_aggregate
 def build(root=ROOT):
     root = Path(root)
     branch = subprocess.check_output(['git','branch','--show-current'],cwd=root,text=True).strip()
-    agent_branches = {role['branch'] for role in read_json(root/'config/agents.json')['agents'].values()}
+    agent_branches = {role['branch'] for role in read_json(root/'config/agents.json')['agents'].values() if role['mode'] != 'frontend'}
     if branch in agent_branches:
         raise PermissionError('Data-agent worktrees cannot build HTML. Ask the integration owner to merge and build in main.')
     data, report = write_aggregate(root)

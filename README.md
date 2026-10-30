@@ -3,7 +3,7 @@
 从 0.5.9 静态网站完整迁移；59 个车型文件为唯一权威车型源，保留原稳定 ID、字段、页面、590 条图片及来源。无需安装第三方包，使用 Python 3.11+ 和 Node.js 22+。
 
 - **工作规则**：[AGENTS.md](AGENTS.md)
-- **双工作区、启动提示词、合并、发布与恢复**：[docs/WORKFLOW.md](docs/WORKFLOW.md)
+- **三工作区、启动提示词、合并、发布与恢复**：[docs/WORKFLOW.md](docs/WORKFLOW.md)
 - **字段、来源、图片与扩展格式**：[docs/DATA.md](docs/DATA.md)
 - **实施结果和验收**：[docs/MIGRATION-REPORT.md](docs/MIGRATION-REPORT.md)
 
@@ -35,3 +35,5 @@ python3 tests/test_pipeline.py            # 一次性临时仓库完整集成测
 ```
 
 `migration-check` 只用于初始迁移全量深比较，后续资料正常更新后不再预期与旧快照相同。
+
+已配置 Agent C：`../RailAtlas-agents/agent-c` / `agents/frontend`，负责网站架构与前端；一键 Merge 自动包含 A、B、C。C 的源码白名单和任务提示词见 AGENTS.md 与 WORKFLOW.md。
