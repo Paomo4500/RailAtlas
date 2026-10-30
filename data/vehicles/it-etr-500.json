@@ -14,7 +14,7 @@
     "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
     "ov": "ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。",
     "dv": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
-    "ft": "动力集中、两端推挽。",
+    "ft": "动力集中、两端推挽。 Trenitalia 当前 Frecciarossa 配置含 11 节客车、574 个座位，提供 Executive、Business、Premium、Standard 四档服务；这些数字不泛指所有历史编组。",
     "rl": "与 ETR 600 和 ETR 610 属于不同平台。",
     "fam": "ETR",
     "sr": "it-etr-500",
@@ -47,6 +47,9 @@
       ],
       "current_collection": [
         "受电弓"
+      ],
+      "speed_operating": [
+        300
       ]
     },
     "sc": [
@@ -54,6 +57,11 @@
         "FS Class ETR 500",
         "Wikipedia",
         "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      [
+        "La flotta Frecciarossa — ETR 500",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
       ]
     ],
     "specSources": {
@@ -65,6 +73,9 @@
       ],
       "current_collection": [
         "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "speed_operating": [
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
       ]
     },
     "md": [
