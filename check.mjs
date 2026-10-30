@@ -11,11 +11,10 @@ const context = {
 };
 vm.createContext(context);
 const source = fs.readFileSync('app.js', 'utf8').split('  var trayCollapsed =')[0];
-vm.runInContext(source + '\nwindow.testAPI = { filterModels, searchModels, favorites, comparisons, seriesCountries, seriesTypes, buildDiscoverOrder, pageCompare, pageExplore };})();', context);
+vm.runInContext(source + '\nwindow.testAPI = { searchModels, favorites, comparisons, seriesCountries, seriesTypes, buildDiscoverOrder, pageCompare, pageExplore };})();', context);
 const api = context.window.testAPI;
 let count = 0;
 function check(name, fn) { fn(); count++; console.log('PASS', name); }
-const empty = () => ({countries:[], types:[], mfrs:[], ops:[], active:false});
 check('exact variant ranks first', () => assert.equal(api.searchModels('CR400AF-A')[0].m.s, 'cr400af-a'));
 check('partial model search finds related variants', () => assert.ok(api.searchModels('CR400').length >= 4));
 check('English manufacturer alias is searchable', () => assert.ok(api.searchModels('Siemens').some(x => x.m.mf.some(m => m[0] === 'siemens-mobility'))));
@@ -25,15 +24,6 @@ check('minor typo is tolerated', () => assert.equal(api.searchModels('CR400AX')[
 check('related branding search works', () => assert.ok(api.searchModels('复兴号').some(x => x.m.s === 'cr400af')));
 check('unmatched search stays empty', () => assert.equal(api.searchModels('zzzz-no-such-train').length, 0));
 check('series has correct primary class', () => assert.equal(api.seriesTypes(data.series.find(s => s.s === 'cr400af'))[0], 'emu'));
-check('operator IDs match name-based original data', () => {
-  const items = api.filterModels({...empty(),ops:['db-cargo']});
-  assert.ok(items.length); assert.ok(items.every(m => m.op.some(o => o[0] === '德国铁路货运公司')));
-});
-check('OR inside country; AND across country and type', () => {
-  const items = api.filterModels({...empty(),countries:['CN','DE'],types:['loco'], mfrs:['siemens-mobility']});
-  assert.ok(items.length); assert.ok(items.every(m => m.mf.some(mf => mf[0] === 'siemens-mobility') && m.cat.includes('locomotive')));
-});
-check('active filter excludes retired stock', () => assert.ok(api.filterModels({...empty(),active:true}).every(m => ['in_service','limited'].includes(m.st))));
 check('all 47 series appear once in discovery', () => {
   const list=api.buildDiscoverOrder(data.series,{strategy:'legacy-mixed'},'2026-10-30','test');
   assert.equal(list.length,47); assert.equal(new Set(list.map(s=>s.s)).size,47);

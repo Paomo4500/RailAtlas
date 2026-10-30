@@ -1,4 +1,4 @@
-# RailAtlas V0.5.1 本地源码
+# RailAtlas V0.5.2 本地源码
 
 无需 npm 或框架安装。界面、数据和交互拆分维护，再导出为一个 HTML。
 
@@ -7,7 +7,7 @@
 - `data.json`：原有 59 个型号、47 个系列与 586 条照片记录。
 - `template.html`：HTML 外壳。
 - `build.py`：生成 `dist/RailAtlas.html`。
-- `check.mjs`：20 项核心逻辑校验，需要 Node.js。
+- `check.mjs`：17 项核心逻辑校验，需要 Node.js。
 
 在本目录运行：
 
@@ -26,3 +26,5 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 首页临时顺序在 `DISCOVER_POLICY` / `buildDiscoverOrder` 中独立维护，保留四款精选、四款每日推荐及无重复后续内容。RA-052 正式顺序尚未确认。
 
 已按 V0.4 确认的纯黑与页面结构调整，并参照聊天附带截图还原共同样式。引用没有提供最终原型源码，未完成与最终 V0.4 所有页面的逐像素比对。
+
+V0.5.2：车型数据库页已删除专业筛选，直接展示全部型号；保留搜索、排序和卡片/列表切换。探索页继续提供分类浏览。
