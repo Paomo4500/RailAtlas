@@ -1,0 +1,727 @@
+{
+  "site": {
+    "name": "RailAtlas",
+    "version": "0.5.9",
+    "dataVersion": "2026.10",
+    "builtAt": "2026-10-30"
+  },
+  "specDefs": [
+    {
+      "k": "gauge",
+      "n": "轨距",
+      "u": "mm",
+      "g": "basic",
+      "a": "all",
+      "o": 10,
+      "t": "number"
+    },
+    {
+      "k": "formation",
+      "n": "编组形式",
+      "u": "",
+      "g": "basic",
+      "a": "emu",
+      "o": 20,
+      "t": "text"
+    },
+    {
+      "k": "cars",
+      "n": "编组辆数",
+      "u": "辆",
+      "g": "basic",
+      "a": "emu",
+      "o": 30,
+      "t": "number"
+    },
+    {
+      "k": "axle_arrangement",
+      "n": "轴式",
+      "u": "",
+      "g": "basic",
+      "a": "all",
+      "o": 40,
+      "t": "text"
+    },
+    {
+      "k": "bogie",
+      "n": "转向架",
+      "u": "",
+      "g": "basic",
+      "a": "all",
+      "o": 50,
+      "t": "text"
+    },
+    {
+      "k": "wheel_diameter",
+      "n": "车轮直径",
+      "u": "mm",
+      "g": "basic",
+      "a": "all",
+      "o": 60,
+      "t": "number"
+    },
+    {
+      "k": "length_mm",
+      "n": "车辆长度",
+      "u": "mm",
+      "g": "dimension",
+      "a": "all",
+      "o": 10,
+      "t": "number"
+    },
+    {
+      "k": "width_mm",
+      "n": "车辆宽度",
+      "u": "mm",
+      "g": "dimension",
+      "a": "all",
+      "o": 20,
+      "t": "number"
+    },
+    {
+      "k": "height_mm",
+      "n": "车辆高度",
+      "u": "mm",
+      "g": "dimension",
+      "a": "all",
+      "o": 30,
+      "t": "number"
+    },
+    {
+      "k": "mass_t",
+      "n": "整备质量",
+      "u": "t",
+      "g": "dimension",
+      "a": "all",
+      "o": 40,
+      "t": "number"
+    },
+    {
+      "k": "loaded_mass_t",
+      "n": "满载质量",
+      "u": "t",
+      "g": "dimension",
+      "a": "all",
+      "o": 50,
+      "t": "number"
+    },
+    {
+      "k": "axle_load_t",
+      "n": "轴重",
+      "u": "t",
+      "g": "dimension",
+      "a": "emu,loco_electric,loco_diesel,wagon",
+      "o": 60,
+      "t": "number"
+    },
+    {
+      "k": "speed_design",
+      "n": "最高设计速度",
+      "u": "km/h",
+      "g": "performance",
+      "a": "all",
+      "o": 10,
+      "t": "number"
+    },
+    {
+      "k": "speed_operating",
+      "n": "最高运营速度",
+      "u": "km/h",
+      "g": "performance",
+      "a": "all",
+      "o": 20,
+      "t": "number"
+    },
+    {
+      "k": "speed_test",
+      "n": "试验最高速度",
+      "u": "km/h",
+      "g": "performance",
+      "a": "all",
+      "o": 30,
+      "t": "number"
+    },
+    {
+      "k": "power_total",
+      "n": "功率",
+      "u": "kW",
+      "g": "performance",
+      "a": "emu,loco_electric,loco_diesel",
+      "o": 40,
+      "t": "number"
+    },
+    {
+      "k": "power_unit",
+      "n": "单节功率",
+      "u": "kW",
+      "g": "performance",
+      "a": "emu,loco_electric,loco_diesel",
+      "o": 50,
+      "t": "number"
+    },
+    {
+      "k": "tractive_effort_start",
+      "n": "起动牵引力",
+      "u": "kN",
+      "g": "performance",
+      "a": "loco_electric,loco_diesel",
+      "o": 60,
+      "t": "number"
+    },
+    {
+      "k": "tractive_effort_cont",
+      "n": "持续牵引力",
+      "u": "kN",
+      "g": "performance",
+      "a": "loco_electric,loco_diesel",
+      "o": 70,
+      "t": "number"
+    },
+    {
+      "k": "acceleration",
+      "n": "起动加速度",
+      "u": "m/s²",
+      "g": "performance",
+      "a": "emu",
+      "o": 80,
+      "t": "number"
+    },
+    {
+      "k": "braking_system",
+      "n": "制动系统",
+      "u": "",
+      "g": "performance",
+      "a": "all",
+      "o": 90,
+      "t": "text"
+    },
+    {
+      "k": "transmission",
+      "n": "传动方式",
+      "u": "",
+      "g": "performance",
+      "a": "loco_electric,loco_diesel",
+      "o": 100,
+      "t": "text"
+    },
+    {
+      "k": "diesel_engine",
+      "n": "柴油机型号",
+      "u": "",
+      "g": "performance",
+      "a": "loco_diesel",
+      "o": 110,
+      "t": "text"
+    },
+    {
+      "k": "train_supply",
+      "n": "列车供电",
+      "u": "",
+      "g": "performance",
+      "a": "loco_electric,loco_diesel",
+      "o": 120,
+      "t": "text"
+    },
+    {
+      "k": "power_supply",
+      "n": "供电制式",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 10,
+      "t": "text"
+    },
+    {
+      "k": "current_collection",
+      "n": "受电方式",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 20,
+      "t": "text"
+    },
+    {
+      "k": "traction_motor",
+      "n": "牵引电机",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 30,
+      "t": "text"
+    },
+    {
+      "k": "converter",
+      "n": "牵引变流器",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 40,
+      "t": "text"
+    },
+    {
+      "k": "control_system",
+      "n": "列控系统",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 50,
+      "t": "text"
+    },
+    {
+      "k": "safety_system",
+      "n": "其他安全系统",
+      "u": "",
+      "g": "electrical",
+      "a": "emu,loco_electric",
+      "o": 60,
+      "t": "text"
+    },
+    {
+      "k": "seats",
+      "n": "定员",
+      "u": "人",
+      "g": "passenger",
+      "a": "emu,coach",
+      "o": 10,
+      "t": "number"
+    },
+    {
+      "k": "seat_classes",
+      "n": "席别",
+      "u": "",
+      "g": "passenger",
+      "a": "emu,coach",
+      "o": 20,
+      "t": "text"
+    },
+    {
+      "k": "interior",
+      "n": "客室配置",
+      "u": "",
+      "g": "passenger",
+      "a": "emu,coach",
+      "o": 30,
+      "t": "text"
+    },
+    {
+      "k": "accessibility",
+      "n": "无障碍设施",
+      "u": "",
+      "g": "passenger",
+      "a": "emu,coach",
+      "o": 40,
+      "t": "text"
+    },
+    {
+      "k": "facilities",
+      "n": "其他乘客设施",
+      "u": "",
+      "g": "passenger",
+      "a": "emu,coach",
+      "o": 50,
+      "t": "text"
+    },
+    {
+      "k": "payload_t",
+      "n": "载重量",
+      "u": "t",
+      "g": "freight",
+      "a": "wagon",
+      "o": 10,
+      "t": "number"
+    },
+    {
+      "k": "tare_t",
+      "n": "自重",
+      "u": "t",
+      "g": "freight",
+      "a": "wagon",
+      "o": 20,
+      "t": "number"
+    },
+    {
+      "k": "volume_m3",
+      "n": "容积",
+      "u": "m³",
+      "g": "freight",
+      "a": "wagon",
+      "o": 30,
+      "t": "number"
+    },
+    {
+      "k": "axle_count",
+      "n": "轴数",
+      "u": "轴",
+      "g": "freight",
+      "a": "wagon",
+      "o": 40,
+      "t": "number"
+    },
+    {
+      "k": "cargo_types",
+      "n": "货物类型",
+      "u": "",
+      "g": "freight",
+      "a": "wagon",
+      "o": 50,
+      "t": "text"
+    },
+    {
+      "k": "loading_mode",
+      "n": "装卸方式",
+      "u": "",
+      "g": "freight",
+      "a": "wagon",
+      "o": 60,
+      "t": "text"
+    }
+  ],
+  "categories": [
+    {
+      "s": "high-speed-emu",
+      "n": "高速动车组",
+      "t": "emu",
+      "o": 10
+    },
+    {
+      "s": "conventional-emu",
+      "n": "普通动车组",
+      "t": "emu",
+      "o": 15
+    },
+    {
+      "s": "power-concentrated-emu",
+      "n": "动力集中动车组",
+      "t": "emu",
+      "o": 20
+    },
+    {
+      "s": "electric-locomotive",
+      "n": "电力机车",
+      "t": "loco_electric",
+      "o": 30
+    },
+    {
+      "s": "diesel-locomotive",
+      "n": "内燃机车",
+      "t": "loco_diesel",
+      "o": 40
+    },
+    {
+      "s": "steam-locomotive",
+      "n": "蒸汽机车",
+      "t": "loco_steam",
+      "o": 45
+    },
+    {
+      "s": "passenger-coach",
+      "n": "铁路客车",
+      "t": "coach",
+      "o": 50
+    },
+    {
+      "s": "freight-wagon",
+      "n": "铁路货车",
+      "t": "wagon",
+      "o": 60
+    },
+    {
+      "s": "metro",
+      "n": "地铁车辆",
+      "t": "emu",
+      "o": 70
+    },
+    {
+      "s": "light-rail",
+      "n": "轻轨与有轨电车",
+      "t": "emu",
+      "o": 75
+    },
+    {
+      "s": "maglev",
+      "n": "磁悬浮车辆",
+      "t": "emu",
+      "o": 80
+    },
+    {
+      "s": "engineering",
+      "n": "工程与特种车辆",
+      "t": "wagon",
+      "o": 90
+    }
+  ],
+  "countries": [
+    {
+      "c": "CN",
+      "n": "中国",
+      "o": 10
+    },
+    {
+      "c": "DE",
+      "n": "德国",
+      "o": 20
+    },
+    {
+      "c": "JP",
+      "n": "日本",
+      "o": 30
+    },
+    {
+      "c": "FR",
+      "n": "法国",
+      "o": 40
+    },
+    {
+      "c": "IT",
+      "n": "意大利",
+      "o": 50
+    },
+    {
+      "c": "CH",
+      "n": "瑞士",
+      "o": 60
+    }
+  ],
+  "manufacturers": [
+    {
+      "s": "adtranz",
+      "n": "Adtranz（已并入庞巴迪）",
+      "a": "Adtranz",
+      "c": 2
+    },
+    {
+      "s": "crrc-group",
+      "n": "中国中车集团有限公司",
+      "a": "中国中车",
+      "c": 1
+    },
+    {
+      "s": "henschel",
+      "n": "亨舍尔",
+      "a": "Henschel",
+      "c": 2
+    },
+    {
+      "s": "krauss-maffei",
+      "n": "克劳斯-玛菲",
+      "a": "Krauss-Maffei",
+      "c": 2
+    },
+    {
+      "s": "luhansk-locomotive",
+      "n": "卢甘斯克机车厂",
+      "a": "Luhansk",
+      "c": null
+    },
+    {
+      "s": "siemens-mobility",
+      "n": "西门子交通",
+      "a": "Siemens Mobility",
+      "c": 2
+    },
+    {
+      "s": "alstom",
+      "n": "阿尔斯通运输",
+      "a": "Alstom",
+      "c": 4
+    },
+    {
+      "s": "lew-hennigsdorf",
+      "n": "黑尼格斯多夫电力机车厂",
+      "a": "LEW",
+      "c": 2
+    },
+    {
+      "s": "crrc-puzhen",
+      "n": "中车南京浦镇车辆有限公司",
+      "a": "中车浦镇",
+      "c": 1
+    },
+    {
+      "s": "crrc-tangshan",
+      "n": "中车唐山机车车辆有限公司",
+      "a": "中车唐山",
+      "c": 1
+    },
+    {
+      "s": "crrc-dalian",
+      "n": "中车大连机车车辆有限公司",
+      "a": "中车大连",
+      "c": 1
+    },
+    {
+      "s": "crrc-qishuyan",
+      "n": "中车戚墅堰机车有限公司",
+      "a": "中车戚墅堰",
+      "c": 1
+    },
+    {
+      "s": "crrc-zhuzhou",
+      "n": "中车株洲电力机车有限公司",
+      "a": "中车株机",
+      "c": 1
+    },
+    {
+      "s": "crrc-changchun",
+      "n": "中车长春轨道客车股份有限公司",
+      "a": "中车长客",
+      "c": 1
+    },
+    {
+      "s": "crrc-sifang",
+      "n": "中车青岛四方机车车辆股份有限公司",
+      "a": "中车四方",
+      "c": 1
+    },
+    {
+      "s": "crrc-qiqihar",
+      "n": "中车齐齐哈尔车辆有限公司",
+      "a": "中车齐车",
+      "c": 1
+    }
+  ],
+  "operators": [
+    {
+      "s": "china-railway",
+      "n": "中国国家铁路集团有限公司"
+    },
+    {
+      "s": "da-qin-railway",
+      "n": "大秦铁路股份有限公司"
+    },
+    {
+      "s": "deutsche-bahn",
+      "n": "德国铁路"
+    },
+    {
+      "s": "db-regio",
+      "n": "德国铁路区域运输公司"
+    },
+    {
+      "s": "db-cargo",
+      "n": "德国铁路货运公司"
+    },
+    {
+      "s": "db-fernverkehr",
+      "n": "德国铁路长途运输公司"
+    }
+  ],
+  "families": [
+    {
+      "s": "cr400af",
+      "n": "CR400AF 系列",
+      "e": "CR400AF Series",
+      "cn": "中国",
+      "cat": "高速动车组",
+      "sm": "中国标准动车组 CR400 系列中由中车四方研制的分支，含 8 辆、16 辆与 17 辆三种编组。",
+      "hi": "2012 年起研制，2017 年以「复兴号」品牌投入京沪高铁运营。此后为适应不同客流与站台长度，派生出 16 辆编组的 CR400AF-A 与 17 辆编组的 CR400AF-B。",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/500px-20240616_CR400AF-1015%40G6534.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/1280px-20240616_CR400AF-1015%40G6534.jpg",
+      "ms": [
+        "cr400af",
+        "cr400af-a",
+        "cr400af-b"
+      ],
+      "ft": true
+    },
+    {
+      "s": "coach-25",
+      "n": "25 型客车系列",
+      "e": "Type 25 Coach Series",
+      "cn": "中国",
+      "cat": "铁路客车",
+      "sm": "中国铁路数量最多的客车系列，按构造速度与配置分为 25B、25G、25K、25T 等子型。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+      "ms": [
+        "25g",
+        "25k",
+        "25t"
+      ],
+      "ft": true
+    },
+    {
+      "s": "ice",
+      "n": "ICE 城际特快系列",
+      "e": "ICE Series",
+      "cn": "德国",
+      "cat": "高速动车组",
+      "sm": "德国铁路的高速客运列车系列，自 1991 年首代 ICE 投入运营，已发展出 ICE 1 至 ICE 4 以及摆式、柴电等分支。",
+      "hi": "1980 年代以 Intercity Experimental 试验车验证高速技术，1991 年 ICE 1 随新建高速线投入运营。此后陆续推出 ICE 2、ICE 3、ICE T、ICE TD 与 ICE 4。",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/500px-An_afternoon_at_Furth_%2849277378102%29.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/1280px-An_afternoon_at_Furth_%2849277378102%29.jpg",
+      "ms": [
+        "ice-1",
+        "ice-2",
+        "ice-3",
+        "ice-3-velaro-d",
+        "ice-t",
+        "ice-4",
+        "ice-td"
+      ],
+      "ft": true
+    },
+    {
+      "s": "traxx",
+      "n": "TRAXX 机车系列",
+      "e": "TRAXX Locomotive Series",
+      "cn": "德国",
+      "cat": "电力机车",
+      "sm": "庞巴迪（今阿尔斯通）的模块化机车平台，德国铁路以 BR 185、BR 187 等型号运用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/500px-20250703_DB_Cargo_185118.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/1280px-20250703_DB_Cargo_185118.jpg",
+      "ms": [
+        "br-185",
+        "br-187"
+      ],
+      "ft": false
+    },
+    {
+      "s": "lint",
+      "n": "LINT 动车组系列",
+      "e": "LINT Multiple Unit Series",
+      "cn": "德国",
+      "cat": "普通动车组",
+      "sm": "阿尔斯通的柴油动车组平台，按编组长度分为 LINT 54（BR 620）与 LINT 81（BR 622）。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/500px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/1280px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+      "ms": [
+        "br-620",
+        "br-622"
+      ],
+      "ft": false
+    }
+  ],
+  "legacySeries": {
+    "cr400af": [
+      "cr400af",
+      "cr400af-a",
+      "cr400af-b"
+    ],
+    "coach-25": [
+      "25g",
+      "25k",
+      "25t"
+    ],
+    "ice": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-4",
+      "ice-td"
+    ],
+    "traxx": [
+      "br-185",
+      "br-187"
+    ],
+    "lint": [
+      "br-620",
+      "br-622"
+    ]
+  }
+}

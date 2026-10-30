@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-193",
+    "c": "BR 193",
+    "n": "BR 193 型电力机车（Vectron）",
+    "e": "DB Class 193 Vectron",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 2017,
+    "pf": null,
+    "sm": "西门子 Vectron 平台的德国版本，最高运营速度 160 km/h，是当前欧洲跨境货运与客运的主力机车。",
+    "ov": "BR 193 是西门子 Vectron 多系统机车的德国铁路版本，采用 Bo-Bo 轴式与交流传动，持续功率 6,400 kW，最高 160 km/h，可覆盖欧洲多数国家的供电与信号制式。",
+    "dv": "2016 年起交付德国铁路，2017 年投入运用，用于替换老旧的 BR 151、BR 152 等货运机车，并逐步扩展至客运运用。Vectron 平台已成为欧洲销量最大的机车家族之一。",
+    "ft": "机车采用模块化设计，可按运用国家选装受电弓、列控与供电设备；具备再生制动、列车供电与远程诊断接口。车体为整体承载结构，司机室按人机工程优化。",
+    "rl": "属西门子 Vectron 平台，接替 EuroSprinter 系列；与 BR 189、BR 152 相比制式覆盖更广、能耗更低。",
+    "fam": "Vectron 机车平台",
+    "sr": "br-193",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路货运公司",
+        2017
+      ]
+    ],
+    "al": [
+      "Vectron",
+      "BR 193",
+      "193 型",
+      "西门子 Vectron"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        18980
+      ],
+      "mass_t": [
+        90
+      ],
+      "axle_load_t": [
+        22.5
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_unit": [
+        6400
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz；DC 1.5 kV；DC 3 kV"
+      ],
+      "current_collection": [
+        "受电弓受流（多制式）"
+      ],
+      "traction_motor": [
+        "4 台三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "ETCS / PZB / LZB 及多国制式"
+      ],
+      "width_mm": [
+        3012
+      ],
+      "height_mm": [
+        3860
+      ],
+      "wheel_diameter": [
+        1250
+      ],
+      "tractive_effort_cont": [
+        "Alpha Trains：250／Akiem：240"
+      ],
+      "power_total": [
+        6400
+      ],
+      "tractive_effort_start": [
+        "Akiem：320"
+      ],
+      "safety_system": [
+        "ETCS BL 3.4 Level 1/2、PZB 90、LZB 80；依跨境配置搭载其他国家系统"
+      ],
+      "bogie": [
+        "Siemens SF4"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg/1280px-Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg/500px-Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg",
+        "Bahnhof Matrei am Brenner (DSC06213)",
+        "Simon Legner ( User:simon04 )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Matrei_am_Brenner_(DSC06213).jpg",
+        "2020-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2021_12_05_Budenheim_11.jpg/1280px-2021_12_05_Budenheim_11.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2021_12_05_Budenheim_11.jpg/500px-2021_12_05_Budenheim_11.jpg",
+        "2021 12 05 Budenheim 11",
+        "Peter Nath",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021_12_05_Budenheim_11.jpg",
+        "2021-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/251023-3908_-_193_314_-_AW_Dessau.jpg/1280px-251023-3908_-_193_314_-_AW_Dessau.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/251023-3908_-_193_314_-_AW_Dessau.jpg/500px-251023-3908_-_193_314_-_AW_Dessau.jpg",
+        "251023-3908 - 193 314 - AW Dessau",
+        "Bahnfreund21",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:251023-3908_-_193_314_-_AW_Dessau.jpg",
+        "2025-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deurningen_DBC_193_342_lege_Pontrein_%2850999181659%29.jpg/1280px-Deurningen_DBC_193_342_lege_Pontrein_%2850999181659%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deurningen_DBC_193_342_lege_Pontrein_%2850999181659%29.jpg/500px-Deurningen_DBC_193_342_lege_Pontrein_%2850999181659%29.jpg",
+        "Deurningen DBC 193 342 lege Pontrein (50999181659)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Deurningen_DBC_193_342_lege_Pontrein_(50999181659).jpg",
+        "2021-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20230704_DB_Cargo_193384.jpg/1280px-20230704_DB_Cargo_193384.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20230704_DB_Cargo_193384.jpg/500px-20230704_DB_Cargo_193384.jpg",
+        "20230704 DB Cargo 193384",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20230704_DB_Cargo_193384.jpg",
+        "2023",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/20240705_DB_Cargo_193324_Frick.jpg/1280px-20240705_DB_Cargo_193324_Frick.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/20240705_DB_Cargo_193324_Frick.jpg/500px-20240705_DB_Cargo_193324_Frick.jpg",
+        "20240705 DB Cargo 193324 Frick",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20240705_DB_Cargo_193324_Frick.jpg",
+        "2024",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ellecom_DBC_193_337_Ruhland_Shuttle_%2851959432597%29.jpg/1280px-Ellecom_DBC_193_337_Ruhland_Shuttle_%2851959432597%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ellecom_DBC_193_337_Ruhland_Shuttle_%2851959432597%29.jpg/500px-Ellecom_DBC_193_337_Ruhland_Shuttle_%2851959432597%29.jpg",
+        "Ellecom DBC 193 337 Ruhland Shuttle (51959432597)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Ellecom_DBC_193_337_Ruhland_Shuttle_(51959432597).jpg",
+        "2022-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/06.06.26_Wendlingen_%28Neckar%29_7193612%2B7193637.jpg/1280px-06.06.26_Wendlingen_%28Neckar%29_7193612%2B7193637.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/06.06.26_Wendlingen_%28Neckar%29_7193612%2B7193637.jpg/500px-06.06.26_Wendlingen_%28Neckar%29_7193612%2B7193637.jpg",
+        "06.06.26 Wendlingen (Neckar) 7193612+7193637",
+        "Phil Richards",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:06.06.26_Wendlingen_(Neckar)_7193612%2B7193637.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/193_365_Svinov_-_Polanka.jpg/1280px-193_365_Svinov_-_Polanka.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/193_365_Svinov_-_Polanka.jpg/500px-193_365_Svinov_-_Polanka.jpg",
+        "193 365 Svinov - Polanka",
+        "Petr Štefek",
+        "CC BY-SA 3.0 cz",
+        "https://creativecommons.org/licenses/by-sa/3.0/cz/deed.en",
+        "https://commons.wikimedia.org/wiki/File:193_365_Svinov_-_Polanka.jpg",
+        "2022-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Deurningen_DB_Cargo_193_300_%28Das_ist_Gr%C3%BCn%29_Pon_schuifwandwagens_%2852945953420%29.jpg/1280px-Deurningen_DB_Cargo_193_300_%28Das_ist_Gr%C3%BCn%29_Pon_schuifwandwagens_%2852945953420%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Deurningen_DB_Cargo_193_300_%28Das_ist_Gr%C3%BCn%29_Pon_schuifwandwagens_%2852945953420%29.jpg/500px-Deurningen_DB_Cargo_193_300_%28Das_ist_Gr%C3%BCn%29_Pon_schuifwandwagens_%2852945953420%29.jpg",
+        "Deurningen DB Cargo 193 300 (Das ist Grün) Pon schuifwandwagens (52945953420)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Deurningen_DB_Cargo_193_300_(Das_ist_Gr%C3%BCn)_Pon_schuifwandwagens_(52945953420).jpg",
+        "2023-05",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/locofinder/?cid=all"
+      ],
+      [
+        "Vectron BR 193 技术数据表",
+        "Akiem",
+        "https://www.akiem.com/wp-content/uploads/2020/09/Fiche-Technique-Vectron-EN.pdf"
+      ],
+      [
+        "MoComp SF4 转向架数据表",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:d468bf71-a481-4c37-babe-1190d835147c/mobility-datasheet-bogies-sf4-en.pdf"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "br-193",
+    "n": "BR 193 型电力机车（Vectron）",
+    "e": "DB Class 193 Vectron",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "西门子 Vectron 平台的德国版本，最高运营速度 160 km/h，是当前欧洲跨境货运与客运的主力机车。",
+    "hi": "2016 年起交付德国铁路，2017 年投入运用，用于替换老旧的 BR 151、BR 152 等货运机车，并逐步扩展至客运运用。Vectron 平台已成为欧洲销量最大的机车家族之一。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg/500px-Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg/1280px-Bahnhof_Matrei_am_Brenner_%28DSC06213%29.jpg",
+    "ms": [
+      "br-193"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

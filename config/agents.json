@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "agents": {
+    "a": {
+      "branch": "agents/existing",
+      "mode": "existing",
+      "assignedIds": [
+        "25g",
+        "25k",
+        "25t",
+        "ic-coach",
+        "br-101",
+        "br-103",
+        "br-111",
+        "br-112",
+        "br-120",
+        "br-143",
+        "br-145",
+        "br-146",
+        "br-152",
+        "br-182",
+        "br-185",
+        "br-187",
+        "br-189",
+        "br-193",
+        "br-218",
+        "br-232",
+        "br-245",
+        "br-294",
+        "ice-1",
+        "ice-2",
+        "ice-3",
+        "ice-3-velaro-d",
+        "ice-t",
+        "ice-4",
+        "br-423",
+        "br-440",
+        "br-442",
+        "br-445",
+        "br-481",
+        "br-483",
+        "br-490",
+        "ice-td",
+        "br-612",
+        "br-620",
+        "br-622",
+        "br-628",
+        "br-642",
+        "br-648",
+        "br-650",
+        "c80",
+        "cr200j",
+        "cr400af",
+        "cr400af-a",
+        "cr400af-b",
+        "cr400bf",
+        "crh2a",
+        "crh380a",
+        "crh5a",
+        "df11g",
+        "df4d",
+        "hxd1",
+        "hxd3",
+        "n-wagen",
+        "ss9",
+        "ic2"
+      ]
+    },
+    "b": {
+      "branch": "agents/new",
+      "mode": "new",
+      "assignedIds": [],
+      "taskFile": "docs/AGENT-B-TASK.md"
+    },
+    "c": {
+      "branch": "agents/frontend",
+      "mode": "frontend",
+      "allowedFiles": [
+        "app.js",
+        "styles.css",
+        "template.html",
+        "build.py"
+      ],
+      "allowedDirectories": [
+        "src/",
+        "assets/",
+        "scripts/frontend/",
+        "tests/frontend/",
+        "docs/architecture/"
+      ]
+    }
+  }
+}

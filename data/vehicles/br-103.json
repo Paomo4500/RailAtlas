@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-103",
+    "c": "BR 103",
+    "n": "BR 103 型电力机车",
+    "e": "DB Class 103 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "preserved",
+    "fm": "单节",
+    "iy": 1970,
+    "pf": null,
+    "sm": "德国联邦铁路 1970 年代的旗舰客运电力机车，最高运营速度 200 km/h，曾长期牵引 TEE 与 IC 列车。",
+    "ov": "BR 103 是德国联邦铁路为 200 km/h 级城际与 TEE 列车研制的六轴客运电力机车，采用 Co-Co 轴式与双司机室结构，是 1970—1980 年代西德铁路高速客运的象征。",
+    "dv": "1969 年起交付，1970 年投入运用，共制造 145 台。随着 ICE 与 BR 101 的投入，逐步退出干线客运，1990 年代末大批退役，目前仅有少量车辆作为遗产机车保存或用于特殊列车。",
+    "ft": "机车采用交—直传动与可控硅调压，持续功率 7,440 kW，最高 200 km/h。车体为钢结构，走行部为 Co-Co 转向架，具备列车供电能力。",
+    "rl": "上承 BR 112 等战后客运机车，下接 BR 120 与 BR 101；是德国铁路高速客运起步阶段的代表车型。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-103",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "henschel",
+        "亨舍尔",
+        "Henschel",
+        "车体与总装"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "电气设备"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1970
+      ]
+    ],
+    "al": [
+      "BR 103",
+      "103 型",
+      "Baureihe 103"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Co-Co"
+      ],
+      "length_mm": [
+        19500
+      ],
+      "mass_t": [
+        114
+      ],
+      "axle_load_t": [
+        19
+      ],
+      "speed_design": [
+        200
+      ],
+      "speed_operating": [
+        200
+      ],
+      "power_unit": [
+        7440
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "transmission": [
+        "交—直传动（可控硅调压）"
+      ],
+      "braking_system": [
+        "电阻制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "LZB / PZB"
+      ],
+      "power_total": [
+        7440
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg/1280px-103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg/500px-103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg",
+        "103 101-2 & E03 001 (Flickr 18294063403)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_101-2_%26_E03_001_(Flickr_18294063403).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/103_220-0_%28Flickr_18914775715%29.jpg/1280px-103_220-0_%28Flickr_18914775715%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/103_220-0_%28Flickr_18914775715%29.jpg/500px-103_220-0_%28Flickr_18914775715%29.jpg",
+        "103 220-0 (Flickr 18914775715)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_220-0_(Flickr_18914775715).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/103_101-2_%28Flickr_18888493786%29.jpg/1280px-103_101-2_%28Flickr_18888493786%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/103_101-2_%28Flickr_18888493786%29.jpg/500px-103_101-2_%28Flickr_18888493786%29.jpg",
+        "103 101-2 (Flickr 18888493786)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_101-2_(Flickr_18888493786).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/103_233-3_%28Flickr_18891217791%29.jpg/1280px-103_233-3_%28Flickr_18891217791%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/103_233-3_%28Flickr_18891217791%29.jpg/500px-103_233-3_%28Flickr_18891217791%29.jpg",
+        "103 233-3 (Flickr 18891217791)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_233-3_(Flickr_18891217791).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/103_233-3_%28Flickr_18917468421%29.jpg/1280px-103_233-3_%28Flickr_18917468421%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/103_233-3_%28Flickr_18917468421%29.jpg/500px-103_233-3_%28Flickr_18917468421%29.jpg",
+        "103 233-3 (Flickr 18917468421)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_233-3_(Flickr_18917468421).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/103_235-8_DB_Museum_Koblenz_13.06.15_v_%2818292012584%29.jpg/1280px-103_235-8_DB_Museum_Koblenz_13.06.15_v_%2818292012584%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/103_235-8_DB_Museum_Koblenz_13.06.15_v_%2818292012584%29.jpg/500px-103_235-8_DB_Museum_Koblenz_13.06.15_v_%2818292012584%29.jpg",
+        "103 235-8 DB Museum Koblenz 13.06.15 v (18292012584)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_235-8_DB_Museum_Koblenz_13.06.15_v_(18292012584).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/103_233-3_%28Flickr_14239306754%29.jpg/1280px-103_233-3_%28Flickr_14239306754%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/103_233-3_%28Flickr_14239306754%29.jpg/500px-103_233-3_%28Flickr_14239306754%29.jpg",
+        "103 233-3 (Flickr 14239306754)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_233-3_(Flickr_14239306754).jpg",
+        "2014-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/103_101-2_%28Flickr_18917593001%29.jpg/1280px-103_101-2_%28Flickr_18917593001%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/103_101-2_%28Flickr_18917593001%29.jpg/500px-103_101-2_%28Flickr_18917593001%29.jpg",
+        "103 101-2 (Flickr 18917593001)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_101-2_(Flickr_18917593001).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/103_101-2_%26_E03_001_%28Flickr_18909449962%29.jpg/1280px-103_101-2_%26_E03_001_%28Flickr_18909449962%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/103_101-2_%26_E03_001_%28Flickr_18909449962%29.jpg/500px-103_101-2_%26_E03_001_%28Flickr_18909449962%29.jpg",
+        "103 101-2 & E03 001 (Flickr 18909449962)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_101-2_%26_E03_001_(Flickr_18909449962).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/103_233-3_%28Flickr_18909431722%29.jpg/1280px-103_233-3_%28Flickr_18909431722%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/103_233-3_%28Flickr_18909431722%29.jpg/500px-103_233-3_%28Flickr_18909431722%29.jpg",
+        "103 233-3 (Flickr 18909431722)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:103_233-3_(Flickr_18909431722).jpg",
+        "2015-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-143",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-103",
+    "n": "BR 103 型电力机车",
+    "e": "DB Class 103 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "德国联邦铁路 1970 年代的旗舰客运电力机车，最高运营速度 200 km/h，曾长期牵引 TEE 与 IC 列车。",
+    "hi": "1969 年起交付，1970 年投入运用，共制造 145 台。随着 ICE 与 BR 101 的投入，逐步退出干线客运，1990 年代末大批退役，目前仅有少量车辆作为遗产机车保存或用于特殊列车。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg/500px-103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg/1280px-103_101-2_%26_E03_001_%28Flickr_18294063403%29.jpg",
+    "ms": [
+      "br-103"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

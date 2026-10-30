@@ -480,6 +480,11 @@
       "c": "CH",
       "n": "瑞士",
       "o": 60
+    },
+    {
+      "c": "GR",
+      "n": "希腊",
+      "o": 100
     }
   ],
   "manufacturers": [
@@ -578,6 +583,30 @@
       "n": "中车齐齐哈尔车辆有限公司",
       "a": "中车齐车",
       "c": 1
+    },
+    {
+      "s": "ansaldobreda",
+      "n": "AnsaldoBreda",
+      "a": "AnsaldoBreda",
+      "c": null
+    },
+    {
+      "s": "bombardier-transportation",
+      "n": "Bombardier Transportation",
+      "a": "Bombardier",
+      "c": null
+    },
+    {
+      "s": "fiat-ferroviaria",
+      "n": "Fiat Ferroviaria",
+      "a": "Fiat",
+      "c": null
+    },
+    {
+      "s": "trevi",
+      "n": "Consorzio TREVI",
+      "a": "TREVI",
+      "c": null
     }
   ],
   "operators": [
@@ -604,8 +633,142 @@
     {
       "s": "db-fernverkehr",
       "n": "德国铁路长途运输公司"
+    },
+    {
+      "s": "italo-ntv",
+      "n": "Italo - Nuovo Trasporto Viaggiatori"
+    },
+    {
+      "s": "hellenic-train",
+      "n": "Hellenic Train"
+    },
+    {
+      "s": "trenitalia",
+      "n": "Trenitalia"
+    },
+    {
+      "s": "sbb",
+      "n": "SBB CFF FFS"
     }
   ],
+  "families": [
+    {
+      "s": "cr400af",
+      "n": "CR400AF 系列",
+      "e": "CR400AF Series",
+      "cn": "中国",
+      "cat": "高速动车组",
+      "sm": "中国标准动车组 CR400 系列中由中车四方研制的分支，含 8 辆、16 辆与 17 辆三种编组。",
+      "hi": "2012 年起研制，2017 年以「复兴号」品牌投入京沪高铁运营。此后为适应不同客流与站台长度，派生出 16 辆编组的 CR400AF-A 与 17 辆编组的 CR400AF-B。",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/500px-20240616_CR400AF-1015%40G6534.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/1280px-20240616_CR400AF-1015%40G6534.jpg",
+      "ms": [
+        "cr400af",
+        "cr400af-a",
+        "cr400af-b"
+      ],
+      "ft": true
+    },
+    {
+      "s": "coach-25",
+      "n": "25 型客车系列",
+      "e": "Type 25 Coach Series",
+      "cn": "中国",
+      "cat": "铁路客车",
+      "sm": "中国铁路数量最多的客车系列，按构造速度与配置分为 25B、25G、25K、25T 等子型。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+      "ms": [
+        "25g",
+        "25k",
+        "25t"
+      ],
+      "ft": true
+    },
+    {
+      "s": "ice",
+      "n": "ICE 城际特快系列",
+      "e": "ICE Series",
+      "cn": "德国",
+      "cat": "高速动车组",
+      "sm": "德国铁路的高速客运列车系列，自 1991 年首代 ICE 投入运营，已发展出 ICE 1 至 ICE 4 以及摆式、柴电等分支。",
+      "hi": "1980 年代以 Intercity Experimental 试验车验证高速技术，1991 年 ICE 1 随新建高速线投入运营。此后陆续推出 ICE 2、ICE 3、ICE T、ICE TD 与 ICE 4。",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/500px-An_afternoon_at_Furth_%2849277378102%29.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/1280px-An_afternoon_at_Furth_%2849277378102%29.jpg",
+      "ms": [
+        "ice-1",
+        "ice-2",
+        "ice-3",
+        "ice-3-velaro-d",
+        "ice-t",
+        "ice-4",
+        "ice-td"
+      ],
+      "ft": true
+    },
+    {
+      "s": "traxx",
+      "n": "TRAXX 机车系列",
+      "e": "TRAXX Locomotive Series",
+      "cn": "德国",
+      "cat": "电力机车",
+      "sm": "庞巴迪（今阿尔斯通）的模块化机车平台，德国铁路以 BR 185、BR 187 等型号运用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/500px-20250703_DB_Cargo_185118.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/1280px-20250703_DB_Cargo_185118.jpg",
+      "ms": [
+        "br-185",
+        "br-187"
+      ],
+      "ft": false
+    },
+    {
+      "s": "lint",
+      "n": "LINT 动车组系列",
+      "e": "LINT Multiple Unit Series",
+      "cn": "德国",
+      "cat": "普通动车组",
+      "sm": "阿尔斯通的柴油动车组平台，按编组长度分为 LINT 54（BR 620）与 LINT 81（BR 622）。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/500px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/1280px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+      "ms": [
+        "br-620",
+        "br-622"
+      ],
+      "ft": false
+    }
+  ],
+  "legacySeries": {
+    "cr400af": [
+      "cr400af",
+      "cr400af-a",
+      "cr400af-b"
+    ],
+    "coach-25": [
+      "25g",
+      "25k",
+      "25t"
+    ],
+    "ice": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-4",
+      "ice-td"
+    ],
+    "traxx": [
+      "br-185",
+      "br-187"
+    ],
+    "lint": [
+      "br-620",
+      "br-622"
+    ]
+  },
   "series": [
     {
       "s": "cr400af",
@@ -1660,6 +1823,188 @@
       "ft": false,
       "family": null,
       "familyNames": []
+    },
+    {
+      "s": "it-agv-575",
+      "n": "AGV 575 Italo 高速动车组",
+      "e": "AGV 575 Italo High-Speed Train",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "阿尔斯通制造的意大利 Italo 高速动车组，11 辆编组，运营速度最高 300 km/h。",
+      "hi": "2012 年 4 月 28 日开始商业运营。阿尔斯通记载，25 列车队于 2013 年 3 月完成交付，涉及法国和意大利多地工厂。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+      "ms": [
+        "it-agv-575"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": [
+        "AGV"
+      ]
+    },
+    {
+      "s": "it-etr-1000",
+      "n": "ETR 1000 Frecciarossa 1000 高速动车组",
+      "e": "ETR 1000 Frecciarossa 1000",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
+      "hi": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+      "ms": [
+        "it-etr-1000"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": [
+        "Frecciarossa 1000"
+      ]
+    },
+    {
+      "s": "it-etr-450",
+      "n": "ETR 450 潘多利诺摆式动车组",
+      "e": "ETR 450 Pendolino",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
+      "hi": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+      "ms": [
+        "it-etr-450"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": []
+    },
+    {
+      "s": "it-etr-460",
+      "n": "ETR 460 潘多利诺摆式动车组",
+      "e": "ETR 460 Pendolino",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
+      "hi": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+      "ms": [
+        "it-etr-460"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": []
+    },
+    {
+      "s": "it-etr-470",
+      "n": "ETR 470 潘多利诺摆式动车组",
+      "e": "ETR 470 Pendolino",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
+      "hi": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+      "ms": [
+        "it-etr-470"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": []
+    },
+    {
+      "s": "it-etr-480-485",
+      "n": "ETR 480 / 485 潘多利诺摆式动车组",
+      "e": "ETR 480 / 485 Pendolino",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
+      "hi": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
+      "ms": [
+        "it-etr-480-485"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": []
+    },
+    {
+      "s": "it-etr-500",
+      "n": "ETR 500 型高速列车",
+      "e": "ETR 500 High-Speed Train",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
+      "hi": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+      "ms": [
+        "it-etr-500"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": []
+    },
+    {
+      "s": "it-etr-600",
+      "n": "ETR 600 新潘多利诺摆式动车组",
+      "e": "ETR 600 New Pendolino",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
+      "hi": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+      "ms": [
+        "it-etr-600"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": [
+        "New Pendolino",
+        "Pendolino"
+      ]
+    },
+    {
+      "s": "it-etr-610",
+      "n": "ETR 610 新潘多利诺跨国摆式动车组",
+      "e": "ETR 610 New Pendolino",
+      "cn": "意大利 / 瑞士 / 德国",
+      "cat": "高速动车组",
+      "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
+      "hi": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+      "ms": [
+        "it-etr-610"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": [
+        "New Pendolino",
+        "Pendolino"
+      ]
+    },
+    {
+      "s": "it-etr-675",
+      "n": "ETR 675 Italo EVO 高速动车组",
+      "e": "ETR 675 Italo EVO High-Speed Train",
+      "cn": "意大利",
+      "cat": "高速动车组",
+      "sm": "阿尔斯通制造的意大利 Italo 高速动车组，7 辆编组，运营速度最高 250 km/h。",
+      "hi": "2015 年首批采购合同后，Italo 扩大 EVO 车队；运营商称其自 2017 年 12 月起加入 AGV 车队。2018 年制造商追加订单公告给出约 480 人的规划定员，现行运营商车队页面列为 472 座，本条采用现行布局。",
+      "ct": "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+      "ms": [
+        "it-etr-675"
+      ],
+      "ft": false,
+      "family": null,
+      "familyNames": [
+        "Avelia Pendolino"
+      ]
     }
   ],
   "models": [
@@ -12343,9 +12688,9 @@
       "iy": 2004,
       "pf": null,
       "sm": "25 t 轴重大轴重运煤敞车，载重 80 t，为大秦线 2 万吨重载列车研制，是中国重载货车的代表车型。",
-      "ov": "C80 型敞车是 25 t 轴重的大轴重运煤专用敞车，载重 80 t、自重 20 t，主要用于大秦线等重载煤炭运输通道，配合翻车机实现不摘钩连续卸车。",
+      "ov": "C80 型敞车是25 t轴重的运煤专用敞车，采用双浴盆式铝合金车体，主要用于大秦线、朔黄线等重载煤炭运输。朔黄线试验车辆的自重和载重分别为20 t和80 t。",
       "dv": "为配合大秦线开行 2 万吨级重载列车研制，2003 年起生产，2004 年前后投入运用。此后发展出 C80B、C80C 等改进型，形成 25 t 轴重运煤货车系列。",
-      "ft": "铝合金车体，配用转 K6 型转向架、120 型空气制动机和 NSW 手制动机，采用顶部装载与翻车机翻卸，服务于大轴重煤炭运输。",
+      "ft": "采用双浴盆式铝合金车体和旋转式车钩，可配合翻车机不摘钩连续翻卸；朔黄线试验车辆采用120-1型空气制动阀，具体制动及连接配置依车辆而异。",
       "rl": "属 25 t 轴重重载货车系列，与 C64（21 t 轴重）、C70（23 t 轴重）形成轴重梯度，共同构成中国铁路通用敞车谱系。",
       "fam": "C80 型敞车",
       "sr": "c80",
@@ -12463,12 +12808,31 @@
           "https://crrcgc.cc/crrcgc/2015-06/04/article_3B7C1711FD204CF5B5474284789435B0.html"
         ],
         [
-          "车型技术资料",
-          "铁道行业技术条件",
-          "https://www.rails.cn/download/2024/20240322_%E9%99%84%E4%BB%B61%EF%BC%9AC70E%28H%29%E5%9E%8B%E9%80%9A%E7%94%A8%E6%95%9E%E8%BD%A6%E6%8A%80%E6%9C%AF%E6%9D%A1%E4%BB%B6%EF%BC%88%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF%EF%BC%89.pdf"
+          "2万t重载组合列车纵向冲动的影响因素及优化研究",
+          "机车电传动（2022年第1期）",
+          "https://www.sciengine.com/doi/pdfView/005D36574515436EAEBFD1841403B64D"
+        ],
+        [
+          "齐车公司全覆盖C80型运煤敞车的设计、制造和检修",
+          "中国中车",
+          "https://crrcgc.cc/crrcgc/2018-05/25/article_A6702634B13441B2927DABEBF629F578.html"
         ]
       ],
-      "rel": []
+      "rel": [],
+      "specSources": {
+        "length_mm": [
+          "https://www.sciengine.com/doi/pdfView/005D36574515436EAEBFD1841403B64D"
+        ],
+        "width_mm": [
+          "https://www.sciengine.com/doi/pdfView/005D36574515436EAEBFD1841403B64D"
+        ],
+        "payload_t": [
+          "https://www.sciengine.com/doi/pdfView/005D36574515436EAEBFD1841403B64D"
+        ],
+        "axle_load_t": [
+          "https://www.sciengine.com/doi/pdfView/005D36574515436EAEBFD1841403B64D"
+        ]
+      }
     },
     {
       "s": "cr200j",
@@ -16708,124 +17072,1110 @@
         "ic-coach",
         "n-wagen"
       ]
+    },
+    {
+      "s": "it-agv-575",
+      "c": "AGV 575",
+      "n": "AGV 575 Italo 高速动车组",
+      "e": "AGV 575 Italo High-Speed Train",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "11 辆固定编组",
+      "iy": 2012,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "阿尔斯通制造的意大利 Italo 高速动车组，11 辆编组，运营速度最高 300 km/h。",
+      "ov": "Italo 使用的 AGV 575 是阿尔斯通 AGV 平台的高速电力动车组。运营商当前列出 202 米、11 辆、462 座，意大利高速网商业运营最高速度为 300 km/h。制造商介绍列车具有 360 km/h 的技术能力，此数值与当前运营速度分开记录。",
+      "dv": "2012 年 4 月 28 日开始商业运营。阿尔斯通记载，25 列车队于 2013 年 3 月完成交付，涉及法国和意大利多地工厂。",
+      "ft": "配有轮椅席位及无障碍卫生间。",
+      "rl": "同属 Italo 车队的 AGV 575 与 ETR 675 采用不同车辆平台，分别建档。",
+      "fam": "AGV",
+      "sr": "it-agv-575",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "alstom",
+          "Alstom",
+          "Alstom",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "italo-ntv",
+          2012
+        ]
+      ],
+      "al": [
+        "Italo AGV",
+        "AGV575"
+      ],
+      "sp": {
+        "cars": [
+          11
+        ],
+        "formation": [
+          "11 辆固定编组"
+        ],
+        "length_mm": [
+          202000
+        ],
+        "seats": [
+          462
+        ],
+        "speed_operating": [
+          300
+        ],
+        "accessibility": [
+          "8 号车设 2 个轮椅席位"
+        ],
+        "speed_design": [
+          360
+        ]
+      },
+      "specSources": {
+        "cars": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "formation": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "length_mm": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "seats": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "speed_operating": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "accessibility": [
+          "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+        ],
+        "speed_design": [
+          "https://www.alstom.com/press-releases-news/2013/4/happy-birthday-italo"
+        ]
+      },
+      "sc": [
+        [
+          "Italo AGV and EVO fleet",
+          "Italo",
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        [
+          "Happy birthday Italo!",
+          "Alstom",
+          "https://www.alstom.com/press-releases-news/2013/4/happy-birthday-italo"
+        ],
+        [
+          "Assistance for passengers with reduced mobility",
+          "Italo",
+          "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+        ],
+        [
+          "Licensed exterior photograph",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:Rome_Termini_NTV_Italo_%2846607479884%29.jpg"
+        ]
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+          "AGV 575 Italo 13 号列车，罗马 Termini 站",
+          "Rob Dammers",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0/",
+          "https://commons.wikimedia.org/wiki/File:Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+          "2017-07-09",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-1000",
+      "c": "ETR 1000",
+      "n": "ETR 1000 Frecciarossa 1000 高速动车组",
+      "e": "ETR 1000 Frecciarossa 1000",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "8 辆固定编组，动力分散",
+      "iy": 2015,
+      "pf": null,
+      "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
+      "ov": "Frecciarossa 1000 是 Trenitalia 的高速电力动车组，早期由 AnsaldoBreda 与 Bombardier 合作研制。本条收录意大利列车，西班牙同平台车辆不作为同一运营配置处理。",
+      "dv": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+      "ft": "采用分布式牵引，设 16 台电机和 ERTMS/ETCS 列控。设计速度采用 FS 2019 技术说明的 360 km/h 口径；运营速度单独记录为 300 km/h。",
+      "rl": "与 ETR 500 分别建档；ETR 600/610 是不同的摆式平台，不能按速度视为 ETR 1000 子型号。",
+      "fam": "Frecciarossa 1000",
+      "sr": "it-etr-1000",
+      "up": "2026-10-30",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "ansaldobreda",
+          "AnsaldoBreda",
+          "AnsaldoBreda",
+          "早期研制与制造合作方"
+        ],
+        [
+          "bombardier-transportation",
+          "Bombardier Transportation",
+          "Bombardier",
+          "早期研制与制造合作方"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia",
+          2015
+        ]
+      ],
+      "al": [
+        "Frecciarossa 1000",
+        "ETR1000",
+        "V300 Zefiro"
+      ],
+      "sp": {
+        "cars": [
+          8
+        ],
+        "speed_operating": [
+          300
+        ],
+        "speed_design": [
+          360
+        ],
+        "seats": [
+          "455 座及 2 个行动不便旅客位置（FS 2019 配置）"
+        ],
+        "traction_motor": [
+          "16 台牵引电机，动力分散布置"
+        ],
+        "control_system": [
+          "ERTMS / ETCS"
+        ],
+        "seat_classes": [
+          "Executive、Business、Premium、Standard（FS 2019）"
+        ],
+        "facilities": [
+          "Wi-Fi、电源插座、客室显示屏、空调"
+        ],
+        "accessibility": [
+          "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置"
+        ]
+      },
+      "sc": [
+        [
+          "La flotta Frecciarossa",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        [
+          "Scheda tecnica Frecciarossa 1000（2019）",
+          "FS Italiane",
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        [
+          "首批列车投入运营与试验新闻（2015）",
+          "FS Italiane",
+          "https://www.fsitaliane.it/it/media/comunicati-stampa/2015/11/24/Il-Frecciarossa-1000-raggiunge-385-5-Km-h.html"
+        ],
+        [
+          "Frecciarossa1000 roadshow（2013）",
+          "FS Italiane",
+          "https://www.fsitaliane.it/en/media/events/2013/4/11/Frecciarossa1000-roadshow.html"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "speed_operating": [
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        "speed_design": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "seats": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "traction_motor": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "control_system": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "seat_classes": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "facilities": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "accessibility": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+          "ETR 1000.24，米兰 Centrale 站",
+          "Gisorr650",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_nuova_livrea.jpg",
+          "",
+          "exterior"
+        ]
+      ],
+      "rel": [
+        "it-etr-500"
+      ]
+    },
+    {
+      "s": "it-etr-450",
+      "sr": "it-etr-450",
+      "c": "ETR 450",
+      "n": "ETR 450 潘多利诺摆式动车组",
+      "e": "ETR 450 Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "retired",
+      "fm": "9 辆编组",
+      "iy": 1988,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
+      "ov": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+      "dv": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+      "fam": "Pendolino",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "fiat-ferroviaria",
+          "Fiat Ferroviaria",
+          "Fiat",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [
+        "ETR450"
+      ],
+      "sp": {
+        "cars": [
+          9
+        ],
+        "speed_operating": [
+          250
+        ],
+        "formation": [
+          "历史九辆编组；初期亦有六辆及八辆配置"
+        ]
+      },
+      "sc": [
+        [
+          "车型资料与历史",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+        ],
+        [
+          "车型车队与历史资料",
+          "Fondazione FS",
+          "https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/news-e-aggiornamenti/Terminiierieoggi.pdf"
+        ],
+        [
+          "授权实车照片",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+        ],
+        "speed_operating": [
+          "https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/news-e-aggiornamenti/Terminiierieoggi.pdf"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+          "ETR 450 历史涂装实车照片",
+          "Marco M.",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0/",
+          "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
+          "2009-12-09",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-460",
+      "sr": "it-etr-460",
+      "c": "ETR 460",
+      "n": "ETR 460 潘多利诺摆式动车组",
+      "e": "ETR 460 Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "9 辆编组",
+      "iy": null,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
+      "ov": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+      "dv": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+      "fam": "Pendolino",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "fiat-ferroviaria",
+          "Fiat Ferroviaria",
+          "Fiat",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [
+        "ETR460"
+      ],
+      "sp": {
+        "cars": [
+          9
+        ],
+        "seats": [
+          477
+        ]
+      },
+      "sc": [
+        [
+          "车型资料与历史",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460"
+        ],
+        [
+          "车型车队与历史资料",
+          "Trenitalia",
+          "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+        ],
+        [
+          "授权实车照片",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+        ],
+        "seats": [
+          "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+          "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+          "ETR 460 历史涂装实车照片",
+          "Bahnfrend",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+          "2008-09-26",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-470",
+      "sr": "it-etr-470",
+      "c": "ETR 470",
+      "n": "ETR 470 潘多利诺摆式动车组",
+      "e": "ETR 470 Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "limited",
+      "fm": "9 辆编组",
+      "iy": null,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
+      "ov": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+      "dv": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+      "fam": "Pendolino",
+      "ct": [
+        [
+          "IT",
+          1
+        ],
+        [
+          "GR",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "fiat-ferroviaria",
+          "Fiat Ferroviaria",
+          "Fiat",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "hellenic-train"
+        ],
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [
+        "ETR470"
+      ],
+      "sp": {
+        "cars": [
+          9
+        ]
+      },
+      "sc": [
+        [
+          "车型资料与历史",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+        ],
+        [
+          "2022 年 ETR470 开行公告",
+          "Hellenic Train",
+          "https://www.hellenictrain.gr/press/anakoinosi-06052022-enarxi-dromologion-athina-thessaloniki-kai-thessaloniki-athina-me-ta/"
+        ],
+        [
+          "授权实车照片",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+          "ETR 470 历史涂装实车照片",
+          "Sandro Baldi",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg",
+          "2009-04-07",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-480-485",
+      "sr": "it-etr-480-485",
+      "c": "ETR 480 / 485",
+      "n": "ETR 480 / 485 潘多利诺摆式动车组",
+      "e": "ETR 480 / 485 Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "9 辆编组",
+      "iy": null,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
+      "ov": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+      "dv": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+      "fam": "Pendolino",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "fiat-ferroviaria",
+          "Fiat Ferroviaria",
+          "Fiat",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [
+        "ETR 485",
+        "ETR480",
+        "ETR485"
+      ],
+      "sp": {
+        "cars": [
+          9
+        ],
+        "seats": [
+          489
+        ],
+        "speed_operating": [
+          250
+        ]
+      },
+      "sc": [
+        [
+          "车型资料与历史",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        [
+          "车型车队与历史资料",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/frecciargento.html"
+        ],
+        [
+          "授权实车照片",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://www.trenitalia.com/it/frecciargento.html"
+        ],
+        "seats": [
+          "https://www.trenitalia.com/it/frecciargento.html"
+        ],
+        "speed_operating": [
+          "https://www.trenitalia.com/it/frecciargento.html"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
+          "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
+          "ETR 480/485 系列，罗马 Termini；具体改造状态未确认",
+          "Guybrush Threepwood",
+          "Public domain",
+          "https://en.wikipedia.org/wiki/Public_domain",
+          "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG",
+          "",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-500",
+      "c": "ETR 500",
+      "n": "ETR 500 型高速列车",
+      "e": "ETR 500 High-Speed Train",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "两端动力车与中间客车",
+      "iy": null,
+      "pf": null,
+      "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
+      "ov": "ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。",
+      "dv": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+      "ft": "动力集中、两端推挽。",
+      "rl": "与 ETR 600 和 ETR 610 属于不同平台。",
+      "fam": "ETR",
+      "sr": "it-etr-500",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "trevi",
+          "Consorzio TREVI",
+          "TREVI",
+          "制造联盟"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "power_supply": [
+          "3 kV DC；双电压型另支持 25 kV 50 Hz AC；三电压型另支持 1.5 kV DC"
+        ],
+        "current_collection": [
+          "受电弓"
+        ]
+      },
+      "sc": [
+        [
+          "FS Class ETR 500",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ]
+      ],
+      "specSources": {
+        "gauge": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+          "ETR 500 Frecciarossa",
+          "Sky",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://commons.wikimedia.org/wiki/File:ETR_500_Frecciarossa.jpg",
+          "2008-12",
+          "exterior"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "it-etr-600",
+      "c": "ETR 600",
+      "n": "ETR 600 新潘多利诺摆式动车组",
+      "e": "ETR 600 New Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "7 辆固定编组",
+      "iy": null,
+      "pf": null,
+      "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
+      "ov": "ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。",
+      "dv": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+      "ft": "主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。",
+      "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
+      "fam": "New Pendolino",
+      "sr": "it-etr-600",
+      "up": "2026-10-30",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "alstom",
+          "Alstom Ferroviaria",
+          "Alstom",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ]
+      ],
+      "al": [
+        "ETR600",
+        "Nuovo Pendolino ETR 600"
+      ],
+      "sp": {
+        "cars": [
+          7
+        ],
+        "length_mm": [
+          187000
+        ],
+        "speed_operating": [
+          250
+        ],
+        "seats": [
+          "432（2014 年政府技术评估所列配置）"
+        ],
+        "seat_classes": [
+          "Business、Premium、Standard（现行运营商页面）"
+        ]
+      },
+      "sc": [
+        [
+          "La flotta Frecciarossa — ETR 600",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        [
+          "Istruttoria tecnico economica — ETR.600/610（2014）",
+          "意大利经济发展部",
+          "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+        ],
+        "length_mm": [
+          "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+        ],
+        "speed_operating": [
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        "seats": [
+          "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+        ],
+        "seat_classes": [
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+          "ETR 600 新潘多利诺摆式动车组：威尼斯 Santa Lucia 站",
+          "Falk2",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://commons.wikimedia.org/wiki/File:I08_495_Bf_Venezia_S.L.,_ETR_600.jpg",
+          "2011-10-15",
+          "exterior"
+        ]
+      ],
+      "rel": [
+        "it-etr-610"
+      ]
+    },
+    {
+      "s": "it-etr-610",
+      "c": "ETR 610",
+      "n": "ETR 610 新潘多利诺跨国摆式动车组",
+      "e": "ETR 610 New Pendolino",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "7 辆固定编组",
+      "iy": null,
+      "pf": null,
+      "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
+      "ov": "ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。",
+      "dv": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+      "ft": "SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。",
+      "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
+      "fam": "New Pendolino",
+      "sr": "it-etr-610",
+      "up": "2026-10-30",
+      "ct": [
+        [
+          "IT",
+          1
+        ],
+        [
+          "CH",
+          1
+        ],
+        [
+          "DE",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "alstom",
+          "Alstom Ferroviaria",
+          "Alstom",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "trenitalia"
+        ],
+        [
+          "sbb"
+        ]
+      ],
+      "al": [
+        "ETR610",
+        "RABe 503",
+        "Astoro"
+      ],
+      "sp": {
+        "cars": [
+          7
+        ],
+        "speed_operating": [
+          250
+        ],
+        "seats": [
+          "最多 430（SBB 配置，Alstom 2017）"
+        ],
+        "braking_system": [
+          "电制动；制动能量反馈接触网（SBB 第二批）"
+        ],
+        "control_system": [
+          "ERTMS / Alstom Atlas（SBB 第二批）"
+        ],
+        "facilities": [
+          "阅读灯、电源插座（SBB）；Trenitalia 列车设 Bar-Bistrò"
+        ],
+        "accessibility": [
+          "宽通道；Trenitalia 配置设无障碍座位与卫生间"
+        ],
+        "seat_classes": [
+          "一等、二等（Trenitalia EuroCity）"
+        ]
+      },
+      "sc": [
+        [
+          "SBB ETR 610 第二批首列交付",
+          "Alstom",
+          "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+        ],
+        [
+          "SBB Pendolino 最后一列交付",
+          "Alstom",
+          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+        ],
+        [
+          "Eurocity ETR 610",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        ]
+      ],
+      "specSources": {
+        "cars": [
+          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+        ],
+        "speed_operating": [
+          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+        ],
+        "seats": [
+          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+        ],
+        "braking_system": [
+          "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+        ],
+        "control_system": [
+          "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+        ],
+        "facilities": [
+          "https://www.trenitalia.com/it/eurocity/etr-610.html",
+          "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+        ],
+        "accessibility": [
+          "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        ],
+        "seat_classes": [
+          "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        ]
+      },
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+          "ETR 610 新潘多利诺跨国摆式动车组：瑞士 Salgesch，SBB 配置",
+          "Kabelleger / David Gubler",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "https://commons.wikimedia.org/wiki/File:SBB_ETR_610_Salgesch.jpg",
+          "2011-08-20",
+          "exterior"
+        ]
+      ],
+      "rel": [
+        "it-etr-600"
+      ]
+    },
+    {
+      "s": "it-etr-675",
+      "c": "ETR 675",
+      "n": "ETR 675 Italo EVO 高速动车组",
+      "e": "ETR 675 Italo EVO High-Speed Train",
+      "cat": "high-speed-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "7 辆固定编组",
+      "iy": 2017,
+      "pf": null,
+      "up": "2026-10-31",
+      "sm": "阿尔斯通制造的意大利 Italo 高速动车组，7 辆编组，运营速度最高 250 km/h。",
+      "ov": "ETR 675 为 Italo 的 EVO 高速动车组，采用阿尔斯通 Avelia Pendolino 产品系列。它与同一运营商的 AGV 575 分别建档，也不与 Trenitalia 的 ETR 600 或 ETR 610 混为同一型号。官方车队资料列出 7 辆编组、187 米、472 座和最高运营速度 250 km/h。",
+      "dv": "2015 年首批采购合同后，Italo 扩大 EVO 车队；运营商称其自 2017 年 12 月起加入 AGV 车队。2018 年制造商追加订单公告给出约 480 人的规划定员，现行运营商车队页面列为 472 座，本条采用现行布局。",
+      "ft": "配有轮椅席位及无障碍卫生间。制造商说明采用分布式牵引并在制动时回收能量。",
+      "rl": "同属 Italo 车队的 AGV 575 与 ETR 675 采用不同车辆平台，分别建档。",
+      "fam": "Avelia Pendolino",
+      "sr": "it-etr-675",
+      "ct": [
+        [
+          "IT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "alstom",
+          "Alstom",
+          "Alstom",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "italo-ntv",
+          2017
+        ]
+      ],
+      "al": [
+        "Italo EVO",
+        "ETR675"
+      ],
+      "sp": {
+        "cars": [
+          7
+        ],
+        "formation": [
+          "7 辆固定编组"
+        ],
+        "length_mm": [
+          187000
+        ],
+        "seats": [
+          472
+        ],
+        "speed_operating": [
+          250
+        ],
+        "accessibility": [
+          "3 号车设 2 个轮椅席位"
+        ],
+        "braking_system": [
+          "再生制动（制造商说明，其他制动形式本次未核实）"
+        ],
+        "transmission": [
+          "动力分散式牵引"
+        ]
+      },
+      "specSources": {
+        "cars": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "formation": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "length_mm": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "seats": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "speed_operating": [
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        "accessibility": [
+          "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+        ],
+        "braking_system": [
+          "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+        ],
+        "transmission": [
+          "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+        ]
+      },
+      "sc": [
+        [
+          "Italo AGV and EVO fleet",
+          "Italo",
+          "https://www.italotreno.com/en/the-train/italo-evo"
+        ],
+        [
+          "Alstom e Italo firmano accordo per ulteriori 5 treni EVO",
+          "Alstom",
+          "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+        ],
+        [
+          "Assistance for passengers with reduced mobility",
+          "Italo",
+          "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+        ],
+        [
+          "Licensed exterior photograph",
+          "Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File:Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg"
+        ]
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+          "ETR 675.04 Italo EVO，佛罗伦萨 Rovezzano 站",
+          "Moliva",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://commons.wikimedia.org/wiki/File:Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+          "2026-04-11",
+          "exterior"
+        ]
+      ],
+      "rel": []
     }
-  ],
-  "families": [
-    {
-      "s": "cr400af",
-      "n": "CR400AF 系列",
-      "e": "CR400AF Series",
-      "cn": "中国",
-      "cat": "高速动车组",
-      "sm": "中国标准动车组 CR400 系列中由中车四方研制的分支，含 8 辆、16 辆与 17 辆三种编组。",
-      "hi": "2012 年起研制，2017 年以「复兴号」品牌投入京沪高铁运营。此后为适应不同客流与站台长度，派生出 16 辆编组的 CR400AF-A 与 17 辆编组的 CR400AF-B。",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/500px-20240616_CR400AF-1015%40G6534.jpg",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20240616_CR400AF-1015%40G6534.jpg/1280px-20240616_CR400AF-1015%40G6534.jpg",
-      "ms": [
-        "cr400af",
-        "cr400af-a",
-        "cr400af-b"
-      ],
-      "ft": true
-    },
-    {
-      "s": "coach-25",
-      "n": "25 型客车系列",
-      "e": "Type 25 Coach Series",
-      "cn": "中国",
-      "cat": "铁路客车",
-      "sm": "中国铁路数量最多的客车系列，按构造速度与配置分为 25B、25G、25K、25T 等子型。",
-      "hi": "",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
-      "ms": [
-        "25g",
-        "25k",
-        "25t"
-      ],
-      "ft": true
-    },
-    {
-      "s": "ice",
-      "n": "ICE 城际特快系列",
-      "e": "ICE Series",
-      "cn": "德国",
-      "cat": "高速动车组",
-      "sm": "德国铁路的高速客运列车系列，自 1991 年首代 ICE 投入运营，已发展出 ICE 1 至 ICE 4 以及摆式、柴电等分支。",
-      "hi": "1980 年代以 Intercity Experimental 试验车验证高速技术，1991 年 ICE 1 随新建高速线投入运营。此后陆续推出 ICE 2、ICE 3、ICE T、ICE TD 与 ICE 4。",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/500px-An_afternoon_at_Furth_%2849277378102%29.jpg",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/An_afternoon_at_Furth_%2849277378102%29.jpg/1280px-An_afternoon_at_Furth_%2849277378102%29.jpg",
-      "ms": [
-        "ice-1",
-        "ice-2",
-        "ice-3",
-        "ice-3-velaro-d",
-        "ice-t",
-        "ice-4",
-        "ice-td"
-      ],
-      "ft": true
-    },
-    {
-      "s": "traxx",
-      "n": "TRAXX 机车系列",
-      "e": "TRAXX Locomotive Series",
-      "cn": "德国",
-      "cat": "电力机车",
-      "sm": "庞巴迪（今阿尔斯通）的模块化机车平台，德国铁路以 BR 185、BR 187 等型号运用。",
-      "hi": "",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/500px-20250703_DB_Cargo_185118.jpg",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20250703_DB_Cargo_185118.jpg/1280px-20250703_DB_Cargo_185118.jpg",
-      "ms": [
-        "br-185",
-        "br-187"
-      ],
-      "ft": false
-    },
-    {
-      "s": "lint",
-      "n": "LINT 动车组系列",
-      "e": "LINT Multiple Unit Series",
-      "cn": "德国",
-      "cat": "普通动车组",
-      "sm": "阿尔斯通的柴油动车组平台，按编组长度分为 LINT 54（BR 620）与 LINT 81（BR 622）。",
-      "hi": "",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/500px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/1280px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
-      "ms": [
-        "br-620",
-        "br-622"
-      ],
-      "ft": false
-    }
-  ],
-  "legacySeries": {
-    "cr400af": [
-      "cr400af",
-      "cr400af-a",
-      "cr400af-b"
-    ],
-    "coach-25": [
-      "25g",
-      "25k",
-      "25t"
-    ],
-    "ice": [
-      "ice-1",
-      "ice-2",
-      "ice-3",
-      "ice-3-velaro-d",
-      "ice-t",
-      "ice-4",
-      "ice-td"
-    ],
-    "traxx": [
-      "br-185",
-      "br-187"
-    ],
-    "lint": [
-      "br-620",
-      "br-622"
-    ]
-  }
+  ]
 }

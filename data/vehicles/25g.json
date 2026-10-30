@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "25g",
+    "c": "25G",
+    "n": "25G 型铁路客车",
+    "e": "Type 25G Passenger Coach",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆（按编组连挂运用）",
+    "iy": 1992,
+    "pf": null,
+    "sm": "25 型客车的改进型，最高运行速度 120 km/h，长期承担中国铁路普速客运任务。",
+    "ov": "25G 型客车是 25 型客车系列的改进型，采用 25.5 m 车体，涵盖硬座、硬卧、软卧、餐车等多种车种。",
+    "dv": "20 世纪 90 年代初在 25A 型基础上发展，1992 年前后开始批量生产，随铁路提速与运能扩张大量装备全路。2000 年代后逐步被 25T 型与动车组替代部分运用场景，但仍是普速列车的主要车种。",
+    "ft": "车体长 25.5 m、宽 3.105 m，采用 209 和 206 系列转向架，配置踏面或盘式制动；车内按车种配置硬座、硬卧、软卧或餐车。",
+    "rl": "属 25 型客车系列，与 25B（非空调/低成本）、25K（140 km/h）、25T（160 km/h）并列。",
+    "fam": "25 型铁路客车",
+    "sr": "25g",
+    "up": "2026-10-28T14:29:59.925Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-puzhen",
+        "中车南京浦镇车辆有限公司",
+        "中车浦镇",
+        "主要生产单位"
+      ],
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "主要生产单位"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "主要生产单位"
+      ],
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主要生产单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1992
+      ]
+    ],
+    "al": [
+      "25G",
+      "25g",
+      "YZ25G",
+      "绿皮车",
+      "25型客车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单辆（按编组连挂运用）"
+      ],
+      "bogie": [
+        "209G / 209T / 206G / 206P / 209P"
+      ],
+      "length_mm": [
+        25500
+      ],
+      "width_mm": [
+        3105
+      ],
+      "height_mm": [
+        4433
+      ],
+      "mass_t": [
+        45
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        120
+      ],
+      "braking_system": [
+        "踏面制动／盘式制动"
+      ],
+      "seats": [
+        "硬座 106–118／软座 72／硬卧 57–66／软卧 30–36"
+      ],
+      "seat_classes": [
+        "硬座、硬卧、软卧、餐车等"
+      ],
+      "interior": [
+        "按车种分为硬座车、硬卧车、软卧车、餐车、行李车等"
+      ],
+      "accessibility": [
+        "原设计无无障碍设施，部分改造车增设"
+      ],
+      "facilities": [
+        "燃煤或电热采暖、部分车设空调"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+        "YZ25G 硬座车：K4151列车的硬座车",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+        "2023-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/6063%E5%9C%A8%E8%99%9E%E5%85%B3%E7%AB%99%E4%BC%9A%E8%AE%A96064.jpg/1280px-6063%E5%9C%A8%E8%99%9E%E5%85%B3%E7%AB%99%E4%BC%9A%E8%AE%A96064.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/6063%E5%9C%A8%E8%99%9E%E5%85%B3%E7%AB%99%E4%BC%9A%E8%AE%A96064.jpg/500px-6063%E5%9C%A8%E8%99%9E%E5%85%B3%E7%AB%99%E4%BC%9A%E8%AE%A96064.jpg",
+        "YZ25G 硬座车：6063在虞关站会让6064",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:6063%E5%9C%A8%E8%99%9E%E5%85%B3%E7%AB%99%E4%BC%9A%E8%AE%A96064.jpg",
+        "2023-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/KD25G_998608_at_Shuinanzhuang_%2820250709084330%29.jpg/1280px-KD25G_998608_at_Shuinanzhuang_%2820250709084330%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/KD25G_998608_at_Shuinanzhuang_%2820250709084330%29.jpg/500px-KD25G_998608_at_Shuinanzhuang_%2820250709084330%29.jpg",
+        "YZ25G 硬座车：KD25G 998608 at Shuinanzhuang (20250709084330)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:KD25G_998608_at_Shuinanzhuang_(20250709084330).jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/201605_Windows_of_K79.jpg/1280px-201605_Windows_of_K79.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/201605_Windows_of_K79.jpg/500px-201605_Windows_of_K79.jpg",
+        "YZ25G 硬座车：201605 Windows of K79",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201605_Windows_of_K79.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/K79_80_in_201605.jpg/1280px-K79_80_in_201605.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/K79_80_in_201605.jpg/500px-K79_80_in_201605.jpg",
+        "YZ25G 硬座车：K79 80 in 201605",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:K79_80_in_201605.jpg",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Y701%40JiaxingStation_20210714.jpg/1280px-Y701%40JiaxingStation_20210714.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Y701%40JiaxingStation_20210714.jpg/500px-Y701%40JiaxingStation_20210714.jpg",
+        "YZ25G 硬座车：Y701@JiaxingStation 20210714",
+        "Logojackmowo",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Y701@JiaxingStation_20210714.jpg",
+        "2021-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/201705_YZ25G-348620_from_K1561_at_Lujiang_Station.jpg/1280px-201705_YZ25G-348620_from_K1561_at_Lujiang_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/201705_YZ25G-348620_from_K1561_at_Lujiang_Station.jpg/500px-201705_YZ25G-348620_from_K1561_at_Lujiang_Station.jpg",
+        "YZ25G 硬座车：201705 YZ25G-348620 from K1561 at Lujiang Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_YZ25G-348620_from_K1561_at_Lujiang_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/201705_YZ25G-348620_at_Taihu_Station.jpg/1280px-201705_YZ25G-348620_at_Taihu_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/201705_YZ25G-348620_at_Taihu_Station.jpg/500px-201705_YZ25G-348620_at_Taihu_Station.jpg",
+        "YZ25G 硬座车：201705 YZ25G-348620 at Taihu Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_YZ25G-348620_at_Taihu_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/K282_at_Shanghai_Railway_Station.jpg/1280px-K282_at_Shanghai_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/K282_at_Shanghai_Railway_Station.jpg/500px-K282_at_Shanghai_Railway_Station.jpg",
+        "YZ25G 硬座车：K282 at Shanghai Railway Station",
+        "Antigng",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:K282_at_Shanghai_Railway_Station.jpg",
+        "2018-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/201604_Hejiu_25G_at_Guangxinlu_Coach_Depot.JPG/1280px-201604_Hejiu_25G_at_Guangxinlu_Coach_Depot.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/201604_Hejiu_25G_at_Guangxinlu_Coach_Depot.JPG/500px-201604_Hejiu_25G_at_Guangxinlu_Coach_Depot.JPG",
+        "YZ25G 硬座车：201604 Hejiu 25G at Guangxinlu Coach Depot",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_Hejiu_25G_at_Guangxinlu_Coach_Depot.JPG",
+        "2016-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《铁道车辆》期刊",
+        "中车四方车辆研究所",
+        ""
+      ],
+      [
+        "国家铁路局铁路技术标准（TB/T 系列）",
+        "国家铁路局",
+        ""
+      ],
+      [
+        "车型技术资料",
+        "中车长客",
+        "https://www.crrcgc.cc/cccl/2017-11/08/article_F4560A3ED74948ED92359E3F4A094DF3.html"
+      ]
+    ],
+    "rel": [
+      "25k",
+      "25t"
+    ]
+  },
+  "series": {
+    "s": "25g",
+    "n": "25G 型铁路客车",
+    "e": "Type 25G Passenger Coach",
+    "cn": "中国",
+    "cat": "铁路客车",
+    "sm": "25 型客车的改进型，最高运行速度 120 km/h，长期承担中国铁路普速客运任务。",
+    "hi": "20 世纪 90 年代初在 25A 型基础上发展，1992 年前后开始批量生产，随铁路提速与运能扩张大量装备全路。2000 年代后逐步被 25T 型与动车组替代部分运用场景，但仍是普速列车的主要车种。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
+    "ms": [
+      "25g"
+    ],
+    "ft": true,
+    "family": "coach-25",
+    "familyNames": [
+      "25 型客车系列",
+      "Type 25 Coach Series"
+    ]
+  }
+}

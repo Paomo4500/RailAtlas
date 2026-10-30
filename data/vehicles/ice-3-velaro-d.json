@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-3-velaro-d",
+    "c": "BR 407",
+    "n": "ICE 3 Velaro D 动车组",
+    "e": "ICE 3 Velaro D",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 节编组（4 动 4 拖）",
+    "iy": 2013,
+    "pf": null,
+    "sm": "Velaro 平台为德国铁路研制的多系统版本，最高运营速度 320 km/h，可运行至法国、比利时与荷兰。",
+    "ov": "BR 407 是西门子 Velaro 平台面向德国铁路的版本，车体断面与 ICE 3 相近但重新设计了前端与设备布置，满足法国、比利时、荷兰等国的信号与供电要求，用于接替早期的多系统车型。",
+    "dv": "2010 年起制造，2013 年投入运营。该版本在 Velaro 家族中首次采用符合欧洲互联互通规范（TSI）的 ETCS 车载设备，并针对跨境运用配置了多套列控与受电系统。",
+    "ft": "整列功率 8,000 kW，最高 320 km/h。车内设一等座、二等座与餐吧，配备无障碍卫生间、轮椅区与车载信息服务；车体气密性针对隧道交会压力波加强。",
+    "rl": "属 Velaro 平台，与 ICE 3（BR 403）为同代技术，跨境运用能力更强；后续发展为 Velaro Novo 等型号。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-3-velaro-d",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        2013
+      ]
+    ],
+    "al": [
+      "Velaro D",
+      "BR 407",
+      "ICE 3 Velaro"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "6 辆中间车 + 2 辆端车"
+      ],
+      "cars": [
+        8
+      ],
+      "speed_design": [
+        320
+      ],
+      "speed_operating": [
+        320
+      ],
+      "power_total": [
+        8000
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz；DC 1.5 kV；DC 3 kV"
+      ],
+      "current_collection": [
+        "受电弓受流（多制式）"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动、涡流制动、空气制动"
+      ],
+      "control_system": [
+        "ETCS Level 2（兼容 LZB、PZB 及法国、比利时、荷兰制式）"
+      ],
+      "seats": [
+        444
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐吧"
+      ],
+      "length_mm": [
+        201000
+      ],
+      "mass_t": [
+        454
+      ],
+      "accessibility": [
+        "两侧轮椅升降机、宽通道、盲文指引及座位编号"
+      ],
+      "width_mm": [
+        2950
+      ],
+      "axle_load_t": [
+        17
+      ],
+      "bogie": [
+        "Siemens SF500"
+      ],
+      "wheel_diameter": [
+        "920（新轮）／830（磨耗）"
+      ],
+      "axle_arrangement": [
+        "Bo′Bo′+2′2′+Bo′Bo′+2′2′+2′2′+Bo′Bo′+2′2′+Bo′Bo′"
+      ],
+      "safety_system": [
+        "ETCS、PZB、LZB、KVB、TVM、Crocodile、ATBL2"
+      ],
+      "interior": [
+        "模块化客室，设行李架及对坐座位"
+      ],
+      "facilities": [
+        "空调、餐饮区、旅客信息显示屏"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg/1280px-Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg/500px-Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg",
+        "Dortmund Scharnhorst Bahnhof (48774351076)",
+        "Kevin Prince",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Dortmund_Scharnhorst_Bahnhof_(48774351076).jpg",
+        "2019-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Class_407_%28IMG_20220630_085559%29.jpg/1280px-Class_407_%28IMG_20220630_085559%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Class_407_%28IMG_20220630_085559%29.jpg/500px-Class_407_%28IMG_20220630_085559%29.jpg",
+        "Class 407 (IMG 20220630 085559)",
+        "Matti Blume",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Class_407_(IMG_20220630_085559).jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2025-03-05_ICE_3%2C_Paris-Est.jpg/1280px-2025-03-05_ICE_3%2C_Paris-Est.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2025-03-05_ICE_3%2C_Paris-Est.jpg/500px-2025-03-05_ICE_3%2C_Paris-Est.jpg",
+        "2025-03-05 ICE 3, Paris-Est",
+        "RAIL P ( RAIL.PHOTOGRAPHY )",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:2025-03-05_ICE_3,_Paris-Est.jpg",
+        "2025-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DBAG_Class_407_at_Paris-Est.jpg/1280px-DBAG_Class_407_at_Paris-Est.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DBAG_Class_407_at_Paris-Est.jpg/500px-DBAG_Class_407_at_Paris-Est.jpg",
+        "DBAG Class 407 at Paris-Est",
+        "Cheng-en Cheng",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:DBAG_Class_407_at_Paris-Est.jpg",
+        "2019-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/BR_407_Paris-Est.jpg/1280px-BR_407_Paris-Est.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/BR_407_Paris-Est.jpg/500px-BR_407_Paris-Est.jpg",
+        "BR 407 Paris-Est",
+        "RAIL P ( RAIL.PHOTOGRAPHY )",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:BR_407_Paris-Est.jpg",
+        "2025-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/D%C3%BCsseldorf_Rath_DB_701_omleiding_4_%2852218690252%29.jpg/1280px-D%C3%BCsseldorf_Rath_DB_701_omleiding_4_%2852218690252%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/D%C3%BCsseldorf_Rath_DB_701_omleiding_4_%2852218690252%29.jpg/500px-D%C3%BCsseldorf_Rath_DB_701_omleiding_4_%2852218690252%29.jpg",
+        "Düsseldorf Rath DB 701 omleiding 4 (52218690252)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Rath_DB_701_omleiding_4_(52218690252).jpg",
+        "2022-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/DB_Baureihe_407_-_Wartender_Zug_am_M%C3%BCnchener_Hauptbahnhof_-_09.09.2016.jpg/1280px-DB_Baureihe_407_-_Wartender_Zug_am_M%C3%BCnchener_Hauptbahnhof_-_09.09.2016.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/DB_Baureihe_407_-_Wartender_Zug_am_M%C3%BCnchener_Hauptbahnhof_-_09.09.2016.jpg/500px-DB_Baureihe_407_-_Wartender_Zug_am_M%C3%BCnchener_Hauptbahnhof_-_09.09.2016.jpg",
+        "DB Baureihe 407 - Wartender Zug am Münchener Hauptbahnhof - 09.09.2016",
+        "Zeno Heilmaier",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Baureihe_407_-_Wartender_Zug_am_M%C3%BCnchener_Hauptbahnhof_-_09.09.2016.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DB_ICEs_at_K%C3%B6ln_Hbf.jpg/1280px-DB_ICEs_at_K%C3%B6ln_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DB_ICEs_at_K%C3%B6ln_Hbf.jpg/500px-DB_ICEs_at_K%C3%B6ln_Hbf.jpg",
+        "DB ICEs at Köln Hbf",
+        "User:Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:DB_ICEs_at_K%C3%B6ln_Hbf.jpg",
+        "2018",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ICE_-_Gare_de_Paris-Est_-_2019-05-17_-_patrick_janicek.jpg/1280px-ICE_-_Gare_de_Paris-Est_-_2019-05-17_-_patrick_janicek.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ICE_-_Gare_de_Paris-Est_-_2019-05-17_-_patrick_janicek.jpg/500px-ICE_-_Gare_de_Paris-Est_-_2019-05-17_-_patrick_janicek.jpg",
+        "ICE - Gare de Paris-Est - 2019-05-17 - patrick janicek",
+        "patrick janicek",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:ICE_-_Gare_de_Paris-Est_-_2019-05-17_-_patrick_janicek.jpg",
+        "2019",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/DB-Baureihe_407_%282%29.JPG/1280px-DB-Baureihe_407_%282%29.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/DB-Baureihe_407_%282%29.JPG/500px-DB-Baureihe_407_%282%29.JPG",
+        "DB-Baureihe 407 (2)",
+        "Wiki05",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:DB-Baureihe_407_(2).JPG",
+        "2012-07",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Siemens Mobility：ICE 高速列车产品资料",
+        "Siemens Mobility GmbH",
+        "https://www.mobility.siemens.com/global/en/portfolio/rail/rolling-stock/high-speed-trains.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "DB Fernverkehr",
+        "https://www.bahn.de/service/ueber-uns/zugtypen/ice-3"
+      ],
+      [
+        "高速列车车型参数汇总",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "MoComp SF500 转向架数据表",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:b72ddc5a-fa09-4b3a-8f17-0159e25e8f62/mobility-datasheet-bogies-sf500-en.pdf"
+      ],
+      [
+        "Velaro D BR 407 技术数据表",
+        "Siemens AG",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:15bce39e-2f88-4547-9a2b-d202ccb3aa29/factsheet-velaro-hochgeschwindigkeitszuege-d.pdf"
+      ],
+      [
+        "Velaro D 技术事实表",
+        "Siemens AG",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:f87cebe5-71ab-4224-985d-baa30a934ff0/factsheet-velaro-d-de.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-t",
+      "ice-4",
+      "ice-td"
+    ]
+  },
+  "series": {
+    "s": "ice-3-velaro-d",
+    "n": "ICE 3 Velaro D 动车组",
+    "e": "ICE 3 Velaro D",
+    "cn": "德国",
+    "cat": "高速动车组",
+    "sm": "Velaro 平台为德国铁路研制的多系统版本，最高运营速度 320 km/h，可运行至法国、比利时与荷兰。",
+    "hi": "2010 年起制造，2013 年投入运营。该版本在 Velaro 家族中首次采用符合欧洲互联互通规范（TSI）的 ETCS 车载设备，并针对跨境运用配置了多套列控与受电系统。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg/500px-Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg/1280px-Dortmund_Scharnhorst_Bahnhof_%2848774351076%29.jpg",
+    "ms": [
+      "ice-3-velaro-d"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

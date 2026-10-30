@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ss9",
+    "c": "SS9",
+    "n": "韶山 SS9 型电力机车",
+    "e": "SS9 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节六轴（Co-Co）",
+    "iy": 2001,
+    "pf": null,
+    "sm": "韶山系列准高速客运电力机车，最高运营速度 170 km/h，是第五次大提速时期 160 km/h 级旅客列车的主要牵引机型。",
+    "ov": "SS9 型电力机车由中车株洲研制，单节六轴 Co-Co，持续功率 4,800 kW，最高速度 170 km/h，用于干线准高速旅客列车牵引。",
+    "dv": "20 世纪 90 年代末在 SS8 基础上研制，采用相控整流交—直流传动，2001 年前后批量投入运用，主要配属京沪、京广等干线。后续发展出 SS9G 改进型，换装新型转向架与车体。",
+    "ft": "采用三轴转向架、轮对空心轴六连杆弹性传动和架悬式脉流牵引电机，配备电阻制动、空气制动及 DC 600 V 列车供电系统。",
+    "rl": "属韶山系列客运电力机车，上承 SS8，下接 SS9G 改进型；在和谐型客运电力机车（HXD1D、HXD3D）普及后逐步转向次要运用。",
+    "fam": "韶山 SS9 型电力机车",
+    "sr": "ss9",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2001
+      ]
+    ],
+    "al": [
+      "韶山",
+      "SS9",
+      "ss9",
+      "韶山9",
+      "SS9G"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴"
+      ],
+      "axle_arrangement": [
+        "Co-Co"
+      ],
+      "length_mm": [
+        22216
+      ],
+      "mass_t": [
+        126
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        170
+      ],
+      "speed_operating": [
+        170
+      ],
+      "power_total": [
+        4800
+      ],
+      "tractive_effort_start": [
+        280
+      ],
+      "tractive_effort_cont": [
+        169
+      ],
+      "braking_system": [
+        "电阻制动、空气制动、电空联合制动"
+      ],
+      "transmission": [
+        "交—直流电传动（相控整流）"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "6 台 900 kW 脉流牵引电动机"
+      ],
+      "converter": [
+        "三段不等分半控桥整流装置"
+      ],
+      "control_system": [
+        "LKJ2000"
+      ],
+      "safety_system": [
+        "机车信号、列车运行监控装置"
+      ],
+      "train_supply": [
+        "DC 600 V，2 × 400 kW"
+      ],
+      "bogie": [
+        "三轴转向架，牵引电机架承式全悬挂、轮对空心轴六连杆传动"
+      ],
+      "power_unit": [
+        4800
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg/1280px-SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg/500px-SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg",
+        "SS9-0004于沈阳站内",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100259%29.jpg/1280px-HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100259%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100259%29.jpg/500px-HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100259%29.jpg",
+        "HXD1D 0679 and SS9G 0168 with 0T109@BJI (20260109100259)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1D_0679_and_SS9G_0168_with_0T109@BJI_(20260109100259).jpg",
+        "2026-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/201604_T110_and_Z%CC%9F99_at_Shanghai_Railway_Station.JPG/1280px-201604_T110_and_Z%CC%9F99_at_Shanghai_Railway_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/201604_T110_and_Z%CC%9F99_at_Shanghai_Railway_Station.JPG/500px-201604_T110_and_Z%CC%9F99_at_Shanghai_Railway_Station.JPG",
+        "201604 T110 and Z̟99 at Shanghai Railway Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_T110_and_Z%CC%9F99_at_Shanghai_Railway_Station.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/SS9-0007_Hauls_K849_at_Nanjingdong_Railway_Station.jpg/1280px-SS9-0007_Hauls_K849_at_Nanjingdong_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/SS9-0007_Hauls_K849_at_Nanjingdong_Railway_Station.jpg/500px-SS9-0007_Hauls_K849_at_Nanjingdong_Railway_Station.jpg",
+        "SS9-0007 Hauls K849 at Nanjingdong Railway Station",
+        "DKMcLaren",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:SS9-0007_Hauls_K849_at_Nanjingdong_Railway_Station.jpg",
+        "2017-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/SS9-0008_Hauls_X101_at_Nanjingdong_Railway_Station.jpg/1280px-SS9-0008_Hauls_X101_at_Nanjingdong_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/SS9-0008_Hauls_X101_at_Nanjingdong_Railway_Station.jpg/500px-SS9-0008_Hauls_X101_at_Nanjingdong_Railway_Station.jpg",
+        "SS9-0008 Hauls X101 at Nanjingdong Railway Station",
+        "DKMcLaren",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:SS9-0008_Hauls_X101_at_Nanjingdong_Railway_Station.jpg",
+        "2017-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100301%29.jpg/1280px-HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100301%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100301%29.jpg/500px-HXD1D_0679_and_SS9G_0168_with_0T109%40BJI_%2820260109100301%29.jpg",
+        "HXD1D 0679 and SS9G 0168 with 0T109@BJI (20260109100301)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1D_0679_and_SS9G_0168_with_0T109@BJI_(20260109100301).jpg",
+        "2026-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1462_%40_Mingguang_Station.jpg/1280px-1462_%40_Mingguang_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1462_%40_Mingguang_Station.jpg/500px-1462_%40_Mingguang_Station.jpg",
+        "1462 @ Mingguang Station",
+        "DKMcLaren",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:1462_@_Mingguang_Station.jpg",
+        "2018-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/China_Rail_Shaoshan_SS9G_Electric_Locomotive_-_24874705973.jpg/1280px-China_Rail_Shaoshan_SS9G_Electric_Locomotive_-_24874705973.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/China_Rail_Shaoshan_SS9G_Electric_Locomotive_-_24874705973.jpg/500px-China_Rail_Shaoshan_SS9G_Electric_Locomotive_-_24874705973.jpg",
+        "China Rail Shaoshan SS9G Electric Locomotive - 24874705973",
+        "Gary Lee Todd, Ph.D.",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:China_Rail_Shaoshan_SS9G_Electric_Locomotive_-_24874705973.jpg",
+        "2016-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/201606_K7752_with_SS9G_at_Beijing_Station.jpg/1280px-201606_K7752_with_SS9G_at_Beijing_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/201606_K7752_with_SS9G_at_Beijing_Station.jpg/500px-201606_K7752_with_SS9G_at_Beijing_Station.jpg",
+        "201606 K7752 with SS9G at Beijing Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_K7752_with_SS9G_at_Beijing_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/201606_Z139_waits_for_departure_at_beijing_Station.jpg/1280px-201606_Z139_waits_for_departure_at_beijing_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/201606_Z139_waits_for_departure_at_beijing_Station.jpg/500px-201606_Z139_waits_for_departure_at_beijing_Station.jpg",
+        "201606 Z139 waits for departure at beijing Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_Z139_waits_for_departure_at_beijing_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/201606_Z9_arrived_at_Hangzhou_Station.jpg/1280px-201606_Z9_arrived_at_Hangzhou_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/201606_Z9_arrived_at_Hangzhou_Station.jpg/500px-201606_Z9_arrived_at_Hangzhou_Station.jpg",
+        "201606 Z9 arrived at Hangzhou Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_Z9_arrived_at_Hangzhou_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/201607_Z10_over_the_Grand_Canal.jpg/1280px-201607_Z10_over_the_Grand_Canal.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/201607_Z10_over_the_Grand_Canal.jpg/500px-201607_Z10_over_the_Grand_Canal.jpg",
+        "201607 Z10 over the Grand Canal",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201607_Z10_over_the_Grand_Canal.jpg",
+        "2016-07",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_2D3808827A9F4A0A96F5D1D5567A0467.html"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "ss9",
+    "n": "韶山 SS9 型电力机车",
+    "e": "SS9 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "韶山系列准高速客运电力机车，最高运营速度 170 km/h，是第五次大提速时期 160 km/h 级旅客列车的主要牵引机型。",
+    "hi": "20 世纪 90 年代末在 SS8 基础上研制，采用相控整流交—直流传动，2001 年前后批量投入运用，主要配属京沪、京广等干线。后续发展出 SS9G 改进型，换装新型转向架与车体。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg/500px-SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg/1280px-SS9-0004%E4%BA%8E%E6%B2%88%E9%98%B3%E7%AB%99%E5%86%85.jpg",
+    "ms": [
+      "ss9"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,36 +1,39 @@
-# RailAtlas V0.5.4 本地源码
+# RailAtlas · 模块化本地数据工程
 
-无需 npm 或框架安装。界面、数据和交互拆分维护，再导出为一个 HTML。
+从 0.5.9 静态网站完整迁移；59 个车型文件为唯一权威车型源，保留原稳定 ID、字段、页面、590 条图片及来源。无需安装第三方包，使用 Python 3.11+ 和 Node.js 22+。
 
-- `app.js`：路由、搜索、筛选、收藏、对比与图片交互。
-- `styles.css`：主题和全部页面布局，末尾为原型共同样式。
-- `data.json`：原有 59 个独立车型与 590 条照片记录。
-- `template.html`：HTML 外壳。
-- `build.py`：生成 `dist/index.html`。
-- `check.mjs`：22 项核心逻辑校验，需要 Node.js。
+- **工作规则**：[AGENTS.md](AGENTS.md)
+- **三工作区、启动提示词、合并、发布与恢复**：[docs/WORKFLOW.md](docs/WORKFLOW.md)
+- **字段、来源、图片与扩展格式**：[docs/DATA.md](docs/DATA.md)
+- **实施结果和验收**：[docs/MIGRATION-REPORT.md](docs/MIGRATION-REPORT.md)
 
-在本目录运行：
-
-```sh
-python3 build.py
-node --check app.js
-node check.mjs
-python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
+```text
+RailAtlas/
+├── data/
+│   ├── vehicles/<stable-id>.json   # 唯一权威车型源
+│   ├── catalog.json               # 公共元数据
+│   └── vehicle.schema.json        # 编辑器结构参考
+├── config/                        # 稳定 ID/原顺序、角色分配
+├── scripts/                       # 验证、集成、恢复、本地打包
+├── tests/                         # 原数据证据和集成测试
+├── docs/
+├── app.js / styles.css / template.html
+├── data.json                      # 自动生成，不直接修改/提交
+├── dist/                          # 自动生成的网站、JSON、manifest
+├── Build.command
+├── Merge.command
+└── Sync-Agents.command
 ```
 
-浏览器访问 http://127.0.0.1:8765/。也可手动双击导出的 HTML。
-本次自动浏览器检查仅覆盖 HTTP 预览；内置浏览器禁止 file:// 导航，未验证直接双击的运行结果。
+快速使用：双击 **Merge.command → Build.command → Sync-Agents.command**。正式发布是单独流程；这些命令不会部署。
 
-照片仍从 Wikimedia 联网加载，收藏和对比保存在当前浏览器，域名、端口或文件位置变化可能对应另一份本地存储。
+```sh
+python3 scripts/database.py validate      # 只读校验
+python3 scripts/database.py aggregate     # 负责人自动汇总
+python3 build.py                          # 验证与功能测试后生成 HTML
+python3 tests/test_pipeline.py            # 一次性临时仓库完整集成测试
+```
 
-首页临时顺序在 `DISCOVER_POLICY` / `buildDiscoverOrder` 中独立维护，保留四款精选、四款每日推荐及无重复后续内容。RA-052 正式顺序尚未确认。
+`migration-check` 只用于初始迁移全量深比较，后续资料正常更新后不再预期与旧快照相同。
 
-已按 V0.4 确认的纯黑与页面结构调整，并参照聊天附带截图还原共同样式。引用没有提供最终原型源码，未完成与最终 V0.4 所有页面的逐像素比对。
-
-V0.5.2：车型数据库页已删除专业筛选，直接展示全部型号；保留搜索、排序和卡片/列表切换。探索页继续提供分类浏览。
-
-V0.5.3：探索页增加最高运营速度分类，可与国家、车辆类型组合；系列内同一个型号必须满足全部条件。速度缺失时归入未知，不使用设计速度替代。
-
-V0.5.4：59 个已有具体型号分别作为独立条目展示。ICE 各代、25G/K/T、TRAXX BR185/187、LINT81/54、CR400AF/A/B 均独立。原系列资料保存在 families，旧链接通过 legacySeries 兼容；旧系列收藏首次迁移到对应车型，新收藏使用 railatlas-favorites-v2，具体型号的对比 ID 保持不变。
-
-V0.5.4 资料补充：使用中车、DB、S-Bahn Berlin、vlexx、Alpha Trains、Akiem 与 mobil.nrw 的产品和运营资料更新参数；移除参数备注和核实状态文字。照片总数 590，保留作者、许可和原始文件链接。
+已配置 Agent C：`../RailAtlas-agents/agent-c` / `agents/frontend`，负责网站架构与前端；一键 Merge 自动包含 A、B、C。C 的源码白名单和任务提示词见 AGENTS.md 与 WORKFLOW.md。

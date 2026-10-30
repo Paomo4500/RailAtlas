@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-td",
+    "c": "BR 605",
+    "n": "ICE TD 柴油摆式动车组",
+    "e": "ICE TD Diesel Tilting Train",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "retired",
+    "fm": "4 节编组",
+    "iy": 1998,
+    "pf": null,
+    "sm": "ICE 系列的柴油摆式动车组，最高运营速度 200 km/h，用于非电气化线路，2017 年前后退出德国铁路运用。",
+    "ov": "ICE TD 是 ICE 家族中唯一的柴油动力车型，采用与 ICE T 相同的倾摆车体与内装方案，动力为车下柴油发电机组供电的牵引电机，适合非电气化干线。",
+    "dv": "1996 年起制造，1998 年投入运用，最初用于开姆尼茨—纽伦堡等非电气化线路。因运用成本与可靠性问题，逐步退出长途运用，2017 年前后由德国铁路退役，部分车辆转让给丹麦。",
+    "ft": "每节车厢下设柴油发电机组，通过牵引变流器驱动异步电机；车体倾摆角约 8°。车内配置与 ICE T 接近，设一等座、二等座与餐吧。",
+    "rl": "与 ICE T 同属摆式列车平台，动力形式不同；退役后部分车辆在丹麦继续运用。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-td",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1998
+      ]
+    ],
+    "al": [
+      "ICE TD",
+      "BR 605",
+      "ICT-D",
+      "柴油摆式列车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "4 辆动力车"
+      ],
+      "cars": [
+        4
+      ],
+      "speed_design": [
+        200
+      ],
+      "speed_operating": [
+        200
+      ],
+      "power_supply": [
+        "车载柴油发电机组"
+      ],
+      "transmission": [
+        "柴油发电 + 电力传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "LZB、PZB、ZUB"
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐吧"
+      ],
+      "length_mm": [
+        "约 106000"
+      ],
+      "width_mm": [
+        2850
+      ],
+      "axle_load_t": [
+        14.5
+      ],
+      "power_total": [
+        2240
+      ],
+      "power_unit": [
+        560
+      ],
+      "seats": [
+        195
+      ],
+      "bogie": [
+        "Siemens SF600 TDG／LDG，带主动机电式倾摆机构"
+      ],
+      "wheel_diameter": [
+        "新轮 860／磨耗轮 790"
+      ],
+      "interior": [
+        "4 辆固定编组；客室贯通分布，司机室以玻璃隔墙和玻璃门与客室分隔"
+      ],
+      "current_collection": [
+        "每辆车配独立柴油机，无外部受电装置"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2017-08-22-ICE_TD_Puttgarden-4145.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4145.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2017-08-22-ICE_TD_Puttgarden-4145.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4145.jpg",
+        "2017-08-22-ICE TD Puttgarden-4145",
+        "Superbass",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-08-22-ICE_TD_Puttgarden-4145.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2017-08-22-ICE_TD_Puttgarden-4147.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4147.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2017-08-22-ICE_TD_Puttgarden-4147.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4147.jpg",
+        "2017-08-22-ICE TD Puttgarden-4147",
+        "Superbass",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-08-22-ICE_TD_Puttgarden-4147.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2017-08-22-ICE_TD_Puttgarden-4150.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4150.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2017-08-22-ICE_TD_Puttgarden-4150.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4150.jpg",
+        "2017-08-22-ICE TD Puttgarden-4150",
+        "Superbass",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-08-22-ICE_TD_Puttgarden-4150.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2017-08-22-ICE_TD_Puttgarden-4153.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4153.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2017-08-22-ICE_TD_Puttgarden-4153.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4153.jpg",
+        "2017-08-22-ICE TD Puttgarden-4153",
+        "Superbass",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-08-22-ICE_TD_Puttgarden-4153.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Berlin_Ost_ICE_35-380_Koebenhavn-Flensburg_%2815526191579%29.jpg/1280px-Berlin_Ost_ICE_35-380_Koebenhavn-Flensburg_%2815526191579%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Berlin_Ost_ICE_35-380_Koebenhavn-Flensburg_%2815526191579%29.jpg/500px-Berlin_Ost_ICE_35-380_Koebenhavn-Flensburg_%2815526191579%29.jpg",
+        "Berlin Ost ICE 35-380 Koebenhavn-Flensburg (15526191579)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Berlin_Ost_ICE_35-380_Koebenhavn-Flensburg_(15526191579).jpg",
+        "2014-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hamburg_Dammtor_DSB_605_117_%28diesel%29_als_ICE_38_uit_Oesterport_DK_%2823961642641%29.jpg/1280px-Hamburg_Dammtor_DSB_605_117_%28diesel%29_als_ICE_38_uit_Oesterport_DK_%2823961642641%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hamburg_Dammtor_DSB_605_117_%28diesel%29_als_ICE_38_uit_Oesterport_DK_%2823961642641%29.jpg/500px-Hamburg_Dammtor_DSB_605_117_%28diesel%29_als_ICE_38_uit_Oesterport_DK_%2823961642641%29.jpg",
+        "Hamburg Dammtor DSB 605 117 (diesel) als ICE 38 uit Oesterport DK (23961642641)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Hamburg_Dammtor_DSB_605_117_(diesel)_als_ICE_38_uit_Oesterport_DK_(23961642641).jpg",
+        "2015-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/DB_Bahn_ICE_36_Train_on_the_FS_Deutschland_Ferry_%2815305725456%29.jpg/1280px-DB_Bahn_ICE_36_Train_on_the_FS_Deutschland_Ferry_%2815305725456%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/DB_Bahn_ICE_36_Train_on_the_FS_Deutschland_Ferry_%2815305725456%29.jpg/500px-DB_Bahn_ICE_36_Train_on_the_FS_Deutschland_Ferry_%2815305725456%29.jpg",
+        "DB Bahn ICE 36 Train on the FS Deutschland Ferry (15305725456)",
+        "Tony Webster from Portland, Oregon, United States",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Bahn_ICE_36_Train_on_the_FS_Deutschland_Ferry_(15305725456).jpg",
+        "2014-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2017-08-22-ICE_TD_Puttgarden-4139.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4139.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2017-08-22-ICE_TD_Puttgarden-4139.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4139.jpg",
+        "2017-08-22-ICE TD Puttgarden-4139",
+        "Superbass",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-08-22-ICE_TD_Puttgarden-4139.jpg",
+        "2017-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Erfurt_Hbf_ICE.jpg/1280px-Erfurt_Hbf_ICE.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Erfurt_Hbf_ICE.jpg/500px-Erfurt_Hbf_ICE.jpg",
+        "Erfurt Hbf ICE",
+        "Andrzej Otrębski",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Erfurt_Hbf_ICE.jpg",
+        "2018",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/I11_380_MFS_Schleswig-Holstein%2C_Ladedeck.jpg/1280px-I11_380_MFS_Schleswig-Holstein%2C_Ladedeck.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/I11_380_MFS_Schleswig-Holstein%2C_Ladedeck.jpg/500px-I11_380_MFS_Schleswig-Holstein%2C_Ladedeck.jpg",
+        "I11 380 MFS Schleswig-Holstein, Ladedeck",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:I11_380_MFS_Schleswig-Holstein,_Ladedeck.jpg",
+        "2013-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "高速列车车型参数汇总",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+        "Siemens Transportation Systems Graz",
+        "https://studylib.net/doc/25572395/bogies-catalog-de"
+      ],
+      [
+        "Einsatzmerkblatt Baureihe 605",
+        "Deutsche Bahn Systemtechnik",
+        "https://www.deutschebahn.com/resource/blob/12723800/df13f327c50205003d19a3919e19cff2/DB-605______04-2006-data.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-2",
+      "ice-3",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-4"
+    ]
+  },
+  "series": {
+    "s": "ice-td",
+    "n": "ICE TD 柴油摆式动车组",
+    "e": "ICE TD Diesel Tilting Train",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "ICE 系列的柴油摆式动车组，最高运营速度 200 km/h，用于非电气化线路，2017 年前后退出德国铁路运用。",
+    "hi": "1996 年起制造，1998 年投入运用，最初用于开姆尼茨—纽伦堡等非电气化线路。因运用成本与可靠性问题，逐步退出长途运用，2017 年前后由德国铁路退役，部分车辆转让给丹麦。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2017-08-22-ICE_TD_Puttgarden-4145.jpg/500px-2017-08-22-ICE_TD_Puttgarden-4145.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2017-08-22-ICE_TD_Puttgarden-4145.jpg/1280px-2017-08-22-ICE_TD_Puttgarden-4145.jpg",
+    "ms": [
+      "ice-td"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "03b14feaae23e5ddfff04eb267ae9463907e88fb",
+  "allOriginalFieldsAndTypesEqual": true,
+  "originalIdsPreserved": true,
+  "originalArrayOrdersPreserved": true,
+  "originalDigest": "2f78bb9bf0fb041807711f7ff5c077fc26a4ea00ff35ff184343594f6e0592ba",
+  "newDigest": "2f78bb9bf0fb041807711f7ff5c077fc26a4ea00ff35ff184343594f6e0592ba",
+  "counts": {
+    "models": 59,
+    "series": 59,
+    "photos": 590,
+    "sources": 279,
+    "parameters": 1210
+  },
+  "originalDirectoryUnchanged": true,
+  "backupFilesVerified": 195,
+  "backupArchiveSha256": "a0a3484eea9cd84826e364568f55009f48b22dc2aab2f40dd8a85a569a4eff1f",
+  "uiSourceSha256": {
+    "app.js": "0f99b8eb2cde654195b2184d16372f47973314b242630404e9a6b0206c17bb51",
+    "styles.css": "04cb72deb225c38da212670022cbe0168494abe0efc0f6220cd3631475969d71"
+  },
+  "integrationTests": 21,
+  "originalLogicChecks": 22,
+  "extendedLogicGroups": 12
+}

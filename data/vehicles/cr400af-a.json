@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cr400af-a",
+    "c": "CR400AF-A",
+    "n": "复兴号 CR400AF-A 型动车组",
+    "e": "CR400AF-A Fuxing EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆编组（8 动 8 拖）",
+    "iy": 2018,
+    "pf": null,
+    "sm": "CR400AF 的 16 辆编组长编组版本，用于京沪高铁等大客流干线，定员约 1,193 人。",
+    "ov": "CR400AF-A 是 CR400AF 的 16 辆编组版本，由 8 节动车与 8 节拖车组成，在保持 350 km/h 运营速度的同时提高整列定员，主要投入京沪高铁等繁忙干线。",
+    "dv": "2018 年起投入运营，是复兴号长编组化的第一批车型。此后又发展出 17 辆编组的 CR400AF-B，以适应更长站台与更高客流。",
+    "ft": "沿用 CR400AF 的铝合金车体、牵引变流器与网络控制系统，增设一等座车与餐车配置；全列覆盖车载 WiFi 与充电插座。",
+    "rl": "与 CR400AF（8 辆）、CR400AF-B（17 辆）同属 CR400AF 系列，仅编组长度不同。",
+    "fam": "复兴号 CR400 系列",
+    "sr": "cr400af-a",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2018
+      ]
+    ],
+    "al": [
+      "CR400AF-A",
+      "复兴号长编组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆编组（8 动 8 拖）"
+      ],
+      "cars": [
+        16
+      ],
+      "speed_design": [
+        350
+      ],
+      "speed_operating": [
+        350
+      ],
+      "seats": [
+        1193
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "width_mm": [
+        3360
+      ],
+      "axle_load_t": [
+        "≤17"
+      ],
+      "length_mm": [
+        414150
+      ],
+      "power_total": [
+        19500
+      ],
+      "control_system": [
+        "CTCS-3"
+      ],
+      "seat_classes": [
+        "商务座、一等座、二等座"
+      ],
+      "axle_arrangement": [
+        "动车：Bo′Bo′／拖车：2′2′"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg/1280px-201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg/1280px-201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "201812 CR400AF-A as G1305 enters into Jinhua Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg",
+        "2018-12-31",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050917102785945.html"
+      ],
+      [
+        "车型技术资料",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ]
+    ],
+    "rel": [
+      "cr400af",
+      "cr400af-b",
+      "cr400bf"
+    ]
+  },
+  "series": {
+    "s": "cr400af-a",
+    "n": "复兴号 CR400AF-A 型动车组",
+    "e": "CR400AF-A Fuxing EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "CR400AF 的 16 辆编组长编组版本，用于京沪高铁等大客流干线，定员约 1,193 人。",
+    "hi": "2018 年起投入运营，是复兴号长编组化的第一批车型。此后又发展出 17 辆编组的 CR400AF-B，以适应更长站台与更高客流。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg/1280px-201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg/1280px-201812_CR400AF-A_as_G1305_enters_into_Jinhua_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ms": [
+      "cr400af-a"
+    ],
+    "ft": false,
+    "family": "cr400af",
+    "familyNames": [
+      "CR400AF 系列",
+      "CR400AF Series"
+    ]
+  }
+}

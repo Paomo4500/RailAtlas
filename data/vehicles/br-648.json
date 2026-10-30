@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-648",
+    "c": "BR 648",
+    "n": "BR 648 型区域动车组（LINT 41）",
+    "e": "DB Class 648 LINT 41",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "2 节编组",
+    "iy": 2000,
+    "pf": null,
+    "sm": "阿尔斯通 LINT 41 平台的柴油动车组，最高运营速度 120 km/h，广泛用于非电气化支线。",
+    "ov": "BR 648 是阿尔斯通 LINT 41 平台的柴油动车组，2 节编组，采用轻量化车体与低地板入口，主要用于非电气化支线的 RB 运输。",
+    "dv": "2000 年起交付并投入运用，是德国区域运输改革后数量最多的柴油动车组之一，配属多个 DB Regio 网络。",
+    "ft": "采用柴油液力传动，具备低地板入口、无障碍卫生间与多用途区域。",
+    "rl": "与 BR 620/622 同属 LINT 平台的不同代际；接替 BR 628 等老式车型。",
+    "fam": "德国区域动车组",
+    "sr": "br-648",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2000
+      ]
+    ],
+    "al": [
+      "BR 648",
+      "LINT 41",
+      "648 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 节编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油液力传动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "约 60% 低地板，设轮椅坡道、自动缝隙搭桥、无障碍卫生间及触觉图标"
+      ],
+      "axle_arrangement": [
+        "B′2′B′"
+      ],
+      "length_mm": [
+        41810
+      ],
+      "width_mm": [
+        2750
+      ],
+      "mass_t": [
+        63.5
+      ],
+      "axle_load_t": [
+        18
+      ],
+      "seats": [
+        "DB Regio Schleswig-Holstein 2007 订购车：126"
+      ],
+      "power_total": [
+        "DB Regio Schleswig-Holstein 2007 订购车：670"
+      ],
+      "facilities": [
+        "客室与司机室空调、供暖通风、旅客信息系统、多用途区域"
+      ],
+      "interior": [
+        "低地板客室、轮椅和自行车区域"
+      ],
+      "power_unit": [
+        "DB Regio Schleswig-Holstein 2007 订购车：335／辆"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/An_afternoon_at_Furth_%2849277175856%29.jpg/1280px-An_afternoon_at_Furth_%2849277175856%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/An_afternoon_at_Furth_%2849277175856%29.jpg/400px-An_afternoon_at_Furth_%2849277175856%29.jpg",
+        "An afternoon at Furth (49277175856)",
+        "Kevin Prince",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:An_afternoon_at_Furth_(49277175856).jpg",
+        "2019-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/04.02.22_N%C3%BCrnberg_Hbf_648320_%2851865753926%29.jpg/1280px-04.02.22_N%C3%BCrnberg_Hbf_648320_%2851865753926%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/04.02.22_N%C3%BCrnberg_Hbf_648320_%2851865753926%29.jpg/400px-04.02.22_N%C3%BCrnberg_Hbf_648320_%2851865753926%29.jpg",
+        "04.02.22 Nürnberg Hbf 648320 (51865753926)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:04.02.22_N%C3%BCrnberg_Hbf_648320_(51865753926).jpg",
+        "2022-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/28.10.23_Cadolzburg_648313_%2853302638560%29.jpg/1280px-28.10.23_Cadolzburg_648313_%2853302638560%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/28.10.23_Cadolzburg_648313_%2853302638560%29.jpg/400px-28.10.23_Cadolzburg_648313_%2853302638560%29.jpg",
+        "28.10.23 Cadolzburg 648313 (53302638560)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:28.10.23_Cadolzburg_648313_(53302638560).jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2020_Bahnhof_Herdecke_3.jpg/1280px-2020_Bahnhof_Herdecke_3.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2020_Bahnhof_Herdecke_3.jpg/400px-2020_Bahnhof_Herdecke_3.jpg",
+        "2020 Bahnhof Herdecke 3",
+        "Bärwinkel,Klaus",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2020_Bahnhof_Herdecke_3.jpg",
+        "2020-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bahnhof_Wittenberge_2026_2.jpg/1280px-Bahnhof_Wittenberge_2026_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bahnhof_Wittenberge_2026_2.jpg/400px-Bahnhof_Wittenberge_2026_2.jpg",
+        "Bahnhof Wittenberge 2026 2",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Wittenberge_2026_2.jpg",
+        "2026-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bahnhof_Henningsdorf_bei_Berlin_2026_1.jpg/1280px-Bahnhof_Henningsdorf_bei_Berlin_2026_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bahnhof_Henningsdorf_bei_Berlin_2026_1.jpg/400px-Bahnhof_Henningsdorf_bei_Berlin_2026_1.jpg",
+        "Bahnhof Henningsdorf bei Berlin 2026 1",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Henningsdorf_bei_Berlin_2026_1.jpg",
+        "2026-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnhof_Henningsdorf_bei_Berlin_2026_2.jpg/1280px-Bahnhof_Henningsdorf_bei_Berlin_2026_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bahnhof_Henningsdorf_bei_Berlin_2026_2.jpg/400px-Bahnhof_Henningsdorf_bei_Berlin_2026_2.jpg",
+        "Bahnhof Henningsdorf bei Berlin 2026 2",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Henningsdorf_bei_Berlin_2026_2.jpg",
+        "2026-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2020_Bahnhof_Herdecke_2.jpg/1280px-2020_Bahnhof_Herdecke_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2020_Bahnhof_Herdecke_2.jpg/400px-2020_Bahnhof_Herdecke_2.jpg",
+        "2020 Bahnhof Herdecke 2",
+        "Bärwinkel,Klaus",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2020_Bahnhof_Herdecke_2.jpg",
+        "2020-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2018-Bahnhof_Northeim-Ostseite_1.jpg/1280px-2018-Bahnhof_Northeim-Ostseite_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2018-Bahnhof_Northeim-Ostseite_1.jpg/400px-2018-Bahnhof_Northeim-Ostseite_1.jpg",
+        "2018-Bahnhof Northeim-Ostseite 1",
+        "Simon-Martin",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2018-Bahnhof_Northeim-Ostseite_1.jpg",
+        "2018-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2018-Bahnhof_Northeim-Ostseite_2.jpg/1280px-2018-Bahnhof_Northeim-Ostseite_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2018-Bahnhof_Northeim-Ostseite_2.jpg/400px-2018-Bahnhof_Northeim-Ostseite_2.jpg",
+        "2018-Bahnhof Northeim-Ostseite 2",
+        "Simon-Martin",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2018-Bahnhof_Northeim-Ostseite_2.jpg",
+        "2018-02",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-648-lint-41.html"
+      ],
+      [
+        "Coradia LINT 41 车辆配置",
+        "Alstom",
+        "https://www.alstom.com/press-releases-news/2006/1/ALSTOM-to-deliver-regional-trains-to-Deutsche-Bahn-20060123"
+      ],
+      [
+        "Coradia LINT 41/H für DB Regio Schleswig-Holstein",
+        "Alstom",
+        "https://www.alstom.com/de/press-releases-news/2007/11/2007-11-10_CL_SH_de"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622"
+    ]
+  },
+  "series": {
+    "s": "br-648",
+    "n": "BR 648 型区域动车组（LINT 41）",
+    "e": "DB Class 648 LINT 41",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "阿尔斯通 LINT 41 平台的柴油动车组，最高运营速度 120 km/h，广泛用于非电气化支线。",
+    "hi": "2000 年起交付并投入运用，是德国区域运输改革后数量最多的柴油动车组之一，配属多个 DB Regio 网络。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/An_afternoon_at_Furth_%2849277175856%29.jpg/400px-An_afternoon_at_Furth_%2849277175856%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/An_afternoon_at_Furth_%2849277175856%29.jpg/1280px-An_afternoon_at_Furth_%2849277175856%29.jpg",
+    "ms": [
+      "br-648"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

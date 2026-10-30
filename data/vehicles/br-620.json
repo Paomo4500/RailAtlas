@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-620",
+    "c": "BR 620",
+    "n": "BR 620 型柴油动车组（LINT 81）",
+    "e": "DB Class 620 Coradia LINT 81",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "3 辆编组",
+    "iy": 2012,
+    "pf": null,
+    "sm": "阿尔斯通 LINT 81 平台的 3 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。",
+    "ov": "阿尔斯通 LINT 81 平台的 3 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。列车采用低地板入口，并设无障碍设施与旅客信息系统。",
+    "dv": "2012 年起交付并投入运用，主要配属德国北部与中部的区域运输。其 3 节版本为 BR 622（LINT 81），两者构成同一平台的两种长度。",
+    "ft": "采用四台车底柴油机与液力传动，设空调、座位电源、监控和多用途区域。",
+    "rl": "与 BR 622 同属 LINT 平台，仅编组长度不同；接替 BR 628、BR 648 等老式柴油动车组。",
+    "fam": "德国区域动车组",
+    "sr": "br-620",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2012
+      ]
+    ],
+    "al": [
+      "BR 620",
+      "620 型",
+      "LINT 81",
+      "Coradia LINT 81"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "3 辆编组"
+      ],
+      "cars": [
+        3
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油机械传动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道"
+      ],
+      "length_mm": [
+        80920
+      ],
+      "mass_t": [
+        140
+      ],
+      "seats": [
+        264
+      ],
+      "power_total": [
+        1560
+      ],
+      "facilities": [
+        "空调、座位电源、视频监控、视听旅客信息系统"
+      ],
+      "width_mm": [
+        2750
+      ],
+      "axle_load_t": [
+        18
+      ],
+      "axle_arrangement": [
+        "B′2′ + B′2′ + B′B′"
+      ],
+      "diesel_engine": [
+        "4 × 390 kW 柴油机"
+      ],
+      "height_mm": [
+        4310
+      ],
+      "interior": [
+        "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经机械传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油机械传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/1280px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/500px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+        "620 034 Mediapark Köln 2015-10-29",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+        "2015-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/620_020_Mediapark_K%C3%B6ln_2015-10-31.JPG/1280px-620_020_Mediapark_K%C3%B6ln_2015-10-31.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/620_020_Mediapark_K%C3%B6ln_2015-10-31.JPG/500px-620_020_Mediapark_K%C3%B6ln_2015-10-31.JPG",
+        "620 020 Mediapark Köln 2015-10-31",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_020_Mediapark_K%C3%B6ln_2015-10-31.JPG",
+        "2015-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/620_028_K%C3%B6ln-Deutz_2015-11-01.JPG/1280px-620_028_K%C3%B6ln-Deutz_2015-11-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/620_028_K%C3%B6ln-Deutz_2015-11-01.JPG/500px-620_028_K%C3%B6ln-Deutz_2015-11-01.JPG",
+        "620 028 Köln-Deutz 2015-11-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_028_K%C3%B6ln-Deutz_2015-11-01.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/620_022_K%C3%B6ln-Deutz_2015-11-02.JPG/1280px-620_022_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/620_022_K%C3%B6ln-Deutz_2015-11-02.JPG/500px-620_022_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "620 022 Köln-Deutz 2015-11-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_022_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/620_024_K%C3%B6ln-Deutz_2015-11-02.JPG/1280px-620_024_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/620_024_K%C3%B6ln-Deutz_2015-11-02.JPG/500px-620_024_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "620 024 Köln-Deutz 2015-11-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_024_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/620_034_K%C3%B6ln-Deutz_2015-11-02.JPG/1280px-620_034_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/620_034_K%C3%B6ln-Deutz_2015-11-02.JPG/500px-620_034_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "620 034 Köln-Deutz 2015-11-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_034_K%C3%B6ln-Deutz_2015-11-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/620_501_K%C3%B6ln-Deutz_2015-11-02-02.JPG/1280px-620_501_K%C3%B6ln-Deutz_2015-11-02-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/620_501_K%C3%B6ln-Deutz_2015-11-02-02.JPG/500px-620_501_K%C3%B6ln-Deutz_2015-11-02-02.JPG",
+        "620 501 Köln-Deutz 2015-11-02-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_501_K%C3%B6ln-Deutz_2015-11-02-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/620_028_K%C3%B6ln-Deutz_2016-03-26-01.JPG/1280px-620_028_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/620_028_K%C3%B6ln-Deutz_2016-03-26-01.JPG/500px-620_028_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "620 028 Köln-Deutz 2016-03-26-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_028_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "2016",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/620_028_K%C3%B6ln-Deutz_2016-03-26-02.JPG/1280px-620_028_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/620_028_K%C3%B6ln-Deutz_2016-03-26-02.JPG/500px-620_028_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "620 028 Köln-Deutz 2016-03-26-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_028_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "2016",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/620_033_K%C3%B6ln-S%C3%BCd_2015-12-03.JPG/1280px-620_033_K%C3%B6ln-S%C3%BCd_2015-12-03.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/620_033_K%C3%B6ln-S%C3%BCd_2015-12-03.JPG/500px-620_033_K%C3%B6ln-S%C3%BCd_2015-12-03.JPG",
+        "620 033 Köln-Süd 2015-12-03",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:620_033_K%C3%B6ln-S%C3%BCd_2015-12-03.JPG",
+        "2015-12",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "vlexx",
+        "https://www.vlexx.de/ueber-uns/fahrzeugflotte/lint-54-81/"
+      ],
+      [
+        "车型技术资料",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-620-lint-81.html"
+      ],
+      [
+        "Coradia LINT 54 / 81 技术参数",
+        "Alstom",
+        "https://www.alstom.com/de/press-releases-news/2014/1/vareo-premiere-fur-zukunftsweisende-fahrzeuggeneration-alstom-coradia-lint-im-kolner-dieselnetz"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-622",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-620",
+    "n": "BR 620 型柴油动车组（LINT 81）",
+    "e": "DB Class 620 Coradia LINT 81",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "阿尔斯通 LINT 81 平台的 3 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。",
+    "hi": "2012 年起交付并投入运用，主要配属德国北部与中部的区域运输。其 3 节版本为 BR 622（LINT 81），两者构成同一平台的两种长度。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/500px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG/1280px-620_034_Mediapark_K%C3%B6ln_2015-10-29.JPG",
+    "ms": [
+      "br-620"
+    ],
+    "ft": false,
+    "family": "lint",
+    "familyNames": [
+      "LINT 动车组系列",
+      "LINT Multiple Unit Series"
+    ]
+  }
+}

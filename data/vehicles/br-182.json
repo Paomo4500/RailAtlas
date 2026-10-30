@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-182",
+    "c": "BR 182",
+    "n": "BR 182 型电力机车",
+    "e": "DB Class 182 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 2000,
+    "pf": null,
+    "sm": "西门子 ES64U2 平台的 230 km/h 客运电力机车，与奥地利 ÖBB 1116 同源。",
+    "ov": "BR 182 是西门子 ES64U2 平台（“金牛座”系列）的德国版本，采用 Bo-Bo 轴式与交流传动，最高速度 230 km/h，主要用于德国与奥地利之间的客运与货运。",
+    "dv": "2000 年起交付，共 25 台。它与奥地利联邦铁路的 1116 系列同源，具备多国信号与供电兼容能力，曾用于跨境长途列车牵引。",
+    "ft": "机车持续功率 6,400 kW，最高 230 km/h，配备再生制动与列车供电；车体为整体承载结构，两端设司机室，可按需加装多国列控设备。",
+    "rl": "属西门子 ES64U2 平台，与 ÖBB 1116、BR 189 同源；是德国铁路速度最高的电力机车之一。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-182",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        2000
+      ]
+    ],
+    "al": [
+      "BR 182",
+      "182 型",
+      "Taurus",
+      "ES64U2"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        19280
+      ],
+      "mass_t": [
+        85
+      ],
+      "axle_load_t": [
+        21.5
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "power_unit": [
+        6400
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "1 TB 2824-0GC02 三相异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB / LZB / ETCS"
+      ],
+      "power_total": [
+        6400
+      ],
+      "width_mm": [
+        3000
+      ],
+      "height_mm": [
+        4375
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "bogie": [
+        "Siemens SF1"
+      ],
+      "wheel_diameter": [
+        "新轮 1150／磨耗轮 1070"
+      ],
+      "transmission": [
+        "三相交流电传动，HAB 高性能驱动及独立制动轴"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg/1280px-182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg/500px-182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg",
+        "182 009 Berlin Friedrichstraße (2025)",
+        "Fresoh",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:182_009_Berlin_Friedrichstra%C3%9Fe_(2025).jpg",
+        "2025-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2025-05-16%2C_182_513_of_RAILab_1_at_Leipzig_Hbf.jpg/1280px-2025-05-16%2C_182_513_of_RAILab_1_at_Leipzig_Hbf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2025-05-16%2C_182_513_of_RAILab_1_at_Leipzig_Hbf.jpg/500px-2025-05-16%2C_182_513_of_RAILab_1_at_Leipzig_Hbf.jpg",
+        "2025-05-16, 182 513 of RAILab 1 at Leipzig Hbf",
+        "Patrycja Rosa ( ptrcnull )",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:2025-05-16,_182_513_of_RAILab_1_at_Leipzig_Hbf.jpg",
+        "2025-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2025-05-16%2C_RAILab1_at_Leipzig_Hbf_siding.jpg/1280px-2025-05-16%2C_RAILab1_at_Leipzig_Hbf_siding.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2025-05-16%2C_RAILab1_at_Leipzig_Hbf_siding.jpg/500px-2025-05-16%2C_RAILab1_at_Leipzig_Hbf_siding.jpg",
+        "2025-05-16, RAILab1 at Leipzig Hbf siding",
+        "Patrycja Rosa ( ptrcnull )",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:2025-05-16,_RAILab1_at_Leipzig_Hbf_siding.jpg",
+        "2025-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/27.07.15_Magdeburg_Hbf_182.011_%2819551615190%29.jpg/1280px-27.07.15_Magdeburg_Hbf_182.011_%2819551615190%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/27.07.15_Magdeburg_Hbf_182.011_%2819551615190%29.jpg/500px-27.07.15_Magdeburg_Hbf_182.011_%2819551615190%29.jpg",
+        "27.07.15 Magdeburg Hbf 182.011 (19551615190)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:27.07.15_Magdeburg_Hbf_182.011_(19551615190).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/182_524_Oberwesel.jpg/1280px-182_524_Oberwesel.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/182_524_Oberwesel.jpg/500px-182_524_Oberwesel.jpg",
+        "182 524 Oberwesel",
+        "Leonhard. 628",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:182_524_Oberwesel.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/182_021-6_%28Flickr_20984052926%29.jpg/1280px-182_021-6_%28Flickr_20984052926%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/182_021-6_%28Flickr_20984052926%29.jpg/500px-182_021-6_%28Flickr_20984052926%29.jpg",
+        "182 021-6 (Flickr 20984052926)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:182_021-6_(Flickr_20984052926).jpg",
+        "2015-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Baustelle_Ostkreuz_20150224_6.jpg/1280px-Baustelle_Ostkreuz_20150224_6.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Baustelle_Ostkreuz_20150224_6.jpg/500px-Baustelle_Ostkreuz_20150224_6.jpg",
+        "Baustelle Ostkreuz 20150224 6",
+        "Sebastian Rittau",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:Baustelle_Ostkreuz_20150224_6.jpg",
+        "2015-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/182_001_%28Flickr_14949087267%29.jpg/1280px-182_001_%28Flickr_14949087267%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/182_001_%28Flickr_14949087267%29.jpg/500px-182_001_%28Flickr_14949087267%29.jpg",
+        "182 001 (Flickr 14949087267)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:182_001_(Flickr_14949087267).jpg",
+        "2014-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/182_001-8_DB_Regio_-_Berlin_Hbf_01.09.14_%2815132665431%29.jpg/1280px-182_001-8_DB_Regio_-_Berlin_Hbf_01.09.14_%2815132665431%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/182_001-8_DB_Regio_-_Berlin_Hbf_01.09.14_%2815132665431%29.jpg/500px-182_001-8_DB_Regio_-_Berlin_Hbf_01.09.14_%2815132665431%29.jpg",
+        "182 001-8 DB Regio - Berlin Hbf 01.09.14 (15132665431)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:182_001-8_DB_Regio_-_Berlin_Hbf_01.09.14_(15132665431).jpg",
+        "2014-09",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "DB Cargo Romania",
+        "https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/siemens-ES64U2-Taurus"
+      ],
+      [
+        "Fahrwerke erster Klasse，2008年转向架产品目录（存档）",
+        "Siemens Transportation Systems Graz",
+        "https://studylib.net/doc/25572395/bogies-catalog-de"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-143"
+    ]
+  },
+  "series": {
+    "s": "br-182",
+    "n": "BR 182 型电力机车",
+    "e": "DB Class 182 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "西门子 ES64U2 平台的 230 km/h 客运电力机车，与奥地利 ÖBB 1116 同源。",
+    "hi": "2000 年起交付，共 25 台。它与奥地利联邦铁路的 1116 系列同源，具备多国信号与供电兼容能力，曾用于跨境长途列车牵引。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg/500px-182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg/1280px-182_009_Berlin_Friedrichstra%C3%9Fe_%282025%29.jpg",
+    "ms": [
+      "br-182"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ice-3",
+    "c": "BR 403",
+    "n": "ICE 3 城际特快动车组",
+    "e": "ICE 3 High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 节编组（4 动 4 拖）",
+    "iy": 2000,
+    "pf": null,
+    "sm": "德国首款动力分散式高速动车组，最高运营速度 330 km/h，为科隆—法兰克福陡坡高速线研制。",
+    "ov": "ICE 3 采用动力分散布局，8 节编组中 4 节为动车，牵引设备分散布置于车底，降低了轴重并提高了加速与爬坡能力。它是德国铁路目前图定速度最高的车型，在科隆—法兰克福高速线上按 300 km/h 运行，部分区段具备 330 km/h 条件。",
+    "dv": "1997 年起制造，2000 年投入运营，服务于科隆—法兰克福高速线。此后派生出适应比利时、荷兰、法国等电网与信号制式的多系统版本（BR 406），以及后续的 Velaro 平台。",
+    "ft": "整列持续功率 8,000 kW，采用分布式牵引变流器与异步牵引电机。车体为铝合金结构，头型按隧道微气压波优化；车内设一等座、二等座与餐吧，部分编组设儿童区与无障碍区。",
+    "rl": "属 ICE 系列第三代，是 Velaro 平台的技术前身；多系统版本 BR 406 可运行至比利时、荷兰与法国。",
+    "fam": "ICE 城际特快系列",
+    "sr": "ice-3",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "参与车体制造"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        2000
+      ]
+    ],
+    "al": [
+      "ICE 3",
+      "BR 403",
+      "ICE 3M",
+      "Velaro"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "6 辆中间车 + 2 辆端车"
+      ],
+      "cars": [
+        8
+      ],
+      "axle_arrangement": [
+        "32 轴，其中 16 轴驱动"
+      ],
+      "speed_design": [
+        330
+      ],
+      "speed_operating": [
+        300
+      ],
+      "power_total": [
+        8000
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动 + 涡流制动"
+      ],
+      "control_system": [
+        "LZB / ETCS（兼容 PZB）"
+      ],
+      "seats": [
+        450
+      ],
+      "seat_classes": [
+        "一等座、二等座、餐吧"
+      ],
+      "length_mm": [
+        200000
+      ],
+      "mass_t": [
+        435
+      ],
+      "facilities": [
+        "餐厅、空调、旅客信息显示"
+      ],
+      "width_mm": [
+        2950
+      ],
+      "axle_load_t": [
+        16
+      ],
+      "bogie": [
+        "Siemens SF500"
+      ],
+      "wheel_diameter": [
+        "920（新轮）／830（磨耗）"
+      ],
+      "interior": [
+        "一等及二等座客室、20 座餐厅、行李架"
+      ],
+      "accessibility": [
+        "翻新后设 2 个轮椅席位"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG/1280px-403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG/500px-403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG",
+        "403 004-5 Köln-Kalk Nord 2015-11-03-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/403_008-6_K%C3%B6ln-Kalk_Nord_2015-11-05-01.JPG/1280px-403_008-6_K%C3%B6ln-Kalk_Nord_2015-11-05-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/403_008-6_K%C3%B6ln-Kalk_Nord_2015-11-05-01.JPG/500px-403_008-6_K%C3%B6ln-Kalk_Nord_2015-11-05-01.JPG",
+        "403 008-6 Köln-Kalk Nord 2015-11-05-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:403_008-6_K%C3%B6ln-Kalk_Nord_2015-11-05-01.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bahnhof_Stuttgart-Feuerbach_19.jpg/1280px-Bahnhof_Stuttgart-Feuerbach_19.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bahnhof_Stuttgart-Feuerbach_19.jpg/500px-Bahnhof_Stuttgart-Feuerbach_19.jpg",
+        "Bahnhof Stuttgart-Feuerbach 19",
+        "Giftzwerg 88",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Stuttgart-Feuerbach_19.jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Angermund_ICE3_duo_403_024-403_554_ICE_722_M%C3%BCnchen_-_Essen_%2819216878810%29.jpg/1280px-Angermund_ICE3_duo_403_024-403_554_ICE_722_M%C3%BCnchen_-_Essen_%2819216878810%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Angermund_ICE3_duo_403_024-403_554_ICE_722_M%C3%BCnchen_-_Essen_%2819216878810%29.jpg/500px-Angermund_ICE3_duo_403_024-403_554_ICE_722_M%C3%BCnchen_-_Essen_%2819216878810%29.jpg",
+        "Angermund ICE3 duo 403 024-403 554 ICE 722 München - Essen (19216878810)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE3_duo_403_024-403_554_ICE_722_M%C3%BCnchen_-_Essen_(19216878810).jpg",
+        "2015-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Angermund_ICE3_403_024-403_061_ICE_519_M%C3%BCnchen_Hbf_%2833753974550%29.jpg/1280px-Angermund_ICE3_403_024-403_061_ICE_519_M%C3%BCnchen_Hbf_%2833753974550%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Angermund_ICE3_403_024-403_061_ICE_519_M%C3%BCnchen_Hbf_%2833753974550%29.jpg/500px-Angermund_ICE3_403_024-403_061_ICE_519_M%C3%BCnchen_Hbf_%2833753974550%29.jpg",
+        "Angermund ICE3 403 024-403 061 ICE 519 München Hbf (33753974550)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE3_403_024-403_061_ICE_519_M%C3%BCnchen_Hbf_(33753974550).jpg",
+        "2017",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/403_003-7_K%C3%B6ln-Kalk_Nord_2015-11-16.JPG/1280px-403_003-7_K%C3%B6ln-Kalk_Nord_2015-11-16.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/403_003-7_K%C3%B6ln-Kalk_Nord_2015-11-16.JPG/500px-403_003-7_K%C3%B6ln-Kalk_Nord_2015-11-16.JPG",
+        "403 003-7 Köln-Kalk Nord 2015-11-16",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:403_003-7_K%C3%B6ln-Kalk_Nord_2015-11-16.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bochum-Ehrenfeld_DB_ICE3_403_019-403_009_als_ICE_612_naar_Dortmund_Hbf_%2825922845523%29.jpg/1280px-Bochum-Ehrenfeld_DB_ICE3_403_019-403_009_als_ICE_612_naar_Dortmund_Hbf_%2825922845523%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bochum-Ehrenfeld_DB_ICE3_403_019-403_009_als_ICE_612_naar_Dortmund_Hbf_%2825922845523%29.jpg/500px-Bochum-Ehrenfeld_DB_ICE3_403_019-403_009_als_ICE_612_naar_Dortmund_Hbf_%2825922845523%29.jpg",
+        "Bochum-Ehrenfeld DB ICE3 403 019-403 009 als ICE 612 naar Dortmund Hbf (25922845523)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Bochum-Ehrenfeld_DB_ICE3_403_019-403_009_als_ICE_612_naar_Dortmund_Hbf_(25922845523).jpg",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Angermund_ICE_727_Essen_-_M%C3%BCnchen_Hbf_%28403_562-403_061%29_%2840942010962%29.jpg/1280px-Angermund_ICE_727_Essen_-_M%C3%BCnchen_Hbf_%28403_562-403_061%29_%2840942010962%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Angermund_ICE_727_Essen_-_M%C3%BCnchen_Hbf_%28403_562-403_061%29_%2840942010962%29.jpg/500px-Angermund_ICE_727_Essen_-_M%C3%BCnchen_Hbf_%28403_562-403_061%29_%2840942010962%29.jpg",
+        "Angermund ICE 727 Essen - München Hbf (403 562-403 061) (40942010962)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE_727_Essen_-_M%C3%BCnchen_Hbf_(403_562-403_061)_(40942010962).jpg",
+        "2018-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Angermund_ICE3_403_020-1_als_ICE_628_M%C3%BCnchen_-_Essen_Hbf_%2813558300404%29.jpg/1280px-Angermund_ICE3_403_020-1_als_ICE_628_M%C3%BCnchen_-_Essen_Hbf_%2813558300404%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Angermund_ICE3_403_020-1_als_ICE_628_M%C3%BCnchen_-_Essen_Hbf_%2813558300404%29.jpg/500px-Angermund_ICE3_403_020-1_als_ICE_628_M%C3%BCnchen_-_Essen_Hbf_%2813558300404%29.jpg",
+        "Angermund ICE3 403 020-1 als ICE 628 München - Essen Hbf (13558300404)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE3_403_020-1_als_ICE_628_M%C3%BCnchen_-_Essen_Hbf_(13558300404).jpg",
+        "2014-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Angermund_ICE_403_502-403_524_als_ICE_723_M%C3%BCnchen_Hbf_%2827764950206%29.jpg/1280px-Angermund_ICE_403_502-403_524_als_ICE_723_M%C3%BCnchen_Hbf_%2827764950206%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Angermund_ICE_403_502-403_524_als_ICE_723_M%C3%BCnchen_Hbf_%2827764950206%29.jpg/500px-Angermund_ICE_403_502-403_524_als_ICE_723_M%C3%BCnchen_Hbf_%2827764950206%29.jpg",
+        "Angermund ICE 403 502-403 524 als ICE 723 München Hbf (27764950206)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Angermund_ICE_403_502-403_524_als_ICE_723_M%C3%BCnchen_Hbf_(27764950206).jpg",
+        "2016-06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "Siemens Mobility：ICE 高速列车产品资料",
+        "Siemens Mobility GmbH",
+        "https://www.mobility.siemens.com/global/en/portfolio/rail/rolling-stock/high-speed-trains.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "DB Fernverkehr",
+        "https://www.bahn.de/service/ueber-uns/zugtypen/ice-3"
+      ],
+      [
+        "高速列车车型参数汇总",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "MoComp SF500 转向架数据表",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:b72ddc5a-fa09-4b3a-8f17-0159e25e8f62/mobility-datasheet-bogies-sf500-en.pdf"
+      ],
+      [
+        "Fahrzeuglexikon 2019：ICE 3 BR 403",
+        "DB Fernverkehr AG",
+        "https://trovestardata.com/Assets/Collections/4/pdf/Fahrzeuglexikon_2019.pdf"
+      ]
+    ],
+    "rel": [
+      "ice-1",
+      "ice-2",
+      "ice-3-velaro-d",
+      "ice-t",
+      "ice-4",
+      "ice-td"
+    ]
+  },
+  "series": {
+    "s": "ice-3",
+    "n": "ICE 3 城际特快动车组",
+    "e": "ICE 3 High-Speed Train",
+    "cn": "德国",
+    "cat": "高速动车组",
+    "sm": "德国首款动力分散式高速动车组，最高运营速度 330 km/h，为科隆—法兰克福陡坡高速线研制。",
+    "hi": "1997 年起制造，2000 年投入运营，服务于科隆—法兰克福高速线。此后派生出适应比利时、荷兰、法国等电网与信号制式的多系统版本（BR 406），以及后续的 Velaro 平台。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG/500px-403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG/1280px-403_004-5_K%C3%B6ln-Kalk_Nord_2015-11-03-02.JPG",
+    "ms": [
+      "ice-3"
+    ],
+    "ft": false,
+    "family": "ice",
+    "familyNames": [
+      "ICE 城际特快系列",
+      "ICE Series"
+    ]
+  }
+}

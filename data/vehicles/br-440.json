@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-440",
+    "c": "BR 440",
+    "n": "BR 440 型区域动车组（Coradia Continental）",
+    "e": "DB Class 440 Coradia Continental",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "3～5 节编组",
+    "iy": 2008,
+    "pf": null,
+    "sm": "阿尔斯通 Coradia Continental 平台的区域动车组，最高运营速度 160 km/h，用于 RB 与 RE 列车。",
+    "ov": "BR 440 是阿尔斯通为德国区域运输提供的 Coradia Continental 动车组，采用动力分散布局与宽体车断面，按 3、4、5 节等不同编组交付，适应不同客流强度的 RB/RE 线路。",
+    "dv": "2007 年起交付，2008 年起在巴伐利亚、北威州等地投入运用。此后该平台被多家德国区域运输企业采用，成为 2010 年代德国区域运输的主力车型之一。",
+    "ft": "列车为动力分散式，牵引设备布置于车底，具备再生制动；车内设一等座与二等座、多功能区与自行车位，部分编组设无障碍卫生间。",
+    "rl": "与 BR 442（Talent 2）同为德国区域运输的主力动车组，分别来自阿尔斯通与庞巴迪两大平台。",
+    "fam": "德国区域动车组",
+    "sr": "br-440",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2008
+      ]
+    ],
+    "al": [
+      "BR 440",
+      "Coradia Continental",
+      "440 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "3～5 节编组"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB / ETCS"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍卫生间（部分编组）"
+      ],
+      "cars": [
+        "3／4／5"
+      ],
+      "width_mm": [
+        2920
+      ],
+      "length_mm": [
+        "3 辆：57800／4 辆：74200／5 辆：87300"
+      ],
+      "seats": [
+        "3 辆：200／4 辆：260"
+      ],
+      "power_total": [
+        "3 辆：2550／4 辆：2880"
+      ],
+      "interior": [
+        "全列贯通、低地板入口"
+      ],
+      "facilities": [
+        "空调、视频监控、多用途区域"
+      ],
+      "height_mm": [
+        4280
+      ],
+      "wheel_diameter": [
+        "850 / 780"
+      ],
+      "axle_load_t": [
+        "≤20"
+      ],
+      "mass_t": [
+        "3 辆：116／5 辆：163"
+      ],
+      "safety_system": [
+        "INDUSI I60R"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DBAG_440_037-0_%28Flickr_14844309100%29.jpg/1280px-DBAG_440_037-0_%28Flickr_14844309100%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DBAG_440_037-0_%28Flickr_14844309100%29.jpg/500px-DBAG_440_037-0_%28Flickr_14844309100%29.jpg",
+        "DBAG 440 037-0 (Flickr 14844309100)",
+        "netzroot from Germany",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:DBAG_440_037-0_(Flickr_14844309100).jpg",
+        "2014-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/20240416_DB_Regio_440324.jpg/1280px-20240416_DB_Regio_440324.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/20240416_DB_Regio_440324.jpg/500px-20240416_DB_Regio_440324.jpg",
+        "20240416 DB Regio 440324",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20240416_DB_Regio_440324.jpg",
+        "2024",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/20240418_DB_Regio_440804.jpg/1280px-20240418_DB_Regio_440804.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/20240418_DB_Regio_440804.jpg/500px-20240418_DB_Regio_440804.jpg",
+        "20240418 DB Regio 440804",
+        "Alex Noble",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20240418_DB_Regio_440804.jpg",
+        "2024",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/08.10.22_Passau_Hbf_440037_%2852436772539%29.jpg/1280px-08.10.22_Passau_Hbf_440037_%2852436772539%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/08.10.22_Passau_Hbf_440037_%2852436772539%29.jpg/500px-08.10.22_Passau_Hbf_440037_%2852436772539%29.jpg",
+        "08.10.22 Passau Hbf 440037 (52436772539)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:08.10.22_Passau_Hbf_440037_(52436772539).jpg",
+        "2022-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/440_und_111_in_Aalen.jpg/1280px-440_und_111_in_Aalen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/440_und_111_in_Aalen.jpg/500px-440_und_111_in_Aalen.jpg",
+        "440 und 111 in Aalen",
+        "Simon Scharfenberger ( Altsprachenfreund )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:440_und_111_in_Aalen.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/440_307-7_W%C3%BCrzburg%2C_2013.jpg/1280px-440_307-7_W%C3%BCrzburg%2C_2013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/440_307-7_W%C3%BCrzburg%2C_2013.jpg/500px-440_307-7_W%C3%BCrzburg%2C_2013.jpg",
+        "440 307-7 Würzburg, 2013",
+        "Lars Steffens",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:440_307-7_W%C3%BCrzburg,_2013.jpg",
+        "2013-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bahnhof_Mering_BR_440.JPG/1280px-Bahnhof_Mering_BR_440.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bahnhof_Mering_BR_440.JPG/500px-Bahnhof_Mering_BR_440.JPG",
+        "Bahnhof Mering BR 440",
+        "Flummi-2011",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Mering_BR_440.JPG",
+        "2013-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bahnhof_Haspelmoor_Bahnsteig.JPG/1280px-Bahnhof_Haspelmoor_Bahnsteig.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bahnhof_Haspelmoor_Bahnsteig.JPG/500px-Bahnhof_Haspelmoor_Bahnsteig.JPG",
+        "Bahnhof Haspelmoor Bahnsteig",
+        "Flummi-2011",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Haspelmoor_Bahnsteig.JPG",
+        "2013-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/3x_440_M%C3%BCnchen_Pasing_Gleis_10.jpg/1280px-3x_440_M%C3%BCnchen_Pasing_Gleis_10.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/3x_440_M%C3%BCnchen_Pasing_Gleis_10.jpg/500px-3x_440_M%C3%BCnchen_Pasing_Gleis_10.jpg",
+        "3x 440 München Pasing Gleis 10",
+        "Foobian",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:3x_440_M%C3%BCnchen_Pasing_Gleis_10.jpg",
+        "2022-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/440_821_als_Regiuonalbahn_am_S%C3%BCdportal_des_Ebertsberg-Tunnels_bei_Elm.jpg/1280px-440_821_als_Regiuonalbahn_am_S%C3%BCdportal_des_Ebertsberg-Tunnels_bei_Elm.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/440_821_als_Regiuonalbahn_am_S%C3%BCdportal_des_Ebertsberg-Tunnels_bei_Elm.jpg/500px-440_821_als_Regiuonalbahn_am_S%C3%BCdportal_des_Ebertsberg-Tunnels_bei_Elm.jpg",
+        "440 821 als Regiuonalbahn am Südportal des Ebertsberg-Tunnels bei Elm",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:440_821_als_Regiuonalbahn_am_S%C3%BCdportal_des_Ebertsberg-Tunnels_bei_Elm.jpg",
+        "2010-10",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "Alstom",
+        "https://www.alstom.com/de/press-releases-news/2008/8/BeNEX-bestellt-von-Alstom-26-Coradia-Continental-Regionalzuge-im-Wert-von-rund-100-Mio-Euro-20080806"
+      ],
+      [
+        "车型技术资料",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=3&lid=74&name=CORADIA+CONTINENTAL"
+      ]
+    ],
+    "rel": [
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-440",
+    "n": "BR 440 型区域动车组（Coradia Continental）",
+    "e": "DB Class 440 Coradia Continental",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "阿尔斯通 Coradia Continental 平台的区域动车组，最高运营速度 160 km/h，用于 RB 与 RE 列车。",
+    "hi": "2007 年起交付，2008 年起在巴伐利亚、北威州等地投入运用。此后该平台被多家德国区域运输企业采用，成为 2010 年代德国区域运输的主力车型之一。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DBAG_440_037-0_%28Flickr_14844309100%29.jpg/500px-DBAG_440_037-0_%28Flickr_14844309100%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DBAG_440_037-0_%28Flickr_14844309100%29.jpg/1280px-DBAG_440_037-0_%28Flickr_14844309100%29.jpg",
+    "ms": [
+      "br-440"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

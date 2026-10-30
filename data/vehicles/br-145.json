@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-145",
+    "c": "BR 145",
+    "n": "BR 145 型电力机车",
+    "e": "DB Class 145 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1997,
+    "pf": null,
+    "sm": "德国铁路 1990 年代订购的货运电力机车，最高运营速度 140 km/h，主要用于 DB Cargo 的干线货运。",
+    "ov": "BR 145 是 Adtranz 为德国铁路研制的交流传动货运电力机车，采用 Bo-Bo 轴式，最高速度 140 km/h，共制造 80 台，是统一后德国货运机车更新的第一批车型。",
+    "dv": "1997 年起交付并投入 DB Cargo 运用，主要牵引重载货运列车。其后衍生出客运型 BR 146，两者构成同一技术平台的两个分支。",
+    "ft": "机车持续功率 4,200 kW，采用 IGBT 牵引变流器与异步牵引电机，具备再生制动；车体为整体承载结构，两端设司机室。",
+    "rl": "与 BR 146 同平台，分别为货运与客运版本；后续由 BR 185、BR 187 等多系统机型补充。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-145",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "adtranz",
+        "Adtranz（已并入庞巴迪）",
+        "Adtranz",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路货运公司",
+        1997
+      ]
+    ],
+    "al": [
+      "BR 145",
+      "145 型",
+      "Baureihe 145"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        18900
+      ],
+      "mass_t": [
+        80
+      ],
+      "axle_load_t": [
+        20
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_unit": [
+        4200
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "4 台三相异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "transmission": [
+        "轴悬式传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB / LZB"
+      ],
+      "power_total": [
+        4200
+      ],
+      "width_mm": [
+        2978
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "train_supply": [
+        "设列车供电装置"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG/1280px-145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG/500px-145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG",
+        "145 048-5 Köln-Kalk Nord 2015-11-04-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-03.JPG/1280px-145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-03.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-03.JPG/500px-145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-03.JPG",
+        "145 070-9 Köln-Kalk Nord 2016-02-27-03",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-03.JPG",
+        "2016-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/145_024-6_Dillingen_%28Saar%29.jpg/1280px-145_024-6_Dillingen_%28Saar%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/145_024-6_Dillingen_%28Saar%29.jpg/500px-145_024-6_Dillingen_%28Saar%29.jpg",
+        "145 024-6 Dillingen (Saar)",
+        "Leonhard. 628",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:145_024-6_Dillingen_(Saar).jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/145_071-7_K%C3%B6ln-Kalk_Nord_2016-02-27-02.JPG/1280px-145_071-7_K%C3%B6ln-Kalk_Nord_2016-02-27-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/145_071-7_K%C3%B6ln-Kalk_Nord_2016-02-27-02.JPG/500px-145_071-7_K%C3%B6ln-Kalk_Nord_2016-02-27-02.JPG",
+        "145 071-7 Köln-Kalk Nord 2016-02-27-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_071-7_K%C3%B6ln-Kalk_Nord_2016-02-27-02.JPG",
+        "2016-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/145_025-3_%28Flickr_28511772871%29.jpg/1280px-145_025-3_%28Flickr_28511772871%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/145_025-3_%28Flickr_28511772871%29.jpg/500px-145_025-3_%28Flickr_28511772871%29.jpg",
+        "145 025-3 (Flickr 28511772871)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:145_025-3_(Flickr_28511772871).jpg",
+        "2016-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/145_076-6_%28Flickr_18263276344%29.jpg/1280px-145_076-6_%28Flickr_18263276344%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/145_076-6_%28Flickr_18263276344%29.jpg/500px-145_076-6_%28Flickr_18263276344%29.jpg",
+        "145 076-6 (Flickr 18263276344)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:145_076-6_(Flickr_18263276344).jpg",
+        "2015-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-01.JPG/1280px-145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-01.JPG/500px-145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-01.JPG",
+        "145 004-8 Köln-Kalk Nord 2016-04-02-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-01.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-04.JPG/1280px-145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-04.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-04.JPG/500px-145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-04.JPG",
+        "145 070-9 Köln-Kalk Nord 2016-02-27-04",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_070-9_K%C3%B6ln-Kalk_Nord_2016-02-27-04.JPG",
+        "2016-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/145_018-8_%28Flickr_19643292793%29.jpg/1280px-145_018-8_%28Flickr_19643292793%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/145_018-8_%28Flickr_19643292793%29.jpg/500px-145_018-8_%28Flickr_19643292793%29.jpg",
+        "145 018-8 (Flickr 19643292793)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:145_018-8_(Flickr_19643292793).jpg",
+        "2015-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-02.JPG/1280px-145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-02.JPG/500px-145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-02.JPG",
+        "145 004-8 Köln-Kalk Nord 2016-04-02-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:145_004-8_K%C3%B6ln-Kalk_Nord_2016-04-02-02.JPG",
+        "2016-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "Wedler Franz Logistik",
+        "https://wfl-lok.de/fuhrpark-uebersicht/br-145.html"
+      ],
+      [
+        "二手车辆销售技术资料：E 145",
+        "DB Cargo AG",
+        "https://schienenfahrzeuge.dbcargo.com/r/gbzp/gbzp/verkauf"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-143"
+    ]
+  },
+  "series": {
+    "s": "br-145",
+    "n": "BR 145 型电力机车",
+    "e": "DB Class 145 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "德国铁路 1990 年代订购的货运电力机车，最高运营速度 140 km/h，主要用于 DB Cargo 的干线货运。",
+    "hi": "1997 年起交付并投入 DB Cargo 运用，主要牵引重载货运列车。其后衍生出客运型 BR 146，两者构成同一技术平台的两个分支。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG/500px-145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG/1280px-145_048-5_K%C3%B6ln-Kalk_Nord_2015-11-04-02.JPG",
+    "ms": [
+      "br-145"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

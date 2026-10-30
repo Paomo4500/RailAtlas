@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-294",
+    "c": "BR 294",
+    "n": "BR 294 型调车内燃机车",
+    "e": "DB Class 294 Shunting Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1990,
+    "pf": null,
+    "sm": "德国铁路的中型调车内燃机车，最高运行速度 80 km/h，广泛用于车站、港口与货场调车。",
+    "ov": "BR 294 是在 BR 290 基础上改造的中型调车内燃机车，采用液力传动与中心司机室布局，最高速度 80 km/h，主要用于车站与货场的调车作业及短途取送。",
+    "dv": "1990 年代起由 BR 290 改造而来，加装了遥控装置与现代化电子设备。此后部分车辆进一步改造为 BR 295 等型号，至今仍是德国铁路调车作业的主力。",
+    "ft": "机车采用中心司机室与双侧走台，视野良好；装用小功率柴油机与液力传动装置，具备无线电遥控能力，可单人或双人操作。",
+    "rl": "属德国 V 90 系列调车机车家族，与 BR 290、BR 295 同源。",
+    "fam": "德国铁路内燃机车",
+    "sr": "br-294",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "henschel",
+        "亨舍尔",
+        "Henschel",
+        "参与制造"
+      ],
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路货运公司",
+        1990
+      ]
+    ],
+    "al": [
+      "BR 294",
+      "294 型",
+      "调车机车"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "speed_design": [
+        80
+      ],
+      "speed_operating": [
+        80
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "Voith 液力传动"
+      ],
+      "braking_system": [
+        "空气制动"
+      ],
+      "control_system": [
+        "调车信号与无线电遥控"
+      ],
+      "length_mm": [
+        14320
+      ],
+      "mass_t": [
+        78.8
+      ],
+      "power_total": [
+        "2004 年 Railion 配置：810"
+      ],
+      "power_unit": [
+        "2004 年 Railion 配置：810"
+      ],
+      "tractive_effort_start": [
+        "2004 年 Railion 配置：调车挡 236／线路挡 188"
+      ],
+      "diesel_engine": [
+        "MTU MB 12 V 652 TZ / TA 10"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hagen_Vorhalle_%2848763602478%29.jpg/1280px-Hagen_Vorhalle_%2848763602478%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hagen_Vorhalle_%2848763602478%29.jpg/500px-Hagen_Vorhalle_%2848763602478%29.jpg",
+        "Hagen Vorhalle (48763602478)",
+        "Kevin Prince",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Hagen_Vorhalle_(48763602478).jpg",
+        "2019-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DB_Museum_Koblenz_Sommerfest_2013_075_%289309020143%29.jpg/1280px-DB_Museum_Koblenz_Sommerfest_2013_075_%289309020143%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DB_Museum_Koblenz_Sommerfest_2013_075_%289309020143%29.jpg/500px-DB_Museum_Koblenz_Sommerfest_2013_075_%289309020143%29.jpg",
+        "DB Museum Koblenz Sommerfest 2013 075 (9309020143)",
+        "Klaus Nahr from Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Museum_Koblenz_Sommerfest_2013_075_(9309020143).jpg",
+        "2013-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/DB_Museum_Koblenz_Sommerfest_2013_077_%289309035303%29.jpg/1280px-DB_Museum_Koblenz_Sommerfest_2013_077_%289309035303%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/DB_Museum_Koblenz_Sommerfest_2013_077_%289309035303%29.jpg/500px-DB_Museum_Koblenz_Sommerfest_2013_077_%289309035303%29.jpg",
+        "DB Museum Koblenz Sommerfest 2013 077 (9309035303)",
+        "Klaus Nahr from Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Museum_Koblenz_Sommerfest_2013_077_(9309035303).jpg",
+        "2013-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DB_Museum_Koblenz_Sommerfest_2013_081_%289311842296%29.jpg/1280px-DB_Museum_Koblenz_Sommerfest_2013_081_%289311842296%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DB_Museum_Koblenz_Sommerfest_2013_081_%289311842296%29.jpg/500px-DB_Museum_Koblenz_Sommerfest_2013_081_%289311842296%29.jpg",
+        "DB Museum Koblenz Sommerfest 2013 081 (9311842296)",
+        "Klaus Nahr from Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Museum_Koblenz_Sommerfest_2013_081_(9311842296).jpg",
+        "2013-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ohmtalbahn_Bedienung_MHI.jpg/1280px-Ohmtalbahn_Bedienung_MHI.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ohmtalbahn_Bedienung_MHI.jpg/500px-Ohmtalbahn_Bedienung_MHI.jpg",
+        "Ohmtalbahn Bedienung MHI",
+        "MdE",
+        "CC BY-SA 3.0 de",
+        "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Ohmtalbahn_Bedienung_MHI.jpg",
+        "2019",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/DB_Museum_Koblenz_Sommerfest_2013_080_%289308858499%29.jpg/1280px-DB_Museum_Koblenz_Sommerfest_2013_080_%289308858499%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/DB_Museum_Koblenz_Sommerfest_2013_080_%289308858499%29.jpg/500px-DB_Museum_Koblenz_Sommerfest_2013_080_%289308858499%29.jpg",
+        "DB Museum Koblenz Sommerfest 2013 080 (9308858499)",
+        "Klaus Nahr from Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Museum_Koblenz_Sommerfest_2013_080_(9308858499).jpg",
+        "2013-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/294_746_in_Mainz-Bischofsheim_Rangierbahnhof.jpg/1280px-294_746_in_Mainz-Bischofsheim_Rangierbahnhof.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/294_746_in_Mainz-Bischofsheim_Rangierbahnhof.jpg/500px-294_746_in_Mainz-Bischofsheim_Rangierbahnhof.jpg",
+        "294 746 in Mainz-Bischofsheim Rangierbahnhof",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:294_746_in_Mainz-Bischofsheim_Rangierbahnhof.jpg",
+        "2004-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hagen_Vorhalle_%2848764116567%29.jpg/1280px-Hagen_Vorhalle_%2848764116567%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hagen_Vorhalle_%2848764116567%29.jpg/500px-Hagen_Vorhalle_%2848764116567%29.jpg",
+        "Hagen Vorhalle (48764116567)",
+        "Kevin Prince",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Hagen_Vorhalle_(48764116567).jpg",
+        "2019-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rangierlokomotiven_der_Baureihe_294_als_Lokzug_im_Bahnhof_Wiesbaden-Biebrich.jpg/1280px-Rangierlokomotiven_der_Baureihe_294_als_Lokzug_im_Bahnhof_Wiesbaden-Biebrich.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rangierlokomotiven_der_Baureihe_294_als_Lokzug_im_Bahnhof_Wiesbaden-Biebrich.jpg/500px-Rangierlokomotiven_der_Baureihe_294_als_Lokzug_im_Bahnhof_Wiesbaden-Biebrich.jpg",
+        "Rangierlokomotiven der Baureihe 294 als Lokzug im Bahnhof Wiesbaden-Biebrich",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:Rangierlokomotiven_der_Baureihe_294_als_Lokzug_im_Bahnhof_Wiesbaden-Biebrich.jpg",
+        "2008-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/294_256_bei_Rangierfahrt_im_Bahnhof_Wiesbaden_Ost.jpg/1280px-294_256_bei_Rangierfahrt_im_Bahnhof_Wiesbaden_Ost.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/294_256_bei_Rangierfahrt_im_Bahnhof_Wiesbaden_Ost.jpg/500px-294_256_bei_Rangierfahrt_im_Bahnhof_Wiesbaden_Ost.jpg",
+        "294 256 bei Rangierfahrt im Bahnhof Wiesbaden Ost",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:294_256_bei_Rangierfahrt_im_Bahnhof_Wiesbaden_Ost.jpg",
+        "2002-05",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "Lokomotive Online",
+        "https://lokomotive-online.de/Eingang/Dieselloks/BR294/br294.html"
+      ],
+      [
+        "车型技术资料",
+        "ESU",
+        "https://www.esu.eu/produkte/fruehere-lokomotiven/engineering-edition/baureihe-261-in-h0/"
+      ],
+      [
+        "Railion Geschäftsbericht 2004 – BR290／294",
+        "Railion Deutschland",
+        "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbschenkerrail_de-ehemals-Railion_de.pdf"
+      ]
+    ],
+    "rel": [
+      "br-218",
+      "br-232",
+      "br-245"
+    ]
+  },
+  "series": {
+    "s": "br-294",
+    "n": "BR 294 型调车内燃机车",
+    "e": "DB Class 294 Shunting Locomotive",
+    "cn": "德国",
+    "cat": "内燃机车",
+    "sm": "德国铁路的中型调车内燃机车，最高运行速度 80 km/h，广泛用于车站、港口与货场调车。",
+    "hi": "1990 年代起由 BR 290 改造而来，加装了遥控装置与现代化电子设备。此后部分车辆进一步改造为 BR 295 等型号，至今仍是德国铁路调车作业的主力。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hagen_Vorhalle_%2848763602478%29.jpg/500px-Hagen_Vorhalle_%2848763602478%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hagen_Vorhalle_%2848763602478%29.jpg/1280px-Hagen_Vorhalle_%2848763602478%29.jpg",
+    "ms": [
+      "br-294"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

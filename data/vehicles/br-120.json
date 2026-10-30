@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-120",
+    "c": "BR 120",
+    "n": "BR 120 型电力机车",
+    "e": "DB Class 120 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1987,
+    "pf": null,
+    "sm": "世界首款批量运用的三相交流传动电力机车，最高运营速度 200 km/h，奠定了此后德国机车的技术路线。",
+    "ov": "BR 120 是德国联邦铁路研制的通用电力机车，首次在批量生产中采用三相交流异步牵引与交—直—交变流技术，可同时用于客运与货运，最高速度 200 km/h。",
+    "dv": "1986 年起交付，1987 年投入运用，共制造 60 台。其技术方案此后被 BR 101、BR 145 等车型继承，被视为现代交流传动电力机车的开端。",
+    "ft": "机车采用 Bo-Bo 轴式，持续功率 6,400 kW，具备再生制动与列车供电；车体为整体承载结构，两端设司机室，设备布置便于检修。",
+    "rl": "与 BR 101 同为客运通用机车，技术上一脉相承；其交流传动方案影响了欧洲多国机车设计。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-120",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "krauss-maffei",
+        "克劳斯-玛菲",
+        "Krauss-Maffei",
+        "车体与总装"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        1987
+      ]
+    ],
+    "al": [
+      "BR 120",
+      "120 型",
+      "Baureihe 120"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        19200
+      ],
+      "mass_t": [
+        84
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        200
+      ],
+      "speed_operating": [
+        200
+      ],
+      "power_unit": [
+        6400
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相异步牵引电动机；1979 年原型车采用 BBC BQg 4843"
+      ],
+      "transmission": [
+        "交—直—交电传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "LZB / PZB"
+      ],
+      "power_total": [
+        6400
+      ],
+      "tractive_effort_start": [
+        "1979 年原型车：340"
+      ],
+      "converter": [
+        "1979 年原型车：BBC 13SG01a 牵引变流器"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/120_160_%28Flickr_16723852891%29.jpg/1280px-120_160_%28Flickr_16723852891%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/120_160_%28Flickr_16723852891%29.jpg/500px-120_160_%28Flickr_16723852891%29.jpg",
+        "120 160 (Flickr 16723852891)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:120_160_(Flickr_16723852891).jpg",
+        "2015-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fleischmann_H0_E-Lok_BR120_160-7._Blick_in_die_Zugkabine.jpg/1280px-Fleischmann_H0_E-Lok_BR120_160-7._Blick_in_die_Zugkabine.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fleischmann_H0_E-Lok_BR120_160-7._Blick_in_die_Zugkabine.jpg/500px-Fleischmann_H0_E-Lok_BR120_160-7._Blick_in_die_Zugkabine.jpg",
+        "Fleischmann H0 E-Lok BR120 160-7. Blick in die Zugkabine",
+        "SmallSonMarex",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Fleischmann_H0_E-Lok_BR120_160-7._Blick_in_die_Zugkabine.jpg",
+        "2025-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fleischmann_H0_E-Lok_BR120_160-7._Blick_auf_das_Zugdach_und_die_elektronische_Ausr%C3%BCstung.jpg/1280px-Fleischmann_H0_E-Lok_BR120_160-7._Blick_auf_das_Zugdach_und_die_elektronische_Ausr%C3%BCstung.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fleischmann_H0_E-Lok_BR120_160-7._Blick_auf_das_Zugdach_und_die_elektronische_Ausr%C3%BCstung.jpg/500px-Fleischmann_H0_E-Lok_BR120_160-7._Blick_auf_das_Zugdach_und_die_elektronische_Ausr%C3%BCstung.jpg",
+        "Fleischmann H0 E-Lok BR120 160-7. Blick auf das Zugdach und die elektronische Ausrüstung",
+        "SmallSonMarex",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Fleischmann_H0_E-Lok_BR120_160-7._Blick_auf_das_Zugdach_und_die_elektronische_Ausr%C3%BCstung.jpg",
+        "2025-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fleischmann_H0_E-Lok_BR120_160-7._Ansicht_einer_ge%C3%B6ffneten_Schachtel.jpg/1280px-Fleischmann_H0_E-Lok_BR120_160-7._Ansicht_einer_ge%C3%B6ffneten_Schachtel.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fleischmann_H0_E-Lok_BR120_160-7._Ansicht_einer_ge%C3%B6ffneten_Schachtel.jpg/500px-Fleischmann_H0_E-Lok_BR120_160-7._Ansicht_einer_ge%C3%B6ffneten_Schachtel.jpg",
+        "Fleischmann H0 E-Lok BR120 160-7. Ansicht einer geöffneten Schachtel",
+        "SmallSonMarex",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Fleischmann_H0_E-Lok_BR120_160-7._Ansicht_einer_ge%C3%B6ffneten_Schachtel.jpg",
+        "2025-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/120_160_mit_Messzug_zwischen_Niederwalluf_und_Wiesbaden-Schierstein.jpg/1280px-120_160_mit_Messzug_zwischen_Niederwalluf_und_Wiesbaden-Schierstein.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/120_160_mit_Messzug_zwischen_Niederwalluf_und_Wiesbaden-Schierstein.jpg/500px-120_160_mit_Messzug_zwischen_Niederwalluf_und_Wiesbaden-Schierstein.jpg",
+        "120 160 mit Messzug zwischen Niederwalluf und Wiesbaden-Schierstein",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:120_160_mit_Messzug_zwischen_Niederwalluf_und_Wiesbaden-Schierstein.jpg",
+        "2019-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/120_160_%28Flickr_16537677680%29.jpg/1280px-120_160_%28Flickr_16537677680%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/120_160_%28Flickr_16537677680%29.jpg/500px-120_160_%28Flickr_16537677680%29.jpg",
+        "120 160 (Flickr 16537677680)",
+        "Paul Smith from UK",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:120_160_(Flickr_16537677680).jpg",
+        "2015-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1996_02_23_Mainz_Hauptbahnhof_02.jpg/1280px-1996_02_23_Mainz_Hauptbahnhof_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1996_02_23_Mainz_Hauptbahnhof_02.jpg/500px-1996_02_23_Mainz_Hauptbahnhof_02.jpg",
+        "1996 02 23 Mainz Hauptbahnhof 02",
+        "Peter Nath",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:1996_02_23_Mainz_Hauptbahnhof_02.jpg",
+        "1996-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/WRS_%28ex-DB%29_120_145_in_Karlsruhe_Hbf_%282025%29.jpg/1280px-WRS_%28ex-DB%29_120_145_in_Karlsruhe_Hbf_%282025%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/WRS_%28ex-DB%29_120_145_in_Karlsruhe_Hbf_%282025%29.jpg/500px-WRS_%28ex-DB%29_120_145_in_Karlsruhe_Hbf_%282025%29.jpg",
+        "WRS (ex-DB) 120 145 in Karlsruhe Hbf (2025)",
+        "JoachimKohler-HB",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:WRS_(ex-DB)_120_145_in_Karlsruhe_Hbf_(2025).jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1997_08_11_Mainz_Hauptbahnhof_02.jpg/1280px-1997_08_11_Mainz_Hauptbahnhof_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1997_08_11_Mainz_Hauptbahnhof_02.jpg/500px-1997_08_11_Mainz_Hauptbahnhof_02.jpg",
+        "1997 08 11 Mainz Hauptbahnhof 02",
+        "Peter Nath",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:1997_08_11_Mainz_Hauptbahnhof_02.jpg",
+        "1997-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/120_mit_G%C3%BCterzug_bei_Mauers_im_Haunetal.jpg/1280px-120_mit_G%C3%BCterzug_bei_Mauers_im_Haunetal.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/120_mit_G%C3%BCterzug_bei_Mauers_im_Haunetal.jpg/500px-120_mit_G%C3%BCterzug_bei_Mauers_im_Haunetal.jpg",
+        "120 mit Güterzug bei Mauers im Haunetal",
+        "Joachim Seyferth",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:120_mit_G%C3%BCterzug_bei_Mauers_im_Haunetal.jpg",
+        "1997-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "E120 der DB 技术数据（原厂宣传册）",
+        "BBC Brown Boveri",
+        "https://www.steane.com/images/documents/Brown%20Boveri/E120%20Locomotive%20Technical%20Data%20(In%20German).pdf"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-143",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-120",
+    "n": "BR 120 型电力机车",
+    "e": "DB Class 120 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "世界首款批量运用的三相交流传动电力机车，最高运营速度 200 km/h，奠定了此后德国机车的技术路线。",
+    "hi": "1986 年起交付，1987 年投入运用，共制造 60 台。其技术方案此后被 BR 101、BR 145 等车型继承，被视为现代交流传动电力机车的开端。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/120_160_%28Flickr_16723852891%29.jpg/500px-120_160_%28Flickr_16723852891%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/120_160_%28Flickr_16723852891%29.jpg/1280px-120_160_%28Flickr_16723852891%29.jpg",
+    "ms": [
+      "br-120"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

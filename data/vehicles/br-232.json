@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-232",
+    "c": "BR 232",
+    "n": "BR 232 型内燃机车（“路德米拉”）",
+    "e": "DB Class 232 Diesel Locomotive (Ludmilla)",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1973,
+    "pf": null,
+    "sm": "原苏联制造的 3,000 马力级干线内燃机车，东德铁路主力，最高运营速度 120 km/h，绰号“路德米拉”。",
+    "ov": "BR 232 原名 DR 132，是苏联卢甘斯克机车厂为东德铁路制造的大功率干线内燃机车，采用电传动与 Co-Co 轴式，功率 2,940 kW，适用于重载货运与长途客运。",
+    "dv": "1970 年起交付东德，1973 年起大批投入运用，共 700 余台。两德统一后编号改为 BR 232，部分车辆经过改造成为 BR 233、BR 234 等子型，至今仍有少量在货运与工程运用。",
+    "ft": "机车装用 16 缸柴油机，通过主发电机向六台牵引电机供电；车体为整体承载结构，两端设司机室，走行部为 Co-Co 转向架，适合大轴重线路。",
+    "rl": "与 BR 231、BR 233 等同属 DR 130 系列家族；是东德铁路电气化不足时期的关键牵引力量。",
+    "fam": "德国铁路内燃机车",
+    "sr": "br-232",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "luhansk-locomotive",
+        "卢甘斯克机车厂",
+        "Luhansk",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路货运公司",
+        1994
+      ]
+    ],
+    "al": [
+      "BR 232",
+      "DR 132",
+      "Ludmilla",
+      "路德米拉"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Co-Co"
+      ],
+      "length_mm": [
+        20820
+      ],
+      "mass_t": [
+        "DB Bahnbau：122／WFL：124"
+      ],
+      "axle_load_t": [
+        20.4
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_unit": [
+        "DB Bahnbau：2200／WFL：2354"
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油发电 + 电力传动"
+      ],
+      "diesel_engine": [
+        "5D49 型 16 缸四冲程柴油机"
+      ],
+      "braking_system": [
+        "KE-GP mZ 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB 90"
+      ],
+      "power_total": [
+        "DB Bahnbau：2200／WFL：2354"
+      ],
+      "tractive_effort_start": [
+        "DB Bahnbau 配置：340"
+      ],
+      "tractive_effort_cont": [
+        "DB Bahnbau 配置：200"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20260722.Triangula.Ludmilla_241_338-3.-011.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-011.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20260722.Triangula.Ludmilla_241_338-3.-011.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-011.jpg",
+        "20260722.Triangula.Ludmilla 241 338-3.-011",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260722.Triangula.Ludmilla_241_338-3.-011.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/20260722.Triangula.Ludmilla_241_338-3.-013.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-013.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/20260722.Triangula.Ludmilla_241_338-3.-013.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-013.jpg",
+        "20260722.Triangula.Ludmilla 241 338-3.-013",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260722.Triangula.Ludmilla_241_338-3.-013.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20260722.Triangula.Ludmilla_241_338-3.-014.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20260722.Triangula.Ludmilla_241_338-3.-014.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "20260722.Triangula.Ludmilla 241 338-3.-014",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260722.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/20260722.Triangula.Ludmilla_241_338-3.-015.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-015.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/20260722.Triangula.Ludmilla_241_338-3.-015.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-015.jpg",
+        "20260722.Triangula.Ludmilla 241 338-3.-015",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260722.Triangula.Ludmilla_241_338-3.-015.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/20260722.Triangula.Ludmilla_241_338-3.-016.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-016.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/20260722.Triangula.Ludmilla_241_338-3.-016.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-016.jpg",
+        "20260722.Triangula.Ludmilla 241 338-3.-016",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260722.Triangula.Ludmilla_241_338-3.-016.jpg",
+        "2026-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20260821.Triangula.Ludmilla_241_338-3.-014.jpg/1280px-20260821.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20260821.Triangula.Ludmilla_241_338-3.-014.jpg/500px-20260821.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "20260821.Triangula.Ludmilla 241 338-3.-014",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260821.Triangula.Ludmilla_241_338-3.-014.jpg",
+        "2026-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/20260821.Triangula.Ludmilla_232_173-5.-012.jpg/1280px-20260821.Triangula.Ludmilla_232_173-5.-012.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/20260821.Triangula.Ludmilla_232_173-5.-012.jpg/500px-20260821.Triangula.Ludmilla_232_173-5.-012.jpg",
+        "20260821.Triangula.Ludmilla 232 173-5.-012",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260821.Triangula.Ludmilla_232_173-5.-012.jpg",
+        "2026-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260821.Triangula.Ludmilla_232_173-5.-018.jpg/1280px-20260821.Triangula.Ludmilla_232_173-5.-018.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260821.Triangula.Ludmilla_232_173-5.-018.jpg/500px-20260821.Triangula.Ludmilla_232_173-5.-018.jpg",
+        "20260821.Triangula.Ludmilla 232 173-5.-018",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260821.Triangula.Ludmilla_232_173-5.-018.jpg",
+        "2026-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20260821.Triangula.Ludmilla_232_173-5.-017.jpg/1280px-20260821.Triangula.Ludmilla_232_173-5.-017.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20260821.Triangula.Ludmilla_232_173-5.-017.jpg/500px-20260821.Triangula.Ludmilla_232_173-5.-017.jpg",
+        "20260821.Triangula.Ludmilla 232 173-5.-017",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260821.Triangula.Ludmilla_232_173-5.-017.jpg",
+        "2026-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/20260821.Triangula.Ludmilla_232_173-5.-019.jpg/1280px-20260821.Triangula.Ludmilla_232_173-5.-019.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/20260821.Triangula.Ludmilla_232_173-5.-019.jpg/500px-20260821.Triangula.Ludmilla_232_173-5.-019.jpg",
+        "20260821.Triangula.Ludmilla 232 173-5.-019",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20260821.Triangula.Ludmilla_232_173-5.-019.jpg",
+        "2026-08",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型技术资料",
+        "Wedler Franz Logistik",
+        "https://wfl-lok.de/fuhrpark-uebersicht/br-232.html"
+      ],
+      [
+        "Maschinentechnik – BR232 技术资料",
+        "DB Bahnbau Gruppe",
+        "https://www.bahnbaugruppe.de/resource/blob/5539942/23b945f0fc65b87d2fb6119a035e5f70/Buch-Maschinentechnik-data.pdf"
+      ]
+    ],
+    "rel": [
+      "br-218",
+      "br-245",
+      "br-294"
+    ]
+  },
+  "series": {
+    "s": "br-232",
+    "n": "BR 232 型内燃机车（“路德米拉”）",
+    "e": "DB Class 232 Diesel Locomotive (Ludmilla)",
+    "cn": "德国",
+    "cat": "内燃机车",
+    "sm": "原苏联制造的 3,000 马力级干线内燃机车，东德铁路主力，最高运营速度 120 km/h，绰号“路德米拉”。",
+    "hi": "1970 年起交付东德，1973 年起大批投入运用，共 700 余台。两德统一后编号改为 BR 232，部分车辆经过改造成为 BR 233、BR 234 等子型，至今仍有少量在货运与工程运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20260722.Triangula.Ludmilla_241_338-3.-011.jpg/500px-20260722.Triangula.Ludmilla_241_338-3.-011.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20260722.Triangula.Ludmilla_241_338-3.-011.jpg/1280px-20260722.Triangula.Ludmilla_241_338-3.-011.jpg",
+    "ms": [
+      "br-232"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-500",
+    "c": "ETR 500",
+    "n": "ETR 500 型高速列车",
+    "e": "ETR 500 High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "两端动力车与中间客车",
+    "iy": null,
+    "pf": null,
+    "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
+    "ov": "ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。",
+    "dv": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+    "ft": "动力集中、两端推挽。",
+    "rl": "与 ETR 600 和 ETR 610 属于不同平台。",
+    "fam": "ETR",
+    "sr": "it-etr-500",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "trevi",
+        "Consorzio TREVI",
+        "TREVI",
+        "制造联盟"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia"
+      ]
+    ],
+    "al": [],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "power_supply": [
+        "3 kV DC；双电压型另支持 25 kV 50 Hz AC；三电压型另支持 1.5 kV DC"
+      ],
+      "current_collection": [
+        "受电弓"
+      ]
+    },
+    "sc": [
+      [
+        "FS Class ETR 500",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ]
+    ],
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+        "ETR 500 Frecciarossa",
+        "Sky",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:ETR_500_Frecciarossa.jpg",
+        "2008-12",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-etr-500",
+    "n": "ETR 500 型高速列车",
+    "e": "ETR 500 High-Speed Train",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
+    "hi": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
+    "ms": [
+      "it-etr-500"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "trevi",
+        "n": "Consorzio TREVI",
+        "a": "TREVI",
+        "c": null
+      }
+    ],
+    "operators": [
+      {
+        "s": "trenitalia",
+        "n": "Trenitalia"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-423",
+    "c": "BR 423",
+    "n": "BR 423 型 S-Bahn 动车组",
+    "e": "DB Class 423 S-Bahn EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "4 节编组",
+    "iy": 1998,
+    "pf": null,
+    "sm": "德国多个城市的 S-Bahn 主力动车组，最高运营速度 140 km/h，用于慕尼黑、法兰克福、科隆与斯图加特等网络。",
+    "ov": "BR 423 是德国铁路为 S-Bahn 网络研制的四节电力动车组，采用动力分散布局与宽体车门，适应高密度、短停站的通勤运输，最高速度 140 km/h。",
+    "dv": "1998 年起交付，最先用于慕尼黑 S-Bahn，此后扩展至法兰克福、科隆、斯图加特等网络。其衍生型号 BR 424、425、426 用于区域运输。",
+    "ft": "列车为四节编组，设多组宽车门与低地板入口，具备再生制动；车内以二等座为主，设多功能区、自行车位与无障碍区。",
+    "rl": "与 BR 424/425/426 同属一个技术平台，分别用于 S-Bahn 与区域运输；与 BR 430 构成后续换代关系。",
+    "fam": "S-Bahn 城市快速铁路车辆",
+    "sr": "br-423",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "牵头研制"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "参与制造"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1998
+      ]
+    ],
+    "al": [
+      "BR 423",
+      "S-Bahn",
+      "423 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "4 节编组"
+      ],
+      "cars": [
+        4
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍区"
+      ],
+      "length_mm": [
+        67400
+      ],
+      "mass_t": [
+        105.1
+      ],
+      "power_total": [
+        2350
+      ],
+      "acceleration": [
+        1.0
+      ],
+      "seats": [
+        192
+      ],
+      "width_mm": [
+        "约 3000"
+      ],
+      "interior": [
+        "贯通客室、扩大的登车区域、多用途区域"
+      ],
+      "facilities": [
+        "空调、LED 照明、旅客信息显示及广播"
+      ],
+      "seat_classes": [
+        "慕尼黑配置：二等座"
+      ],
+      "converter": [
+        "GTO 牵引变流器；ET423 II 配 ABB GV A587 门极驱动单元"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG/1280px-423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG/400px-423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG",
+        "423 760-8 Köln Hauptbahnhof 2015-12-26",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG",
+        "2015-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Flughafen_d%C3%BCsseldorf_s-bahnhof_2.jpg/1280px-Flughafen_d%C3%BCsseldorf_s-bahnhof_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Flughafen_d%C3%BCsseldorf_s-bahnhof_2.jpg/400px-Flughafen_d%C3%BCsseldorf_s-bahnhof_2.jpg",
+        "Flughafen düsseldorf s-bahnhof 2",
+        "Arne Müseler",
+        "CC BY-SA 3.0 de",
+        "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Flughafen_d%C3%BCsseldorf_s-bahnhof_2.jpg",
+        "2021-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/423_543-8_K%C3%B6ln-Deutz_2016-03-26-01.JPG/1280px-423_543-8_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/423_543-8_K%C3%B6ln-Deutz_2016-03-26-01.JPG/400px-423_543-8_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "423 543-8 Köln-Deutz 2016-03-26-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_543-8_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "2016-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/D%C3%BCsseldorf_Franklin_Br%C3%BCcke_DB_Rot_Rot_und_Rot_%2852121928086%29.jpg/1280px-D%C3%BCsseldorf_Franklin_Br%C3%BCcke_DB_Rot_Rot_und_Rot_%2852121928086%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/D%C3%BCsseldorf_Franklin_Br%C3%BCcke_DB_Rot_Rot_und_Rot_%2852121928086%29.jpg/400px-D%C3%BCsseldorf_Franklin_Br%C3%BCcke_DB_Rot_Rot_und_Rot_%2852121928086%29.jpg",
+        "Düsseldorf Franklin Brücke DB Rot Rot und Rot (52121928086)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Franklin_Br%C3%BCcke_DB_Rot_Rot_und_Rot_(52121928086).jpg",
+        "2022-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/423_554_K%C3%B6ln-Deutz_2016-03-26-02.JPG/1280px-423_554_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/423_554_K%C3%B6ln-Deutz_2016-03-26-02.JPG/400px-423_554_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "423 554 Köln-Deutz 2016-03-26-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_554_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "2016-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/423_543-8_K%C3%B6ln-Deutz_2016-03-26-02.JPG/1280px-423_543-8_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/423_543-8_K%C3%B6ln-Deutz_2016-03-26-02.JPG/400px-423_543-8_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "423 543-8 Köln-Deutz 2016-03-26-02",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_543-8_K%C3%B6ln-Deutz_2016-03-26-02.JPG",
+        "2016-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/423_554_K%C3%B6ln-Deutz_2016-03-26-01.JPG/1280px-423_554_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/423_554_K%C3%B6ln-Deutz_2016-03-26-01.JPG/400px-423_554_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "423 554 Köln-Deutz 2016-03-26-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_554_K%C3%B6ln-Deutz_2016-03-26-01.JPG",
+        "2016-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/D%C3%BCsseldorf_Flughafen_Terminal_station.jpg/1280px-D%C3%BCsseldorf_Flughafen_Terminal_station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/D%C3%BCsseldorf_Flughafen_Terminal_station.jpg/400px-D%C3%BCsseldorf_Flughafen_Terminal_station.jpg",
+        "Düsseldorf Flughafen Terminal station",
+        "Larsvr6",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Flughafen_Terminal_station.jpg",
+        "2017-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/423_699-8_K%C3%B6ln_Hohenzollernbr%C3%BCcke_2015-12-03-01.JPG/1280px-423_699-8_K%C3%B6ln_Hohenzollernbr%C3%BCcke_2015-12-03-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/423_699-8_K%C3%B6ln_Hohenzollernbr%C3%BCcke_2015-12-03-01.JPG/400px-423_699-8_K%C3%B6ln_Hohenzollernbr%C3%BCcke_2015-12-03-01.JPG",
+        "423 699-8 Köln Hohenzollernbrücke 2015-12-03-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:423_699-8_K%C3%B6ln_Hohenzollernbr%C3%BCcke_2015-12-03-01.JPG",
+        "2015-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/09.01.23_D%C3%BCren_423045_%2852627293711%29.jpg/1280px-09.01.23_D%C3%BCren_423045_%2852627293711%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/09.01.23_D%C3%BCren_423045_%2852627293711%29.jpg/400px-09.01.23_D%C3%BCren_423045_%2852627293711%29.jpg",
+        "09.01.23 Düren 423045 (52627293711)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:09.01.23_D%C3%BCren_423045_(52627293711).jpg",
+        "2023-01",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "S-Bahn Stuttgart",
+        "https://www.s-bahn-stuttgart.de/s-stuttgart/ueber_uns/Unsere_Fahrzeuge-7553244"
+      ],
+      [
+        "ET 423 车辆技术资料",
+        "S-Bahn München",
+        "https://www.s-bahn-muenchen.de/de/ueber-uns/fahrzeuge"
+      ],
+      [
+        "Traction Products Reference List，2005",
+        "ABB",
+        "https://library.e.abb.com/public/a0f98611cd42b0afc1257b130056e296/Traction%20Products%20Reference%20List%20January%202005.pdf"
+      ]
+    ],
+    "rel": [
+      "br-481",
+      "br-483",
+      "br-490"
+    ]
+  },
+  "series": {
+    "s": "br-423",
+    "n": "BR 423 型 S-Bahn 动车组",
+    "e": "DB Class 423 S-Bahn EMU",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "德国多个城市的 S-Bahn 主力动车组，最高运营速度 140 km/h，用于慕尼黑、法兰克福、科隆与斯图加特等网络。",
+    "hi": "1998 年起交付，最先用于慕尼黑 S-Bahn，此后扩展至法兰克福、科隆、斯图加特等网络。其衍生型号 BR 424、425、426 用于区域运输。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG/400px-423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG/1280px-423_760-8_K%C3%B6ln_Hauptbahnhof_2015-12-26.JPG",
+    "ms": [
+      "br-423"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

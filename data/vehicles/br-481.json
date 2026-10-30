@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-481",
+    "c": "BR 481",
+    "n": "BR 481 型 S-Bahn 动车组",
+    "e": "DB Class 481 S-Bahn EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "2 节编组（可多组重联）",
+    "iy": 1996,
+    "pf": null,
+    "sm": "柏林 S-Bahn 的主力车型，最高运营速度 100 km/h，采用第三轨供电，是柏林城市的标志之一。",
+    "ov": "BR 481 是柏林 S-Bahn 的两节编组电动车组，采用第三轨直流供电，最高速度 100 km/h，可多组重联运行，是柏林 S-Bahn 网络数量最多的车型。",
+    "dv": "1996 年起交付，逐步替代老式 BR 480 等车辆，成为柏林 S-Bahn 的主力。2020 年代起，新车 BR 483/484 开始分批替代部分 BR 481。",
+    "ft": "列车为两节编组，采用第三轨受流与直流牵引电机，设多组车门与低地板入口；车内以二等座为主，设多功能区与自行车位。",
+    "rl": "与 BR 483/484 为换代关系；与汉堡 BR 474、慕尼黑 BR 423 同属德国 S-Bahn 车辆体系。",
+    "fam": "S-Bahn 城市快速铁路车辆",
+    "sr": "br-481",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原 Adtranz/庞巴迪）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1996
+      ]
+    ],
+    "al": [
+      "BR 481",
+      "Berlin S-Bahn",
+      "481 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 辆编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        100
+      ],
+      "speed_operating": [
+        80
+      ],
+      "power_supply": [
+        "DC 750 V"
+      ],
+      "current_collection": [
+        "第三轨受流"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "ZBS 列车防护系统"
+      ],
+      "accessibility": [
+        "轮椅与婴儿车区域"
+      ],
+      "length_mm": [
+        36800
+      ],
+      "width_mm": [
+        3140
+      ],
+      "height_mm": [
+        3585
+      ],
+      "mass_t": [
+        59
+      ],
+      "wheel_diameter": [
+        820
+      ],
+      "seats": [
+        94
+      ],
+      "power_total": [
+        585
+      ],
+      "acceleration": [
+        1.0
+      ],
+      "facilities": [
+        "旅客信息显示、监控、紧急通话、多用途区"
+      ],
+      "interior": [
+        "对坐式座椅、多用途区域"
+      ],
+      "bogie": [
+        "两轴转向架，固定轴距 2200 mm"
+      ],
+      "traction_motor": [
+        "每个两辆编组 6 台牵引电机，单台 97.5 kW"
+      ],
+      "safety_system": [
+        "改造车设视频监控、乘客紧急呼叫和紧急制动装置"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg/1280px-Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg/500px-Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg",
+        "Am Lokdepot 14, Flaschenhalspark, S-bahn",
+        "Mr.choppers",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Am_Lokdepot_14,_Flaschenhalspark,_S-bahn.jpg",
+        "2017-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bahn_%2814536473276%29.jpg/1280px-Bahn_%2814536473276%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bahn_%2814536473276%29.jpg/500px-Bahn_%2814536473276%29.jpg",
+        "Bahn (14536473276)",
+        "tribp",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Bahn_(14536473276).jpg",
+        "2014-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/481_Baureihe_Fahrr%C3%A4der.jpg/1280px-481_Baureihe_Fahrr%C3%A4der.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/481_Baureihe_Fahrr%C3%A4der.jpg/500px-481_Baureihe_Fahrr%C3%A4der.jpg",
+        "481 Baureihe Fahrräder",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:481_Baureihe_Fahrr%C3%A4der.jpg",
+        "2020-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2021-01-02_Am_Bahnhof_Westkreuz_05.jpg/1280px-2021-01-02_Am_Bahnhof_Westkreuz_05.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2021-01-02_Am_Bahnhof_Westkreuz_05.jpg/500px-2021-01-02_Am_Bahnhof_Westkreuz_05.jpg",
+        "2021-01-02 Am Bahnhof Westkreuz 05",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021-01-02_Am_Bahnhof_Westkreuz_05.jpg",
+        "2021-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2021-01-02_Am_Bahnhof_Westkreuz_08.jpg/1280px-2021-01-02_Am_Bahnhof_Westkreuz_08.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2021-01-02_Am_Bahnhof_Westkreuz_08.jpg/500px-2021-01-02_Am_Bahnhof_Westkreuz_08.jpg",
+        "2021-01-02 Am Bahnhof Westkreuz 08",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021-01-02_Am_Bahnhof_Westkreuz_08.jpg",
+        "2021-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2021-01-02_Am_Bahnhof_Westkreuz_09.jpg/1280px-2021-01-02_Am_Bahnhof_Westkreuz_09.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2021-01-02_Am_Bahnhof_Westkreuz_09.jpg/500px-2021-01-02_Am_Bahnhof_Westkreuz_09.jpg",
+        "2021-01-02 Am Bahnhof Westkreuz 09",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021-01-02_Am_Bahnhof_Westkreuz_09.jpg",
+        "2021-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2021-01-02_Am_Bahnhof_Westkreuz_13.jpg/1280px-2021-01-02_Am_Bahnhof_Westkreuz_13.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2021-01-02_Am_Bahnhof_Westkreuz_13.jpg/500px-2021-01-02_Am_Bahnhof_Westkreuz_13.jpg",
+        "2021-01-02 Am Bahnhof Westkreuz 13",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021-01-02_Am_Bahnhof_Westkreuz_13.jpg",
+        "2021-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2021-01-02_Am_Bahnhof_Westkreuz_14.jpg/1280px-2021-01-02_Am_Bahnhof_Westkreuz_14.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2021-01-02_Am_Bahnhof_Westkreuz_14.jpg/500px-2021-01-02_Am_Bahnhof_Westkreuz_14.jpg",
+        "2021-01-02 Am Bahnhof Westkreuz 14",
+        "Geoprofi Lars",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2021-01-02_Am_Bahnhof_Westkreuz_14.jpg",
+        "2021-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bahnhof_Berlin-Wannsee%2C_S-Bahn-Bereitstellung.jpg/1280px-Bahnhof_Berlin-Wannsee%2C_S-Bahn-Bereitstellung.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bahnhof_Berlin-Wannsee%2C_S-Bahn-Bereitstellung.jpg/500px-Bahnhof_Berlin-Wannsee%2C_S-Bahn-Bereitstellung.jpg",
+        "Bahnhof Berlin-Wannsee, S-Bahn-Bereitstellung",
+        "Andreas Lippold",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin-Wannsee,_S-Bahn-Bereitstellung.jpg",
+        "2021-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%2820241109%29_100_Jahre_Berliner_S_Bahn.jpg/1280px-%2820241109%29_100_Jahre_Berliner_S_Bahn.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%2820241109%29_100_Jahre_Berliner_S_Bahn.jpg/500px-%2820241109%29_100_Jahre_Berliner_S_Bahn.jpg",
+        "(20241109) 100 Jahre Berliner S Bahn",
+        "Roy Zuo",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:(20241109)_100_Jahre_Berliner_S_Bahn.jpg",
+        "2024-11",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "S-Bahn Berlin",
+        "https://sbahn.berlin/das-unternehmen/fahrzeugpark/baureihe-481/"
+      ],
+      [
+        "ZBS 车辆设备改造情况",
+        "S-Bahn Berlin",
+        "https://sbahn.berlin/das-unternehmen/presse/pressemitteilungen-pressearchiv/pressemitteilungen/puenktlicher-zuverlaessiger-und-schoener/"
+      ]
+    ],
+    "rel": [
+      "br-423",
+      "br-483",
+      "br-490"
+    ]
+  },
+  "series": {
+    "s": "br-481",
+    "n": "BR 481 型 S-Bahn 动车组",
+    "e": "DB Class 481 S-Bahn EMU",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "柏林 S-Bahn 的主力车型，最高运营速度 100 km/h，采用第三轨供电，是柏林城市的标志之一。",
+    "hi": "1996 年起交付，逐步替代老式 BR 480 等车辆，成为柏林 S-Bahn 的主力。2020 年代起，新车 BR 483/484 开始分批替代部分 BR 481。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg/500px-Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg/1280px-Am_Lokdepot_14%2C_Flaschenhalspark%2C_S-bahn.jpg",
+    "ms": [
+      "br-481"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

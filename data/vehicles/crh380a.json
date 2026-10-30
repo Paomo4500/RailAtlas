@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "crh380a",
+    "c": "CRH380A",
+    "n": "和谐号 CRH380A 型动车组",
+    "e": "CRH380A Hexie EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆编组（6 动 2 拖）",
+    "iy": 2010,
+    "pf": null,
+    "sm": "8 辆编组的高速动车组，采用 6 动 2 拖配置，最高运营速度 350 km/h，服务于中国高速铁路干线。",
+    "ov": "CRH380A 是在 CRH2C 基础上自主研制的 380 km/h 级高速动车组，由中车青岛四方研制。8 辆编组采用 6 动 2 拖的较高动拖比，以适应 350 km/h 持续运营的牵引需求。",
+    "dv": "为京沪高铁等新建 350 km/h 级线路研制，2009 年完成设计，2010 年下线并投入运用。2010 年 12 月，CRH380A 在京沪高铁先导段创造 486.1 km/h 的运营试验速度。2011 年铁路降速后曾按 300 km/h 运营，2017 年起随复兴号开行逐步恢复 350 km/h 运用。",
+    "ft": "头型经风洞试验优化，采用长流线型鼻锥以降低微气压波。车体为铝合金型材焊接结构，牵引系统采用 IGBT 变流器与水冷异步牵引电机。车内设商务座、一等座与二等座，部分编组设观光区。",
+    "rl": "属 CRH380 系列，与 CRH380B（长客/唐车体系）并列。上承 CRH2C，下启 CR400 系列的部分技术积累。",
+    "fam": "和谐号 CRH380 系列",
+    "sr": "crh380a",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2010
+      ]
+    ],
+    "al": [
+      "和谐号",
+      "CRH380A",
+      "crh380a",
+      "380A"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆编组（6 动 2 拖）"
+      ],
+      "cars": [
+        8
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "bogie": [
+        "SWMB-400（动力）／SWTB-400（拖车）"
+      ],
+      "length_mm": [
+        203000
+      ],
+      "width_mm": [
+        3380
+      ],
+      "height_mm": [
+        3700
+      ],
+      "axle_load_t": [
+        16
+      ],
+      "speed_design": [
+        380
+      ],
+      "speed_operating": [
+        350
+      ],
+      "power_total": [
+        9360
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "YJ92B2 等三相异步牵引电动机；YJ92B2 额定功率 365 kW"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "control_system": [
+        "CTCS-3（兼容 CTCS-2）"
+      ],
+      "safety_system": [
+        "列车自动防护（ATP）"
+      ],
+      "seats": [
+        "中国铁路配置：480／港铁配置：579"
+      ],
+      "seat_classes": [
+        "商务座、一等座、二等座"
+      ],
+      "interior": [
+        "含商务座车、一等座车、二等座车及餐车"
+      ],
+      "accessibility": [
+        "港铁配置：2 个轮椅席位"
+      ],
+      "facilities": [
+        "座椅充电插座、部分编组设观光区"
+      ],
+      "speed_test": [
+        416.6
+      ],
+      "mass_t": [
+        "港铁动感号配置：408"
+      ],
+      "wheel_diameter": [
+        "新轮 860／磨耗轮 790"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/0B6X8331_%288272948482%29.jpg/1280px-0B6X8331_%288272948482%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/0B6X8331_%288272948482%29.jpg/500px-0B6X8331_%288272948482%29.jpg",
+        "0B6X8331 (8272948482)",
+        "The United States Army Band",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:0B6X8331_(8272948482).jpg",
+        "2012-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/201604_Pantograph_of_CRH380A.JPG/1280px-201604_Pantograph_of_CRH380A.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/201604_Pantograph_of_CRH380A.JPG/500px-201604_Pantograph_of_CRH380A.JPG",
+        "201604 Pantograph of CRH380A",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_Pantograph_of_CRH380A.JPG",
+        "2016-04",
+        "detail"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/201604_G2334_leaves_from_Jinhua_Station.JPG/1280px-201604_G2334_leaves_from_Jinhua_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/201604_G2334_leaves_from_Jinhua_Station.JPG/500px-201604_G2334_leaves_from_Jinhua_Station.JPG",
+        "201604 G2334 leaves from Jinhua Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_G2334_leaves_from_Jinhua_Station.JPG",
+        "2016-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/201604_G1391_leaves_from_Jinhua_Station.JPG/1280px-201604_G1391_leaves_from_Jinhua_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/201604_G1391_leaves_from_Jinhua_Station.JPG/500px-201604_G1391_leaves_from_Jinhua_Station.JPG",
+        "201604 G1391 leaves from Jinhua Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201604_G1391_leaves_from_Jinhua_Station.JPG",
+        "2016",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/201605_G1639_at_Jiashannan_Station.JPG/1280px-201605_G1639_at_Jiashannan_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/201605_G1639_at_Jiashannan_Station.JPG/500px-201605_G1639_at_Jiashannan_Station.JPG",
+        "201605 G1639 at Jiashannan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201605_G1639_at_Jiashannan_Station.JPG",
+        "2016-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2015.train.china.jpg/1280px-2015.train.china.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2015.train.china.jpg/500px-2015.train.china.jpg",
+        "2015.train.china",
+        "Ekem",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2015.train.china.jpg",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/201608_A_CRH380A_EMU_at_Nanchangxi_Station.jpg/1280px-201608_A_CRH380A_EMU_at_Nanchangxi_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/201608_A_CRH380A_EMU_at_Nanchangxi_Station.jpg/500px-201608_A_CRH380A_EMU_at_Nanchangxi_Station.jpg",
+        "201608 A CRH380A EMU at Nanchangxi Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201608_A_CRH380A_EMU_at_Nanchangxi_Station.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/201609_G152_departs_from_Shanghai_Hongqiao_Station.jpg/1280px-201609_G152_departs_from_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/201609_G152_departs_from_Shanghai_Hongqiao_Station.jpg/500px-201609_G152_departs_from_Shanghai_Hongqiao_Station.jpg",
+        "201609 G152 departs from Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_G152_departs_from_Shanghai_Hongqiao_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/201609_G1936_and_G2812_at_Shanghai_Hongqiao_Station.jpg/1280px-201609_G1936_and_G2812_at_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/201609_G1936_and_G2812_at_Shanghai_Hongqiao_Station.jpg/500px-201609_G1936_and_G2812_at_Shanghai_Hongqiao_Station.jpg",
+        "201609 G1936 and G2812 at Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_G1936_and_G2812_at_Shanghai_Hongqiao_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/201609_G1502_arrives_at_Shanghai_Hongqiao_Station.jpg/1280px-201609_G1502_arrives_at_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/201609_G1502_arrives_at_Shanghai_Hongqiao_Station.jpg/500px-201609_G1502_arrives_at_Shanghai_Hongqiao_Station.jpg",
+        "201609 G1502 arrives at Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_G1502_arrives_at_Shanghai_Hongqiao_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/201701_G1376_departs_from_Jinhua_Station.jpg/1280px-201701_G1376_departs_from_Jinhua_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/201701_G1376_departs_from_Jinhua_Station.jpg/500px-201701_G1376_departs_from_Jinhua_Station.jpg",
+        "201701 G1376 departs from Jinhua Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201701_G1376_departs_from_Jinhua_Station.jpg",
+        "2017-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/201703_G119_arrived_at_Shanghai_Hongqiao_Station.jpg/1280px-201703_G119_arrived_at_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/201703_G119_arrived_at_Shanghai_Hongqiao_Station.jpg/500px-201703_G119_arrived_at_Shanghai_Hongqiao_Station.jpg",
+        "201703 G119 arrived at Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201703_G119_arrived_at_Shanghai_Hongqiao_Station.jpg",
+        "2017-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/201705_CRH380A-2901_at_Jiangshan_Station.jpg/1280px-201705_CRH380A-2901_at_Jiangshan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/201705_CRH380A-2901_at_Jiangshan_Station.jpg/500px-201705_CRH380A-2901_at_Jiangshan_Station.jpg",
+        "201705 CRH380A-2901 at Jiangshan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_CRH380A-2901_at_Jiangshan_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/201712_CRH380A-2882_at_Jinhuanan_Station.jpg/1280px-201712_CRH380A-2882_at_Jinhuanan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/201712_CRH380A-2882_at_Jinhuanan_Station.jpg/500px-201712_CRH380A-2882_at_Jinhuanan_Station.jpg",
+        "201712 CRH380A-2882 at Jinhuanan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201712_CRH380A-2882_at_Jinhuanan_Station.jpg",
+        "2017-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/201609_Buffet_Car_of_CRH380A.jpg/1280px-201609_Buffet_Car_of_CRH380A.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/201609_Buffet_Car_of_CRH380A.jpg/500px-201609_Buffet_Car_of_CRH380A.jpg",
+        "201609 Buffet Car of CRH380A",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_Buffet_Car_of_CRH380A.jpg",
+        "2016-09",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/201609_First_Class_Coach_Interior_of_CRH380ATX.jpg/1280px-201609_First_Class_Coach_Interior_of_CRH380ATX.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/201609_First_Class_Coach_Interior_of_CRH380ATX.jpg/500px-201609_First_Class_Coach_Interior_of_CRH380ATX.jpg",
+        "201609 First Class Coach Interior of CRH380ATX",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_First_Class_Coach_Interior_of_CRH380ATX.jpg",
+        "2016-09",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CHR_HST_interior.jpg/1280px-CHR_HST_interior.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CHR_HST_interior.jpg/500px-CHR_HST_interior.jpg",
+        "CHR HST interior",
+        "A1AA1A",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:CHR_HST_interior.jpg",
+        "2014",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/HK_%E9%AB%98%E9%80%9F%E5%8B%95%E8%BB%8A_High_speed_rail_train_from_HK_%E9%A6%99%E6%B8%AF_%E4%B9%9D%E9%BE%8D%E7%AB%99_Kln_Station_to_%E5%8D%97%E5%AF%A7%E5%B8%82_Nanning_September_2023_R12S_007.jpg/1280px-HK_%E9%AB%98%E9%80%9F%E5%8B%95%E8%BB%8A_High_speed_rail_train_from_HK_%E9%A6%99%E6%B8%AF_%E4%B9%9D%E9%BE%8D%E7%AB%99_Kln_Station_to_%E5%8D%97%E5%AF%A7%E5%B8%82_Nanning_September_2023_R12S_007.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/HK_%E9%AB%98%E9%80%9F%E5%8B%95%E8%BB%8A_High_speed_rail_train_from_HK_%E9%A6%99%E6%B8%AF_%E4%B9%9D%E9%BE%8D%E7%AB%99_Kln_Station_to_%E5%8D%97%E5%AF%A7%E5%B8%82_Nanning_September_2023_R12S_007.jpg/500px-HK_%E9%AB%98%E9%80%9F%E5%8B%95%E8%BB%8A_High_speed_rail_train_from_HK_%E9%A6%99%E6%B8%AF_%E4%B9%9D%E9%BE%8D%E7%AB%99_Kln_Station_to_%E5%8D%97%E5%AF%A7%E5%B8%82_Nanning_September_2023_R12S_007.jpg",
+        "HK 高速動車 High speed rail train from HK 香港 九龍站 Kln Station to 南寧市 Nanning September 2023 R12S 007",
+        "Limsn Shusia Ysmarpoo",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HK_%E9%AB%98%E9%80%9F%E5%8B%95%E8%BB%8A_High_speed_rail_train_from_HK_%E9%A6%99%E6%B8%AF_%E4%B9%9D%E9%BE%8D%E7%AB%99_Kln_Station_to_%E5%8D%97%E5%AF%A7%E5%B8%82_Nanning_September_2023_R12S_007.jpg",
+        "2023-09",
+        "interior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "维基百科相关条目（仅作线索）",
+        "Wikipedia",
+        "https://zh.wikipedia.org"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中车四方",
+        "https://www.crrcgc.cc/sfgf/2013-12/05/article_6DE3945F7E2B4887A2D46B0618286261.html"
+      ],
+      [
+        "中国南车 2010 年年度报告",
+        "中国南车股份有限公司",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/20110329/LTN20110329809.pdf"
+      ],
+      [
+        "YJ92B2 牵引电机技术数据",
+        "中车永济电机",
+        "https://www.crrcgc.cc/yjdj/2019-01/09/article_BA5E9FD64A4946BD93BE17BEFE45B2D3.html"
+      ],
+      [
+        "广深港高速铁路列车技术资料",
+        "香港铁路有限公司",
+        "https://www.mtr.com.hk/archive/corporate/en/press_release/PR-16-083-E.pdf"
+      ],
+      [
+        "中国高速动车组转向架技术发展及展望",
+        "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+        "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "crh380a",
+    "n": "和谐号 CRH380A 型动车组",
+    "e": "CRH380A Hexie EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "8 辆编组的高速动车组，采用 6 动 2 拖配置，最高运营速度 350 km/h，服务于中国高速铁路干线。",
+    "hi": "为京沪高铁等新建 350 km/h 级线路研制，2009 年完成设计，2010 年下线并投入运用。2010 年 12 月，CRH380A 在京沪高铁先导段创造 486.1 km/h 的运营试验速度。2011 年铁路降速后曾按 300 km/h 运营，2017 年起随复兴号开行逐步恢复 350 km/h 运用。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/0B6X8331_%288272948482%29.jpg/500px-0B6X8331_%288272948482%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/0B6X8331_%288272948482%29.jpg/1280px-0B6X8331_%288272948482%29.jpg",
+    "ms": [
+      "crh380a"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

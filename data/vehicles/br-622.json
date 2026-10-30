@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-622",
+    "c": "BR 622",
+    "n": "BR 622 型柴油动车组（LINT 54）",
+    "e": "DB Class 622 Coradia LINT 54",
+    "cat": "conventional-emu",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "2 辆编组",
+    "iy": 2012,
+    "pf": null,
+    "sm": "阿尔斯通 LINT 54 平台的 2 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。",
+    "ov": "阿尔斯通 LINT 54 平台的 2 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。列车采用低地板入口，并设无障碍设施与旅客信息系统。",
+    "dv": "2012 年起与 BR 620 同步交付，主要配属德国北部与中部的区域运输，逐步替代老式 BR 628 与 BR 648。",
+    "ft": "采用三台柴油动力包与液力机械传动，设空调、座位电源、视频监控和多用途区域。",
+    "rl": "与 BR 620 同属 LINT 平台；编组更长，适合客流较大的 RB/RE 线路。",
+    "fam": "德国区域动车组",
+    "sr": "br-622",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2012
+      ]
+    ],
+    "al": [
+      "BR 622",
+      "622 型",
+      "LINT 54",
+      "Coradia LINT 54"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2 辆编组"
+      ],
+      "cars": [
+        2
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_supply": [
+        "车载柴油机"
+      ],
+      "transmission": [
+        "柴油机械传动"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "accessibility": [
+        "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道"
+      ],
+      "length_mm": [
+        54270
+      ],
+      "mass_t": [
+        98
+      ],
+      "seats": [
+        162
+      ],
+      "power_total": [
+        "vlexx／Northrail：1170／ODEG Stage V：1200"
+      ],
+      "facilities": [
+        "空调、座位电源、视频监控、视听旅客信息系统"
+      ],
+      "width_mm": [
+        2750
+      ],
+      "axle_load_t": [
+        18
+      ],
+      "diesel_engine": [
+        "Northrail：3 × MTU 6H 1800 R84P／R85L"
+      ],
+      "axle_arrangement": [
+        "B′2′ + B′B′"
+      ],
+      "height_mm": [
+        "ODEG／Northrail 配置：4280"
+      ],
+      "interior": [
+        "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
+      ],
+      "current_collection": [
+        "车载柴油机供能，无外部受电装置"
+      ],
+      "traction_motor": [
+        "无独立电牵引电机，柴油机经机械传动驱动车轴"
+      ],
+      "converter": [
+        "无牵引变流器，采用柴油机械传动"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/T%C3%BCbingen_Hauptbahnhof_58.jpg/1280px-T%C3%BCbingen_Hauptbahnhof_58.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/T%C3%BCbingen_Hauptbahnhof_58.jpg/500px-T%C3%BCbingen_Hauptbahnhof_58.jpg",
+        "Tübingen Hauptbahnhof 58",
+        "Giftzwerg 88",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_Hauptbahnhof_58.jpg",
+        "2024-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/T%C3%BCbingen_Hauptbahnhof_79.jpg/1280px-T%C3%BCbingen_Hauptbahnhof_79.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/T%C3%BCbingen_Hauptbahnhof_79.jpg/500px-T%C3%BCbingen_Hauptbahnhof_79.jpg",
+        "Tübingen Hauptbahnhof 79",
+        "Giftzwerg 88",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_Hauptbahnhof_79.jpg",
+        "2024-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Remagen_DB_622005_als_RB39_naar_Dernau_%2828205913582%29.jpg/1280px-Remagen_DB_622005_als_RB39_naar_Dernau_%2828205913582%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Remagen_DB_622005_als_RB39_naar_Dernau_%2828205913582%29.jpg/500px-Remagen_DB_622005_als_RB39_naar_Dernau_%2828205913582%29.jpg",
+        "Remagen DB 622005 als RB39 naar Dernau (28205913582)",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Remagen_DB_622005_als_RB39_naar_Dernau_(28205913582).jpg",
+        "2016-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/06.10.22_Bingen_%28Rhein%29_Stadt_622031_%2852436498636%29.jpg/1280px-06.10.22_Bingen_%28Rhein%29_Stadt_622031_%2852436498636%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/06.10.22_Bingen_%28Rhein%29_Stadt_622031_%2852436498636%29.jpg/500px-06.10.22_Bingen_%28Rhein%29_Stadt_622031_%2852436498636%29.jpg",
+        "06.10.22 Bingen (Rhein) Stadt 622031 (52436498636)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:06.10.22_Bingen_(Rhein)_Stadt_622031_(52436498636).jpg",
+        "2022-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/07.06.26_Ulm_Hbf_622055.jpg/1280px-07.06.26_Ulm_Hbf_622055.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/07.06.26_Ulm_Hbf_622055.jpg/500px-07.06.26_Ulm_Hbf_622055.jpg",
+        "07.06.26 Ulm Hbf 622055",
+        "Phil Richards",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:07.06.26_Ulm_Hbf_622055.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/622_508_K%C3%B6ln-Deutz_2015-09-30-2.JPG/1280px-622_508_K%C3%B6ln-Deutz_2015-09-30-2.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/622_508_K%C3%B6ln-Deutz_2015-09-30-2.JPG/500px-622_508_K%C3%B6ln-Deutz_2015-09-30-2.JPG",
+        "622 508 Köln-Deutz 2015-09-30-2",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:622_508_K%C3%B6ln-Deutz_2015-09-30-2.JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/622_013_K%C3%B6ln-Deutz_2015-09-29_%2801%29.JPG/1280px-622_013_K%C3%B6ln-Deutz_2015-09-29_%2801%29.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/622_013_K%C3%B6ln-Deutz_2015-09-29_%2801%29.JPG/500px-622_013_K%C3%B6ln-Deutz_2015-09-29_%2801%29.JPG",
+        "622 013 Köln-Deutz 2015-09-29 (01)",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:622_013_K%C3%B6ln-Deutz_2015-09-29_(01).JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/622_013_K%C3%B6ln-Deutz_2015-09-29_%2802%29.JPG/1280px-622_013_K%C3%B6ln-Deutz_2015-09-29_%2802%29.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/622_013_K%C3%B6ln-Deutz_2015-09-29_%2802%29.JPG/500px-622_013_K%C3%B6ln-Deutz_2015-09-29_%2802%29.JPG",
+        "622 013 Köln-Deutz 2015-09-29 (02)",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:622_013_K%C3%B6ln-Deutz_2015-09-29_(02).JPG",
+        "2015-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/LR23_DB_LINT_54_Bahnhof_Senden.jpg/1280px-LR23_DB_LINT_54_Bahnhof_Senden.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/LR23_DB_LINT_54_Bahnhof_Senden.jpg/500px-LR23_DB_LINT_54_Bahnhof_Senden.jpg",
+        "LR23 DB LINT 54 Bahnhof Senden",
+        "E235JREMU",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:LR23_DB_LINT_54_Bahnhof_Senden.jpg",
+        "2023-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/LR23_Bahnhof_Senden_S%C3%BCdseite.jpg/1280px-LR23_Bahnhof_Senden_S%C3%BCdseite.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/LR23_Bahnhof_Senden_S%C3%BCdseite.jpg/500px-LR23_Bahnhof_Senden_S%C3%BCdseite.jpg",
+        "LR23 Bahnhof Senden Südseite",
+        "E235JREMU",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:LR23_Bahnhof_Senden_S%C3%BCdseite.jpg",
+        "2023-12",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "vlexx",
+        "https://www.vlexx.de/ueber-uns/fahrzeugflotte/lint-54-81/"
+      ],
+      [
+        "Coradia LINT 54 技术参数",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/trainfinder/index.php?iid=4&lid=87"
+      ],
+      [
+        "车型技术资料",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-622-lint-54.html"
+      ],
+      [
+        "Coradia LINT 54 / 81 技术参数",
+        "Alstom",
+        "https://www.alstom.com/de/press-releases-news/2014/1/vareo-premiere-fur-zukunftsweisende-fahrzeuggeneration-alstom-coradia-lint-im-kolner-dieselnetz"
+      ],
+      [
+        "Coradia LINT 54 技术资料",
+        "Northrail",
+        "https://northrail.com/personenzuege/coradia-lint-54-coradia-lint-54"
+      ],
+      [
+        "LINT 54 车型资料",
+        "ODEG",
+        "https://www.odeg.de/unternehmen/fahrzeugflotte/lint-54"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-442",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-622",
+    "n": "BR 622 型柴油动车组（LINT 54）",
+    "e": "DB Class 622 Coradia LINT 54",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "阿尔斯通 LINT 54 平台的 2 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。",
+    "hi": "2012 年起与 BR 620 同步交付，主要配属德国北部与中部的区域运输，逐步替代老式 BR 628 与 BR 648。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/T%C3%BCbingen_Hauptbahnhof_58.jpg/500px-T%C3%BCbingen_Hauptbahnhof_58.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/T%C3%BCbingen_Hauptbahnhof_58.jpg/1280px-T%C3%BCbingen_Hauptbahnhof_58.jpg",
+    "ms": [
+      "br-622"
+    ],
+    "ft": false,
+    "family": "lint",
+    "familyNames": [
+      "LINT 动车组系列",
+      "LINT Multiple Unit Series"
+    ]
+  }
+}

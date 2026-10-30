@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "crh5a",
+    "c": "CRH5A",
+    "n": "和谐号 CRH5A 型动车组",
+    "e": "CRH5A Hexie EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆编组（5 动 3 拖）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "基于阿尔斯通 Pendolino 技术研制的 250 km/h 级动车组，以高寒、大风环境适应能力见长，主要服务于东北与华北地区。",
+    "ov": "CRH5A 是 CRH5 系列的基本编组型号，由中车长春轨道客车研制，8 辆编组为 5 动 3 拖。其技术原型为阿尔斯通 Pendolino 系列，车体断面较 CRH2 系列更窄，以适应东北地区的气候与线路条件。",
+    "dv": "2004 年通过技术引进由长客股份承接，2006 年首列国内组装车下线，2007 年 4 月起在既有线提速中投入运用。此后派生出 CRH5G（高寒型）、CRH5E（卧铺型）等型号。",
+    "ft": "采用铝合金车体、铰接式车体连接与摆式列车技术基础，具备较强的抗侧风与耐低温能力。车内布置一等座、二等座与餐车，牵引系统为 IGBT 变流器驱动异步电机。",
+    "rl": "属 CRH5 系列基本型号，向上派生 CRH5G、CRH5E 等高寒与卧铺配置。与 CRH2 系列相比车体更窄、动拖比更高。",
+    "fam": "和谐号 CRH5 系列",
+    "sr": "crh5a",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "al": [
+      "和谐号",
+      "CRH5A",
+      "crh5a",
+      "CRH5"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆编组（5 动 3 拖）"
+      ],
+      "cars": [
+        8
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        211500
+      ],
+      "width_mm": [
+        3200
+      ],
+      "height_mm": [
+        3730
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_operating": [
+        250
+      ],
+      "power_total": [
+        5500
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "YJ87A 三相异步牵引电机；YJ87A 额定功率 568 kW"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "control_system": [
+        "CTCS-2"
+      ],
+      "safety_system": [
+        "列车自动防护（ATP）"
+      ],
+      "seats": [
+        "固定座椅：622／可旋转座椅：586"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "interior": [
+        "一等座 2+2、二等座 2+3"
+      ],
+      "accessibility": [
+        "部分改造车设无障碍设施"
+      ],
+      "facilities": [
+        "座椅充电插座（部分改造车）"
+      ],
+      "axle_load_t": [
+        "≤17"
+      ],
+      "acceleration": [
+        "0–65 km/h：0.56"
+      ],
+      "wheel_diameter": [
+        "新轮 890／磨耗轮 820"
+      ],
+      "mass_t": [
+        "2007 年空车配置：444.168"
+      ],
+      "bogie": [
+        "CW250D（动力）／CW250（拖车）"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CRH5A-5036%40BJN_%2820210611162327%29.jpg/1280px-CRH5A-5036%40BJN_%2820210611162327%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CRH5A-5036%40BJN_%2820210611162327%29.jpg/500px-CRH5A-5036%40BJN_%2820210611162327%29.jpg",
+        "CRH5A-5036@BJN (20210611162327)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5036@BJN_(20210611162327).jpg",
+        "2021",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CRH5A-5006_at_Chengjiayao_%2820250108110024%29.jpg/1280px-CRH5A-5006_at_Chengjiayao_%2820250108110024%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CRH5A-5006_at_Chengjiayao_%2820250108110024%29.jpg/500px-CRH5A-5006_at_Chengjiayao_%2820250108110024%29.jpg",
+        "CRH5A-5006 at Chengjiayao (20250108110024)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5006_at_Chengjiayao_(20250108110024).jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CRH5A-5024_and_5035%40BJI_%2820231006131411%29.jpg/1280px-CRH5A-5024_and_5035%40BJI_%2820231006131411%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CRH5A-5024_and_5035%40BJI_%2820231006131411%29.jpg/500px-CRH5A-5024_and_5035%40BJI_%2820231006131411%29.jpg",
+        "CRH5A-5024 and 5035@BJI (20231006131411)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5024_and_5035@BJI_(20231006131411).jpg",
+        "2023-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CRH5A-5006_at_Xidian_%2820191202140133%29.jpg/1280px-CRH5A-5006_at_Xidian_%2820191202140133%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CRH5A-5006_at_Xidian_%2820191202140133%29.jpg/500px-CRH5A-5006_at_Xidian_%2820191202140133%29.jpg",
+        "CRH5A-5006 at Xidian (20191202140133)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5006_at_Xidian_(20191202140133).jpg",
+        "2019-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/CRH5A-5036_at_Chengjiayao_%2820250108112740%29.jpg/1280px-CRH5A-5036_at_Chengjiayao_%2820250108112740%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/CRH5A-5036_at_Chengjiayao_%2820250108112740%29.jpg/500px-CRH5A-5036_at_Chengjiayao_%2820250108112740%29.jpg",
+        "CRH5A-5036 at Chengjiayao (20250108112740)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5036_at_Chengjiayao_(20250108112740).jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/CRH5A-5025%E4%BA%8E%E8%A5%BF%E5%AE%89%E5%8C%97%E7%AB%99%E5%86%85.jpg/1280px-CRH5A-5025%E4%BA%8E%E8%A5%BF%E5%AE%89%E5%8C%97%E7%AB%99%E5%86%85.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/CRH5A-5025%E4%BA%8E%E8%A5%BF%E5%AE%89%E5%8C%97%E7%AB%99%E5%86%85.jpg/500px-CRH5A-5025%E4%BA%8E%E8%A5%BF%E5%AE%89%E5%8C%97%E7%AB%99%E5%86%85.jpg",
+        "CRH5A-5025于西安北站内",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5025%E4%BA%8E%E8%A5%BF%E5%AE%89%E5%8C%97%E7%AB%99%E5%86%85.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_02.jpg/1280px-CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_02.jpg/500px-CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_02.jpg",
+        "CRH-5A正在进入京包客专怀安站 02",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_02.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_01.jpg/1280px-CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_01.jpg/500px-CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_01.jpg",
+        "CRH-5A正在进入京包客专怀安站 01",
+        "Liuxingy",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH-5A%E6%AD%A3%E5%9C%A8%E8%BF%9B%E5%85%A5%E4%BA%AC%E5%8C%85%E5%AE%A2%E4%B8%93%E6%80%80%E5%AE%89%E7%AB%99_01.jpg",
+        "2025-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CRH5A-5009_at_Chengjiayao_%2820250108111421%29.jpg/1280px-CRH5A-5009_at_Chengjiayao_%2820250108111421%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CRH5A-5009_at_Chengjiayao_%2820250108111421%29.jpg/500px-CRH5A-5009_at_Chengjiayao_%2820250108111421%29.jpg",
+        "CRH5A-5009 at Chengjiayao (20250108111421)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5009_at_Chengjiayao_(20250108111421).jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/CRH5A-5007_at_Chengjiayao_%2820250108110359%29.jpg/1280px-CRH5A-5007_at_Chengjiayao_%2820250108110359%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/CRH5A-5007_at_Chengjiayao_%2820250108110359%29.jpg/500px-CRH5A-5007_at_Chengjiayao_%2820250108110359%29.jpg",
+        "CRH5A-5007 at Chengjiayao (20250108110359)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5007_at_Chengjiayao_(20250108110359).jpg",
+        "2025-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/CRH5A-5037_at_Chengjiayao_%2820220110143230%29.jpg/1280px-CRH5A-5037_at_Chengjiayao_%2820220110143230%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/CRH5A-5037_at_Chengjiayao_%2820220110143230%29.jpg/500px-CRH5A-5037_at_Chengjiayao_%2820220110143230%29.jpg",
+        "CRH5A-5037 at Chengjiayao (20220110143230)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5037_at_Chengjiayao_(20220110143230).jpg",
+        "2022-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CRH5A-5036_at_Shahe_Beidaqiao_%2820220106140557%29.jpg/1280px-CRH5A-5036_at_Shahe_Beidaqiao_%2820220106140557%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CRH5A-5036_at_Shahe_Beidaqiao_%2820220106140557%29.jpg/500px-CRH5A-5036_at_Shahe_Beidaqiao_%2820220106140557%29.jpg",
+        "CRH5A-5036 at Shahe Beidaqiao (20220106140557)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH5A-5036_at_Shahe_Beidaqiao_(20220106140557).jpg",
+        "2022-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/201606_Cabindoor_pedal_of_CRH5A.jpg/1280px-201606_Cabindoor_pedal_of_CRH5A.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/201606_Cabindoor_pedal_of_CRH5A.jpg/500px-201606_Cabindoor_pedal_of_CRH5A.jpg",
+        "201606 Cabindoor pedal of CRH5A",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_Cabindoor_pedal_of_CRH5A.jpg",
+        "2016-06",
+        "cab"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/201606_Cabin_doors_of_CRH5A.jpg/1280px-201606_Cabin_doors_of_CRH5A.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/201606_Cabin_doors_of_CRH5A.jpg/500px-201606_Cabin_doors_of_CRH5A.jpg",
+        "201606 Cabin doors of CRH5A",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_Cabin_doors_of_CRH5A.jpg",
+        "2016-06",
+        "cab"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "维基百科相关条目（仅作线索）",
+        "Wikipedia",
+        "https://zh.wikipedia.org"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中车长客",
+        "https://www.crrcgc.cc/cccl/2017-11/08/article_A8461F9984FC41E2A8B0081F35192574.html"
+      ],
+      [
+        "车型技术资料",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "铁路200～250 km/h动车组基本概况（铁运〔2007〕84号附件1）",
+        "铁道部／国家铁路局",
+        "https://www.nra.gov.cn/jglz/fgzd/gfwj/bm/qtbm/202204/P020220406013647181839.pdf"
+      ],
+      [
+        "中国高速动车组转向架技术发展及展望",
+        "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+        "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
+      ],
+      [
+        "Type YJ87A Asynchronous Traction Motor",
+        "中国中车",
+        "https://www.crrcgc.cc/en/2013-06/03/article_DF6922EE96904B8595C6D146925A4475.html"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "crh5a",
+    "n": "和谐号 CRH5A 型动车组",
+    "e": "CRH5A Hexie EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "基于阿尔斯通 Pendolino 技术研制的 250 km/h 级动车组，以高寒、大风环境适应能力见长，主要服务于东北与华北地区。",
+    "hi": "2004 年通过技术引进由长客股份承接，2006 年首列国内组装车下线，2007 年 4 月起在既有线提速中投入运用。此后派生出 CRH5G（高寒型）、CRH5E（卧铺型）等型号。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CRH5A-5036%40BJN_%2820210611162327%29.jpg/500px-CRH5A-5036%40BJN_%2820210611162327%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CRH5A-5036%40BJN_%2820210611162327%29.jpg/1280px-CRH5A-5036%40BJN_%2820210611162327%29.jpg",
+    "ms": [
+      "crh5a"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "ic2",
+    "c": "Twindexx",
+    "n": "IC2 双层城际列车（Twindexx）",
+    "e": "DB IC2 Double-Deck Train",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "5 节编组（含控制车）",
+    "iy": 2015,
+    "pf": null,
+    "sm": "由 BR 146 或 BR 147 机车牵引的双层城际列车，最高运行速度 160 km/h，用于替代老式 IC 客车。",
+    "ov": "IC2 是德国铁路用于补充 ICE 运力的双层城际列车，采用 Twindexx 双层客车与推挽编组，一端为控制车，由 BR 146 或 BR 147 电力机车牵引，最高速度 160 km/h。",
+    "dv": "2013 年起制造，2015 年起投入运用，主要服务于中短途城际线路。其双层结构在站台长度受限的条件下提供较大定员，但速度等级低于 ICE 系列。",
+    "ft": "五辆双层客车采用机车牵引的推挽编组，设一等座、二等座、轮椅席位、自行车位和座位电源，可提供座位送餐服务。",
+    "rl": "与 IC 客车同为机车牵引的长途客运车辆；与 BR 445 双层动车组在运用场景上互补。",
+    "fam": "德国铁路客车",
+    "sr": "ic2",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路长途运输公司",
+        2015
+      ]
+    ],
+    "al": [
+      "IC2",
+      "Twindexx",
+      "双层城际"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "4 辆中间车 + 1 辆控制车"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "accessibility": [
+        "2 个轮椅席位"
+      ],
+      "cars": [
+        5
+      ],
+      "length_mm": [
+        134500
+      ],
+      "mass_t": [
+        270
+      ],
+      "seats": [
+        "462 + 6 个折叠座位"
+      ],
+      "facilities": [
+        "空调、封闭式卫生间、座位电源、电子旅客信息、9 个自行车位"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg/1280px-2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg/500px-2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg",
+        "2026-03-10 D500-2014 Achim-Lammerts Mannheim-Hbf-446-Track7a",
+        "Achim Lammerts (Syntaxys)",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg",
+        "2026",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/03.02.22_Frankfurt_%28Main%29_Hbf_446032_%2851864783532%29.jpg/1280px-03.02.22_Frankfurt_%28Main%29_Hbf_446032_%2851864783532%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/03.02.22_Frankfurt_%28Main%29_Hbf_446032_%2851864783532%29.jpg/500px-03.02.22_Frankfurt_%28Main%29_Hbf_446032_%2851864783532%29.jpg",
+        "03.02.22 Frankfurt (Main) Hbf 446032 (51864783532)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:03.02.22_Frankfurt_(Main)_Hbf_446032_(51864783532).jpg",
+        "2022-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bahnhof_Pfaffengrund-Wieblingen_06.jpg/1280px-Bahnhof_Pfaffengrund-Wieblingen_06.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bahnhof_Pfaffengrund-Wieblingen_06.jpg/500px-Bahnhof_Pfaffengrund-Wieblingen_06.jpg",
+        "Bahnhof Pfaffengrund-Wieblingen 06",
+        "Luftschiffhafen",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Bahnhof_Pfaffengrund-Wieblingen_06.jpg",
+        "2024-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/RE70_Twindexx_im_Bahnhof_Biblis_2024.jpg/1280px-RE70_Twindexx_im_Bahnhof_Biblis_2024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/RE70_Twindexx_im_Bahnhof_Biblis_2024.jpg/500px-RE70_Twindexx_im_Bahnhof_Biblis_2024.jpg",
+        "RE70 Twindexx im Bahnhof Biblis 2024",
+        "Tohma ( talk )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:RE70_Twindexx_im_Bahnhof_Biblis_2024.jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/RE70_Twindexx_im_Bahnhof_Lampertheim_2024.jpg/1280px-RE70_Twindexx_im_Bahnhof_Lampertheim_2024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/RE70_Twindexx_im_Bahnhof_Lampertheim_2024.jpg/500px-RE70_Twindexx_im_Bahnhof_Lampertheim_2024.jpg",
+        "RE70 Twindexx im Bahnhof Lampertheim 2024",
+        "Tohma ( talk )",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:RE70_Twindexx_im_Bahnhof_Lampertheim_2024.jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Alsbach-H%C3%A4hnlein-Alsbach_Bahnhof.jpg/1280px-Alsbach-H%C3%A4hnlein-Alsbach_Bahnhof.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Alsbach-H%C3%A4hnlein-Alsbach_Bahnhof.jpg/500px-Alsbach-H%C3%A4hnlein-Alsbach_Bahnhof.jpg",
+        "Alsbach-Hähnlein-Alsbach Bahnhof",
+        "MOs810",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:Alsbach-H%C3%A4hnlein-Alsbach_Bahnhof.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/446_025_auf_der_Riedbahn.jpg/1280px-446_025_auf_der_Riedbahn.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/446_025_auf_der_Riedbahn.jpg/500px-446_025_auf_der_Riedbahn.jpg",
+        "446 025 auf der Riedbahn",
+        "Henry Thiel",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:446_025_auf_der_Riedbahn.jpg",
+        "2025-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/DB_446_012_Frankfurt_180119.jpg/1280px-DB_446_012_Frankfurt_180119.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/DB_446_012_Frankfurt_180119.jpg/500px-DB_446_012_Frankfurt_180119.jpg",
+        "DB 446 012 Frankfurt 180119",
+        "Clic",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_446_012_Frankfurt_180119.jpg",
+        "2018-01",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DB_Kirow_Multitasker_bei_der_Bergung_von_Twindexx_in_Gro%C3%9F_Rohrheim.jpg/1280px-DB_Kirow_Multitasker_bei_der_Bergung_von_Twindexx_in_Gro%C3%9F_Rohrheim.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DB_Kirow_Multitasker_bei_der_Bergung_von_Twindexx_in_Gro%C3%9F_Rohrheim.jpg/500px-DB_Kirow_Multitasker_bei_der_Bergung_von_Twindexx_in_Gro%C3%9F_Rohrheim.jpg",
+        "DB Kirow Multitasker bei der Bergung von Twindexx in Groß Rohrheim",
+        "Firolei",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:DB_Kirow_Multitasker_bei_der_Bergung_von_Twindexx_in_Gro%C3%9F_Rohrheim.jpg",
+        "2018-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Zwei_Z%C3%BCge_der_Baureihe_446_in_Biblis.jpg/1280px-Zwei_Z%C3%BCge_der_Baureihe_446_in_Biblis.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Zwei_Z%C3%BCge_der_Baureihe_446_in_Biblis.jpg/500px-Zwei_Z%C3%BCge_der_Baureihe_446_in_Biblis.jpg",
+        "Zwei Züge der Baureihe 446 in Biblis",
+        "Firolei",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Zwei_Z%C3%BCge_der_Baureihe_446_in_Biblis.jpg",
+        "2018-10",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "Deutsche Bahn",
+        "https://assets.static-bahn.de/dam/jcr:0dc44f11-a23c-4a9d-a825-2f1a9b250005/224631-301012.pdf"
+      ]
+    ],
+    "rel": [
+      "ic-coach",
+      "n-wagen"
+    ]
+  },
+  "series": {
+    "s": "ic2",
+    "n": "IC2 双层城际列车（Twindexx）",
+    "e": "DB IC2 Double-Deck Train",
+    "cn": "德国",
+    "cat": "铁路客车",
+    "sm": "由 BR 146 或 BR 147 机车牵引的双层城际列车，最高运行速度 160 km/h，用于替代老式 IC 客车。",
+    "hi": "2013 年起制造，2015 年起投入运用，主要服务于中短途城际线路。其双层结构在站台长度受限的条件下提供较大定员，但速度等级低于 ICE 系列。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg/500px-2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg/1280px-2026-03-10_D500-2014_Achim-Lammerts_Mannheim-Hbf-446-Track7a.jpg",
+    "ms": [
+      "ic2"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

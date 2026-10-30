@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-143",
+    "c": "BR 143",
+    "n": "BR 143 型电力机车",
+    "e": "DB Class 143 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节",
+    "iy": 1984,
+    "pf": null,
+    "sm": "原东德 DR 243 型通用电力机车，最高运营速度 120 km/h，是东德铁路电气化的主力车型。",
+    "ov": "BR 143 是东德铁路（DR）为替代老式 E 42/E 44 系列研制的通用电力机车，采用 Bo-Bo 轴式与交—直传动，最高速度 120 km/h，适用于客货兼用。",
+    "dv": "1982 年起制造，1984 年投入运用，共生产约 640 台，是东德数量最多的电力机车。两德统一后大量转入 DB Regio 与 DB Cargo，部分车辆至今仍在运用或改造为其他型号。",
+    "ft": "机车持续功率 3,720 kW，具备再生制动与列车供电；结构简单、维护方便，适合高强度的区域与调车作业。",
+    "rl": "与 BR 112、BR 155 同属东德电力机车系列；统一后成为德国区域运输的通用机型。",
+    "fam": "德国铁路电力机车",
+    "sr": "br-143",
+    "up": "2026-10-30T12:47:58.727Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "lew-hennigsdorf",
+        "黑尼格斯多夫电力机车厂",
+        "LEW",
+        "研制与总装"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        1994
+      ]
+    ],
+    "al": [
+      "BR 143",
+      "DR 243",
+      "143 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "length_mm": [
+        19200
+      ],
+      "mass_t": [
+        82.5
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "speed_design": [
+        120
+      ],
+      "speed_operating": [
+        120
+      ],
+      "power_unit": [
+        3720
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "transmission": [
+        "交—直传动"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "train_supply": [
+        "列车供电"
+      ],
+      "control_system": [
+        "PZB"
+      ],
+      "power_total": [
+        3720
+      ],
+      "tractive_effort_start": [
+        240
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frankfurt_%28Oder%29_Hbf_2023_2.jpg/1280px-Frankfurt_%28Oder%29_Hbf_2023_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frankfurt_%28Oder%29_Hbf_2023_2.jpg/500px-Frankfurt_%28Oder%29_Hbf_2023_2.jpg",
+        "Frankfurt (Oder) Hbf 2023 2",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_(Oder)_Hbf_2023_2.jpg",
+        "2023-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Elektrolok_243069.JPG/1280px-Elektrolok_243069.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Elektrolok_243069.JPG/500px-Elektrolok_243069.JPG",
+        "Elektrolok 243069",
+        "TeWeBs",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Elektrolok_243069.JPG",
+        "2026-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/J41_792_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg/1280px-J41_792_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/J41_792_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg/500px-J41_792_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg",
+        "J41 792 Bf Großkorbetha, 243 936",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:J41_792_Bf_Gro%C3%9Fkorbetha,_243_936.jpg",
+        "2028-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/J41_795_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg/1280px-J41_795_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/J41_795_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg/500px-J41_795_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg",
+        "J41 795 Bf Großkorbetha, 243 822",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:J41_795_Bf_Gro%C3%9Fkorbetha,_243_822.jpg",
+        "2028-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/J41_794_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg/1280px-J41_794_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/J41_794_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg/500px-J41_794_Bf_Gro%C3%9Fkorbetha%2C_243_822.jpg",
+        "J41 794 Bf Großkorbetha, 243 822",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:J41_794_Bf_Gro%C3%9Fkorbetha,_243_822.jpg",
+        "2028-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lokomotive_DR_243_002-3_im_Ausbesserungswerk_Dessau.jpg/1280px-Lokomotive_DR_243_002-3_im_Ausbesserungswerk_Dessau.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lokomotive_DR_243_002-3_im_Ausbesserungswerk_Dessau.jpg/500px-Lokomotive_DR_243_002-3_im_Ausbesserungswerk_Dessau.jpg",
+        "Lokomotive DR 243 002-3 im Ausbesserungswerk Dessau",
+        "M_H.DE",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Lokomotive_DR_243_002-3_im_Ausbesserungswerk_Dessau.jpg",
+        "2022-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Frankfurt_an_der_Oder_station_2025_2.jpg/1280px-Frankfurt_an_der_Oder_station_2025_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Frankfurt_an_der_Oder_station_2025_2.jpg/500px-Frankfurt_an_der_Oder_station_2025_2.jpg",
+        "Frankfurt an der Oder station 2025 2",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_an_der_Oder_station_2025_2.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Frankfurt_an_der_Oder_station_2025_1.jpg/1280px-Frankfurt_an_der_Oder_station_2025_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Frankfurt_an_der_Oder_station_2025_1.jpg/500px-Frankfurt_an_der_Oder_station_2025_1.jpg",
+        "Frankfurt an der Oder station 2025 1",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_an_der_Oder_station_2025_1.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Frankfurt_an_der_Oder_tram_2025_1.jpg/1280px-Frankfurt_an_der_Oder_tram_2025_1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Frankfurt_an_der_Oder_tram_2025_1.jpg/500px-Frankfurt_an_der_Oder_tram_2025_1.jpg",
+        "Frankfurt an der Oder tram 2025 1",
+        "Smiley.toerist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_an_der_Oder_tram_2025_1.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J41_793_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg/1280px-J41_793_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J41_793_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg/500px-J41_793_Bf_Gro%C3%9Fkorbetha%2C_243_936.jpg",
+        "J41 793 Bf Großkorbetha, 243 936",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:J41_793_Bf_Gro%C3%9Fkorbetha,_243_936.jpg",
+        "2024-08",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "二手车辆销售技术资料：E 143",
+        "DB Cargo AG",
+        "https://schienenfahrzeuge.dbcargo.com/r/gbzp/gbzp/verkauf"
+      ]
+    ],
+    "rel": [
+      "br-101",
+      "br-103",
+      "br-111",
+      "br-112",
+      "br-120",
+      "br-145"
+    ]
+  },
+  "series": {
+    "s": "br-143",
+    "n": "BR 143 型电力机车",
+    "e": "DB Class 143 Electric Locomotive",
+    "cn": "德国",
+    "cat": "电力机车",
+    "sm": "原东德 DR 243 型通用电力机车，最高运营速度 120 km/h，是东德铁路电气化的主力车型。",
+    "hi": "1982 年起制造，1984 年投入运用，共生产约 640 台，是东德数量最多的电力机车。两德统一后大量转入 DB Regio 与 DB Cargo，部分车辆至今仍在运用或改造为其他型号。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frankfurt_%28Oder%29_Hbf_2023_2.jpg/500px-Frankfurt_%28Oder%29_Hbf_2023_2.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frankfurt_%28Oder%29_Hbf_2023_2.jpg/1280px-Frankfurt_%28Oder%29_Hbf_2023_2.jpg",
+    "ms": [
+      "br-143"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

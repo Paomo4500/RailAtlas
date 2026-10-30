@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cr400bf",
+    "c": "CR400BF",
+    "n": "复兴号 CR400BF 型动车组",
+    "e": "CR400BF Fuxing EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆编组（4 动 4 拖）",
+    "iy": 2017,
+    "pf": null,
+    "sm": "中国标准动车组 CR400 系列中由中车长客研制的分支，与 CR400AF 同标准、不同技术路线，2017 年同步投入京沪高铁运营。",
+    "ov": "CR400BF 是复兴号 CR400 系列的另一技术分支，由中车长春轨道客车主持研制，中车唐山参与生产。8 辆编组为 4 动 4 拖，车头造型与车内布置与 CR400AF 有所区别，两者可重联运行并相互救援。",
+    "dv": "与 CR400AF 同期立项研制，2015 年完成样车，2017 年 6 月随复兴号品牌一同在京沪高铁投入运营。后续发展出 16 辆编组的 CR400BF-A、17 辆编组的 CR400BF-B、高寒型 CR400BF-G 以及智能型 CR400BF-Z 等配置。",
+    "ft": "采用铝合金车体与优化的流线型头型，牵引变流器与牵引电机按长客技术体系配置。车内以商务座、一等座、二等座为主，设置无障碍设施、车载 WiFi 与充电插座。",
+    "rl": "与 CR400AF 同属 CR400 系列，技术标准统一、研制单位不同。向下派生 CR400BF-A、CR400BF-B、CR400BF-G、CR400BF-Z 等编组与配置，本条目以 8 辆基本编组为准。",
+    "fam": "复兴号 CR400 系列",
+    "sr": "cr400bf",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "参与生产"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2017
+      ]
+    ],
+    "al": [
+      "复兴号",
+      "CR400BF",
+      "cr400bf",
+      "fuxing",
+      "金凤凰",
+      "中国标准动车组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆编组（4 动 4 拖）"
+      ],
+      "cars": [
+        8
+      ],
+      "axle_arrangement": [
+        "Bo-Bo（动车与拖车转向架）"
+      ],
+      "bogie": [
+        "CW350D（动力）／CW350（拖车），H 形无摇枕转向架"
+      ],
+      "wheel_diameter": [
+        "新轮 920／磨耗轮 850"
+      ],
+      "length_mm": [
+        209000
+      ],
+      "width_mm": [
+        3360
+      ],
+      "height_mm": [
+        4050
+      ],
+      "axle_load_t": [
+        "≤17"
+      ],
+      "speed_design": [
+        350
+      ],
+      "speed_operating": [
+        350
+      ],
+      "speed_test": [
+        420
+      ],
+      "power_total": [
+        9750
+      ],
+      "braking_system": [
+        "再生制动 + 微机控制直通电空制动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 水冷牵引变流器"
+      ],
+      "control_system": [
+        "CTCS-3（兼容 CTCS-2）"
+      ],
+      "safety_system": [
+        "列车自动防护（ATP）"
+      ],
+      "seats": [
+        576
+      ],
+      "seat_classes": [
+        "商务座、一等座、二等座"
+      ],
+      "interior": [
+        "含商务座车、一等座车、二等座车及餐车/合造车"
+      ],
+      "accessibility": [
+        "设无障碍卫生间与轮椅存放区"
+      ],
+      "facilities": [
+        "车载 WiFi、座椅充电插座"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg/1280px-CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg/500px-CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg",
+        "CR400BF-0305 at Huantie Beiqiao (20241227085513)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-0305_at_Huantie_Beiqiao_(20241227085513).jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/CR400BF-3079_at_Suzhou_North_Railway_Station-20220723.jpg/1280px-CR400BF-3079_at_Suzhou_North_Railway_Station-20220723.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/CR400BF-3079_at_Suzhou_North_Railway_Station-20220723.jpg/500px-CR400BF-3079_at_Suzhou_North_Railway_Station-20220723.jpg",
+        "CR400BF-3079 at Suzhou North Railway Station-20220723",
+        "Shwangtianyuan",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-3079_at_Suzhou_North_Railway_Station-20220723.jpg",
+        "2022-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/CR400BF-3005_at_Shanghai_Railway_Station-20210807.jpg/1280px-CR400BF-3005_at_Shanghai_Railway_Station-20210807.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/CR400BF-3005_at_Shanghai_Railway_Station-20210807.jpg/500px-CR400BF-3005_at_Shanghai_Railway_Station-20210807.jpg",
+        "CR400BF-3005 at Shanghai Railway Station-20210807",
+        "Shwangtianyuan",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-3005_at_Shanghai_Railway_Station-20210807.jpg",
+        "2021-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/CR400BF-3072%40BJN_%2820260315155658%29.jpg/1280px-CR400BF-3072%40BJN_%2820260315155658%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/CR400BF-3072%40BJN_%2820260315155658%29.jpg/500px-CR400BF-3072%40BJN_%2820260315155658%29.jpg",
+        "CR400BF-3072@BJN (20260315155658)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-3072@BJN_(20260315155658).jpg",
+        "2026-03",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CR400BF-0305_at_Huantie_Beiqiao_%2820241225080132%29.jpg/1280px-CR400BF-0305_at_Huantie_Beiqiao_%2820241225080132%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CR400BF-0305_at_Huantie_Beiqiao_%2820241225080132%29.jpg/500px-CR400BF-0305_at_Huantie_Beiqiao_%2820241225080132%29.jpg",
+        "CR400BF-0305 at Huantie Beiqiao (20241225080132)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-0305_at_Huantie_Beiqiao_(20241225080132).jpg",
+        "2024-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/20201003CR400BF%E9%80%9A%E8%BF%87%E9%92%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%96%B0%E6%A1%A5.jpg/1280px-20201003CR400BF%E9%80%9A%E8%BF%87%E9%92%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%96%B0%E6%A1%A5.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/20201003CR400BF%E9%80%9A%E8%BF%87%E9%92%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%96%B0%E6%A1%A5.jpg/500px-20201003CR400BF%E9%80%9A%E8%BF%87%E9%92%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%96%B0%E6%A1%A5.jpg",
+        "20201003CR400BF通过钱江铁路新桥",
+        "MasaneMiyaPA",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20201003CR400BF%E9%80%9A%E8%BF%87%E9%92%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%96%B0%E6%A1%A5.jpg",
+        "2020-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/500px-20241102_CR400BF-5021%40G6353.jpg",
+        "20241102 CR400BF-5021@G6353",
+        "TrainGuyHK102",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20241102_CR400BF-5021@G6353.jpg",
+        "2024-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/20250201_CR400BF-5038%40G6361.jpg/1280px-20250201_CR400BF-5038%40G6361.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/20250201_CR400BF-5038%40G6361.jpg/500px-20250201_CR400BF-5038%40G6361.jpg",
+        "20250201 CR400BF-5038@G6361",
+        "TrainGuyHK102",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20250201_CR400BF-5038@G6361.jpg",
+        "2025-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20250722_CR400BF-3090%40G366.jpg/1280px-20250722_CR400BF-3090%40G366.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20250722_CR400BF-3090%40G366.jpg/500px-20250722_CR400BF-3090%40G366.jpg",
+        "20250722 CR400BF-3090@G366",
+        "TrainGuyHK102",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20250722_CR400BF-3090@G366.jpg",
+        "2025-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/CR400BF-3088_near_Waihuanlu_Metro_Station_in_Shanghai%2C_China_20260405.jpg/1280px-CR400BF-3088_near_Waihuanlu_Metro_Station_in_Shanghai%2C_China_20260405.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/CR400BF-3088_near_Waihuanlu_Metro_Station_in_Shanghai%2C_China_20260405.jpg/500px-CR400BF-3088_near_Waihuanlu_Metro_Station_in_Shanghai%2C_China_20260405.jpg",
+        "CR400BF-3088 near Waihuanlu Metro Station in Shanghai, China 20260405",
+        "4084470 0.smil",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-3088_near_Waihuanlu_Metro_Station_in_Shanghai,_China_20260405.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/CR400BF-3004_%26_3088_at_Jinze_in_Qingpu%2C_Shanghai%2C_China_20260417.jpg/1280px-CR400BF-3004_%26_3088_at_Jinze_in_Qingpu%2C_Shanghai%2C_China_20260417.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/CR400BF-3004_%26_3088_at_Jinze_in_Qingpu%2C_Shanghai%2C_China_20260417.jpg/500px-CR400BF-3004_%26_3088_at_Jinze_in_Qingpu%2C_Shanghai%2C_China_20260417.jpg",
+        "CR400BF-3004 & 3088 at Jinze in Qingpu, Shanghai, China 20260417",
+        "4084470 0.smil",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-3004_%26_3088_at_Jinze_in_Qingpu,_Shanghai,_China_20260417.jpg",
+        "2026-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CR400BF-5013_in_Putian.jpg/1280px-CR400BF-5013_in_Putian.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CR400BF-5013_in_Putian.jpg/500px-CR400BF-5013_in_Putian.jpg",
+        "CR400BF-5013 in Putian",
+        "SCJiang",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-5013_in_Putian.jpg",
+        "2019-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/201706_G155_enters_into_Shanghai_Hongqiao_Station.jpg/1280px-201706_G155_enters_into_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/201706_G155_enters_into_Shanghai_Hongqiao_Station.jpg/500px-201706_G155_enters_into_Shanghai_Hongqiao_Station.jpg",
+        "201706 G155 enters into Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201706_G155_enters_into_Shanghai_Hongqiao_Station.jpg",
+        "2017-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/201712_CR400BF-5022_at_Jinhuanan_Station.jpg/1280px-201712_CR400BF-5022_at_Jinhuanan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/201712_CR400BF-5022_at_Jinhuanan_Station.jpg/500px-201712_CR400BF-5022_at_Jinhuanan_Station.jpg",
+        "201712 CR400BF-5022 at Jinhuanan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201712_CR400BF-5022_at_Jinhuanan_Station.jpg",
+        "2017-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/201706_First_Class_Interior_of_CR400BF.jpg/1280px-201706_First_Class_Interior_of_CR400BF.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/201706_First_Class_Interior_of_CR400BF.jpg/500px-201706_First_Class_Interior_of_CR400BF.jpg",
+        "201706 First Class Interior of CR400BF",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201706_First_Class_Interior_of_CR400BF.jpg",
+        "2017-06",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/201706_Second_Class_Interior_of_CR400BF.jpg/1280px-201706_Second_Class_Interior_of_CR400BF.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/201706_Second_Class_Interior_of_CR400BF.jpg/500px-201706_Second_Class_Interior_of_CR400BF.jpg",
+        "201706 Second Class Interior of CR400BF",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201706_Second_Class_Interior_of_CR400BF.jpg",
+        "2017-06",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/201706_Business_Class_Cabin_of_CR400BF.jpg/1280px-201706_Business_Class_Cabin_of_CR400BF.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/201706_Business_Class_Cabin_of_CR400BF.jpg/500px-201706_Business_Class_Cabin_of_CR400BF.jpg",
+        "201706 Business Class Cabin of CR400BF",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201706_Business_Class_Cabin_of_CR400BF.jpg",
+        "2017-06",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/201712_Paper_Cup_with_CR_Brand.jpg/1280px-201712_Paper_Cup_with_CR_Brand.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/201712_Paper_Cup_with_CR_Brand.jpg/500px-201712_Paper_Cup_with_CR_Brand.jpg",
+        "201712 Paper Cup with CR Brand",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201712_Paper_Cup_with_CR_Brand.jpg",
+        "2017-12",
+        "interior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "国家铁路局铁路技术标准（TB/T 系列）",
+        "国家铁路局",
+        ""
+      ],
+      [
+        "维基百科相关条目（仅作线索）",
+        "Wikipedia",
+        "https://zh.wikipedia.org"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050916470529267.html"
+      ],
+      [
+        "车型技术资料",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ],
+      [
+        "中国高速动车组转向架技术发展及展望",
+        "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+        "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
+      ]
+    ],
+    "rel": [
+      "cr400af",
+      "cr400af-a",
+      "cr400af-b"
+    ]
+  },
+  "series": {
+    "s": "cr400bf",
+    "n": "复兴号 CR400BF 型动车组",
+    "e": "CR400BF Fuxing EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "中国标准动车组 CR400 系列中由中车长客研制的分支，与 CR400AF 同标准、不同技术路线，2017 年同步投入京沪高铁运营。",
+    "hi": "与 CR400AF 同期立项研制，2015 年完成样车，2017 年 6 月随复兴号品牌一同在京沪高铁投入运营。后续发展出 16 辆编组的 CR400BF-A、17 辆编组的 CR400BF-B、高寒型 CR400BF-G 以及智能型 CR400BF-Z 等配置。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg/500px-CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg/1280px-CR400BF-0305_at_Huantie_Beiqiao_%2820241227085513%29.jpg",
+    "ms": [
+      "cr400bf"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

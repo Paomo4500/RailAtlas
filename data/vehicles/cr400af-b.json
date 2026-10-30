@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cr400af-b",
+    "c": "CR400AF-B",
+    "n": "复兴号 CR400AF-B 型动车组",
+    "e": "CR400AF-B Fuxing EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "17 辆编组（8 动 9 拖）",
+    "iy": 2019,
+    "pf": null,
+    "sm": "CR400AF 的 17 辆编组版本，定员约 1,283 人，用于站台条件允许的超长编组运用。",
+    "ov": "CR400AF-B 是 CR400AF 系列中编组最长的版本，17 辆编组进一步提高了整列定员，主要用于京沪高铁等具备长站台条件的大客流线路。",
+    "dv": "2019 年起投入运营。与 16 辆编组的 CR400AF-A 相比增加一节拖车，其余牵引与控制系统保持一致。",
+    "ft": "沿用 CR400AF 的技术平台，车内配置以一等座、二等座为主，设餐车与无障碍设施。",
+    "rl": "与 CR400AF（8 辆）、CR400AF-A（16 辆）同属 CR400AF 系列。",
+    "fam": "复兴号 CR400 系列",
+    "sr": "cr400af-b",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2019
+      ]
+    ],
+    "al": [
+      "CR400AF-B",
+      "复兴号超长编组"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "17 辆编组（8 动 9 拖）"
+      ],
+      "cars": [
+        17
+      ],
+      "speed_design": [
+        350
+      ],
+      "speed_operating": [
+        350
+      ],
+      "seats": [
+        1283
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "width_mm": [
+        3360
+      ],
+      "axle_load_t": [
+        "≤17"
+      ],
+      "length_mm": [
+        439800
+      ],
+      "power_total": [
+        19500
+      ],
+      "control_system": [
+        "CTCS-3"
+      ],
+      "seat_classes": [
+        "商务座、一等座、二等座"
+      ],
+      "axle_arrangement": [
+        "动车：Bo′Bo′／拖车：2′2′"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/CR400AF-B-2208%40BJN_%2820210627125540%29.jpg/1280px-CR400AF-B-2208%40BJN_%2820210627125540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/CR400AF-B-2208%40BJN_%2820210627125540%29.jpg/1280px-CR400AF-B-2208%40BJN_%2820210627125540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "CR400AF-B-2208@BJN (20210627125540)",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400AF-B-2208@BJN_(20210627125540).jpg",
+        "2021-06-27",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型介绍与技术参数",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050917102785945.html"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中国中车微信公众号",
+        "https://www.thepaper.cn/newsDetail_forward_2841880"
+      ],
+      [
+        "车型技术资料",
+        "国际铁路联盟 UIC",
+        "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+      ]
+    ],
+    "rel": [
+      "cr400af",
+      "cr400af-a",
+      "cr400bf"
+    ]
+  },
+  "series": {
+    "s": "cr400af-b",
+    "n": "复兴号 CR400AF-B 型动车组",
+    "e": "CR400AF-B Fuxing EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "CR400AF 的 17 辆编组版本，定员约 1,283 人，用于站台条件允许的超长编组运用。",
+    "hi": "2019 年起投入运营。与 16 辆编组的 CR400AF-A 相比增加一节拖车，其余牵引与控制系统保持一致。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/CR400AF-B-2208%40BJN_%2820210627125540%29.jpg/1280px-CR400AF-B-2208%40BJN_%2820210627125540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/CR400AF-B-2208%40BJN_%2820210627125540%29.jpg/1280px-CR400AF-B-2208%40BJN_%2820210627125540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ms": [
+      "cr400af-b"
+    ],
+    "ft": false,
+    "family": "cr400af",
+    "familyNames": [
+      "CR400AF 系列",
+      "CR400AF Series"
+    ]
+  }
+}

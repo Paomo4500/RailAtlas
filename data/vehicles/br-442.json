@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "br-442",
+    "c": "BR 442",
+    "n": "BR 442 型区域动车组（Talent 2）",
+    "e": "DB Class 442 Talent 2",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "2～6 节编组",
+    "iy": 2011,
+    "pf": null,
+    "sm": "庞巴迪 Talent 2 平台的区域动车组，最高运营速度 160 km/h，是德国 RB/RE 线路上数量最多的车型之一。",
+    "ov": "BR 442 是庞巴迪 Talent 2 平台的区域动车组，采用动力分散布局与模块化编组，可按 2～6 节灵活组合，适应从支线到区域快车的不同需求。",
+    "dv": "2009 年起交付，2011 年起大批投入运用。由于交付初期出现软件与车门问题，曾在部分线路推迟上线。2021 年庞巴迪运输并入阿尔斯通后，该平台继续以 Alstom Talent 名义提供。",
+    "ft": "列车为动力分散式，具备再生制动与列车供电；车内设一等座、二等座、多功能区、自行车位与无障碍卫生间，部分编组设儿童区。",
+    "rl": "与 BR 440 同为德国区域运输主力动车组；与 BR 445 双层动车组形成单层与双层两种配置。",
+    "fam": "德国区域动车组",
+    "sr": "br-442",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "研制与总装（原庞巴迪运输）"
+      ]
+    ],
+    "op": [
+      [
+        "德国铁路区域运输公司",
+        2011
+      ]
+    ],
+    "al": [
+      "BR 442",
+      "Talent 2",
+      "442 型"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "2～6 节编组"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_supply": [
+        "AC 15 kV / 16.7 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "control_system": [
+        "PZB / ETCS"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍卫生间"
+      ],
+      "width_mm": [
+        2925
+      ],
+      "acceleration": [
+        1.1
+      ],
+      "length_mm": [
+        "3 辆 56200／4 辆 72300／5 辆 88400"
+      ],
+      "mass_t": [
+        "3 辆 107／4 辆 132.2／5 辆 163.5"
+      ],
+      "seats": [
+        "3 辆 178／4 辆 249／5 辆 300"
+      ],
+      "power_total": [
+        "3 辆 2020／4–5 辆 3030"
+      ],
+      "height_mm": [
+        4260
+      ],
+      "wheel_diameter": [
+        "840 / 770"
+      ],
+      "axle_load_t": [
+        "≤19.1"
+      ],
+      "tractive_effort_start": [
+        "3 辆：140.1／5 辆：211.2"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/111_193_2130_-_Mittenwald_%2848687464002%29.jpg/1280px-111_193_2130_-_Mittenwald_%2848687464002%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/111_193_2130_-_Mittenwald_%2848687464002%29.jpg/500px-111_193_2130_-_Mittenwald_%2848687464002%29.jpg",
+        "111 193 2130 - Mittenwald (48687464002)",
+        "Kevin Prince",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:111_193_2130_-_Mittenwald_(48687464002).jpg",
+        "2019-07",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20250502.Haltepunkt_Dresden-Stetzsch.-013.1.jpg/1280px-20250502.Haltepunkt_Dresden-Stetzsch.-013.1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20250502.Haltepunkt_Dresden-Stetzsch.-013.1.jpg/500px-20250502.Haltepunkt_Dresden-Stetzsch.-013.1.jpg",
+        "20250502.Haltepunkt Dresden-Stetzsch.-013.1",
+        "Bybbisch94",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20250502.Haltepunkt_Dresden-Stetzsch.-013.1.jpg",
+        "2025-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/04.02.22_N%C3%BCrnberg_Hbf_442248_%2851864782417%29.jpg/1280px-04.02.22_N%C3%BCrnberg_Hbf_442248_%2851864782417%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/04.02.22_N%C3%BCrnberg_Hbf_442248_%2851864782417%29.jpg/500px-04.02.22_N%C3%BCrnberg_Hbf_442248_%2851864782417%29.jpg",
+        "04.02.22 Nürnberg Hbf 442248 (51864782417)",
+        "Phil Richards from London, UK",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:04.02.22_N%C3%BCrnberg_Hbf_442248_(51864782417).jpg",
+        "2022-02",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/04.06.26_Pforzheim_Hbf_6442410.jpg/1280px-04.06.26_Pforzheim_Hbf_6442410.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/04.06.26_Pforzheim_Hbf_6442410.jpg/500px-04.06.26_Pforzheim_Hbf_6442410.jpg",
+        "04.06.26 Pforzheim Hbf 6442410",
+        "Phil Richards",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:04.06.26_Pforzheim_Hbf_6442410.jpg",
+        "2026-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/442_602_K%C3%B6ln-Porz_2015-11-01.JPG/1280px-442_602_K%C3%B6ln-Porz_2015-11-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/442_602_K%C3%B6ln-Porz_2015-11-01.JPG/500px-442_602_K%C3%B6ln-Porz_2015-11-01.JPG",
+        "442 602 Köln-Porz 2015-11-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:442_602_K%C3%B6ln-Porz_2015-11-01.JPG",
+        "2015-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/442_602_K%C3%B6ln_Hauptbahnhof_2015-12-26-01.JPG/1280px-442_602_K%C3%B6ln_Hauptbahnhof_2015-12-26-01.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/442_602_K%C3%B6ln_Hauptbahnhof_2015-12-26-01.JPG/500px-442_602_K%C3%B6ln_Hauptbahnhof_2015-12-26-01.JPG",
+        "442 602 Köln Hauptbahnhof 2015-12-26-01",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:442_602_K%C3%B6ln_Hauptbahnhof_2015-12-26-01.JPG",
+        "2015-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20140530_Regionalbahn_bei_Bad_Belzig_im_Naturpark_Hoher_Fl%C3%A4ming_IMG_8635_by_sebaso.jpg/1280px-20140530_Regionalbahn_bei_Bad_Belzig_im_Naturpark_Hoher_Fl%C3%A4ming_IMG_8635_by_sebaso.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20140530_Regionalbahn_bei_Bad_Belzig_im_Naturpark_Hoher_Fl%C3%A4ming_IMG_8635_by_sebaso.jpg/500px-20140530_Regionalbahn_bei_Bad_Belzig_im_Naturpark_Hoher_Fl%C3%A4ming_IMG_8635_by_sebaso.jpg",
+        "20140530 Regionalbahn bei Bad Belzig im Naturpark Hoher Fläming IMG 8635 by sebaso",
+        "Sebaso",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:20140530_Regionalbahn_bei_Bad_Belzig_im_Naturpark_Hoher_Fl%C3%A4ming_IMG_8635_by_sebaso.jpg",
+        "2014-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/442_103%2C_K%C3%B6ln-Deutz_2013-08-03.jpg/1280px-442_103%2C_K%C3%B6ln-Deutz_2013-08-03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/442_103%2C_K%C3%B6ln-Deutz_2013-08-03.jpg/500px-442_103%2C_K%C3%B6ln-Deutz_2013-08-03.jpg",
+        "442 103, Köln-Deutz 2013-08-03",
+        "Rolf Heinrich, Köln",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:442_103,_K%C3%B6ln-Deutz_2013-08-03.jpg",
+        "2013-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/442_115_Bahnhof_Klotzsche_%282%29.jpg/1280px-442_115_Bahnhof_Klotzsche_%282%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/442_115_Bahnhof_Klotzsche_%282%29.jpg/500px-442_115_Bahnhof_Klotzsche_%282%29.jpg",
+        "442 115 Bahnhof Klotzsche (2)",
+        "Pedalito",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:442_115_Bahnhof_Klotzsche_(2).jpg",
+        "2013-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/442_115_Dresden_Hauptbahnhof.jpg/1280px-442_115_Dresden_Hauptbahnhof.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/442_115_Dresden_Hauptbahnhof.jpg/500px-442_115_Dresden_Hauptbahnhof.jpg",
+        "442 115 Dresden Hauptbahnhof",
+        "Pedalito",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:442_115_Dresden_Hauptbahnhof.jpg",
+        "2013-05",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "Deutsche Bahn：Fahrzeuge und Baureihen",
+        "Deutsche Bahn AG",
+        "https://www.deutschebahn.com/de/konzern/konzernprofil/fahrzeuge"
+      ],
+      [
+        "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
+        "Wikipedia（德文版）",
+        "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+      ],
+      [
+        "车型介绍与技术参数",
+        "mobil.nrw",
+        "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/elektrotriebwagen-br-442-talent-2.html"
+      ],
+      [
+        "车型技术资料",
+        "Alpha Trains",
+        "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=1&lid=70&name=TALENT+2"
+      ]
+    ],
+    "rel": [
+      "br-440",
+      "br-445",
+      "br-612",
+      "br-620",
+      "br-622",
+      "br-628"
+    ]
+  },
+  "series": {
+    "s": "br-442",
+    "n": "BR 442 型区域动车组（Talent 2）",
+    "e": "DB Class 442 Talent 2",
+    "cn": "德国",
+    "cat": "普通动车组",
+    "sm": "庞巴迪 Talent 2 平台的区域动车组，最高运营速度 160 km/h，是德国 RB/RE 线路上数量最多的车型之一。",
+    "hi": "2009 年起交付，2011 年起大批投入运用。由于交付初期出现软件与车门问题，曾在部分线路推迟上线。2021 年庞巴迪运输并入阿尔斯通后，该平台继续以 Alstom Talent 名义提供。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/111_193_2130_-_Mittenwald_%2848687464002%29.jpg/500px-111_193_2130_-_Mittenwald_%2848687464002%29.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/111_193_2130_-_Mittenwald_%2848687464002%29.jpg/1280px-111_193_2130_-_Mittenwald_%2848687464002%29.jpg",
+    "ms": [
+      "br-442"
+    ],
+    "ft": true,
+    "family": null,
+    "familyNames": []
+  }
+}

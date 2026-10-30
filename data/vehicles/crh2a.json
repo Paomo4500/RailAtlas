@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "crh2a",
+    "c": "CRH2A",
+    "n": "和谐号 CRH2A 型动车组",
+    "e": "CRH2A Hexie EMU",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆编组（4 动 4 拖）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "中国第一代 200–250 km/h 级动车组，2007 年起大规模投入既有线提速运用，是 CRH2 系列的基本型号。",
+    "ov": "CRH2A 是 CRH2 系列的基本编组型号，8 辆编组 4 动 4 拖，由中车青岛四方在引进日本新干线 E2 系 1000 番台技术的基础上研制。它是 2007 年铁路第六次大提速的主力车型之一。",
+    "dv": "2004 年通过技术引进由四方股份承接，2006 年首列国内组装车下线，2007 年 1 月起在京沪、沪杭等干线投入运用。此后在 CRH2A 基础上派生出 CRH2B、CRH2C、CRH2E 等长编组、高速与卧铺型号，并进一步发展为 CRH380A。",
+    "ft": "采用铝合金车体、宽车体断面与空气弹簧转向架，车内以二等座为主并设一等座车与餐车。牵引系统为 IGBT 变流器驱动异步电机，具备再生制动能力。",
+    "rl": "属 CRH2 系列基本型号，向上派生 CRH2B（16 辆）、CRH2C（300 km/h 级）、CRH2E（卧铺）等，并是 CRH380A 的技术前身。",
+    "fam": "和谐号 CRH2 系列",
+    "sr": "crh2a",
+    "up": "2026-10-30T18:30:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "主研制单位"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "al": [
+      "和谐号",
+      "CRH2A",
+      "crh2a",
+      "CRH2",
+      "带鱼"
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆编组（4 动 4 拖）"
+      ],
+      "cars": [
+        8
+      ],
+      "axle_arrangement": [
+        "Bo-Bo"
+      ],
+      "bogie": [
+        "SKMB-200（动力）／SKTB-200（拖车），初期平台"
+      ],
+      "length_mm": [
+        201400
+      ],
+      "width_mm": [
+        3380
+      ],
+      "height_mm": [
+        3700
+      ],
+      "axle_load_t": [
+        15
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_operating": [
+        250
+      ],
+      "power_total": [
+        4680
+      ],
+      "braking_system": [
+        "再生制动 + 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "受电弓受流"
+      ],
+      "traction_motor": [
+        "三相交流异步牵引电动机"
+      ],
+      "converter": [
+        "IGBT 牵引变流器"
+      ],
+      "control_system": [
+        "CTCS-2"
+      ],
+      "safety_system": [
+        "列车自动防护（ATP）"
+      ],
+      "seats": [
+        610
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "interior": [
+        "含一等座车、二等座车与餐车"
+      ],
+      "accessibility": [
+        "部分改造车设无障碍设施"
+      ],
+      "facilities": [
+        "座椅充电插座（部分改造车）"
+      ],
+      "wheel_diameter": [
+        "新轮 860／磨耗轮 790"
+      ],
+      "mass_t": [
+        "2007 年配置：352.424"
+      ],
+      "acceleration": [
+        "0–120 km/h 平均：＞0.3"
+      ]
+    },
+    "md": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg/1280px-20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg/500px-20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg",
+        "20170418从远处观看地铁翁梅站",
+        "MasaneMiyaPA",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg",
+        "2017-04",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20151003%E5%8E%A6%E9%97%A8%E5%8C%97%E7%AB%99%E8%82%A1%E9%81%93.JPG/1280px-20151003%E5%8E%A6%E9%97%A8%E5%8C%97%E7%AB%99%E8%82%A1%E9%81%93.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20151003%E5%8E%A6%E9%97%A8%E5%8C%97%E7%AB%99%E8%82%A1%E9%81%93.JPG/500px-20151003%E5%8E%A6%E9%97%A8%E5%8C%97%E7%AB%99%E8%82%A1%E9%81%93.JPG",
+        "20151003厦门北站股道",
+        "MasaneMiyaPA",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:20151003%E5%8E%A6%E9%97%A8%E5%8C%97%E7%AB%99%E8%82%A1%E9%81%93.JPG",
+        "2015-10",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/201606_CRH2A-2165_at_SHQ.jpg/1280px-201606_CRH2A-2165_at_SHQ.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/201606_CRH2A-2165_at_SHQ.jpg/500px-201606_CRH2A-2165_at_SHQ.jpg",
+        "201606 CRH2A-2165 at SHQ",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_CRH2A-2165_at_SHQ.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/201606_CRH2A-2165_for_D5432_at_Shanghai_Hongqiao_Station.jpg/1280px-201606_CRH2A-2165_for_D5432_at_Shanghai_Hongqiao_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/201606_CRH2A-2165_for_D5432_at_Shanghai_Hongqiao_Station.jpg/500px-201606_CRH2A-2165_for_D5432_at_Shanghai_Hongqiao_Station.jpg",
+        "201606 CRH2A-2165 for D5432 at Shanghai Hongqiao Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_CRH2A-2165_for_D5432_at_Shanghai_Hongqiao_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/201606_D5586_enters_into_Yongkangnan_Station.jpg/1280px-201606_D5586_enters_into_Yongkangnan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/201606_D5586_enters_into_Yongkangnan_Station.jpg/500px-201606_D5586_enters_into_Yongkangnan_Station.jpg",
+        "201606 D5586 enters into Yongkangnan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_D5586_enters_into_Yongkangnan_Station.jpg",
+        "2016-06",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/201606_Pantograph_of_CRH2A.jpg/1280px-201606_Pantograph_of_CRH2A.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/201606_Pantograph_of_CRH2A.jpg/500px-201606_Pantograph_of_CRH2A.jpg",
+        "201606 Pantograph of CRH2A",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201606_Pantograph_of_CRH2A.jpg",
+        "2016-06",
+        "detail"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/201608_D332_at_Nanchangxi_Station.jpg/1280px-201608_D332_at_Nanchangxi_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/201608_D332_at_Nanchangxi_Station.jpg/500px-201608_D332_at_Nanchangxi_Station.jpg",
+        "201608 D332 at Nanchangxi Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201608_D332_at_Nanchangxi_Station.jpg",
+        "2016-08",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/201609_D292_enters_into_Suzhoubei_Station.jpg/1280px-201609_D292_enters_into_Suzhoubei_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/201609_D292_enters_into_Suzhoubei_Station.jpg/500px-201609_D292_enters_into_Suzhoubei_Station.jpg",
+        "201609 D292 enters into Suzhoubei Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_D292_enters_into_Suzhoubei_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/201609_D3094_at_Wuxidong_Station.jpg/1280px-201609_D3094_at_Wuxidong_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/201609_D3094_at_Wuxidong_Station.jpg/500px-201609_D3094_at_Wuxidong_Station.jpg",
+        "201609 D3094 at Wuxidong Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201609_D3094_at_Wuxidong_Station.jpg",
+        "2016-09",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/201611_D81_waits_for_departure_at_Hangzhoudong_Station.jpg/1280px-201611_D81_waits_for_departure_at_Hangzhoudong_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/201611_D81_waits_for_departure_at_Hangzhoudong_Station.jpg/500px-201611_D81_waits_for_departure_at_Hangzhoudong_Station.jpg",
+        "201611 D81 waits for departure at Hangzhoudong Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201611_D81_waits_for_departure_at_Hangzhoudong_Station.jpg",
+        "2016-11",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/201701_Bogie_of_CRH2ATX.jpg/1280px-201701_Bogie_of_CRH2ATX.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/201701_Bogie_of_CRH2ATX.jpg/500px-201701_Bogie_of_CRH2ATX.jpg",
+        "201701 Bogie of CRH2ATX",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201701_Bogie_of_CRH2ATX.jpg",
+        "2017-01",
+        "detail"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/201612_D333_departs_from_Jinhuanan_Station.jpg/1280px-201612_D333_departs_from_Jinhuanan_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/201612_D333_departs_from_Jinhuanan_Station.jpg/500px-201612_D333_departs_from_Jinhuanan_Station.jpg",
+        "201612 D333 departs from Jinhuanan Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201612_D333_departs_from_Jinhuanan_Station.jpg",
+        "2016-12",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/201705_CRH2A-2023_at_Danyangbei_Station.jpg/1280px-201705_CRH2A-2023_at_Danyangbei_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/201705_CRH2A-2023_at_Danyangbei_Station.jpg/500px-201705_CRH2A-2023_at_Danyangbei_Station.jpg",
+        "201705 CRH2A-2023 at Danyangbei Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_CRH2A-2023_at_Danyangbei_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/201705_CRH2A-2302_at_Nanchang_Station.jpg/1280px-201705_CRH2A-2302_at_Nanchang_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/201705_CRH2A-2302_at_Nanchang_Station.jpg/500px-201705_CRH2A-2302_at_Nanchang_Station.jpg",
+        "201705 CRH2A-2302 at Nanchang Station",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201705_CRH2A-2302_at_Nanchang_Station.jpg",
+        "2017-05",
+        "exterior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/First_Class_Interior_of_CRH2ATX.jpg/1280px-First_Class_Interior_of_CRH2ATX.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/First_Class_Interior_of_CRH2ATX.jpg/500px-First_Class_Interior_of_CRH2ATX.jpg",
+        "First Class Interior of CRH2ATX",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:First_Class_Interior_of_CRH2ATX.jpg",
+        "2013-03",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Second_Class_Interior_of_CRH2ATX.jpg/1280px-Second_Class_Interior_of_CRH2ATX.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Second_Class_Interior_of_CRH2ATX.jpg/500px-Second_Class_Interior_of_CRH2ATX.jpg",
+        "Second Class Interior of CRH2ATX",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Second_Class_Interior_of_CRH2ATX.jpg",
+        "2013-03",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_Second_Class_seats_of_CRH2ATX.jpg/1280px-The_Second_Class_seats_of_CRH2ATX.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_Second_Class_seats_of_CRH2ATX.jpg/500px-The_Second_Class_seats_of_CRH2ATX.jpg",
+        "The Second Class seats of CRH2ATX",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:The_Second_Class_seats_of_CRH2ATX.jpg",
+        "2013-03",
+        "interior"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/201603_Hand_dryer_on_CRH2A-2006.JPG/1280px-201603_Hand_dryer_on_CRH2A-2006.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/201603_Hand_dryer_on_CRH2A-2006.JPG/500px-201603_Hand_dryer_on_CRH2A-2006.JPG",
+        "201603 Hand dryer on CRH2A-2006",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201603_Hand_dryer_on_CRH2A-2006.JPG",
+        "2016-03",
+        "interior"
+      ]
+    ],
+    "sc": [
+      [
+        "《中国铁道年鉴》",
+        "中国铁道出版社",
+        ""
+      ],
+      [
+        "《机车电传动》期刊",
+        "中车株洲电力机车研究所",
+        ""
+      ],
+      [
+        "中国中车集团官方网站及下属主机厂产品介绍",
+        "中国中车集团有限公司",
+        "https://www.crrcgc.cc"
+      ],
+      [
+        "维基百科相关条目（仅作线索）",
+        "Wikipedia",
+        "https://zh.wikipedia.org"
+      ],
+      [
+        "车型介绍与技术参数",
+        "中车四方",
+        "https://www.crrcgc.cc/sfgf/2013-12/05/article_3E46FD90D9594E7EB7DE5155C75C6126.html"
+      ],
+      [
+        "铁路200～250 km/h动车组基本概况（铁运〔2007〕84号附件1）",
+        "铁道部／国家铁路局",
+        "https://www.nra.gov.cn/jglz/fgzd/gfwj/bm/qtbm/202204/P020220406013647181839.pdf"
+      ],
+      [
+        "中国高速动车组转向架技术发展及展望",
+        "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+        "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "crh2a",
+    "n": "和谐号 CRH2A 型动车组",
+    "e": "CRH2A Hexie EMU",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "中国第一代 200–250 km/h 级动车组，2007 年起大规模投入既有线提速运用，是 CRH2 系列的基本型号。",
+    "hi": "2004 年通过技术引进由四方股份承接，2006 年首列国内组装车下线，2007 年 1 月起在京沪、沪杭等干线投入运用。此后在 CRH2A 基础上派生出 CRH2B、CRH2C、CRH2E 等长编组、高速与卧铺型号，并进一步发展为 CRH380A。",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg/500px-20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg",
+    "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg/1280px-20170418%E4%BB%8E%E8%BF%9C%E5%A4%84%E8%A7%82%E7%9C%8B%E5%9C%B0%E9%93%81%E7%BF%81%E6%A2%85%E7%AB%99.jpg",
+    "ms": [
+      "crh2a"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  }
+}

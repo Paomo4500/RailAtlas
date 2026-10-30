@@ -24,9 +24,9 @@ check('minor typo is tolerated', () => assert.equal(api.searchModels('CR400AX')[
 check('related branding search works', () => assert.ok(api.searchModels('复兴号').some(x => x.m.s === 'cr400af')));
 check('unmatched search stays empty', () => assert.equal(api.searchModels('zzzz-no-such-train').length, 0));
 check('series has correct primary class', () => assert.equal(api.seriesTypes(data.series.find(s => s.s === 'cr400af'))[0], 'emu'));
-check('all 59 distinct models appear once in discovery', () => {
+check('all distinct models appear once in discovery', () => {
   const list=api.buildDiscoverOrder(data.series,{strategy:'legacy-mixed'},'2026-10-30','test');
-  assert.equal(list.length,59); assert.equal(new Set(list.map(s=>s.s)).size,59);
+  assert.equal(list.length,data.models.length); assert.equal(new Set(list.map(s=>s.s)).size,data.models.length);
 });
 check('daily ordering policy can be changed independently', () => {
   const first=api.buildDiscoverOrder(data.series,{strategy:'daily'},'2026-10-30','a');
