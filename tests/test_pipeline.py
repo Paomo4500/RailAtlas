@@ -81,7 +81,7 @@ class PipelineTests(unittest.TestCase):
     def test_frontend_same_file_conflict(self):
         self.agents();c=self.case/'RailAtlas-agents/agent-c'
         for root in [c,self.root]:
-            p=root/'styles.css';p.write_text(p.read_text()+'\n/* test-only */\n');commit(root)
+            p=root/'styles.css';p.write_text(p.read_text()+f'\n/* test-only {root.name} */\n');commit(root)
         self.stopped(lambda:merge(self.root,['c']))
     def test_frontend_cannot_delete_entry_or_add_symlink(self):
         self.agents();c=self.case/'RailAtlas-agents/agent-c'
