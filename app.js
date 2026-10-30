@@ -202,6 +202,7 @@
 
   function icon(name) {
     var paths = {
+      arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
       train: '<rect x="6" y="3" width="12" height="16" rx="5"/><path d="M9 3v7h6V3M8 22l2-3m6 3-2-3M6 12h12"/><circle cx="9" cy="15" r=".7"/><circle cx="15" cy="15" r=".7"/>',
       search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>',
       bookmark: '<path d="M6 4h12v17l-6-4-6 4z"/>',
@@ -341,8 +342,8 @@
   function pageHome() {
     var cards = discoverOrder.slice(0, discoverShown).map(seriesCard).join('');
     return '<div class="page home"><div class="wrap">' +
-      '<section class="home-search">' + searchForm() + '</section>' +
-      '<section class="home-discover"><div class="section-head"><h2>发现车型</h2></div>' +
+      '<section class="home-search" aria-label="车型搜索">' + searchForm() + '</section>' +
+      '<section class="home-discover"><div class="section-head"><h2>发现车型</h2><a class="collection-link" href="#/vehicles">浏览全部 ' + icon('arrow') + '</a></div>' +
       '<div class="vehicle-grid" id="discover-grid">' + cards + '</div>' +
       '<div class="discover-status" id="discover-status">' + (discoverShown < discoverOrder.length ? '继续向下滚动加载更多' : '已浏览全部车型') + '</div>' +
       '</section></div></div>';
