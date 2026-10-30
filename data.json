@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "RailAtlas",
-    "version": "0.5.5",
+    "version": "0.5.6",
     "dataVersion": "2026.10",
     "builtAt": "2026-10-30"
   },
@@ -690,7 +690,7 @@
       "e": "Type 25G Passenger Coach",
       "cn": "中国",
       "cat": "铁路客车",
-      "sm": "25 型客车中数量最多的子型，构造速度 120 km/h，长期承担中国铁路普速客运的主力任务。",
+      "sm": "25 型客车的改进型，最高运行速度 120 km/h，长期承担中国铁路普速客运任务。",
       "hi": "20 世纪 90 年代初在 25A 型基础上发展，1992 年前后开始批量生产，随铁路提速与运能扩张大量装备全路。2000 年代后逐步被 25T 型与动车组替代部分运用场景，但仍是普速列车的主要车种。",
       "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/500px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
       "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg/1280px-K4151%E5%88%97%E8%BD%A6%E7%9A%84%E7%A1%AC%E5%BA%A7%E8%BD%A6.jpg",
@@ -1429,7 +1429,7 @@
       "e": "DB Class 490 S-Bahn EMU",
       "cn": "德国",
       "cat": "普通动车组",
-      "sm": "汉堡 S-Bahn 的新一代动车组，最高运营速度 100 km/h，用于替换 BR 474 等老式车辆。",
+      "sm": "汉堡 S-Bahn 新一代三节动车组，分单制式与双制式版本，最高速度分别为 100 和 140 km/h。",
       "hi": "2018 年起制造，2023 年起分批投入汉堡 S-Bahn 网络。交付初期因软件与车门问题出现延期，后续逐步扩大运用范围。",
       "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/400px-S-Bahn_BR_490_pickup_shoe.jpg",
       "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/S-Bahn_BR_490_pickup_shoe.jpg/1280px-S-Bahn_BR_490_pickup_shoe.jpg",
@@ -1674,10 +1674,10 @@
       "fm": "单辆（按编组连挂运用）",
       "iy": 1992,
       "pf": null,
-      "sm": "25 型客车中数量最多的子型，构造速度 120 km/h，长期承担中国铁路普速客运的主力任务。",
-      "ov": "25G 型客车是 25 型客车系列中按 120 km/h 构造速度设计、采用 25.5 m 车体与 209 系列转向架的子型，由中车长客、唐山、浦镇、四方等多家企业生产，涵盖硬座、硬卧、软卧、餐车等多种车种。",
+      "sm": "25 型客车的改进型，最高运行速度 120 km/h，长期承担中国铁路普速客运任务。",
+      "ov": "25G 型客车是 25 型客车系列的改进型，采用 25.5 m 车体，涵盖硬座、硬卧、软卧、餐车等多种车种。",
       "dv": "20 世纪 90 年代初在 25A 型基础上发展，1992 年前后开始批量生产，随铁路提速与运能扩张大量装备全路。2000 年代后逐步被 25T 型与动车组替代部分运用场景，但仍是普速列车的主要车种。",
-      "ft": "车体长 25.5 m、宽 3.1 m，采用 209T/209P 型转向架与 104 型空气制动机。车内按车种配置硬座、硬卧、软卧或餐车布局，采用发电车集中供电或机车供电。",
+      "ft": "车体长 25.5 m、宽 3.105 m，采用 209 和 206 系列转向架，配置踏面或盘式制动；车内按车种配置硬座、硬卧、软卧或餐车。",
       "rl": "属 25 型客车系列，与 25B（非空调/低成本）、25K（140 km/h）、25T（160 km/h）并列。",
       "fam": "25 型铁路客车",
       "sr": "25g",
@@ -1735,13 +1735,13 @@
           "单辆（按编组连挂运用）"
         ],
         "bogie": [
-          "209T / 209P 型转向架"
+          "209G / 209T / 206G / 206P / 209P"
         ],
         "length_mm": [
           25500
         ],
         "width_mm": [
-          3106
+          3105
         ],
         "height_mm": [
           4433
@@ -1750,16 +1750,16 @@
           45
         ],
         "speed_design": [
-          120
+          140
         ],
         "speed_operating": [
           120
         ],
         "braking_system": [
-          "104 型空气制动机"
+          "踏面制动／盘式制动"
         ],
         "seats": [
-          118
+          "硬座 106–118／软座 72／硬卧 57–66／软卧 30–36"
         ],
         "seat_classes": [
           "硬座、硬卧、软卧、餐车等"
@@ -1901,6 +1901,11 @@
           "国家铁路局铁路技术标准（TB/T 系列）",
           "国家铁路局",
           ""
+        ],
+        [
+          "车型技术资料",
+          "中车长客",
+          "https://www.crrcgc.cc/cccl/2017-11/08/article_F4560A3ED74948ED92359E3F4A094DF3.html"
         ]
       ],
       "rel": [
@@ -2267,6 +2272,9 @@
         ],
         "axle_load_t": [
           15.5
+        ],
+        "wheel_diameter": [
+          915
         ]
       },
       "md": [
@@ -2406,6 +2414,11 @@
           "车型介绍与技术参数",
           "中车长客",
           "https://www.crrcgc.cc/cccl/2017-11/08/article_B963ADCB0B044ED1A5F22D660C30924B.html"
+        ],
+        [
+          "车型技术资料",
+          "电力机车与城轨车辆",
+          "https://edl.csrzic.com/rc-pub/front/front-article/download/112431511/lowqualitypdf/%E8%80%83%E8%99%91%E5%87%8F%E6%8C%AF%E5%99%A8%E8%8A%82%E7%82%B9%E5%88%9A%E5%BA%A6%E7%9A%84%E5%8D%8A%E4%B8%BB%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%AF%B925T%E5%9E%8B%E5%AE%A2%E8%BD%A6%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%80%A7%E8%83%BD%E7%9A%84%E5%BD%B1%E5%93%8D.pdf"
         ]
       ],
       "rel": [
@@ -2706,7 +2719,7 @@
           "交—直—交电传动"
         ],
         "braking_system": [
-          "再生制动 + 空气制动"
+          "再生制动、盘形空气制动、弹簧停放制动"
         ],
         "train_supply": [
           "列车供电（1,000 V 级）"
@@ -2716,6 +2729,15 @@
         ],
         "power_total": [
           6400
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "tractive_effort_cont": [
+          250
+        ],
+        "safety_system": [
+          "PZB 90、LZB I80、紧急制动旁路"
         ]
       },
       "md": [
@@ -2840,6 +2862,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Fernverkehr",
+          "https://scbist.com/scb/uploaded/1_1388496392.pdf"
         ]
       ],
       "rel": [
@@ -3325,7 +3352,7 @@
       "sm": "原东德 DR 212 型客运电力机车，最高运营速度 160 km/h，统一后成为德国区域快速列车的主力之一。",
       "ov": "BR 112 源于东德铁路的 DR 212 型，是在 DR 243（后 BR 143）基础上提高传动比与最高速度的客运型，最高速度 160 km/h，适用于区域快速与城际接驳列车。",
       "dv": "1990 年起制造，1992 年起以 BR 112 编号投入德国铁路运用。两德统一后主要配属东部与北部地区，承担区域快车与部分长途列车牵引。",
-      "ft": "机车持续功率 4,220 kW，采用 Bo-Bo 轴式与交—直传动，具备再生制动与列车供电能力。车体结构与 BR 143 相近，但走行部与传动配置按 160 km/h 运用优化。",
+      "ft": "机车持续功率 3,820 kW，采用 Bo-Bo 轴式与交—直传动，具备再生制动与列车供电能力。车体结构与 BR 143 相近，但走行部与传动配置按 160 km/h 运用优化。",
       "rl": "与 BR 143 同属 DR 243 系列衍生车型，速度等级更高；与 BR 111 共同承担 160 km/h 级客运任务。",
       "fam": "德国铁路电力机车",
       "sr": "br-112",
@@ -3378,7 +3405,7 @@
           160
         ],
         "power_unit": [
-          4220
+          3820
         ],
         "power_supply": [
           "AC 15 kV / 16.7 Hz"
@@ -3399,7 +3426,7 @@
           "PZB"
         ],
         "power_total": [
-          4220
+          3820
         ]
       },
       "md": [
@@ -3458,6 +3485,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Regio",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
         ]
       ],
       "rel": [
@@ -3981,10 +4013,10 @@
           18900
         ],
         "mass_t": [
-          84
+          80
         ],
         "axle_load_t": [
-          21
+          20
         ],
         "speed_design": [
           140
@@ -4002,13 +4034,13 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "4 台三相异步牵引电动机"
         ],
         "converter": [
           "IGBT 牵引变流器"
         ],
         "transmission": [
-          "交—直—交电传动"
+          "轴悬式传动"
         ],
         "braking_system": [
           "再生制动 + 空气制动"
@@ -4018,6 +4050,12 @@
         ],
         "power_total": [
           4200
+        ],
+        "width_mm": [
+          2978
+        ],
+        "tractive_effort_start": [
+          300
         ]
       },
       "md": [
@@ -4142,6 +4180,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "Wedler Franz Logistik",
+          "https://wfl-lok.de/fuhrpark-uebersicht/br-145.html"
         ]
       ],
       "rel": [
@@ -4167,7 +4210,7 @@
       "sm": "BR 145 的客运版本，最高运营速度 160 km/h，用于牵引区域快车与双层客车。",
       "ov": "BR 146 是在 BR 145 货运机车基础上发展的客运型，最高速度提高到 160 km/h，并强化了列车供电能力，主要用于 DB Regio 的区域快车与双层客车编组。",
       "dv": "2000 年起交付，首批用于北威州与巴伐利亚的区域运输。后续发展出 BR 146.2 等改进型，配合双层客车构成德国区域运输的主力编组。",
-      "ft": "机车持续功率 4,200 kW，采用 IGBT 变流器与异步牵引电机，具备再生制动与列车供电；司机室按客运运用配置，支持推挽运行。",
+      "ft": "采用 IGBT 变流器与异步牵引电机，具备再生制动与列车供电，支持推挽运行。",
       "rl": "与 BR 145 同平台；常与双层区域客车组成推挽编组，替代 BR 111、BR 143 等老式机车。",
       "fam": "德国铁路电力机车",
       "sr": "br-146",
@@ -4220,7 +4263,7 @@
           160
         ],
         "power_unit": [
-          4200
+          "BR 146.0：4200／BR 146.1 / 146.2：5600"
         ],
         "power_supply": [
           "AC 15 kV / 16.7 Hz"
@@ -4238,13 +4281,25 @@
           "再生制动 + 空气制动"
         ],
         "train_supply": [
-          "列车供电"
+          "BR 146.1 / 146.2：900 kVA"
         ],
         "control_system": [
           "PZB / LZB"
         ],
         "power_total": [
-          4200
+          "BR 146.0：4200／BR 146.1 / 146.2：5600"
+        ],
+        "width_mm": [
+          2978
+        ],
+        "tractive_effort_start": [
+          "BR 146.1 / 146.2：300"
+        ],
+        "tractive_effort_cont": [
+          "BR 146.1 / 146.2：265"
+        ],
+        "safety_system": [
+          "BR 146.1 / 146.2：Sifa、LZB、PZB 90"
         ]
       },
       "md": [
@@ -4369,6 +4424,21 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Regio",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+        ],
+        [
+          "车型技术资料",
+          "mobil.nrw",
+          "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/regiolok-br-146-/-147.html"
+        ],
+        [
+          "车型技术资料",
+          "Deutsche Bahn",
+          "https://users.fini.net/~bersano/Allemand-German/Baureihe%20146.1%20und%20146.2%20%28Deutsche%20Bahn%20DB%20German%20railways%20manual%20Microsoft%20Train%20Simulator%20MSTS%20Trainz%20Loksim%20ProTrain%20Zusi%20Eisenbahn.exe%29.pdf"
         ]
       ],
       "rel": [
@@ -4469,6 +4539,9 @@
         ],
         "power_total": [
           6400
+        ],
+        "tractive_effort_start": [
+          300
         ]
       },
       "md": [
@@ -4494,6 +4567,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Cargo",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2001/Berichte/2001_gb_dbschenkerrail_de-ehemals-DB-Cargo_de.pdf"
         ]
       ],
       "rel": [
@@ -4561,7 +4639,7 @@
           19280
         ],
         "mass_t": [
-          86
+          85
         ],
         "axle_load_t": [
           21.5
@@ -4582,7 +4660,7 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "1 TB 2824-0GC02 三相异步牵引电动机"
         ],
         "converter": [
           "IGBT 牵引变流器"
@@ -4598,6 +4676,15 @@
         ],
         "power_total": [
           6400
+        ],
+        "width_mm": [
+          3000
+        ],
+        "height_mm": [
+          4375
+        ],
+        "tractive_effort_start": [
+          300
         ]
       },
       "md": [
@@ -4711,6 +4798,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Cargo Romania",
+          "https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/siemens-ES64U2-Taurus"
         ]
       ],
       "rel": [
@@ -5724,16 +5816,37 @@
           "液力传动"
         ],
         "diesel_engine": [
-          "MTU 12V 956 TB11"
+          "MTU TB11"
         ],
         "braking_system": [
-          "空气制动 + 电阻制动"
+          "KE-GPR₂ R-H mZ 空气制动"
         ],
         "train_supply": [
-          "列车供电"
+          "AC 1000 V，400 kVA"
         ],
         "control_system": [
           "PZB"
+        ],
+        "width_mm": [
+          3136
+        ],
+        "height_mm": [
+          4275
+        ],
+        "wheel_diameter": [
+          1000
+        ],
+        "power_total": [
+          2060
+        ],
+        "power_unit": [
+          2060
+        ],
+        "tractive_effort_start": [
+          235
+        ],
+        "tractive_effort_cont": [
+          175
         ]
       },
       "md": [
@@ -5858,6 +5971,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "BR 218 技术数据",
+          "HEROS Rail",
+          "https://heros-rail.com/images/PDFs_DE/Datenblatt_BR218.pdf"
         ]
       ],
       "rel": [
@@ -5922,10 +6040,10 @@
           20820
         ],
         "mass_t": [
-          116
+          124
         ],
         "axle_load_t": [
-          19.3
+          20.4
         ],
         "speed_design": [
           120
@@ -5934,7 +6052,7 @@
           120
         ],
         "power_unit": [
-          2940
+          2354
         ],
         "power_supply": [
           "车载柴油机"
@@ -5943,19 +6061,19 @@
           "柴油发电 + 电力传动"
         ],
         "diesel_engine": [
-          "16 缸四冲程柴油机（苏联制）"
+          "5D49 型 16 缸四冲程柴油机"
         ],
         "braking_system": [
-          "空气制动 + 电阻制动"
+          "KE-GP mZ 空气制动"
         ],
         "train_supply": [
           "列车供电"
         ],
         "control_system": [
-          "PZB"
+          "PZB 90"
         ],
         "power_total": [
-          2940
+          2354
         ]
       },
       "md": [
@@ -6080,6 +6198,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "Wedler Franz Logistik",
+          "https://wfl-lok.de/fuhrpark-uebersicht/br-232.html"
         ]
       ],
       "rel": [
@@ -6547,6 +6670,12 @@
         ],
         "facilities": [
           "空调、电源插座、电子座位显示、家庭区域"
+        ],
+        "width_mm": [
+          3020
+        ],
+        "axle_load_t": [
+          19.5
         ]
       },
       "md": [
@@ -6681,6 +6810,11 @@
           "车型介绍与技术参数",
           "DB Fernverkehr",
           "https://www.bahn.de/service/ueber-uns/zugtypen/ice-1"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -6790,6 +6924,15 @@
         ],
         "facilities": [
           "旅客信息显示、空调、座位预订显示"
+        ],
+        "width_mm": [
+          3020
+        ],
+        "axle_load_t": [
+          19.5
+        ],
+        "power_unit": [
+          4800
         ]
       },
       "md": [
@@ -6919,6 +7062,11 @@
           "车型介绍与技术参数",
           "DB Fernverkehr",
           "https://www.bahn.de/service/ueber-uns/zugtypen/ice-2"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -7035,6 +7183,12 @@
         ],
         "facilities": [
           "餐厅、空调、旅客信息显示"
+        ],
+        "width_mm": [
+          2950
+        ],
+        "axle_load_t": [
+          16
         ]
       },
       "md": [
@@ -7169,6 +7323,11 @@
           "车型介绍与技术参数",
           "DB Fernverkehr",
           "https://www.bahn.de/service/ueber-uns/zugtypen/ice-3"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -7272,6 +7431,12 @@
         ],
         "accessibility": [
           "车载轮椅升降平台"
+        ],
+        "width_mm": [
+          2950
+        ],
+        "axle_load_t": [
+          14.2
         ]
       },
       "md": [
@@ -7406,6 +7571,11 @@
           "车型介绍与技术参数",
           "DB Fernverkehr",
           "https://www.bahn.de/service/ueber-uns/zugtypen/ice-3"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -7474,7 +7644,7 @@
           1435
         ],
         "formation": [
-          "7 节（BR 411）/ 5 节（BR 415）"
+          "BR 411：4 动 3 拖／BR 415：3 动 2 拖"
         ],
         "speed_design": [
           230
@@ -7501,19 +7671,31 @@
           "一等座、二等座、餐吧"
         ],
         "length_mm": [
-          "BR 411：185000"
+          "BR 411：185000／BR 415：133000"
         ],
         "mass_t": [
           "BR 411：386"
         ],
         "seats": [
-          "BR 411：359–376"
+          "BR 411：359–376／BR 415：250"
         ],
         "accessibility": [
           "轮椅席位"
         ],
         "facilities": [
           "餐厅、旅客信息系统"
+        ],
+        "cars": [
+          "BR 411：7／BR 415：5"
+        ],
+        "width_mm": [
+          2850
+        ],
+        "axle_load_t": [
+          15
+        ],
+        "power_total": [
+          "BR 411：4000／BR 415：3000"
         ]
       },
       "md": [
@@ -7687,6 +7869,11 @@
           "车型技术资料",
           "DB Fernverkehr",
           "https://www.bahn.de/service/ueber-uns/zugtypen/ice-t"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -7774,7 +7961,7 @@
           "每辆动力车 4 台牵引电动机"
         ],
         "braking_system": [
-          "再生制动 + 空气制动"
+          "再生制动、空气制动、磁轨制动"
         ],
         "control_system": [
           "LZB、PZB、ETCS"
@@ -7811,6 +7998,15 @@
         ],
         "facilities": [
           "Wi-Fi、自行车位、行李架、餐车、家庭区域"
+        ],
+        "bogie": [
+          "动力转向架 SF 500 系列／无动力转向架 FLEXX Eco"
+        ],
+        "power_unit": [
+          1650
+        ],
+        "converter": [
+          "动力车牵引变流器"
         ]
       },
       "md": [
@@ -7955,6 +8151,11 @@
           "ICE 4 产品与动力配置",
           "Siemens Mobility",
           "https://www.mobility.siemens.com/global/en/portfolio/rolling-stock/high-speed-and-intercity-trains/ice-4.html"
+        ],
+        [
+          "车型技术资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:0bdbc6b6-5607-440b-9c3d-3b8c0737b0e2/datenblatt-ice4-d.pdf"
         ]
       ],
       "rel": [
@@ -8278,6 +8479,42 @@
         ],
         "accessibility": [
           "低地板入口、无障碍卫生间（部分编组）"
+        ],
+        "cars": [
+          "3／4／5"
+        ],
+        "width_mm": [
+          2920
+        ],
+        "length_mm": [
+          "3 辆：57800／4 辆：74200／5 辆：87300"
+        ],
+        "seats": [
+          "3 辆：200／4 辆：260"
+        ],
+        "power_total": [
+          "3 辆：2550／4 辆：2880"
+        ],
+        "interior": [
+          "全列贯通、低地板入口"
+        ],
+        "facilities": [
+          "空调、视频监控、多用途区域"
+        ],
+        "height_mm": [
+          4280
+        ],
+        "wheel_diameter": [
+          "850 / 780"
+        ],
+        "axle_load_t": [
+          "≤20"
+        ],
+        "mass_t": [
+          "3 辆：116／5 辆：163"
+        ],
+        "safety_system": [
+          "INDUSI I60R"
         ]
       },
       "md": [
@@ -8402,6 +8639,16 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "Alstom",
+          "https://www.alstom.com/de/press-releases-news/2008/8/BeNEX-bestellt-von-Alstom-26-Coradia-Continental-Regionalzuge-im-Wert-von-rund-100-Mio-Euro-20080806"
+        ],
+        [
+          "车型技术资料",
+          "Alpha Trains",
+          "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=3&lid=74&name=CORADIA+CONTINENTAL"
         ]
       ],
       "rel": [
@@ -9350,13 +9597,13 @@
       "cat": "conventional-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "4 节编组",
+      "fm": "3 辆编组",
       "iy": 2023,
       "pf": null,
-      "sm": "汉堡 S-Bahn 的新一代动车组，最高运营速度 100 km/h，用于替换 BR 474 等老式车辆。",
-      "ov": "BR 490 是汉堡 S-Bahn 为替换 BR 474 系列而采购的新一代电动车组，采用第三轨供电、贯通式车厢与空调设备，最高速度 100 km/h。",
+      "sm": "汉堡 S-Bahn 新一代三节动车组，分单制式与双制式版本，最高速度分别为 100 和 140 km/h。",
+      "ov": "BR 490 是汉堡 S-Bahn 的三节动车组。单制式车使用第三轨，双制式车可在第三轨和交流接触网供电线路运行。",
       "dv": "2018 年起制造，2023 年起分批投入汉堡 S-Bahn 网络。交付初期因软件与车门问题出现延期，后续逐步扩大运用范围。",
-      "ft": "列车为四节编组、贯通式通道，采用第三轨受流；车内设空调、多功能区、自行车位与无障碍区，车门配置适应高密度通勤。",
+      "ft": "三辆编组、车厢贯通，采用第三轨受流；双制式车还可使用接触网供电。车内设空调、旅客信息显示及多用途区域。",
       "rl": "为汉堡 BR 474 的换代车型；与柏林 BR 483/484 同为德国近年交付的 S-Bahn 新车。",
       "fam": "S-Bahn 城市快速铁路车辆",
       "sr": "br-490",
@@ -9391,19 +9638,19 @@
           1435
         ],
         "formation": [
-          "4 节编组"
+          "3 辆编组"
         ],
         "speed_design": [
-          100
+          140
         ],
         "speed_operating": [
-          100
+          140
         ],
         "power_supply": [
-          "DC 750 V 第三轨"
+          "DC 1200 V；双制式车兼容 AC 15 kV / 16.7 Hz"
         ],
         "current_collection": [
-          "第三轨受流"
+          "第三轨；双制式车兼备受电弓"
         ],
         "braking_system": [
           "再生制动 + 空气制动"
@@ -9412,7 +9659,22 @@
           "低地板入口、无障碍区"
         ],
         "facilities": [
-          "空调、实时乘客信息显示"
+          "空调、乘客信息显示屏"
+        ],
+        "cars": [
+          3
+        ],
+        "length_mm": [
+          66000
+        ],
+        "seats": [
+          190
+        ],
+        "traction_motor": [
+          "8 台牵引电动机"
+        ],
+        "interior": [
+          "车厢贯通、多用途区域"
         ]
       },
       "md": [
@@ -9537,6 +9799,16 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "S-Bahn Hamburg",
+          "https://www.s-bahn-hamburg.de/magazin/Betrieb/unsere-zuege--et-490-und-et-474"
+        ],
+        [
+          "车辆配置与供电",
+          "S-Bahn Hamburg",
+          "https://www.s-bahn-hamburg.de/wir/fahrzeuge"
         ]
       ],
       "rel": [
@@ -9595,7 +9867,7 @@
           1435
         ],
         "formation": [
-          "4 节编组"
+          "4 辆动力车"
         ],
         "cars": [
           4
@@ -9616,10 +9888,28 @@
           "再生制动 + 空气制动"
         ],
         "control_system": [
-          "PZB / LZB"
+          "LZB、PZB、ZUB"
         ],
         "seat_classes": [
           "一等座、二等座、餐吧"
+        ],
+        "length_mm": [
+          "约 106000"
+        ],
+        "width_mm": [
+          2850
+        ],
+        "axle_load_t": [
+          14.5
+        ],
+        "power_total": [
+          2240
+        ],
+        "power_unit": [
+          560
+        ],
+        "seats": [
+          195
         ]
       },
       "md": [
@@ -9744,6 +10034,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "高速列车车型参数汇总",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -9769,7 +10064,7 @@
       "sm": "德国区域运输的柴油摆式动车组，最高运营速度 160 km/h，用于曲线较多的非电气化线路。",
       "ov": "BR 612 是德国铁路的柴油摆式动车组，2 节编组，车体可在曲线上倾摆以提高通过速度，主要用于非电气化、曲线半径较小的区域线路。",
       "dv": "1998 年起投入运用，接替老式 BR 628 等车型。因摆式系统维护成本较高，部分线路改用非摆式车辆，但 BR 612 仍在巴伐利亚、图林根等地运用。",
-      "ft": "每节车厢设柴油发电机组与牵引电机，具备倾摆控制；车内设一等座与二等座、多功能区与自行车位，部分编组设无障碍卫生间。",
+      "ft": "两节车厢各设柴油机与液力传动装置，具备倾摆控制；车内设一等座、二等座和多用途区域。",
       "rl": "与 ICE T、ICE TD 同属摆式列车技术路线，但定位为区域运输；接替 BR 628 的部分任务。",
       "fam": "德国区域动车组",
       "sr": "br-612",
@@ -9816,19 +10111,34 @@
           160
         ],
         "power_supply": [
-          "车载柴油发电机组"
+          "车载柴油机"
         ],
         "transmission": [
-          "柴油发电 + 电力传动"
+          "柴油液力传动"
         ],
         "braking_system": [
-          "再生制动 + 空气制动"
+          "空气制动、液力制动、磁轨制动"
         ],
         "control_system": [
           "PZB"
         ],
         "seat_classes": [
           "一等座、二等座"
+        ],
+        "power_total": [
+          1120
+        ],
+        "power_unit": [
+          560
+        ],
+        "seats": [
+          146
+        ],
+        "facilities": [
+          "空调、旅客信息系统、自行车区域"
+        ],
+        "mass_t": [
+          98
         ]
       },
       "md": [
@@ -9953,6 +10263,16 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Regio",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+        ],
+        [
+          "车型技术资料",
+          "Deutsches Kupferinstitut",
+          "https://kupfer.de/wp-content/uploads/2020/01/BahnEffizienz-1.pdf"
         ]
       ],
       "rel": [
@@ -10471,7 +10791,7 @@
       "sm": "德国铁路 1980 年代的两节柴油动车组，最高运营速度 120 km/h，曾是支线运输的标准车型。",
       "ov": "BR 628 是德国联邦铁路 1980 年代研制的两节柴油动车组，采用低地板入口与宽敞客室，替代老式机车牵引的支线列车，最高速度 120 km/h。",
       "dv": "1986 年起交付，1987 年投入运用，共制造数百台。2000 年代后逐步被 BR 642、BR 648 等新车替代，但仍有部分车辆在区域线路与私营运营商处运用。",
-      "ft": "列车为两节编组，装用柴油机与液力传动，具备低地板入口与多功能区；车内以二等座为主，部分车辆设自行车位。",
+      "ft": "列车为两节编组，采用柴油液力传动，设卫生间和轮椅、婴儿车及自行车多用途区域。",
       "rl": "上承老式机车牵引的支线列车，下接 BR 642、BR 648 等新一代柴油动车组。",
       "fam": "德国区域动车组",
       "sr": "br-628",
@@ -10536,7 +10856,16 @@
           "PZB"
         ],
         "accessibility": [
-          "低地板入口"
+          "轮椅和婴儿车区域"
+        ],
+        "power_total": [
+          "BR 628.2：410／BR 628.4：485"
+        ],
+        "seats": [
+          "BR 628.2：143／BR 628.4：146"
+        ],
+        "facilities": [
+          "旅客信息系统、卫生间、多用途区域"
         ]
       },
       "md": [
@@ -10661,6 +10990,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Regio",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
         ]
       ],
       "rel": [
@@ -11474,6 +11808,9 @@
         ],
         "bogie": [
           "转 K6"
+        ],
+        "wheel_diameter": [
+          840
         ]
       },
       "md": [],
@@ -11497,6 +11834,11 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://crrcgc.cc/crrcgc/2015-06/04/article_3B7C1711FD204CF5B5474284789435B0.html"
+        ],
+        [
+          "车型技术资料",
+          "铁道行业技术条件",
+          "https://www.rails.cn/download/2024/20240322_%E9%99%84%E4%BB%B61%EF%BC%9AC70E%28H%29%E5%9E%8B%E9%80%9A%E7%94%A8%E6%95%9E%E8%BD%A6%E6%8A%80%E6%9C%AF%E6%9D%A1%E4%BB%B6%EF%BC%88%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF%EF%BC%89.pdf"
         ]
       ],
       "rel": []
@@ -11894,7 +12236,7 @@
           8
         ],
         "axle_arrangement": [
-          "Bo-Bo（动车与拖车转向架）"
+          "动车：Bo′Bo′／拖车：2′2′"
         ],
         "bogie": [
           "无摇枕空气弹簧转向架"
@@ -11903,7 +12245,7 @@
           920
         ],
         "length_mm": [
-          209000
+          208950
         ],
         "width_mm": [
           3360
@@ -11924,7 +12266,7 @@
           420
         ],
         "power_total": [
-          9600
+          9750
         ],
         "braking_system": [
           "再生制动 + 微机控制直通电空制动"
@@ -11936,7 +12278,7 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "三相异步牵引电动机；YJ302A（部分车辆）"
         ],
         "converter": [
           "IGBT 水冷牵引变流器"
@@ -11945,10 +12287,10 @@
           "CTCS-3（兼容 CTCS-2）"
         ],
         "safety_system": [
-          "列车自动防护（ATP）、车载地震预警监测"
+          "失稳监测、烟火报警、轴温检测、受电弓视频监测"
         ],
         "seats": [
-          556
+          "556／576"
         ],
         "seat_classes": [
           "商务座、一等座、二等座"
@@ -11961,6 +12303,9 @@
         ],
         "facilities": [
           "车载 WiFi、座椅充电插座、婴儿护理台"
+        ],
+        "acceleration": [
+          "0–200 km/h：≥0.4"
         ]
       },
       "md": [
@@ -12166,6 +12511,21 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050917102785945.html"
+        ],
+        [
+          "车型技术资料",
+          "中车四方",
+          "https://www.crrcgc.cc/sfgf/2015-11/04/article_E7691BD1DADD4C799E29B682C86DADD3.html"
+        ],
+        [
+          "车型技术资料",
+          "中车永济电机",
+          "https://www.crrcgc.cc/yjdj/2019-01/09/article_5DD60ABC4E5D43958E5EFE56AEDA242F.html"
+        ],
+        [
+          "车型技术资料",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -12247,6 +12607,21 @@
         ],
         "axle_load_t": [
           "≤17"
+        ],
+        "length_mm": [
+          414150
+        ],
+        "power_total": [
+          19500
+        ],
+        "control_system": [
+          "CTCS-3"
+        ],
+        "seat_classes": [
+          "商务座、一等座、二等座"
+        ],
+        "axle_arrangement": [
+          "动车：Bo′Bo′／拖车：2′2′"
         ]
       },
       "md": [
@@ -12267,6 +12642,11 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050917102785945.html"
+        ],
+        [
+          "车型技术资料",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -12350,7 +12730,19 @@
           "≤17"
         ],
         "length_mm": [
-          ">439000"
+          439800
+        ],
+        "power_total": [
+          19500
+        ],
+        "control_system": [
+          "CTCS-3"
+        ],
+        "seat_classes": [
+          "商务座、一等座、二等座"
+        ],
+        "axle_arrangement": [
+          "动车：Bo′Bo′／拖车：2′2′"
         ]
       },
       "md": [
@@ -12376,6 +12768,11 @@
           "车型介绍与技术参数",
           "中国中车微信公众号",
           "https://www.thepaper.cn/newsDetail_forward_2841880"
+        ],
+        [
+          "车型技术资料",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -12478,7 +12875,7 @@
           420
         ],
         "power_total": [
-          10140
+          9750
         ],
         "braking_system": [
           "再生制动 + 微机控制直通电空制动"
@@ -12742,6 +13139,11 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050916470529267.html"
+        ],
+        [
+          "车型技术资料",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": [
@@ -13545,7 +13947,7 @@
           "列车自动防护（ATP）"
         ],
         "seats": [
-          586
+          "固定座椅：622／可旋转座椅：586"
         ],
         "seat_classes": [
           "一等座、二等座"
@@ -13747,6 +14149,11 @@
           "车型介绍与技术参数",
           "中车长客",
           "https://www.crrcgc.cc/cccl/2017-11/08/article_A8461F9984FC41E2A8B0081F35192574.html"
+        ],
+        [
+          "车型技术资料",
+          "国际铁路联盟 UIC",
+          "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
         ]
       ],
       "rel": []
@@ -14663,6 +15070,15 @@
         ],
         "speed_test": [
           132
+        ],
+        "height_mm": [
+          4100
+        ],
+        "bogie": [
+          "两台三轴转向架"
+        ],
+        "power_unit": [
+          7200
         ]
       },
       "md": [
@@ -14819,6 +15235,11 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://www.crrcgc.cc/crrcgc/2016-01/19/article_96E9663AB3B74E3F991B6B8C68AACA53.html"
+        ],
+        [
+          "车型技术资料",
+          "HXD3 机车培训教材",
+          "https://files.17bb.cn/users/2309/f16c2bb852f526bab78316ca8240228f.pdf"
         ]
       ],
       "rel": []
