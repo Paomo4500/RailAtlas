@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-675",
+    "c": "ETR 675",
+    "n": "ETR 675 Italo EVO 高速动车组",
+    "e": "ETR 675 Italo EVO High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "7 辆固定编组",
+    "iy": 2017,
+    "pf": null,
+    "up": "2026-10-31",
+    "sm": "阿尔斯通制造的意大利 Italo 高速动车组，7 辆编组，运营速度最高 250 km/h。",
+    "ov": "ETR 675 为 Italo 的 EVO 高速动车组，采用阿尔斯通 Avelia Pendolino 产品系列。它与同一运营商的 AGV 575 分别建档，也不与 Trenitalia 的 ETR 600 或 ETR 610 混为同一型号。官方车队资料列出 7 辆编组、187 米、472 座和最高运营速度 250 km/h。",
+    "dv": "2015 年首批采购合同后，Italo 扩大 EVO 车队；运营商称其自 2017 年 12 月起加入 AGV 车队。2018 年制造商追加订单公告给出约 480 人的规划定员，现行运营商车队页面列为 472 座，本条采用现行布局。",
+    "ft": "配有轮椅席位及无障碍卫生间。制造商说明采用分布式牵引并在制动时回收能量。",
+    "rl": "同属 Italo 车队的 AGV 575 与 ETR 675 采用不同车辆平台，分别建档。",
+    "fam": "Avelia Pendolino",
+    "sr": "it-etr-675",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "Alstom",
+        "Alstom",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "italo-ntv",
+        2017
+      ]
+    ],
+    "al": [
+      "Italo EVO",
+      "ETR675"
+    ],
+    "sp": {
+      "cars": [
+        7
+      ],
+      "formation": [
+        "7 辆固定编组"
+      ],
+      "length_mm": [
+        187000
+      ],
+      "seats": [
+        472
+      ],
+      "speed_operating": [
+        250
+      ],
+      "accessibility": [
+        "3 号车设 2 个轮椅席位"
+      ],
+      "braking_system": [
+        "再生制动（制造商说明，其他制动形式本次未核实）"
+      ],
+      "transmission": [
+        "动力分散式牵引"
+      ]
+    },
+    "specSources": {
+      "cars": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "formation": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "length_mm": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "seats": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "speed_operating": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "accessibility": [
+        "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+      ],
+      "braking_system": [
+        "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+      ],
+      "transmission": [
+        "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+      ]
+    },
+    "sc": [
+      [
+        "Italo AGV and EVO fleet",
+        "Italo",
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      [
+        "Alstom e Italo firmano accordo per ulteriori 5 treni EVO",
+        "Alstom",
+        "https://www.alstom.com/it/press-releases-news/2018/7/alstom-e-italo-firmano-laccordo-ulteriori-5-treni-evo-nel-contratto"
+      ],
+      [
+        "Assistance for passengers with reduced mobility",
+        "Italo",
+        "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+      ],
+      [
+        "Licensed exterior photograph",
+        "Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg"
+      ]
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+        "ETR 675.04 Italo EVO，佛罗伦萨 Rovezzano 站",
+        "Moliva",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+        "2026-04-11",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-etr-675",
+    "n": "ETR 675 Italo EVO 高速动车组",
+    "e": "ETR 675 Italo EVO High-Speed Train",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "阿尔斯通制造的意大利 Italo 高速动车组，7 辆编组，运营速度最高 250 km/h。",
+    "hi": "2015 年首批采购合同后，Italo 扩大 EVO 车队；运营商称其自 2017 年 12 月起加入 AGV 车队。2018 年制造商追加订单公告给出约 480 人的规划定员，现行运营商车队页面列为 472 座，本条采用现行布局。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/60/Italo_ETR_675_04_Firenze_Rovezzano_20260411.jpg",
+    "ms": [
+      "it-etr-675"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": [
+      "Avelia Pendolino"
+    ]
+  },
+  "entities": {
+    "operators": [
+      {
+        "s": "italo-ntv",
+        "n": "Italo - Nuovo Trasporto Viaggiatori"
+      }
+    ]
+  }
+}

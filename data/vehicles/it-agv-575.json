@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-agv-575",
+    "c": "AGV 575",
+    "n": "AGV 575 Italo 高速动车组",
+    "e": "AGV 575 Italo High-Speed Train",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "11 辆固定编组",
+    "iy": 2012,
+    "pf": null,
+    "up": "2026-10-31",
+    "sm": "阿尔斯通制造的意大利 Italo 高速动车组，11 辆编组，运营速度最高 300 km/h。",
+    "ov": "Italo 使用的 AGV 575 是阿尔斯通 AGV 平台的高速电力动车组。运营商当前列出 202 米、11 辆、462 座，意大利高速网商业运营最高速度为 300 km/h。制造商介绍列车具有 360 km/h 的技术能力，此数值与当前运营速度分开记录。",
+    "dv": "2012 年 4 月 28 日开始商业运营。阿尔斯通记载，25 列车队于 2013 年 3 月完成交付，涉及法国和意大利多地工厂。",
+    "ft": "配有轮椅席位及无障碍卫生间。",
+    "rl": "同属 Italo 车队的 AGV 575 与 ETR 675 采用不同车辆平台，分别建档。",
+    "fam": "AGV",
+    "sr": "it-agv-575",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "Alstom",
+        "Alstom",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "italo-ntv",
+        2012
+      ]
+    ],
+    "al": [
+      "Italo AGV",
+      "AGV575"
+    ],
+    "sp": {
+      "cars": [
+        11
+      ],
+      "formation": [
+        "11 辆固定编组"
+      ],
+      "length_mm": [
+        202000
+      ],
+      "seats": [
+        462
+      ],
+      "speed_operating": [
+        300
+      ],
+      "accessibility": [
+        "8 号车设 2 个轮椅席位"
+      ],
+      "speed_design": [
+        360
+      ]
+    },
+    "specSources": {
+      "cars": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "formation": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "length_mm": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "seats": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "speed_operating": [
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      "accessibility": [
+        "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+      ],
+      "speed_design": [
+        "https://www.alstom.com/press-releases-news/2013/4/happy-birthday-italo"
+      ]
+    },
+    "sc": [
+      [
+        "Italo AGV and EVO fleet",
+        "Italo",
+        "https://www.italotreno.com/en/the-train/italo-evo"
+      ],
+      [
+        "Happy birthday Italo!",
+        "Alstom",
+        "https://www.alstom.com/press-releases-news/2013/4/happy-birthday-italo"
+      ],
+      [
+        "Assistance for passengers with reduced mobility",
+        "Italo",
+        "https://www.italotreno.com/en/support-contacts/Assistance-passengers-reduced-mobility"
+      ],
+      [
+        "Licensed exterior photograph",
+        "Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:Rome_Termini_NTV_Italo_%2846607479884%29.jpg"
+      ]
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+        "AGV 575 Italo 13 号列车，罗马 Termini 站",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0/",
+        "https://commons.wikimedia.org/wiki/File:Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+        "2017-07-09",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-agv-575",
+    "n": "AGV 575 Italo 高速动车组",
+    "e": "AGV 575 Italo High-Speed Train",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "阿尔斯通制造的意大利 Italo 高速动车组，11 辆编组，运营速度最高 300 km/h。",
+    "hi": "2012 年 4 月 28 日开始商业运营。阿尔斯通记载，25 列车队于 2013 年 3 月完成交付，涉及法国和意大利多地工厂。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rome_Termini_NTV_Italo_%2846607479884%29.jpg",
+    "ms": [
+      "it-agv-575"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": [
+      "AGV"
+    ]
+  },
+  "entities": {
+    "operators": [
+      {
+        "s": "italo-ntv",
+        "n": "Italo - Nuovo Trasporto Viaggiatori"
+      }
+    ]
+  }
+}
