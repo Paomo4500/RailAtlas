@@ -30,7 +30,7 @@ RailAtlas 是全球铁路车辆数据库。保持现有搜索、分类探索、�
 先运行 `git status --short --branch` 与 `git worktree list`，确认当前目录及分支；读 `config/agents.json`。
 
 - Agent A：只在 `agents/existing` 的独立 worktree 工作；只能修改 `assignedIds` 范围内已有 `data/vehicles/*.json`。不能新增、删除、更名车型，不能更改稳定身份。
-- Agent B：只在 `agents/new` 的独立 worktree 工作；原则上只新增车型文件，不能改/删已有文件。可在新文件的 `entities` 中声明新国家、制造商、分类、运营商或参数定义；不要修改公共 catalog。
+- Agent B：开始或继续任务前必须读取 `docs/AGENT-B-TASK.md`，以其中的统一主库、持续录入和集成验收要求为准。只在 `agents/new` 的独立 worktree 工作；原则上只新增车型文件，不能改/删已有文件。可在新文件的 `entities` 中声明新国家、制造商、分类、运营商或参数定义；不要修改公共 catalog。
 - A、B 均不得编辑 UI、公共配置、生成文件、测试、脚本、规则；不得运行正式网站生成/发布流程，不得 push、部署或覆盖旧 HTML。允许运行只读验证。汇总/本地预览由集成负责人完成。
 - Agent C：在 `agents/frontend` 的独立 worktree 负责网站架构、前端交互、性能、响应式和可访问性。允许修改 app.js、styles.css、template.html、build.py，以及 src/、assets/、scripts/frontend/、tests/frontend/、docs/architecture/；精确白名单以 main 的 config/agents.json 为准。
 - C 可以验证数据、生成自己目录中的本地预览和运行测试；不得修改车型数据、公共 catalog、身份锁、角色配置、数据库验证/集成/发布脚本、既有回归测试、AGENTS.md 或迁移证据，不得提交生成文件或部署。数据结构/规则变更须先提出方案，由集成负责人处理。

@@ -69,7 +69,8 @@
     "b": {
       "branch": "agents/new",
       "mode": "new",
-      "assignedIds": []
+      "assignedIds": [],
+      "taskFile": "docs/AGENT-B-TASK.md"
     },
     "c": {
       "branch": "agents/frontend",

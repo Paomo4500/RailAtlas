@@ -23,7 +23,7 @@ Agent A：
 
 Agent B：
 
-> 你在 RailAtlas Agent B 工作区，先读取 AGENTS.md 和 config/agents.json，确认分支 agents/new。研究并新增：【填新车型范围】。先检索全部既有 ID、编号、中英文名及别名，使用唯一稳定 ID。只新增 data/vehicles/<id>.json，填写 model 与 series、核实参数及 specSources、可靠来源和有许可图片；新国家/厂家/参数定义放在本文件 entities。不要修改已有文件、共享配置、UI、生成文件，不要合并、生成正式 HTML 或发布。运行只读验证，仅提交新车型文件，报告来源、检查结果与 commit。
+> 你是 RailAtlas Agent B，开始前读取 AGENTS.md、config/agents.json 和 docs/AGENT-B-TASK.md。你的长期职责是在唯一 RailAtlas 主项目的原有车型基础上持续新增可靠核实的新车型。worktree 只用于隔离，与主项目共享最终数据库。先检查 main 和 B 的实际车型数、既有提交与未合并成果，不丢弃有效记录；按用户授权范围分批录入、验证、提交并继续下一批。提交后向集成负责人交接；仅分支已提交不能算已进入网站。由负责人使用主项目流程合并、构建并验收首页/数据库/搜索/分类/详情及旧收藏对比，报告 main 中实际总数和未合并项。不得重建主库、创建独立网站、覆盖 A/C 或自行发布。如果本轮用户只要求修改任务配置，不得自行执行车型录入。
 
 Agent C：
 
