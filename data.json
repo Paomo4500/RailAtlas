@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "RailAtlas",
-    "version": "0.5.7",
+    "version": "0.5.8",
     "dataVersion": "2026.10",
     "builtAt": "2026-10-30"
   },
@@ -1379,9 +1379,9 @@
       "cn": "德国",
       "cat": "普通动车组",
       "sm": "庞巴迪 Twindexx Vario 双层动车组，最高运营速度 160 km/h，用于客流密集的 RE 线路。",
-      "hi": "2011 年起制造，2013 年起在德国南部与西部投入运用。双层结构使其在站台长度受限的条件下仍能提供较大定员，逐步替代机车牵引的双层客车编组。",
-      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bf_Engelsdorf%2C_845_001.jpg/500px-Bf_Engelsdorf%2C_845_001.jpg",
-      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bf_Engelsdorf%2C_845_001.jpg/1280px-Bf_Engelsdorf%2C_845_001.jpg",
+      "hi": "Twindexx Vario 动力端车于 2010 年代研制，2017 年起陆续投入德国区域客运。慕尼黑地区的四辆、六辆编组于 2018 年投入服务；列车可通过自动车钩重联和拆分。",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/500px-445-018-Twindexx.jpg",
+      "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/1280px-445-018-Twindexx.jpg",
       "ms": [
         "br-445"
       ],
@@ -2749,6 +2749,9 @@
         ],
         "safety_system": [
           "PZB 90、LZB I80、紧急制动旁路"
+        ],
+        "converter": [
+          "GTO 牵引变流器，配 ABB GV A587 门极驱动单元"
         ]
       },
       "md": [
@@ -2878,6 +2881,11 @@
           "车型技术资料",
           "DB Fernverkehr",
           "https://scbist.com/scb/uploaded/1_1388496392.pdf"
+        ],
+        [
+          "Traction Products Reference List，2005",
+          "ABB",
+          "https://library.e.abb.com/public/a0f98611cd42b0afc1257b130056e296/Traction%20Products%20Reference%20List%20January%202005.pdf"
         ]
       ],
       "rel": [
@@ -3594,7 +3602,7 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "三相异步牵引电动机；1979 年原型车采用 BBC BQg 4843"
         ],
         "transmission": [
           "交—直—交电传动"
@@ -3610,6 +3618,12 @@
         ],
         "power_total": [
           6400
+        ],
+        "tractive_effort_start": [
+          "1979 年原型车：340"
+        ],
+        "converter": [
+          "1979 年原型车：BBC 13SG01a 牵引变流器"
         ]
       },
       "md": [
@@ -3734,6 +3748,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "E120 der DB 技术数据（原厂宣传册）",
+          "BBC Brown Boveri",
+          "https://www.steane.com/images/documents/Brown%20Boveri/E120%20Locomotive%20Technical%20Data%20(In%20German).pdf"
         ]
       ],
       "rel": [
@@ -6097,7 +6116,7 @@
           20820
         ],
         "mass_t": [
-          124
+          "DB Bahnbau：122／WFL：124"
         ],
         "axle_load_t": [
           20.4
@@ -6109,7 +6128,7 @@
           120
         ],
         "power_unit": [
-          2354
+          "DB Bahnbau：2200／WFL：2354"
         ],
         "power_supply": [
           "车载柴油机"
@@ -6130,7 +6149,13 @@
           "PZB 90"
         ],
         "power_total": [
-          2354
+          "DB Bahnbau：2200／WFL：2354"
+        ],
+        "tractive_effort_start": [
+          "DB Bahnbau 配置：340"
+        ],
+        "tractive_effort_cont": [
+          "DB Bahnbau 配置：200"
         ]
       },
       "md": [
@@ -6260,6 +6285,11 @@
           "车型技术资料",
           "Wedler Franz Logistik",
           "https://wfl-lok.de/fuhrpark-uebersicht/br-232.html"
+        ],
+        [
+          "Maschinentechnik – BR232 技术资料",
+          "DB Bahnbau Gruppe",
+          "https://www.bahnbaugruppe.de/resource/blob/5539942/23b945f0fc65b87d2fb6119a035e5f70/Buch-Maschinentechnik-data.pdf"
         ]
       ],
       "rel": [
@@ -6483,13 +6513,13 @@
           78.8
         ],
         "power_total": [
-          800
+          "2004 年 Railion 配置：810"
         ],
         "power_unit": [
-          800
+          "2004 年 Railion 配置：810"
         ],
         "tractive_effort_start": [
-          231
+          "2004 年 Railion 配置：调车挡 236／线路挡 188"
         ],
         "diesel_engine": [
           "MTU MB 12 V 652 TZ / TA 10"
@@ -6627,6 +6657,11 @@
           "车型技术资料",
           "ESU",
           "https://www.esu.eu/produkte/fruehere-lokomotiven/engineering-edition/baureihe-261-in-h0/"
+        ],
+        [
+          "Railion Geschäftsbericht 2004 – BR290／294",
+          "Railion Deutschland",
+          "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbschenkerrail_de-ehemals-Railion_de.pdf"
         ]
       ],
       "rel": [
@@ -8454,6 +8489,9 @@
         ],
         "seat_classes": [
           "慕尼黑配置：二等座"
+        ],
+        "converter": [
+          "GTO 牵引变流器；ET423 II 配 ABB GV A587 门极驱动单元"
         ]
       },
       "md": [
@@ -8588,6 +8626,11 @@
           "ET 423 车辆技术资料",
           "S-Bahn München",
           "https://www.s-bahn-muenchen.de/de/ueber-uns/fahrzeuge"
+        ],
+        [
+          "Traction Products Reference List，2005",
+          "ABB",
+          "https://library.e.abb.com/public/a0f98611cd42b0afc1257b130056e296/Traction%20Products%20Reference%20List%20January%202005.pdf"
         ]
       ],
       "rel": [
@@ -9114,12 +9157,12 @@
       "cat": "conventional-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "4～6 节编组",
-      "iy": 2013,
+      "fm": "4／6 辆编组",
+      "iy": 2017,
       "pf": null,
       "sm": "庞巴迪 Twindexx Vario 双层动车组，最高运营速度 160 km/h，用于客流密集的 RE 线路。",
       "ov": "BR 445 是庞巴迪 Twindexx Vario 平台的双层动车组，采用双层车体以提高定员，动力分散布置，主要用于客流密集的区域快车线路。",
-      "dv": "2011 年起制造，2013 年起在德国南部与西部投入运用。双层结构使其在站台长度受限的条件下仍能提供较大定员，逐步替代机车牵引的双层客车编组。",
+      "dv": "Twindexx Vario 动力端车于 2010 年代研制，2017 年起陆续投入德国区域客运。慕尼黑地区的四辆、六辆编组于 2018 年投入服务；列车可通过自动车钩重联和拆分。",
       "ft": "列车为双层结构，设楼梯与中部通道，具备再生制动与列车供电；车内设一等座、二等座、多功能区与自行车位，部分编组设无障碍卫生间。",
       "rl": "与 BR 442 同属区域动车组，采用双层车体；与机车牵引的双层客车（IC2）在运用场景上互补。",
       "fam": "德国区域动车组",
@@ -9142,7 +9185,7 @@
       "op": [
         [
           "德国铁路区域运输公司",
-          2013
+          2017
         ]
       ],
       "al": [
@@ -9155,7 +9198,7 @@
           1435
         ],
         "formation": [
-          "4～6 节编组"
+          "两辆动力端车，中间连接 2 或 4 辆客车"
         ],
         "speed_design": [
           160
@@ -9217,102 +9260,102 @@
       },
       "md": [
         [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bf_Engelsdorf%2C_845_001.jpg/1280px-Bf_Engelsdorf%2C_845_001.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bf_Engelsdorf%2C_845_001.jpg/500px-Bf_Engelsdorf%2C_845_001.jpg",
-          "Bf Engelsdorf, 845 001",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:Bf_Engelsdorf,_845_001.jpg",
-          "1999-01",
-          "exterior"
-        ],
-        [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Q039a_Bf_Lr%2C_445_001%2C_Kurzkuppelende.jpg/1280px-Q039a_Bf_Lr%2C_445_001%2C_Kurzkuppelende.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Q039a_Bf_Lr%2C_445_001%2C_Kurzkuppelende.jpg/500px-Q039a_Bf_Lr%2C_445_001%2C_Kurzkuppelende.jpg",
-          "Q039a Bf Lr, 445 001, Kurzkuppelende",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:Q039a_Bf_Lr,_445_001,_Kurzkuppelende.jpg",
-          "1999-01",
-          "exterior"
-        ],
-        [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bf_Engelsdorf%2C_445_001_%28F%C3%BChrerstand_Seite%29.jpg/1280px-Bf_Engelsdorf%2C_445_001_%28F%C3%BChrerstand_Seite%29.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bf_Engelsdorf%2C_445_001_%28F%C3%BChrerstand_Seite%29.jpg/500px-Bf_Engelsdorf%2C_445_001_%28F%C3%BChrerstand_Seite%29.jpg",
-          "Bf Engelsdorf, 445 001 (Führerstand Seite)",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:Bf_Engelsdorf,_445_001_(F%C3%BChrerstand_Seite).jpg",
-          "1999-01",
-          "cab"
-        ],
-        [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Radsatz_845_001.jpg/1280px-Radsatz_845_001.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Radsatz_845_001.jpg/500px-Radsatz_845_001.jpg",
-          "Radsatz 845 001",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:Radsatz_845_001.jpg",
-          "1999-01",
-          "detail"
-        ],
-        [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bf_Engelsdorf%2C_445_001_%C2%BBMeridian%C2%AB.jpg/1280px-Bf_Engelsdorf%2C_445_001_%C2%BBMeridian%C2%AB.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bf_Engelsdorf%2C_445_001_%C2%BBMeridian%C2%AB.jpg/500px-Bf_Engelsdorf%2C_445_001_%C2%BBMeridian%C2%AB.jpg",
-          "Bf Engelsdorf, 445 001 »Meridian«",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:Bf_Engelsdorf,_445_001_%C2%BBMeridian%C2%AB.jpg",
-          "1999-01",
-          "exterior"
-        ],
-        [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/845_001%2C_Innenraum_Unterstock.jpg/1280px-845_001%2C_Innenraum_Unterstock.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/845_001%2C_Innenraum_Unterstock.jpg/500px-845_001%2C_Innenraum_Unterstock.jpg",
-          "845 001, Innenraum Unterstock",
-          "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:845_001,_Innenraum_Unterstock.jpg",
-          "1999-01",
-          "interior"
-        ],
-        [
-          "https://upload.wikimedia.org/wikipedia/commons/7/71/445_001_Dampflokfest_Dresden.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/445_001_Dampflokfest_Dresden.jpg/500px-445_001_Dampflokfest_Dresden.jpg",
-          "445 001 Dampflokfest Dresden",
-          "Rainerhaufe",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/1280px-445-018-Twindexx.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/445-018-Twindexx.jpg/500px-445-018-Twindexx.jpg",
+          "445-018-Twindexx",
+          "Regionalbahn 77",
           "CC BY-SA 4.0",
           "https://creativecommons.org/licenses/by-sa/4.0",
-          "https://commons.wikimedia.org/wiki/File:445_001_Dampflokfest_Dresden.jpg",
-          "2001-06",
+          "https://commons.wikimedia.org/wiki/File:445-018-Twindexx.jpg",
+          null,
           "exterior"
         ],
         [
-          "https://upload.wikimedia.org/wikipedia/commons/5/5e/DB_445_001_Bahnbetriebswerk_Dresden_Altstadt_Seitenansicht.png",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/DB_445_001_Bahnbetriebswerk_Dresden_Altstadt_Seitenansicht.png/500px-DB_445_001_Bahnbetriebswerk_Dresden_Altstadt_Seitenansicht.png",
-          "DB 445 001 Bahnbetriebswerk Dresden Altstadt Seitenansicht",
-          "Rainerhaufe",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg/1280px-Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg/500px-Abgestellte_DB-BR_445_%28Twindexx%29_Neustrelitz.jpg",
+          "Abgestellte DB-BR 445 (Twindexx) Neustrelitz",
+          "UMO1",
           "CC BY-SA 4.0",
           "https://creativecommons.org/licenses/by-sa/4.0",
-          "https://commons.wikimedia.org/wiki/File:DB_445_001_Bahnbetriebswerk_Dresden_Altstadt_Seitenansicht.png",
-          "2001-06",
+          "https://commons.wikimedia.org/wiki/File:Abgestellte_DB-BR_445_(Twindexx)_Neustrelitz.jpg",
+          null,
           "exterior"
         ],
         [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/845_001_%28innen%29.jpg/1280px-845_001_%28innen%29.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/845_001_%28innen%29.jpg/500px-845_001_%28innen%29.jpg",
-          "845 001 (innen)",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg/1280px-Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg/500px-Bombardier_Twindexx%2C_Osterr%C3%B6nfeld_%28P1100565%29.jpg",
+          "Bombardier Twindexx, Osterrönfeld (P1100565)",
+          "Matti Blume",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:Bombardier_Twindexx,_Osterr%C3%B6nfeld_(P1100565).jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg/1280px-Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg/500px-Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_%282022%29.jpg",
+          "Bombardier Twindexx & Siemens Vectron AC in Ffm Hbf (2022)",
+          "JoachimKohler-HB",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Bombardier_Twindexx_%26_Siemens_Vectron_AC_in_Ffm_Hbf_(2022).jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg/1280px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg/500px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+          "Class 445 Twindexx at Munchen Hauptbahnhof 01",
+          "Wilfredor",
+          "CC0",
+          "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:Class_445_Twindexx_at_Munchen_Hauptbahnhof_01.jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg/1280px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg/500px-Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+          "Class 445 Twindexx at Munchen Hauptbahnhof 02",
+          "Wilfredor",
+          "CC0",
+          "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:Class_445_Twindexx_at_Munchen_Hauptbahnhof_02.jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg/1280px-Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg/500px-Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+          "Hamburg Hbf NAH.SH Twindexx 445 017 01",
+          "[[User:Ad Meskens|Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad Meskens / Wikimedia Commons\n  If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated.\n\n\tThis image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.\n\n]]",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Hamburg_Hbf_NAH.SH_Twindexx_445_017_01.jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg/1280px-J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg/500px-J36_202_Bf_N%C3%BCrnberg_Hbf%2C_445_089.jpg",
+          "J36 202 Bf Nürnberg Hbf, 445 089",
           "Falk2",
-          "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0",
-          "https://commons.wikimedia.org/wiki/File:845_001_(innen).jpg",
-          "1999-01",
+          "CC BY-SA 3.0 de",
+          "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "https://commons.wikimedia.org/wiki/File:J36_202_Bf_N%C3%BCrnberg_Hbf,_445_089.jpg",
+          null,
+          "exterior"
+        ],
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Twindexx_ET_445_SH.jpg/1280px-Twindexx_ET_445_SH.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Twindexx_ET_445_SH.jpg/500px-Twindexx_ET_445_SH.jpg",
+          "Twindexx ET 445 SH",
+          "TrainspottersWorld",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Twindexx_ET_445_SH.jpg",
+          null,
           "exterior"
         ]
       ],
@@ -10385,6 +10428,9 @@
         ],
         "mass_t": [
           98
+        ],
+        "interior": [
+          "两辆动车固定编组，客室配有空调；车门位于每辆车靠中部区域"
         ]
       },
       "md": [
@@ -10519,6 +10565,11 @@
           "车型技术资料",
           "Deutsches Kupferinstitut",
           "https://kupfer.de/wp-content/uploads/2020/01/BahnEffizienz-1.pdf"
+        ],
+        [
+          "DB Regio Geschäftsbericht 2004，车型资料",
+          "DB Regio",
+          "https://www1.deutschebahn.com/resource/blob/1045420/58906c5dd6af3d280838c2bc1fc74e6b/2004_gb_dbregio_de-data.pdf"
         ]
       ],
       "rel": [
@@ -10595,13 +10646,13 @@
           "车载柴油机"
         ],
         "transmission": [
-          "柴油液力传动"
+          "柴油机械传动"
         ],
         "control_system": [
           "PZB"
         ],
         "accessibility": [
-          "低地板入口、轮椅及自行车区域"
+          "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道"
         ],
         "length_mm": [
           80920
@@ -10632,6 +10683,9 @@
         ],
         "height_mm": [
           4310
+        ],
+        "interior": [
+          "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
         ]
       },
       "md": [
@@ -10847,13 +10901,13 @@
           "车载柴油机"
         ],
         "transmission": [
-          "柴油液力机械传动"
+          "柴油机械传动"
         ],
         "control_system": [
           "PZB"
         ],
         "accessibility": [
-          "低地板入口、轮椅及自行车区域"
+          "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道"
         ],
         "length_mm": [
           54270
@@ -10865,7 +10919,7 @@
           162
         ],
         "power_total": [
-          1170
+          "vlexx／Northrail：1170／ODEG Stage V：1200"
         ],
         "facilities": [
           "空调、座位电源、视频监控、视听旅客信息系统"
@@ -10877,13 +10931,16 @@
           18
         ],
         "diesel_engine": [
-          "3 × MTU PowerPack"
+          "Northrail：3 × MTU 6H 1800 R84P／R85L"
         ],
         "axle_arrangement": [
           "B′2′ + B′B′"
         ],
         "height_mm": [
-          4310
+          "ODEG／Northrail 配置：4280"
+        ],
+        "interior": [
+          "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
         ]
       },
       "md": [
@@ -11028,6 +11085,16 @@
           "Coradia LINT 54 / 81 技术参数",
           "Alstom",
           "https://www.alstom.com/de/press-releases-news/2014/1/vareo-premiere-fur-zukunftsweisende-fahrzeuggeneration-alstom-coradia-lint-im-kolner-dieselnetz"
+        ],
+        [
+          "Coradia LINT 54 技术资料",
+          "Northrail",
+          "https://northrail.com/personenzuege/coradia-lint-54-coradia-lint-54"
+        ],
+        [
+          "LINT 54 车型资料",
+          "ODEG",
+          "https://www.odeg.de/unternehmen/fahrzeugflotte/lint-54"
         ]
       ],
       "rel": [
@@ -11109,13 +11176,13 @@
           "车载柴油机"
         ],
         "transmission": [
-          "液力传动"
+          "628.2：Voith T 320 rz 液力传动"
         ],
         "braking_system": [
-          "空气制动"
+          "628.2：KE-P-A-Mg 空气盘式制动及磁轨制动"
         ],
         "control_system": [
-          "PZB"
+          "MICAS 列车控制；PZB 列车防护"
         ],
         "accessibility": [
           "轮椅和婴儿车区域"
@@ -11127,7 +11194,40 @@
           "BR 628.2：143／BR 628.4：146"
         ],
         "facilities": [
-          "旅客信息系统、卫生间、多用途区域"
+          "628.4：两端多用途区域，放置轮椅、童车和自行车；中部卫生间、强制通风、IBIS 旅客信息系统"
+        ],
+        "axle_arrangement": [
+          "628.2：2′B′+2′2′"
+        ],
+        "bogie": [
+          "628.2：两轴转向架，固定轴距 1900 mm，二系空气弹簧"
+        ],
+        "wheel_diameter": [
+          "628.2 新轮：770"
+        ],
+        "length_mm": [
+          "628.2：45400"
+        ],
+        "width_mm": [
+          "628.2：2850"
+        ],
+        "height_mm": [
+          "628.2 车体：4154"
+        ],
+        "mass_t": [
+          "628.2：67"
+        ],
+        "axle_load_t": [
+          "628.2：≤11.6"
+        ],
+        "power_unit": [
+          "628.2：410／628.4：485"
+        ],
+        "interior": [
+          "628.2：10 个一等座、112 个二等座、21 个折叠座"
+        ],
+        "seat_classes": [
+          "一等座、二等座"
         ]
       },
       "md": [
@@ -11257,6 +11357,16 @@
           "车型技术资料",
           "DB Regio",
           "https://ir.deutschebahn.com/fileadmin/Deutsch/2004/Berichte/2004_gb_dbregio_de.pdf"
+        ],
+        [
+          "Technische Daten Dieseltriebwagen VT628.2",
+          "HEROS Helvetic Rolling Stock",
+          "https://heros-rail.com/images/PDFs_DE/Datenblatt_VT628_2.pdf"
+        ],
+        [
+          "DB Regio Geschäftsbericht 2004，车型资料",
+          "DB Regio",
+          "https://www1.deutschebahn.com/resource/blob/1045420/58906c5dd6af3d280838c2bc1fc74e6b/2004_gb_dbregio_de-data.pdf"
         ]
       ],
       "rel": [
@@ -11600,7 +11710,7 @@
           "PZB"
         ],
         "accessibility": [
-          "低地板入口、无障碍卫生间"
+          "约 60% 低地板，设轮椅坡道、自动缝隙搭桥、无障碍卫生间及触觉图标"
         ],
         "axle_arrangement": [
           "B′2′B′"
@@ -11618,16 +11728,19 @@
           18
         ],
         "seats": [
-          130
+          "DB Regio Schleswig-Holstein 2007 订购车：126"
         ],
         "power_total": [
-          630
+          "DB Regio Schleswig-Holstein 2007 订购车：670"
         ],
         "facilities": [
-          "空调、旅客信息系统、多用途区域"
+          "客室与司机室空调、供暖通风、旅客信息系统、多用途区域"
         ],
         "interior": [
           "低地板客室、轮椅和自行车区域"
+        ],
+        "power_unit": [
+          "DB Regio Schleswig-Holstein 2007 订购车：335／辆"
         ]
       },
       "md": [
@@ -11762,6 +11875,11 @@
           "Coradia LINT 41 车辆配置",
           "Alstom",
           "https://www.alstom.com/press-releases-news/2006/1/ALSTOM-to-deliver-regional-trains-to-Deutsche-Bahn-20060123"
+        ],
+        [
+          "Coradia LINT 41/H für DB Regio Schleswig-Holstein",
+          "Alstom",
+          "https://www.alstom.com/de/press-releases-news/2007/11/2007-11-10_CL_SH_de"
         ]
       ],
       "rel": [
@@ -11837,34 +11955,34 @@
           "车载柴油机"
         ],
         "transmission": [
-          "柴油液力机械传动"
+          "柴油机械传动，Voith DIWA D864 四挡变速箱及缓速器"
         ],
         "control_system": [
           "PZB"
         ],
         "accessibility": [
-          "低地板入口"
+          "无障碍客室区域、1 间无障碍卫生间、各门口设缝隙搭桥装置"
         ],
         "length_mm": [
           25500
         ],
         "mass_t": [
-          40
+          "ODEG 配置：约42"
         ],
         "power_total": [
-          514
+          "ODEG 2002／2004 年车：514；2008／2011 年车：530"
         ],
         "acceleration": [
-          1.2
+          "HEROS 首批车 0–50 km/h 平均：1.2／ODEG 配置：0.82"
         ],
         "seats": [
-          71
+          "ODEG：72 个座席、105 个站位"
         ],
         "width_mm": [
           2900
         ],
         "height_mm": [
-          3700
+          "车体 3700／ODEG 整车 4041"
         ],
         "wheel_diameter": [
           770
@@ -11873,13 +11991,31 @@
           "B′B′"
         ],
         "diesel_engine": [
-          "2 台 MAN 柴油动力包"
+          "HEROS 首批车：2 × MAN D 2866 LUH 21"
         ],
         "power_unit": [
-          514
+          "ODEG 2002／2004 年车：514；2008／2011 年车：530"
         ],
         "safety_system": [
           "PZB 90 / I60R"
+        ],
+        "interior": [
+          "舒适座椅与宽敞多用途区域，每侧 2 个客门"
+        ],
+        "facilities": [
+          "空调、语音及屏幕旅客信息、视频监控、紧急对讲、8 个自行车位"
+        ],
+        "bogie": [
+          "两台两轴动力转向架，固定轴距 1800 mm，二系空气弹簧"
+        ],
+        "axle_load_t": [
+          "HEROS 首批车：14"
+        ],
+        "braking_system": [
+          "HEROS 首批车：KBGM-P（KC-P-H-D-A-Mg-el），带液力缓速器"
+        ],
+        "seat_classes": [
+          "二等座"
         ]
       },
       "md": [
@@ -12014,6 +12150,16 @@
           "Regio-Shuttle RS1 技术参数",
           "Alpha Trains",
           "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=3&lid=78"
+        ],
+        [
+          "RegioShuttle RS1 车型与技术资料",
+          "ODEG",
+          "https://www.odeg.de/unternehmen/fahrzeugflotte/regioshuttle"
+        ],
+        [
+          "RegioShuttle RS1 Bauserie 1 技术资料",
+          "HEROS Helvetic Rolling Stock",
+          "https://heros-rail.com/de/triebzuege/regioshuttle-rs1-bauserie-1-fuer-regionalverkehr.html"
         ]
       ],
       "rel": [
@@ -12560,10 +12706,10 @@
           "动车：Bo′Bo′／拖车：2′2′"
         ],
         "bogie": [
-          "无摇枕空气弹簧转向架"
+          "SWM-400E1（动力）／SWT-400E1（拖车），H 形无摇枕转向架"
         ],
         "wheel_diameter": [
-          920
+          "新轮 920／磨耗轮 850"
         ],
         "length_mm": [
           208950
@@ -12847,6 +12993,11 @@
           "车型技术资料",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "中国高速动车组转向架技术发展及展望",
+          "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+          "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
         ]
       ],
       "rel": [
@@ -13169,10 +13320,10 @@
           "Bo-Bo（动车与拖车转向架）"
         ],
         "bogie": [
-          "无摇枕空气弹簧转向架"
+          "CW350D（动力）／CW350（拖车），H 形无摇枕转向架"
         ],
         "wheel_diameter": [
-          920
+          "新轮 920／磨耗轮 850"
         ],
         "length_mm": [
           209000
@@ -13465,6 +13616,11 @@
           "车型技术资料",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "中国高速动车组转向架技术发展及展望",
+          "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+          "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
         ]
       ],
       "rel": [
@@ -13533,7 +13689,7 @@
           "Bo-Bo"
         ],
         "bogie": [
-          "空气弹簧转向架"
+          "SKMB-200（动力）／SKTB-200（拖车），初期平台"
         ],
         "length_mm": [
           201400
@@ -13591,6 +13747,15 @@
         ],
         "facilities": [
           "座椅充电插座（部分改造车）"
+        ],
+        "wheel_diameter": [
+          "新轮 860／磨耗轮 790"
+        ],
+        "mass_t": [
+          "2007 年配置：352.424"
+        ],
+        "acceleration": [
+          "0–120 km/h 平均：＞0.3"
         ]
       },
       "md": [
@@ -13818,6 +13983,16 @@
           "车型介绍与技术参数",
           "中车四方",
           "https://www.crrcgc.cc/sfgf/2013-12/05/article_3E46FD90D9594E7EB7DE5155C75C6126.html"
+        ],
+        [
+          "铁路200～250 km/h动车组基本概况（铁运〔2007〕84号附件1）",
+          "铁道部／国家铁路局",
+          "https://www.nra.gov.cn/jglz/fgzd/gfwj/bm/qtbm/202204/P020220406013647181839.pdf"
+        ],
+        [
+          "中国高速动车组转向架技术发展及展望",
+          "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+          "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
         ]
       ],
       "rel": []
@@ -13881,7 +14056,7 @@
           "Bo-Bo"
         ],
         "bogie": [
-          "无摇枕空气弹簧转向架"
+          "SWMB-400（动力）／SWTB-400（拖车）"
         ],
         "length_mm": [
           203000
@@ -13914,7 +14089,7 @@
           "受电弓受流"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "YJ92B2 等三相异步牵引电动机；YJ92B2 额定功率 365 kW"
         ],
         "converter": [
           "IGBT 牵引变流器"
@@ -13926,7 +14101,7 @@
           "列车自动防护（ATP）"
         ],
         "seats": [
-          494
+          "中国铁路配置：480／港铁配置：579"
         ],
         "seat_classes": [
           "商务座、一等座、二等座"
@@ -13935,10 +14110,19 @@
           "含商务座车、一等座车、二等座车及餐车"
         ],
         "accessibility": [
-          "设无障碍卫生间"
+          "港铁配置：2 个轮椅席位"
         ],
         "facilities": [
           "座椅充电插座、部分编组设观光区"
+        ],
+        "speed_test": [
+          416.6
+        ],
+        "mass_t": [
+          "港铁动感号配置：408"
+        ],
+        "wheel_diameter": [
+          "新轮 860／磨耗轮 790"
         ]
       },
       "md": [
@@ -14166,6 +14350,26 @@
           "车型介绍与技术参数",
           "中车四方",
           "https://www.crrcgc.cc/sfgf/2013-12/05/article_6DE3945F7E2B4887A2D46B0618286261.html"
+        ],
+        [
+          "中国南车 2010 年年度报告",
+          "中国南车股份有限公司",
+          "https://www.hkexnews.hk/listedco/listconews/sehk/20110329/LTN20110329809.pdf"
+        ],
+        [
+          "YJ92B2 牵引电机技术数据",
+          "中车永济电机",
+          "https://www.crrcgc.cc/yjdj/2019-01/09/article_BA5E9FD64A4946BD93BE17BEFE45B2D3.html"
+        ],
+        [
+          "广深港高速铁路列车技术资料",
+          "香港铁路有限公司",
+          "https://www.mtr.com.hk/archive/corporate/en/press_release/PR-16-083-E.pdf"
+        ],
+        [
+          "中国高速动车组转向架技术发展及展望",
+          "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+          "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
         ]
       ],
       "rel": []
@@ -14287,6 +14491,15 @@
         ],
         "acceleration": [
           "0–65 km/h：0.56"
+        ],
+        "wheel_diameter": [
+          "新轮 890／磨耗轮 820"
+        ],
+        "mass_t": [
+          "2007 年空车配置：444.168"
+        ],
+        "bogie": [
+          "CW250D（动力）／CW250（拖车）"
         ]
       },
       "md": [
@@ -14475,6 +14688,16 @@
           "车型技术资料",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "铁路200～250 km/h动车组基本概况（铁运〔2007〕84号附件1）",
+          "铁道部／国家铁路局",
+          "https://www.nra.gov.cn/jglz/fgzd/gfwj/bm/qtbm/202204/P020220406013647181839.pdf"
+        ],
+        [
+          "中国高速动车组转向架技术发展及展望",
+          "中车长客／中国铁路总公司等，机车电传动2023年第2期",
+          "https://edl.csrzic.com/zh/article/doi/10.13890/j.issn.1000-128X.2023.02.002/"
         ]
       ],
       "rel": []
@@ -14837,7 +15060,7 @@
           145
         ],
         "power_total": [
-          2940
+          "柴油机最大运用功率 2940／机车标称功率 2425"
         ],
         "braking_system": [
           "电阻制动 + 空气制动"
@@ -14856,6 +15079,30 @@
         ],
         "train_supply": [
           "客运型可向客车供电"
+        ],
+        "bogie": [
+          "两台三轴转向架；牵引电动机采用滚动抱轴承悬挂"
+        ],
+        "wheel_diameter": [
+          1050
+        ],
+        "length_mm": [
+          21100
+        ],
+        "width_mm": [
+          3309
+        ],
+        "height_mm": [
+          4755
+        ],
+        "tractive_effort_start": [
+          302.6
+        ],
+        "tractive_effort_cont": [
+          214.8
+        ],
+        "power_unit": [
+          "柴油机最大运用功率 2940／机车标称功率 2425"
         ]
       },
       "md": [
@@ -15007,6 +15254,11 @@
           "中国中车集团官方网站及下属主机厂产品介绍",
           "中国中车集团有限公司",
           "https://www.crrcgc.cc"
+        ],
+        [
+          "东风4D型内燃机车技术参数",
+          "中国中车",
+          "https://www.crrcgc.cc/crrcgc/2016-01/19/article_D386F51537E249AA9F843FAC85899A54.html"
         ]
       ],
       "rel": []
@@ -15652,10 +15904,31 @@
           "二等座（部分编组含一等座车）"
         ],
         "interior": [
-          "2+2 座布局，设站立区"
+          "Bnrz：3 段中央通道客室，2+2 对坐布局"
         ],
         "mass_t": [
-          "Bnb 723：33"
+          "Bnrz：29–33"
+        ],
+        "bogie": [
+          "Bnrz：Minden-Deutz 43（MD43）"
+        ],
+        "wheel_diameter": [
+          "Bnrz 新轮 950／磨耗轮 900"
+        ],
+        "width_mm": [
+          2825
+        ],
+        "height_mm": [
+          4050
+        ],
+        "braking_system": [
+          "Bnrz：随载荷调节的空气盘式制动，R KE-GPR-A（D）"
+        ],
+        "seats": [
+          "Bnrz：96 个固定座椅、4 个折叠座椅"
+        ],
+        "facilities": [
+          "Bnrz：1 间真空式或直排式卫生间、荧光照明、固定窗及滑窗"
         ]
       },
       "md": [
@@ -15774,6 +16047,11 @@
           "Bnb 723 车辆技术资料",
           "Eurovapor",
           "https://www.eurovapor.ch/fahrzeuge/silberlinge-bn-723/2/"
+        ],
+        [
+          "Technische Daten Regionalzugwagen Bnrz",
+          "HEROS Helvetic Rolling Stock",
+          "https://heros-rail.com/images/PDFs_DE/Datenblatt_Bnrz.pdf"
         ]
       ],
       "rel": [
