@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-460",
+    "sr": "it-etr-460",
+    "c": "ETR 460",
+    "n": "ETR 460 潘多利诺摆式动车组",
+    "e": "ETR 460 Pendolino",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "9 辆编组",
+    "iy": null,
+    "pf": null,
+    "up": "2026-10-31",
+    "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
+    "ov": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+    "dv": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+    "fam": "Pendolino",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "fiat-ferroviaria",
+        "Fiat Ferroviaria",
+        "Fiat",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia"
+      ]
+    ],
+    "al": [
+      "ETR460"
+    ],
+    "sp": {
+      "cars": [
+        9
+      ],
+      "seats": [
+        477
+      ]
+    },
+    "sc": [
+      [
+        "车型资料与历史",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460"
+      ],
+      [
+        "车型车队与历史资料",
+        "Trenitalia",
+        "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+      ],
+      [
+        "授权实车照片",
+        "Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+      ],
+      "seats": [
+        "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+        "ETR 460 历史涂装实车照片",
+        "Bahnfrend",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+        "2008-09-26",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-etr-460",
+    "n": "ETR 460 潘多利诺摆式动车组",
+    "e": "ETR 460 Pendolino",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
+    "hi": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+    "ms": [
+      "it-etr-460"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "fiat-ferroviaria",
+        "n": "Fiat Ferroviaria",
+        "a": "Fiat",
+        "c": null
+      }
+    ]
+  }
+}
