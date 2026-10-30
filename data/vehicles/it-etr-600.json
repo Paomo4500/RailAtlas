@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-600",
+    "c": "ETR 600",
+    "n": "ETR 600 新潘多利诺摆式动车组",
+    "e": "ETR 600 New Pendolino",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "7 辆固定编组",
+    "iy": null,
+    "pf": null,
+    "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
+    "ov": "ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。",
+    "dv": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+    "ft": "主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。",
+    "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
+    "fam": "New Pendolino",
+    "sr": "it-etr-600",
+    "up": "2026-10-30",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "Alstom Ferroviaria",
+        "Alstom",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia"
+      ]
+    ],
+    "al": [
+      "ETR600",
+      "Nuovo Pendolino ETR 600"
+    ],
+    "sp": {
+      "cars": [
+        7
+      ],
+      "length_mm": [
+        187000
+      ],
+      "speed_operating": [
+        250
+      ],
+      "seats": [
+        "432（2014 年政府技术评估所列配置）"
+      ],
+      "seat_classes": [
+        "Business、Premium、Standard（现行运营商页面）"
+      ]
+    },
+    "sc": [
+      [
+        "La flotta Frecciarossa — ETR 600",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      [
+        "Istruttoria tecnico economica — ETR.600/610（2014）",
+        "意大利经济发展部",
+        "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+      ],
+      "length_mm": [
+        "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+      ],
+      "speed_operating": [
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      "seats": [
+        "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+      ],
+      "seat_classes": [
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+        "ETR 600 新潘多利诺摆式动车组：威尼斯 Santa Lucia 站",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:I08_495_Bf_Venezia_S.L.,_ETR_600.jpg",
+        "2011-10-15",
+        "exterior"
+      ]
+    ],
+    "rel": [
+      "it-etr-610"
+    ]
+  },
+  "series": {
+    "s": "it-etr-600",
+    "n": "ETR 600 新潘多利诺摆式动车组",
+    "e": "ETR 600 New Pendolino",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
+    "hi": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+    "ms": [
+      "it-etr-600"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": [
+      "New Pendolino",
+      "Pendolino"
+    ]
+  }
+}

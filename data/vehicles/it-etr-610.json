@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-610",
+    "c": "ETR 610",
+    "n": "ETR 610 新潘多利诺跨国摆式动车组",
+    "e": "ETR 610 New Pendolino",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "7 辆固定编组",
+    "iy": null,
+    "pf": null,
+    "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
+    "ov": "ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。",
+    "dv": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+    "ft": "SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。",
+    "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
+    "fam": "New Pendolino",
+    "sr": "it-etr-610",
+    "up": "2026-10-30",
+    "ct": [
+      [
+        "IT",
+        1
+      ],
+      [
+        "CH",
+        1
+      ],
+      [
+        "DE",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "alstom",
+        "Alstom Ferroviaria",
+        "Alstom",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia"
+      ],
+      [
+        "sbb"
+      ]
+    ],
+    "al": [
+      "ETR610",
+      "RABe 503",
+      "Astoro"
+    ],
+    "sp": {
+      "cars": [
+        7
+      ],
+      "speed_operating": [
+        250
+      ],
+      "seats": [
+        "最多 430（SBB 配置，Alstom 2017）"
+      ],
+      "braking_system": [
+        "电制动；制动能量反馈接触网（SBB 第二批）"
+      ],
+      "control_system": [
+        "ERTMS / Alstom Atlas（SBB 第二批）"
+      ],
+      "facilities": [
+        "阅读灯、电源插座（SBB）；Trenitalia 列车设 Bar-Bistrò"
+      ],
+      "accessibility": [
+        "宽通道；Trenitalia 配置设无障碍座位与卫生间"
+      ],
+      "seat_classes": [
+        "一等、二等（Trenitalia EuroCity）"
+      ]
+    },
+    "sc": [
+      [
+        "SBB ETR 610 第二批首列交付",
+        "Alstom",
+        "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+      ],
+      [
+        "SBB Pendolino 最后一列交付",
+        "Alstom",
+        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+      ],
+      [
+        "Eurocity ETR 610",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/eurocity/etr-610.html"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+      ],
+      "speed_operating": [
+        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+      ],
+      "seats": [
+        "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+      ],
+      "braking_system": [
+        "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+      ],
+      "control_system": [
+        "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+      ],
+      "facilities": [
+        "https://www.trenitalia.com/it/eurocity/etr-610.html",
+        "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+      ],
+      "accessibility": [
+        "https://www.trenitalia.com/it/eurocity/etr-610.html"
+      ],
+      "seat_classes": [
+        "https://www.trenitalia.com/it/eurocity/etr-610.html"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+        "ETR 610 新潘多利诺跨国摆式动车组：瑞士 Salgesch，SBB 配置",
+        "Kabelleger / David Gubler",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://commons.wikimedia.org/wiki/File:SBB_ETR_610_Salgesch.jpg",
+        "2011-08-20",
+        "exterior"
+      ]
+    ],
+    "rel": [
+      "it-etr-600"
+    ]
+  },
+  "series": {
+    "s": "it-etr-610",
+    "n": "ETR 610 新潘多利诺跨国摆式动车组",
+    "e": "ETR 610 New Pendolino",
+    "cn": "意大利 / 瑞士 / 德国",
+    "cat": "高速动车组",
+    "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
+    "hi": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
+    "ms": [
+      "it-etr-610"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": [
+      "New Pendolino",
+      "Pendolino"
+    ]
+  },
+  "entities": {
+    "operators": [
+      {
+        "s": "sbb",
+        "n": "SBB CFF FFS"
+      }
+    ]
+  }
+}
