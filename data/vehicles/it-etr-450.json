@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-450",
+    "sr": "it-etr-450",
+    "c": "ETR 450",
+    "n": "ETR 450 潘多利诺摆式动车组",
+    "e": "ETR 450 Pendolino",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "retired",
+    "fm": "9 辆编组",
+    "iy": 1988,
+    "pf": null,
+    "up": "2026-10-31",
+    "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
+    "ov": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+    "dv": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+    "fam": "Pendolino",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "fiat-ferroviaria",
+        "Fiat Ferroviaria",
+        "Fiat",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia"
+      ]
+    ],
+    "al": [
+      "ETR450"
+    ],
+    "sp": {
+      "cars": [
+        9
+      ],
+      "speed_operating": [
+        250
+      ],
+      "formation": [
+        "历史九辆编组；初期亦有六辆及八辆配置"
+      ]
+    },
+    "sc": [
+      [
+        "车型资料与历史",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+      ],
+      [
+        "车型车队与历史资料",
+        "Fondazione FS",
+        "https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/news-e-aggiornamenti/Terminiierieoggi.pdf"
+      ],
+      [
+        "授权实车照片",
+        "Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+      ],
+      "speed_operating": [
+        "https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/news-e-aggiornamenti/Terminiierieoggi.pdf"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+        "ETR 450 历史涂装实车照片",
+        "Marco M.",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0/",
+        "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
+        "2009-12-09",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-etr-450",
+    "n": "ETR 450 潘多利诺摆式动车组",
+    "e": "ETR 450 Pendolino",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
+    "hi": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
+    "ms": [
+      "it-etr-450"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "fiat-ferroviaria",
+        "n": "Fiat Ferroviaria",
+        "a": "Fiat",
+        "c": null
+      }
+    ]
+  }
+}

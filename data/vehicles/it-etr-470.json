@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-470",
+    "sr": "it-etr-470",
+    "c": "ETR 470",
+    "n": "ETR 470 潘多利诺摆式动车组",
+    "e": "ETR 470 Pendolino",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "9 辆编组",
+    "iy": null,
+    "pf": null,
+    "up": "2026-10-31",
+    "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
+    "ov": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+    "dv": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
+    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
+    "fam": "Pendolino",
+    "ct": [
+      [
+        "IT",
+        1
+      ],
+      [
+        "GR",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "fiat-ferroviaria",
+        "Fiat Ferroviaria",
+        "Fiat",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "hellenic-train"
+      ],
+      [
+        "trenitalia"
+      ]
+    ],
+    "al": [
+      "ETR470"
+    ],
+    "sp": {
+      "cars": [
+        9
+      ]
+    },
+    "sc": [
+      [
+        "车型资料与历史",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+      ],
+      [
+        "2022 年 ETR470 开行公告",
+        "Hellenic Train",
+        "https://www.hellenictrain.gr/press/anakoinosi-06052022-enarxi-dromologion-athina-thessaloniki-kai-thessaloniki-athina-me-ta/"
+      ],
+      [
+        "授权实车照片",
+        "Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+        "ETR 470 历史涂装实车照片",
+        "Sandro Baldi",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg",
+        "2009-04-07",
+        "exterior"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "it-etr-470",
+    "n": "ETR 470 潘多利诺摆式动车组",
+    "e": "ETR 470 Pendolino",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
+    "hi": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
+    "ms": [
+      "it-etr-470"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": []
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "fiat-ferroviaria",
+        "n": "Fiat Ferroviaria",
+        "a": "Fiat",
+        "c": null
+      }
+    ],
+    "operators": [
+      {
+        "s": "hellenic-train",
+        "n": "Hellenic Train"
+      }
+    ],
+    "countries": [
+      {
+        "c": "GR",
+        "n": "希腊",
+        "o": 100
+      }
+    ]
+  }
+}
