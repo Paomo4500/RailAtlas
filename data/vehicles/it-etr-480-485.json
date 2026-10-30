@@ -9,16 +9,16 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "in_service",
-    "fm": "9 辆编组",
-    "iy": null,
+    "fm": "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）",
+    "iy": 1997,
     "pf": null,
     "up": "2026-10-31",
     "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
-    "ov": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
-    "dv": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
-    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-    "fam": "Pendolino",
+    "ov": "由 Fiat Ferroviaria 研制、Giorgetto Giugiaro 设计外形，基于 ETR 460 发展；原车仅 3 kV 直流，后全部加装 25 kV 50 Hz 交流设备并改称 ETR 485（多电流制）。 ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+    "dv": "1996 年设计，1997–1998 年建造 15 列，1997 年投入运营；2004–2009 年全部改造为 ETR 485。2012 年 9 月 24 日一列严重事故后重建，2018 年 8 月一列（485.031）送希腊测试。",
+    "ft": "主动摆式车体（最大摆角 8°），9 辆编组，三相异步牵引电机，多电流制（ETR 485）。",
+    "rl": "ETR 480 预留交流设备安装条件，后改为双电压 ETR 485；ETR 470 为 15 kV 跨国版本；ETR 600/610 为下一代平台。",
+    "fam": "Pendolino（Fiat Ferroviaria / Alstom 第三代摆式列车家族）",
     "ct": [
       [
         "IT",
@@ -48,10 +48,130 @@
         9
       ],
       "seats": [
-        489
+        "ETR 480 历史配置 480；ETR 485 现行运营商配置 489"
       ],
       "speed_operating": [
         250
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）"
+      ],
+      "axle_arrangement": [
+        null
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        "890（动轮；来源：it.wikipedia \"Diametro ruote motrici\"）"
+      ],
+      "length_mm": [
+        "列车总长 236,600（236.6 m，en.wikipedia）；单节长度 未找到"
+      ],
+      "width_mm": [
+        null
+      ],
+      "height_mm": [
+        null
+      ],
+      "mass_t": [
+        "409（en.wikipedia，ETR 480）"
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        "最大 13.5（en.wikipedia \"max axle load\"）"
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_test": [
+        null
+      ],
+      "power_total": [
+        "5880（UIC 小时功率，意大利资料）；6000（英语资料，口径不同）"
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        null
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        null
+      ],
+      "transmission": [
+        "交—直—交（VVVF 逆变器 + 三相异步电机，具体型号未列）"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "ETR 480 原 3 kV 直流；ETR 485 为 3 kV 直流 + 25 kV 50 Hz 交流（多电流制）"
+      ],
+      "current_collection": [
+        "受电弓（Pantograph）；ETR 485 加装辅助受电弓以兼容 25 kV"
+      ],
+      "traction_motor": [
+        "三相异步电机（asincrono trifase，it.wikipedia）；数量未找到（由 3 组 UDT 驱动，每组含若干电机）"
+      ],
+      "converter": [
+        null
+      ],
+      "control_system": [
+        null
+      ],
+      "safety_system": [
+        null
+      ],
+      "seat_classes": [
+        "一等、二等；含 2 个轮椅位；23 个餐车座位"
+      ],
+      "interior": [
+        "9 辆编组 = 3 一等 + 1 酒吧餐车 + 5 二等（两类配置相同）"
+      ],
+      "accessibility": [
+        "2 个轮椅位"
+      ],
+      "facilities": [
+        "酒吧 / 餐车（bar-restaurant）"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "construction_years": [
+        "1997–1998"
+      ],
+      "tilt_angle": [
+        8
       ]
     },
     "sc": [
@@ -69,6 +189,11 @@
         "授权实车照片",
         "Wikimedia Commons",
         "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG"
+      ],
+      [
+        "Elettrotreno FS ETR.480 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
       ]
     ],
     "specSources": {
@@ -76,10 +201,68 @@
         "https://www.trenitalia.com/it/frecciargento.html"
       ],
       "seats": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480",
         "https://www.trenitalia.com/it/frecciargento.html"
       ],
       "speed_operating": [
         "https://www.trenitalia.com/it/frecciargento.html"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "traction_motor": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+      ],
+      "construction_years": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+      ],
+      "tilt_angle": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
       ]
     },
     "md": [
@@ -87,15 +270,42 @@
         "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
         "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
         "ETR 480/485 系列，罗马 Termini；具体改造状态未确认",
-        "Guybrush Threepwood",
+        "Guybrush Threepwood at Italian Wikipedia",
         "Public domain",
         "https://en.wikipedia.org/wiki/Public_domain",
         "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG",
         "",
         "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/75/ETR_480_Alta_Velocit_%28interno%29.JPEG",
+        "https://upload.wikimedia.org/wikipedia/commons/7/75/ETR_480_Alta_Velocit_%28interno%29.JPEG",
+        "ETR 480 系列客室（原文件说明）；拍摄日期未知",
+        "Guybrush Threepwood at Italian Wikipedia",
+        "Public domain",
+        "https://en.wikipedia.org/wiki/Public_domain",
+        "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit_(interno).JPEG",
+        "",
+        "interior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2a/ETR480-10-40A.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2a/ETR480-10-40A.jpg",
+        "ETR 480.10 / 40A，Trenitalia.com 历史涂装",
+        "Utente:Jollyroger",
+        "CC BY-SA 2.5",
+        "https://creativecommons.org/licenses/by-sa/2.5",
+        "https://commons.wikimedia.org/wiki/File:ETR480-10-40A.jpg",
+        "2006-06-02",
+        "exterior"
       ]
     ],
-    "rel": []
+    "rel": [
+      "it-etr-460",
+      "it-etr-470",
+      "it-etr-600",
+      "it-etr-610"
+    ]
   },
   "series": {
     "s": "it-etr-480-485",
@@ -104,7 +314,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
-    "hi": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+    "hi": "1996 年设计，1997–1998 年建造 15 列，1997 年投入运营；2004–2009 年全部改造为 ETR 485。2012 年 9 月 24 日一列严重事故后重建，2018 年 8 月一列（485.031）送希腊测试。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
     "ms": [
@@ -121,6 +331,26 @@
         "n": "Fiat Ferroviaria",
         "a": "Fiat",
         "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
       }
     ]
   }

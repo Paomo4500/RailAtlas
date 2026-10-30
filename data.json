@@ -374,6 +374,51 @@
       "a": "wagon",
       "o": 60,
       "t": "text"
+    },
+    {
+      "k": "bogie_wheelbase",
+      "n": "转向架轴距",
+      "u": "mm",
+      "g": "basic",
+      "a": "emu",
+      "o": 180,
+      "t": "number"
+    },
+    {
+      "k": "construction_years",
+      "n": "生产年份",
+      "u": "",
+      "g": "basic",
+      "a": "emu",
+      "o": 150,
+      "t": "text"
+    },
+    {
+      "k": "tilt_angle",
+      "n": "车体最大倾摆角",
+      "u": "°",
+      "g": "performance",
+      "a": "emu",
+      "o": 190,
+      "t": "number"
+    },
+    {
+      "k": "operating_mass_t",
+      "n": "运行质量",
+      "u": "t",
+      "g": "dimension",
+      "a": "emu",
+      "o": 160,
+      "t": "number"
+    },
+    {
+      "k": "traction_motor_power",
+      "n": "单台牵引电机功率",
+      "u": "kW",
+      "g": "performance",
+      "a": "emu",
+      "o": 170,
+      "t": "number"
     }
   ],
   "categories": [
@@ -480,6 +525,11 @@
       "c": "CH",
       "n": "瑞士",
       "o": 60
+    },
+    {
+      "c": "ES",
+      "n": "西班牙",
+      "o": 110
     },
     {
       "c": "GR",
@@ -597,9 +647,21 @@
       "c": null
     },
     {
+      "s": "hitachi-rail",
+      "n": "Hitachi Rail",
+      "a": "Hitachi Rail",
+      "c": null
+    },
+    {
       "s": "fiat-ferroviaria",
       "n": "Fiat Ferroviaria",
       "a": "Fiat",
+      "c": null
+    },
+    {
+      "s": "ercole-marelli",
+      "n": "Ercole Marelli",
+      "a": "Ercole Marelli",
       "c": null
     },
     {
@@ -639,16 +701,36 @@
       "n": "Italo - Nuovo Trasporto Viaggiatori"
     },
     {
+      "s": "iryo",
+      "n": "Iryo"
+    },
+    {
+      "s": "ferrovie-dello-stato",
+      "n": "Ferrovie dello Stato"
+    },
+    {
       "s": "hellenic-train",
       "n": "Hellenic Train"
+    },
+    {
+      "s": "cisalpino",
+      "n": "Cisalpino"
+    },
+    {
+      "s": "sbb",
+      "n": "SBB CFF FFS"
     },
     {
       "s": "trenitalia",
       "n": "Trenitalia"
     },
     {
-      "s": "sbb",
-      "n": "SBB CFF FFS"
+      "s": "mercitalia",
+      "n": "Mercitalia"
+    },
+    {
+      "s": "rfi",
+      "n": "Rete Ferroviaria Italiana"
     }
   ],
   "families": [
@@ -1850,7 +1932,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
-      "hi": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+      "hi": "2008 年启动设计；2013 年首列车亮相；2015 年 6 月 14 日于 Expo 2015 投入商业运营；2016 年 2 月 26 日创意大利铁路速度纪录 393.8 km/h；2018 年 5 月 28 日意基础设施与交通部 / ANSF 决定不再进行 350 km/h 提速测试，运营限速维持 300 km/h。后续继续追加采购。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
       "ms": [
@@ -1869,7 +1951,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
-      "hi": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+      "hi": "由 ETR 401 试验项目发展，1988 年进入商业运营。15 列车在不同阶段采用过六、八及九辆编组。后期停用倾摆并降低速度；2014 年末至 2015 年初退出日常服务，ETR 450.03 纳入 Fondazione FS 历史车辆。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
       "ms": [
@@ -1886,7 +1968,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
-      "hi": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+      "hi": "1991 年 FS 订购 10 列；1993–1995 建造；1994 年起罗马—米兰—威尼斯等线运营；2013 年起归入 Frecciabianca；2016 年 12 月倾摆系统停用。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
       "ms": [
@@ -1903,7 +1985,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
-      "hi": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+      "hi": "1996 年委托建造 9 列；1997 年投运；2009 年 Cisalpino 解散后由 Trenitalia / SBB 接管；2022 年起部分转希腊 Hellenic Train（将原 3 kV 设备换为 25 kV 50 Hz），2024 年全部停运。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
       "ms": [
@@ -1920,7 +2002,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
-      "hi": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+      "hi": "1996 年设计，1997–1998 年建造 15 列，1997 年投入运营；2004–2009 年全部改造为 ETR 485。2012 年 9 月 24 日一列严重事故后重建，2018 年 8 月一列（485.031）送希腊测试。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
       "ms": [
@@ -1937,7 +2019,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
-      "hi": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+      "hi": "1983–1985 年设计，1988–2007 年制造；原型车 ETR 500-X（1988，\"Remo\"）、ETR 500-Y（1990，\"Romolo\"）；1992 年投入服务；2000 年起推出双电压 / 三电压型；2008 年起统一品牌 Frecciarossa；2018–2023 年部分改装为 Mercitalia Fast 高速货运。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
       "ms": [
@@ -1954,7 +2036,7 @@
       "cn": "意大利",
       "cat": "高速动车组",
       "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
-      "hi": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
+      "hi": "Trenitalia 订购，2008 年中交付，2008 年 12 月首发；2008 年 11 月 13 日公布 Frecciargento 新涂装。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/4/46/I08_495_Bf_Venezia_S.L.%2C_ETR_600.jpg",
       "ms": [
@@ -1974,7 +2056,7 @@
       "cn": "意大利 / 瑞士 / 德国",
       "cat": "高速动车组",
       "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
-      "hi": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
+      "hi": "与 ETR 600 同期开发；首列于 2007 年底试验，2009 年开始收入服务。Cisalpino 结束运营后分别归入 Trenitalia 和 SBB；SBB 后续追加采购，并以 RABe 503 / Astoro 名称运营。",
       "ct": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
       "ms": [
@@ -17207,20 +17289,24 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "8 辆固定编组，动力分散",
+      "fm": "4M4T",
       "iy": 2015,
       "pf": null,
       "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
-      "ov": "Frecciarossa 1000 是 Trenitalia 的高速电力动车组，早期由 AnsaldoBreda 与 Bombardier 合作研制。本条收录意大利列车，西班牙同平台车辆不作为同一运营配置处理。",
-      "dv": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
-      "ft": "采用分布式牵引，设 16 台电机和 ERTMS/ETCS 列控。设计速度采用 FS 2019 技术说明的 360 km/h 口径；运营速度单独记录为 300 km/h。",
-      "rl": "与 ETR 500 分别建档；ETR 600/610 是不同的摆式平台，不能按速度视为 ETR 1000 子型号。",
-      "fam": "Frecciarossa 1000",
+      "ov": "ETR 1000 是八辆编组、动力分散式非摆式高速动车组。制造商列出的工程最高速度为 400 km/h，商业设计速度为 360 km/h；意大利运营最高速度为 300 km/h。基于 Zefiro V300 平台，由原 AnsaldoBreda 与 Bombardier 联合研制，后续以 Hitachi Rail 品牌生产。西班牙 Iryo 使用同平台车辆，ETR 600/610 属于另一摆式平台。",
+      "dv": "2008 年启动设计；2013 年首列车亮相；2015 年 6 月 14 日于 Expo 2015 投入商业运营；2016 年 2 月 26 日创意大利铁路速度纪录 393.8 km/h；2018 年 5 月 28 日意基础设施与交通部 / ANSF 决定不再进行 350 km/h 提速测试，运营限速维持 300 km/h。后续继续追加采购。",
+      "ft": "16 台三相异步电机和水冷 IGBT 逆变器；轻合金车体，多电流制配置。15 kV 交流能力在制造商说明中为可选方案，不能解释为所有列车均已激活所有电网和列控系统。",
+      "rl": "为 ETR 500 的后继车型；西班牙 Iryo 使用同型车（Serie 109）；ETR 600 / 610 虽同挂 Frecciarossa 品牌，但技术平台与最高速度不同，并非其子类（详见附录 B）。",
+      "fam": "Bombardier / Hitachi Zefiro V300 平台",
       "sr": "it-etr-1000",
-      "up": "2026-10-30",
+      "up": "2026-10-31",
       "ct": [
         [
           "IT",
+          1
+        ],
+        [
+          "ES",
           1
         ]
       ],
@@ -17236,18 +17322,31 @@
           "Bombardier Transportation",
           "Bombardier",
           "早期研制与制造合作方"
+        ],
+        [
+          "hitachi-rail",
+          "Hitachi Rail",
+          "Hitachi Rail",
+          "后续制造商"
         ]
       ],
       "op": [
         [
           "trenitalia",
           2015
+        ],
+        [
+          "iryo",
+          null
         ]
       ],
       "al": [
         "Frecciarossa 1000",
         "ETR1000",
-        "V300 Zefiro"
+        "V300 Zefiro",
+        "Zefiro V300",
+        "Iryo S 109",
+        "Serie 109"
       ],
       "sp": {
         "cars": [
@@ -17257,13 +17356,13 @@
           300
         ],
         "speed_design": [
-          360
+          400
         ],
         "seats": [
           "455 座及 2 个行动不便旅客位置（FS 2019 配置）"
         ],
         "traction_motor": [
-          "16 台牵引电机，动力分散布置"
+          "16 台三相异步电机，50% 车轴为动轴"
         ],
         "control_system": [
           "ERTMS / ETCS"
@@ -17276,6 +17375,105 @@
         ],
         "accessibility": [
           "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置"
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "8 辆，动力分散式 4M4T；DM1–TT2–M3–T4–T5–M6–TT7–DM8"
+        ],
+        "axle_arrangement": [
+          "UIC 分类 B′o B′o + 2′2′ + B′o B′o + 2′2′ + 2′2′ + B′o B′o + 2′2′ + B′o B′o"
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          920
+        ],
+        "length_mm": [
+          202000
+        ],
+        "width_mm": [
+          2924
+        ],
+        "height_mm": [
+          4080
+        ],
+        "mass_t": [
+          500
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          17
+        ],
+        "speed_test": [
+          "393.8（2016-02-26 都灵–米兰线，意大利铁路速度纪录）；389（2015-11-26 测试）"
+        ],
+        "power_total": [
+          9800
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          null
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          0.7
+        ],
+        "braking_system": [
+          "再生制动 + 动力（电阻）制动 + 电空制动"
+        ],
+        "transmission": [
+          "水冷 IGBT-VVVF 逆变器 + 三相交流异步电机（牵引系统）"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "25 kV 50 Hz AC、3 kV DC、1.5 kV DC；15 kV AC 为选装方案"
+        ],
+        "current_collection": [
+          "受电弓（架空接触网）"
+        ],
+        "converter": [
+          "16 台水冷 IGBT 牵引逆变器"
+        ],
+        "safety_system": [
+          "SCMT、ETCS、ERTMS"
+        ],
+        "interior": [
+          "FS 2019 配置：Executive 10 座、Business 69 座、Premium 76 座、Standard 300 座；另设 2 个行动不便旅客位置"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "bogie_wheelbase": [
+          2850
         ]
       },
       "sc": [
@@ -17298,6 +17496,31 @@
           "Frecciarossa1000 roadshow（2013）",
           "FS Italiane",
           "https://www.fsitaliane.it/en/media/events/2013/4/11/Frecciarossa1000-roadshow.html"
+        ],
+        [
+          "Frecciarossa 1000 — Wikipedia (English)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        [
+          "Nouveau Frecciarossa 1000（官方介绍页）",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/frecciarossa/nuovo-frecciarossa-1000.html"
+        ],
+        [
+          "Trenitalia orders more Frecciarossa high-speed trains",
+          "Trenitalia",
+          "https://www.railtech.com/rolling-stock/2019/06/04/trenitalia-orders-more-frecciarossa-high-speed-trains/"
+        ],
+        [
+          "The top 10 fastest high-speed trains in Europe",
+          "铁路专业媒体",
+          "https://www.railway-technology.com/features/the-top-10-fastest-high-speed-trains-in-europe/"
+        ],
+        [
+          "ETR1000 – Frecciarossa: Technical Outline",
+          "Hitachi Rail",
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
         ]
       ],
       "specSources": {
@@ -17308,13 +17531,13 @@
           "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
         ],
         "speed_design": [
-          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
         ],
         "seats": [
           "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
         ],
         "traction_motor": [
-          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
         ],
         "control_system": [
           "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
@@ -17327,6 +17550,66 @@
         ],
         "accessibility": [
           "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "formation": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "axle_arrangement": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "wheel_diameter": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "length_mm": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "width_mm": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "height_mm": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "mass_t": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "axle_load_t": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "speed_test": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "power_total": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "acceleration": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "braking_system": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "transmission": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "power_supply": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "converter": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
+        ],
+        "safety_system": [
+          "https://en.wikipedia.org/wiki/Frecciarossa_1000"
+        ],
+        "interior": [
+          "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+        ],
+        "bogie_wheelbase": [
+          "https://www.hitachirail.com/products-and-solutions/rolling-stock/high-speed-trains/etr1000-frecciarossa/"
         ]
       },
       "md": [
@@ -17340,10 +17623,67 @@
           "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_nuova_livrea.jpg",
           "",
           "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/93/ETR_1000.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/9/93/ETR_1000.jpg",
+          "ETR 1000，ILSA 车辆",
+          "ILSA",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:ETR_1000.jpg",
+          "2020-09-19",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/8/8e/Frecciarossa_1000_at_InnoTrans_2014.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/8/8e/Frecciarossa_1000_at_InnoTrans_2014.jpg",
+          "ETR 1000，InnoTrans 2014 展示车辆",
+          "Björn König",
+          "CC0",
+          "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_at_InnoTrans_2014.jpg",
+          "2014-09-27",
+          "history"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/b/bf/AnsaldoBreda_ETR_1000_%2815358738200%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/b/bf/AnsaldoBreda_ETR_1000_%2815358738200%29.jpg",
+          "ETR 1000，2014 年展会",
+          "julienghien1 from Enghien, Belgique",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0",
+          "https://commons.wikimedia.org/wiki/File:AnsaldoBreda_ETR_1000_(15358738200).jpg",
+          "2014-09-28",
+          "history"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_-_Milano_Centrale.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_-_Milano_Centrale.jpg",
+          "两列 ETR 1000，米兰 Centrale",
+          "Sabas88",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_-_Milano_Centrale.jpg",
+          "2018-05-27",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/2/24/Frecciarossa_1000_Business_Class.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/2/24/Frecciarossa_1000_Business_Class.jpg",
+          "ETR 1000 Business 客室，2024 年配置",
+          "MaxEmanuel",
+          "CC0",
+          "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_Business_Class.jpg",
+          "2024-03-25",
+          "interior"
         ]
       ],
       "rel": [
-        "it-etr-500"
+        "it-etr-500",
+        "it-etr-600",
+        "it-etr-610"
       ]
     },
     {
@@ -17355,16 +17695,16 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "retired",
-      "fm": "9 辆编组",
+      "fm": "9 辆固定编组（早期 6 / 8 辆）",
       "iy": 1988,
       "pf": null,
       "up": "2026-10-31",
       "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
-      "ov": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
-      "dv": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
-      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-      "fam": "Pendolino",
+      "ov": "基于 1970 年代 Pendolino 项目、ETR 401 原型发展而来；采用铝合金轻量化车体与主动倾摆系统，可在既有弯道线路以更高速度通过。 Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。 最高历史运营速度 250 km/h；2004 年倾摆停用后为 200 km/h。设计速度在不同二手资料中有 250/280 km/h 的差异，280 不应视为认证运营速度。",
+      "dv": "由 ETR 401 试验项目发展，1988 年进入商业运营。15 列车在不同阶段采用过六、八及九辆编组。后期停用倾摆并降低速度；2014 年末至 2015 年初退出日常服务，ETR 450.03 纳入 Fondazione FS 历史车辆。",
+      "ft": "主动倾摆（陀螺仪 + 液压执行），最大倾角 8°；采用直流斩波器（full chopper）连续调速；分布式动力；窄体低矮车身（车高约 3.3 m）。",
+      "rl": "是 ETR 460 / ETR 470 的直接前身；相较 ETR 460 仍使用直流牵引电动机（非三相异步）。",
+      "fam": "Fiat Ferroviaria Pendolino 系列（第一代量产主动倾摆动车组）",
       "ct": [
         [
           "IT",
@@ -17377,11 +17717,22 @@
           "Fiat Ferroviaria",
           "Fiat",
           "制造商"
+        ],
+        [
+          "ercole-marelli",
+          "Ercole Marelli",
+          "Ercole Marelli",
+          "电气设备"
         ]
       ],
       "op": [
         [
           "trenitalia"
+        ],
+        [
+          "ferrovie-dello-stato",
+          null,
+          "历史运营商"
         ]
       ],
       "al": [
@@ -17396,6 +17747,129 @@
         ],
         "formation": [
           "历史九辆编组；初期亦有六辆及八辆配置"
+        ],
+        "gauge": [
+          1435
+        ],
+        "axle_arrangement": [
+          "动车 (1A)(A1)；拖车按实际编组区分"
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          "890（动轮）"
+        ],
+        "length_mm": [
+          "带驾驶室车厢 26,900；中间车厢 24,700（IT Wiki）；列车总长 234,000（9 辆编组，DE Wiki）/ 233.9 m（EN Wiki）"
+        ],
+        "width_mm": [
+          2750
+        ],
+        "height_mm": [
+          3297
+        ],
+        "mass_t": [
+          "435（9 辆编组，DE Wiki 信息框 \"Leermasse\"）"
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          12
+        ],
+        "speed_design": [
+          280
+        ],
+        "speed_test": [
+          null
+        ],
+        "power_total": [
+          "小时功率 5568（8 辆动力配置基准）；持续功率 5008"
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          "190–208"
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          null
+        ],
+        "transmission": [
+          "直—直（DC 斩波器）驱动直流牵引电动机；每动车 2 台，传动比 34/63"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "3,000 V 直流（3 kV DC）"
+        ],
+        "current_collection": [
+          "架空接触网 + 受电弓"
+        ],
+        "traction_motor": [
+          "直流牵引电动机，16 台（EN Wiki；IT Wiki：每动车 2 台，全列共 16 台）；具体型号未找到"
+        ],
+        "converter": [
+          "电子斩波器（frazionatore elettronico / full chopper），由 Ercole Marelli 提供"
+        ],
+        "control_system": [
+          null
+        ],
+        "safety_system": [
+          null
+        ],
+        "seats": [
+          "390（126 一等 + 264 二等，信息框基准；历史上曾为 172+218、132+258 等）"
+        ],
+        "seat_classes": [
+          "一等、二等"
+        ],
+        "interior": [
+          "初期仅一等；后引入二等；二等亦为 2+1 布局（IT Wiki）；含 RH 无障碍 / 餐车车厢"
+        ],
+        "accessibility": [
+          "含 RH 无障碍车厢（具体配置未详）"
+        ],
+        "facilities": [
+          "餐车（部分编组）"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "construction_years": [
+          "1985–1992（意大利资料）；清单另记 1987–1992"
+        ],
+        "bogie_wheelbase": [
+          2450
+        ],
+        "tilt_angle": [
+          8
         ]
       },
       "sc": [
@@ -17413,6 +17887,21 @@
           "授权实车照片",
           "Wikimedia Commons",
           "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg"
+        ],
+        [
+          "FS Class ETR 450 — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        [
+          "FS ETR 450 — Wikipedia (DE)",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/FS_ETR_450"
+        ],
+        [
+          "Elettrotreno FS ETR.450 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
         ]
       ],
       "specSources": {
@@ -17424,22 +17913,135 @@
         ],
         "formation": [
           "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "axle_arrangement": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "length_mm": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+          "https://en.wikipedia.org/wiki/ETR_450",
+          "https://de.wikipedia.org/wiki/FS_ETR_450",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/FS_ETR_450"
+        ],
+        "height_mm": [
+          "https://de.wikipedia.org/wiki/FS_ETR_450"
+        ],
+        "mass_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+          "https://en.wikipedia.org/wiki/ETR_450",
+          "https://de.wikipedia.org/wiki/FS_ETR_450",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "axle_load_t": [
+          "https://de.wikipedia.org/wiki/FS_ETR_450"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/FS_ETR_450"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+          "https://en.wikipedia.org/wiki/ETR_450",
+          "https://de.wikipedia.org/wiki/FS_ETR_450",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "tractive_effort_start": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "transmission": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "traction_motor": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "converter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "seats": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "interior": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/ETR_450"
+        ],
+        "construction_years": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+          "https://en.wikipedia.org/wiki/ETR_450",
+          "https://de.wikipedia.org/wiki/FS_ETR_450",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "bogie_wheelbase": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+        ],
+        "tilt_angle": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+          "https://en.wikipedia.org/wiki/ETR_450",
+          "https://de.wikipedia.org/wiki/FS_ETR_450",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
         ]
       },
       "md": [
         [
           "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
-          "ETR 450 历史涂装实车照片",
+          "ETR 450.06，历史涂装",
           "Marco M.",
           "CC BY 2.0",
-          "https://creativecommons.org/licenses/by/2.0/",
+          "https://creativecommons.org/licenses/by/2.0",
           "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
           "2009-12-09",
           "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/5/56/ETR.450_-_interno.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/5/56/ETR.450_-_interno.jpg",
+          "ETR 450 客室",
+          "Gianluca Detti",
+          "CC BY-SA 2.0",
+          "https://creativecommons.org/licenses/by-sa/2.0",
+          "https://commons.wikimedia.org/wiki/File:ETR.450_-_interno.jpg",
+          "",
+          "interior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pendolino_ETR_450_trenoOK.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pendolino_ETR_450_trenoOK.jpg",
+          "ETR 450，TrenoOK 涂装",
+          "Sandro Baldi",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Pendolino_ETR_450_trenoOK.jpg",
+          "2007-06-09",
+          "exterior"
         ]
       ],
-      "rel": []
+      "rel": [
+        "it-etr-460",
+        "it-etr-470",
+        "it-etr-480-485"
+      ]
     },
     {
       "s": "it-etr-460",
@@ -17449,17 +18051,17 @@
       "e": "ETR 460 Pendolino",
       "cat": "high-speed-emu",
       "pw": "electric",
-      "st": "in_service",
-      "fm": "9 辆编组",
-      "iy": null,
+      "st": "limited",
+      "fm": "9 辆固定编组",
+      "iy": 1994,
       "pf": null,
       "up": "2026-10-31",
       "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
-      "ov": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
-      "dv": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
-      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-      "fam": "Pendolino",
+      "ov": "ETR 450 的改进型，布局、电气电子系统全面升级，最高速度保持 250 km/h；采用三相异步牵引电动机与 GTO 逆变器。 Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。 历史最高运营 250 km/h，资料称倾摆停用后限 220 km/h；现行运营商网页仍列车型，不据此断言当前可用列数。",
+      "dv": "1991 年 FS 订购 10 列；1993–1995 建造；1994 年起罗马—米兰—威尼斯等线运营；2013 年起归入 Frecciabianca；2016 年 12 月倾摆系统停用。",
+      "ft": "液压主动倾摆（车端与车尾各 1 个陀螺仪探测），最大倾角 8°；铝合金挤压型材车体；全列仅 13.5 t / 轴；12 台三相异步电机由 GTO-VVVF 逆变器控制。",
+      "rl": "派生出双电流制 ETR 470（增 15 kV 16.7 Hz AC）与 ETR 480 / 485（增 25 kV 50 Hz AC）；并为多国 Pendolino 的母型。",
+      "fam": "Pendolino 系列（第二代）",
       "ct": [
         [
           "IT",
@@ -17477,6 +18079,11 @@
       "op": [
         [
           "trenitalia"
+        ],
+        [
+          "ferrovie-dello-stato",
+          null,
+          "历史运营商"
         ]
       ],
       "al": [
@@ -17488,6 +18095,132 @@
         ],
         "seats": [
           477
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "9 辆固定编组"
+        ],
+        "axle_arrangement": [
+          "动车 (1A)(A1)；拖车 2'2'（IT Wiki；DE Wiki 全列串列：(1A)'(A1)'+(1A)'(A1)'+2'2'+2'2'+(1A)'(A1)'+(1A)'(A1)'+2'2'+(1A)'(A1)'+(1A)'(A1)'）"
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          890
+        ],
+        "length_mm": [
+          "列车总长 236,600（DE Wiki）/ 236 m（EN Wiki）；单节长度未找到"
+        ],
+        "width_mm": [
+          null
+        ],
+        "height_mm": [
+          null
+        ],
+        "mass_t": [
+          "406.5（德语资料空重；440 为意大利资料运行质量）"
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          "13.5（EN Wiki）【注：WikiMili 称约 14.5 t / 轴，存冲突】"
+        ],
+        "speed_design": [
+          250
+        ],
+        "speed_operating": [
+          250
+        ],
+        "speed_test": [
+          null
+        ],
+        "power_total": [
+          "5880（意大利资料小时功率）；德语资料另记小时 6000、持续 5880，口径待统一"
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          "208（IT Wiki）【来源冲突：DE Wiki 列 260 kN】"
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          "电力制动为电阻制动（reostatico，可回馈模式）；机械制动为盘形制动（dischi），由 Wabcontrol 电空装置控制"
+        ],
+        "transmission": [
+          "三相异步牵引电动机，GTO-VVVF 逆变器"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "3,000 V 直流（单电压，仅意大利网）"
+        ],
+        "current_collection": [
+          "架空接触网 + 受电弓"
+        ],
+        "traction_motor": [
+          "12 台三相异步电动机（IT Wiki）；型号未找到"
+        ],
+        "converter": [
+          "GTO 技术 VVVF 逆变器（每牵引单元 1 台）"
+        ],
+        "control_system": [
+          null
+        ],
+        "safety_system": [
+          "超过 220 km/h 时启用 \"Apparato Controllo Instabilità Carrelli\"（车体 / 转向架失稳监控）"
+        ],
+        "seat_classes": [
+          "一等、二等"
+        ],
+        "interior": [
+          "9 辆编排 BAC1(49)–BB1(52)–RH1(36)+2H–RB(餐 / 吧)–BA2(68)–BB2(69)–RA2(69)–BB2(69)–BAC2(66)（DE Wiki 手册）；二等 2+2 布局"
+        ],
+        "accessibility": [
+          "2 个无障碍座位"
+        ],
+        "facilities": [
+          "餐车 / 吧台（RB）、空调、插座、广播、行李空间；运营商资料列出 3 号车婴儿护理台"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "operating_mass_t": [
+          440
+        ],
+        "construction_years": [
+          "1993–1995"
+        ],
+        "tilt_angle": [
+          8
         ]
       },
       "sc": [
@@ -17505,6 +18238,21 @@
           "授权实车照片",
           "Wikimedia Commons",
           "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG"
+        ],
+        [
+          "FS Class ETR 460 — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        [
+          "FS ETR.460 — Wikipedia (DE)",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/FS_ETR_460"
+        ],
+        [
+          "Elettrotreno FS ETR.460 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
         ]
       ],
       "specSources": {
@@ -17513,22 +18261,133 @@
         ],
         "seats": [
           "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "axle_arrangement": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "length_mm": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "mass_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "axle_load_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "speed_operating": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "tractive_effort_start": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "braking_system": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "transmission": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "traction_motor": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "converter": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "safety_system": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+          "https://en.wikipedia.org/wiki/ETR_460",
+          "https://de.wikipedia.org/wiki/FS_ETR_460",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/ETR_460"
+        ],
+        "facilities": [
+          "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "operating_mass_t": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "construction_years": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+        ],
+        "tilt_angle": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
         ]
       },
       "md": [
         [
           "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
           "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
-          "ETR 460 历史涂装实车照片",
+          "ETR 460.34，威尼斯 Santa Lucia",
           "Bahnfrend",
           "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0/",
-          "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+          "https://creativecommons.org/licenses/by-sa/3.0",
+          "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia,_2008.JPG",
           "2008-09-26",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/91/FS_ETR460023_RomaTermini_121209.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/9/91/FS_ETR460023_RomaTermini_121209.jpg",
+          "ETR 460.023，罗马 Termini",
+          "NAC",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:FS_ETR460023_RomaTermini_121209.jpg",
+          "2009-12-12",
           "exterior"
         ]
       ],
-      "rel": []
+      "rel": [
+        "it-etr-450",
+        "it-etr-470",
+        "it-etr-480-485"
+      ]
     },
     {
       "s": "it-etr-470",
@@ -17539,16 +18398,16 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "limited",
-      "fm": "9 辆编组",
-      "iy": null,
+      "fm": "9 辆固定编组（3 独立牵引单元）",
+      "iy": 1996,
       "pf": null,
       "up": "2026-10-31",
       "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
-      "ov": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
-      "dv": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
-      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-      "fam": "Pendolino",
+      "ov": "1996–1997 年建造 9 列 9 编组列车；在 ETR 460 基础上增加交流受电设备，采用电子控制倾摆（非早期陀螺仪方案），最大倾角 8°。 为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。 250 km/h 是原始认证/历史速度等级，不代表希腊线路当前运营速度；希腊使用受线路和车辆可用状态约束。",
+      "dv": "1996 年委托建造 9 列；1997 年投运；2009 年 Cisalpino 解散后由 Trenitalia / SBB 接管；2022 年起部分转希腊 Hellenic Train（将原 3 kV 设备换为 25 kV 50 Hz），2024 年全部停运。",
+      "ft": "双电流制（3 kV DC + 15 kV 16.7 Hz AC，希腊增 25 kV 50 Hz）；12 台三相异步电机由 3 台 GTO 逆变器（各 2 MW）驱动；液压主动倾摆，约 45 km/h 起激活。",
+      "rl": "直接由 ETR 460 发展而来，是 Pendolino 家族中首款跨国多电流制车型。",
+      "fam": "Pendolino 系列（ETR 460 衍生双制式型）",
       "ct": [
         [
           "IT",
@@ -17556,6 +18415,10 @@
         ],
         [
           "GR",
+          1
+        ],
+        [
+          "CH",
           1
         ]
       ],
@@ -17573,6 +18436,16 @@
         ],
         [
           "trenitalia"
+        ],
+        [
+          "cisalpino",
+          null,
+          "历史运营商"
+        ],
+        [
+          "sbb",
+          null,
+          "历史运营商"
         ]
       ],
       "al": [
@@ -17581,6 +18454,138 @@
       "sp": {
         "cars": [
           9
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "9 辆固定编组（3 独立牵引单元）"
+        ],
+        "axle_arrangement": [
+          null
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          "890（动轮）"
+        ],
+        "length_mm": [
+          "头车 27,650；中间车 26,900（IT Wiki）；列车总长 236,600（DE Wiki）"
+        ],
+        "width_mm": [
+          null
+        ],
+        "height_mm": [
+          null
+        ],
+        "mass_t": [
+          "451（德语资料空重；468 为运行质量，二者口径不同）"
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          "13.5（DE Wiki：\"Achslast auf 13,5 Tonnen begrenzt\"）"
+        ],
+        "speed_design": [
+          250
+        ],
+        "speed_operating": [
+          250
+        ],
+        "speed_test": [
+          null
+        ],
+        "power_total": [
+          "小时 6600；持续 5880（意大利资料）；德语资料另记小时 6000"
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          null
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          null
+        ],
+        "transmission": [
+          "三相异步牵引电动机，GTO 逆变器（3 台，每台 2 MW）"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "3,000 V 直流 + 15 kV 16.7 Hz 交流（原始跨国制式）；希腊改装增加 25 kV 50 Hz 交流"
+        ],
+        "current_collection": [
+          "架空接触网 + 受电弓（原设计 4 个受电弓）"
+        ],
+        "traction_motor": [
+          "12 台三相异步电动机（3 单元 × 4）；型号未找到"
+        ],
+        "converter": [
+          "GTO 逆变器，每独立单元 1 台 2 MW（全列 3 台）"
+        ],
+        "control_system": [
+          null
+        ],
+        "safety_system": [
+          null
+        ],
+        "seats": [
+          "475（151 一等 + 322 二等 + 2 无障碍，EN / IT Wiki）【来源冲突：DE Wiki 列 151+322=473】"
+        ],
+        "seat_classes": [
+          "一等、二等"
+        ],
+        "interior": [
+          "9 辆：3 一等 + 1 餐车 + 5 二等（EN Wiki）；首列车厢编号 BAC001, BB201, RA501, RB401, BB251, BAH101, RA301, BB252, BAC051"
+        ],
+        "accessibility": [
+          "2 个无障碍座位"
+        ],
+        "facilities": [
+          "餐车 / 酒吧；资料列餐厅约 29 座"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "operating_mass_t": [
+          468
+        ],
+        "construction_years": [
+          "1996–1997（意大利资料；其他资料含原型期）"
+        ],
+        "bogie_wheelbase": [
+          2700
+        ],
+        "tilt_angle": [
+          8
         ]
       },
       "sc": [
@@ -17598,27 +18603,154 @@
           "授权实车照片",
           "Wikimedia Commons",
           "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg"
+        ],
+        [
+          "FS Class ETR 470 — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        [
+          "FS ETR 470 — Wikipedia (DE)",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/FS_ETR_470"
+        ],
+        [
+          "Elettrotreno Cisalpino ETR.470 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
         ]
       ],
       "specSources": {
         "cars": [
           "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "length_mm": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "mass_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "axle_load_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/FS_ETR_470"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "transmission": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "traction_motor": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "converter": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "seats": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/ETR_470"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+          "https://en.wikipedia.org/wiki/ETR_470",
+          "https://de.wikipedia.org/wiki/FS_ETR_470",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "operating_mass_t": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "construction_years": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "bogie_wheelbase": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+        ],
+        "tilt_angle": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
         ]
       },
       "md": [
         [
           "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
-          "ETR 470 历史涂装实车照片",
+          "ETR 470，Cisalpino 历史涂装",
           "Sandro Baldi",
           "CC BY-SA 4.0",
-          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://creativecommons.org/licenses/by-sa/4.0",
           "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg",
           "2009-04-07",
           "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/66/The_ETR_470_in_the_Hellenic_Train_livery_%28cropped%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/66/The_ETR_470_in_the_Hellenic_Train_livery_%28cropped%29.jpg",
+          "ETR 470.004，Hellenic Train 涂装，雅典",
+          "NikolasSkevis1",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:The_ETR_470_in_the_Hellenic_Train_livery_(cropped).jpg",
+          "",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/3/39/CisalpinoETR470_P1090834.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/3/39/CisalpinoETR470_P1090834.jpg",
+          "ETR 470，德国 Horb，Cisalpino 涂装",
+          "JuergenG",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0",
+          "https://commons.wikimedia.org/wiki/File:CisalpinoETR470_P1090834.jpg",
+          "2006-09-09",
+          "exterior"
         ]
       ],
-      "rel": []
+      "rel": [
+        "it-etr-460",
+        "it-etr-480-485"
+      ]
     },
     {
       "s": "it-etr-480-485",
@@ -17629,16 +18761,16 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "9 辆编组",
-      "iy": null,
+      "fm": "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）",
+      "iy": 1997,
       "pf": null,
       "up": "2026-10-31",
       "sm": "ETR 480 及 ETR 485 改造型，九辆编组摆式动车组。",
-      "ov": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
-      "dv": "ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
-      "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-      "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-      "fam": "Pendolino",
+      "ov": "由 Fiat Ferroviaria 研制、Giorgetto Giugiaro 设计外形，基于 ETR 460 发展；原车仅 3 kV 直流，后全部加装 25 kV 50 Hz 交流设备并改称 ETR 485（多电流制）。 ETR 480 及其多电流制改造 ETR 485 合并建档，与清单的改造沿革保持一致。ETR 485 为九辆编组；现行运营商资料给出 489 座、两种席别与 FrecciaBistrò 餐吧。图片属于该系列，不能仅凭相似车头判定拍摄时的电气改造状态。",
+      "dv": "1996 年设计，1997–1998 年建造 15 列，1997 年投入运营；2004–2009 年全部改造为 ETR 485。2012 年 9 月 24 日一列严重事故后重建，2018 年 8 月一列（485.031）送希腊测试。",
+      "ft": "主动摆式车体（最大摆角 8°），9 辆编组，三相异步牵引电机，多电流制（ETR 485）。",
+      "rl": "ETR 480 预留交流设备安装条件，后改为双电压 ETR 485；ETR 470 为 15 kV 跨国版本；ETR 600/610 为下一代平台。",
+      "fam": "Pendolino（Fiat Ferroviaria / Alstom 第三代摆式列车家族）",
       "ct": [
         [
           "IT",
@@ -17668,10 +18800,130 @@
           9
         ],
         "seats": [
-          489
+          "ETR 480 历史配置 480；ETR 485 现行运营商配置 489"
         ],
         "speed_operating": [
           250
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）"
+        ],
+        "axle_arrangement": [
+          null
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          "890（动轮；来源：it.wikipedia \"Diametro ruote motrici\"）"
+        ],
+        "length_mm": [
+          "列车总长 236,600（236.6 m，en.wikipedia）；单节长度 未找到"
+        ],
+        "width_mm": [
+          null
+        ],
+        "height_mm": [
+          null
+        ],
+        "mass_t": [
+          "409（en.wikipedia，ETR 480）"
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          "最大 13.5（en.wikipedia \"max axle load\"）"
+        ],
+        "speed_design": [
+          250
+        ],
+        "speed_test": [
+          null
+        ],
+        "power_total": [
+          "5880（UIC 小时功率，意大利资料）；6000（英语资料，口径不同）"
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          null
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          null
+        ],
+        "transmission": [
+          "交—直—交（VVVF 逆变器 + 三相异步电机，具体型号未列）"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "ETR 480 原 3 kV 直流；ETR 485 为 3 kV 直流 + 25 kV 50 Hz 交流（多电流制）"
+        ],
+        "current_collection": [
+          "受电弓（Pantograph）；ETR 485 加装辅助受电弓以兼容 25 kV"
+        ],
+        "traction_motor": [
+          "三相异步电机（asincrono trifase，it.wikipedia）；数量未找到（由 3 组 UDT 驱动，每组含若干电机）"
+        ],
+        "converter": [
+          null
+        ],
+        "control_system": [
+          null
+        ],
+        "safety_system": [
+          null
+        ],
+        "seat_classes": [
+          "一等、二等；含 2 个轮椅位；23 个餐车座位"
+        ],
+        "interior": [
+          "9 辆编组 = 3 一等 + 1 酒吧餐车 + 5 二等（两类配置相同）"
+        ],
+        "accessibility": [
+          "2 个轮椅位"
+        ],
+        "facilities": [
+          "酒吧 / 餐车（bar-restaurant）"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "construction_years": [
+          "1997–1998"
+        ],
+        "tilt_angle": [
+          8
         ]
       },
       "sc": [
@@ -17689,6 +18941,11 @@
           "授权实车照片",
           "Wikimedia Commons",
           "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG"
+        ],
+        [
+          "Elettrotreno FS ETR.480 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
         ]
       ],
       "specSources": {
@@ -17696,10 +18953,68 @@
           "https://www.trenitalia.com/it/frecciargento.html"
         ],
         "seats": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480",
           "https://www.trenitalia.com/it/frecciargento.html"
         ],
         "speed_operating": [
           "https://www.trenitalia.com/it/frecciargento.html"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+        ],
+        "length_mm": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "mass_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "axle_load_t": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+        ],
+        "transmission": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "traction_motor": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480"
+        ],
+        "construction_years": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
+        ],
+        "tilt_angle": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_480",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.480"
         ]
       },
       "md": [
@@ -17707,15 +19022,42 @@
           "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
           "https://upload.wikimedia.org/wikipedia/commons/2/2e/ETR_480_Alta_Velocit.JPEG",
           "ETR 480/485 系列，罗马 Termini；具体改造状态未确认",
-          "Guybrush Threepwood",
+          "Guybrush Threepwood at Italian Wikipedia",
           "Public domain",
           "https://en.wikipedia.org/wiki/Public_domain",
           "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG",
           "",
           "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/7/75/ETR_480_Alta_Velocit_%28interno%29.JPEG",
+          "https://upload.wikimedia.org/wikipedia/commons/7/75/ETR_480_Alta_Velocit_%28interno%29.JPEG",
+          "ETR 480 系列客室（原文件说明）；拍摄日期未知",
+          "Guybrush Threepwood at Italian Wikipedia",
+          "Public domain",
+          "https://en.wikipedia.org/wiki/Public_domain",
+          "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit_(interno).JPEG",
+          "",
+          "interior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/2/2a/ETR480-10-40A.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/2/2a/ETR480-10-40A.jpg",
+          "ETR 480.10 / 40A，Trenitalia.com 历史涂装",
+          "Utente:Jollyroger",
+          "CC BY-SA 2.5",
+          "https://creativecommons.org/licenses/by-sa/2.5",
+          "https://commons.wikimedia.org/wiki/File:ETR480-10-40A.jpg",
+          "2006-06-02",
+          "exterior"
         ]
       ],
-      "rel": []
+      "rel": [
+        "it-etr-460",
+        "it-etr-470",
+        "it-etr-600",
+        "it-etr-610"
+      ]
     },
     {
       "s": "it-etr-500",
@@ -17725,15 +19067,15 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "两端动力车与中间客车",
+      "fm": "2 机车 + 11 客车（推挽式）",
       "iy": null,
       "pf": null,
       "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
-      "ov": "ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。",
-      "dv": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
-      "ft": "动力集中、两端推挽。",
-      "rl": "与 ETR 600 和 ETR 610 属于不同平台。",
-      "fam": "ETR",
+      "ov": "采用两端机车推挽、中间客车无动力的动力集中式布局；设计最高速度 300 km/h（二代部分资料称认证 360 km/h），商业运营最高 300 km/h。 ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。 TREVI 联盟成员包括 Ansaldo、Breda、Fiat Ferroviaria、Tecnomasio 和 Firema；后期由 AnsaldoBreda 制造。量产开始服务年份在清单与其他资料中有 1992/1993 差异，年份字段暂保留未知。",
+      "dv": "1983–1985 年设计，1988–2007 年制造；原型车 ETR 500-X（1988，\"Remo\"）、ETR 500-Y（1990，\"Romolo\"）；1992 年投入服务；2000 年起推出双电压 / 三电压型；2008 年起统一品牌 Frecciarossa；2018–2023 年部分改装为 Mercitalia Fast 高速货运。",
+      "ft": "初代为 3 kV 直流单电压；后期为双电压（3 kV DC + 25 kV 50 Hz AC），三电压型再增加 1.5 kV DC（ETR 500 F）；具备 ETCS / ERTMS 等列控。 动力集中、两端推挽。 Trenitalia 当前 Frecciarossa 配置含 11 节客车、574 个座位，提供 Executive、Business、Premium、Standard 四档服务；这些数字不泛指所有历史编组。",
+      "rl": "ETR 1000 是其技术后继者（动力分散、多电流制、设计 400 km/h）；ETR 600 / 610 虽同挂 Frecciarossa 品牌，但技术平台与最高速度不同，并非其子类。",
+      "fam": "FS / Trenitalia 高速电动车组（动力集中式推挽列车）",
       "sr": "it-etr-500",
       "ct": [
         [
@@ -17752,6 +19094,16 @@
       "op": [
         [
           "trenitalia"
+        ],
+        [
+          "mercitalia",
+          2018,
+          "历史 Mercitalia Fast，2018–2023；并非当前客运服务"
+        ],
+        [
+          "rfi",
+          null,
+          "诊断/测试车辆"
         ]
       ],
       "al": [],
@@ -17764,6 +19116,120 @@
         ],
         "current_collection": [
           "受电弓"
+        ],
+        "speed_operating": [
+          300
+        ],
+        "formation": [
+          "2 机车 + 11 客车（推挽式）"
+        ],
+        "cars": [
+          13
+        ],
+        "axle_arrangement": [
+          "机车 Bo′Bo′（4 轴动力）；客车 2′2′（拖车）"
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          "机车 1,040"
+        ],
+        "length_mm": [
+          "机车 20,565；客车 26,100；整列 327,600"
+        ],
+        "width_mm": [
+          "机车 3,000；客车 2,845"
+        ],
+        "height_mm": [
+          "机车 4,000；客车 3,800"
+        ],
+        "mass_t": [
+          null
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          null
+        ],
+        "speed_design": [
+          300
+        ],
+        "speed_test": [
+          "362（2009 年诊断车 ETR.500 Y1）；原型车 317 / 321（1989 年）"
+        ],
+        "power_total": [
+          8800
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          "2 × 170 = 340（整列，原文称 \"Sforzo all'avviamento 2×170 kN\"）"
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          null
+        ],
+        "transmission": [
+          null
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "traction_motor": [
+          null
+        ],
+        "converter": [
+          null
+        ],
+        "control_system": [
+          "RS4、SCMT；二代 ETCS（ERTMS）；ETR 500 F 增加 KVB、TVM 430"
+        ],
+        "safety_system": [
+          "SCMT、ETCS、ERTMS"
+        ],
+        "seats": [
+          "574（现行 4 级服务布局，Trenitalia 官网）；早期布局为 187（一等）+ 469（二等）= 656 人"
+        ],
+        "seat_classes": [
+          "Executive / Business / Premium / Standard（现行 4 级）；早期为一等、二等"
+        ],
+        "interior": [
+          "1 号车 Executive；2–4 号车 Business；5 号车 Business + Bistrò；6 号车 Premium；7–11 号车 Standard（来源：Trenitalia 官网）"
+        ],
+        "accessibility": [
+          null
+        ],
+        "facilities": [
+          "FRECCIAbistrò 餐吧车（来源：Trenitalia 官网）；Wi-Fi / 娱乐等未找到明确来源故标注未找到"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          "机车 4 轴；客车 4 轴"
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
         ]
       },
       "sc": [
@@ -17771,6 +19237,21 @@
           "FS Class ETR 500",
           "Wikipedia",
           "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        [
+          "La flotta Frecciarossa — ETR 500",
+          "Trenitalia",
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        [
+          "Elettrotreno ETR 500 — Wikipedia (Italian)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_ETR_500"
+        ],
+        [
+          "Frecciarossa ETR 500（官方介绍页）",
+          "Trenitalia",
+          "https://www.trenitalia.com/fr/frecce/frecciarossa-etr500.html"
         ]
       ],
       "specSources": {
@@ -17782,22 +19263,117 @@
         ],
         "current_collection": [
           "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "speed_operating": [
+          "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "cars": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "axle_arrangement": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "wheel_diameter": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "length_mm": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "width_mm": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "height_mm": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "speed_test": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "tractive_effort_start": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "control_system": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "safety_system": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "seats": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/ETR_500"
+        ],
+        "axle_count": [
+          "https://en.wikipedia.org/wiki/ETR_500"
         ]
       },
       "md": [
         [
           "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
-          "ETR 500 Frecciarossa",
+          "ETR 500 Frecciarossa，历史红色涂装",
           "Sky",
           "CC BY-SA 4.0",
-          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://creativecommons.org/licenses/by-sa/4.0",
           "https://commons.wikimedia.org/wiki/File:ETR_500_Frecciarossa.jpg",
           "2008-12",
           "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/d/d7/ETR.500_Frecciarossa_nuova_livrea.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/d/d7/ETR.500_Frecciarossa_nuova_livrea.jpg",
+          "ETR 500.40，新涂装，米兰 Rogoredo",
+          "Gisorr650",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:ETR.500_Frecciarossa_nuova_livrea.jpg",
+          "",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/61/Frecciarossa_%28ETR_500%29_train_at_Milano_Centrale_%28Milano%2C_Italy%29_%287706246780%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/61/Frecciarossa_%28ETR_500%29_train_at_Milano_Centrale_%28Milano%2C_Italy%29_%287706246780%29.jpg",
+          "ETR 500，米兰 Centrale，2007 年历史涂装",
+          "photobeppus",
+          "CC BY-SA 2.0",
+          "https://creativecommons.org/licenses/by-sa/2.0",
+          "https://commons.wikimedia.org/wiki/File:Frecciarossa_(ETR_500)_train_at_Milano_Centrale_(Milano,_Italy)_(7706246780).jpg",
+          "2007-09-08",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/9b/ETR_500_frecciarossa_interior_01.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/9/9b/ETR_500_frecciarossa_interior_01.jpg",
+          "ETR 500 客室行李架",
+          "Hide1228",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:ETR_500_frecciarossa_interior_01.jpg",
+          "2017-02-03",
+          "interior"
         ]
       ],
-      "rel": []
+      "rel": [
+        "it-etr-1000",
+        "it-etr-600",
+        "it-etr-610"
+      ],
+      "up": "2026-10-31"
     },
     {
       "s": "it-etr-600",
@@ -17807,17 +19383,17 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "7 辆固定编组",
-      "iy": null,
+      "fm": "7 辆编组（4 动 3 拖）",
+      "iy": 2008,
       "pf": null,
       "sm": "阿尔斯通制造的七辆编组摆式电力动车组，最高运营速度 250 km/h。",
-      "ov": "ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。",
-      "dv": "意大利政府 2014 年技术评估将 ETR 600 记为阿尔斯通制造的七辆编组，长约 187 米、432 座，并记载其主动摆式功能。运营商目前列出 Business、Premium、Standard 三种服务等级。",
-      "ft": "主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。",
-      "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
-      "fam": "New Pendolino",
+      "ov": "2006 年设计，2007–2008 年建造；7 辆编组、主动摆式（最大 8°），可用 3 kV DC 与 25 kV 50 Hz AC 双电流制。 ETR 600 是 Trenitalia 的摆式高速动车组，可在传统铁路与高速铁路使用。现有运营商车队页面将其列入 Frecciarossa；历史 Frecciargento 涂装照片不代表独立车型。政府技术评估列整列约 187 m，意大利型号资料给出 187400 mm；本记录保留政府资料长度口径。",
+      "dv": "Trenitalia 订购，2008 年中交付，2008 年 12 月首发；2008 年 11 月 13 日公布 Frecciargento 新涂装。",
+      "ft": "铝挤出型材车体，电液主动摆式，三相异步牵引电机，双电流制。 主动摆式车体用于曲线运行；服务等级和客室设施随改造批次变化。 通用 New Pendolino 平台空重 387 t、满载 421 t 不直接移植到本车型；运行质量单列，避免混淆。",
+      "rl": "与 ETR 610 同平台，ETR 610 增加 15 kV 16.7 Hz 跨国供电与多国信号系统。",
+      "fam": "New Pendolino（Pendolino 第四代）",
       "sr": "it-etr-600",
-      "up": "2026-10-30",
+      "up": "2026-10-31",
       "ct": [
         [
           "IT",
@@ -17856,6 +19432,129 @@
         ],
         "seat_classes": [
           "Business、Premium、Standard（现行运营商页面）"
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "7 辆编组（4 动 3 拖）"
+        ],
+        "axle_arrangement": [
+          "(1A)(A1)+(1A)(A1)+2′2′+2′2′+2′2′+(1A)(A1)+(1A)(A1)（it.wikipedia \"Rodiggio\"）"
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          890
+        ],
+        "width_mm": [
+          2830
+        ],
+        "height_mm": [
+          4100
+        ],
+        "mass_t": [
+          null
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          null
+        ],
+        "speed_design": [
+          280
+        ],
+        "speed_test": [
+          "280（试验中达到，en.wikipedia \"280 km/h reached during test drives\"）"
+        ],
+        "power_total": [
+          "5664（意大利资料持续功率）；平台资料另记 5500，口径未统一"
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          null
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "braking_system": [
+          null
+        ],
+        "transmission": [
+          "交—直—交（VVVF 逆变器 + 三相异步牵引电机）"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "3 kV 直流 及 25 kV 50 Hz 交流（双电流制，politensione e policorrente）"
+        ],
+        "current_collection": [
+          "受电弓（Pantograph）"
+        ],
+        "traction_motor": [
+          "三相异步 6 FJA 3257 A；单台 708 kW；不以总功率倒算并填入单节功率"
+        ],
+        "converter": [
+          null
+        ],
+        "control_system": [
+          null
+        ],
+        "safety_system": [
+          null
+        ],
+        "interior": [
+          "7 辆编组，第 3 节设酒吧 / 自助（bar / self service）"
+        ],
+        "accessibility": [
+          "2 个轮椅位（Business 区）"
+        ],
+        "facilities": [
+          "餐吧车、品牌化座席等级"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "operating_mass_t": [
+          400
+        ],
+        "bogie_wheelbase": [
+          2700
+        ],
+        "construction_years": [
+          "2006–2008"
+        ],
+        "tilt_angle": [
+          8
+        ],
+        "traction_motor_power": [
+          708
         ]
       },
       "sc": [
@@ -17868,6 +19567,21 @@
           "Istruttoria tecnico economica — ETR.600/610（2014）",
           "意大利经济发展部",
           "https://www.mimit.gov.it/images/stories/normativa/Decreto_interministeriele_1dicembre2014_Italo_Istruttoria.pdf"
+        ],
+        [
+          "FS Class ETR 600 — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        [
+          "Elettrotreno FS ETR.600 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        [
+          "New Pendolino — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
         ]
       ],
       "specSources": {
@@ -17885,6 +19599,82 @@
         ],
         "seat_classes": [
           "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "axle_arrangement": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "width_mm": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "height_mm": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "speed_design": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "speed_test": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "power_total": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "transmission": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "power_supply": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "traction_motor": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "operating_mass_t": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "bogie_wheelbase": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "construction_years": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
+        ],
+        "tilt_angle": [
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600",
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        "traction_motor_power": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.600"
         ]
       },
       "md": [
@@ -17897,6 +19687,28 @@
           "https://creativecommons.org/licenses/by-sa/4.0/",
           "https://commons.wikimedia.org/wiki/File:I08_495_Bf_Venezia_S.L.,_ETR_600.jpg",
           "2011-10-15",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/d/d7/I08_494_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/d/d7/I08_494_Bf_Venezia_S.L.%2C_ETR_600.jpg",
+          "ETR 600，威尼斯 Santa Lucia",
+          "Falk2",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:I08_494_Bf_Venezia_S.L.,_ETR_600.jpg",
+          "2011-10-15",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/0/0a/Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_%2810668443663%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/0/0a/Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_%2810668443663%29.jpg",
+          "ETR 600.11A，威尼斯；远侧另有 ETR 485，不属于同一编组",
+          "Rob Dammers",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0",
+          "https://commons.wikimedia.org/wiki/File:Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_(10668443663).jpg",
+          "2012-08-25",
           "exterior"
         ]
       ],
@@ -17912,17 +19724,17 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "in_service",
-      "fm": "7 辆固定编组",
-      "iy": null,
+      "fm": "7 辆编组（4 动 3 拖）",
+      "iy": 2009,
       "pf": null,
       "sm": "阿尔斯通跨国摆式动车组，七辆编组；SBB 配置最高商业速度 250 km/h。",
-      "ov": "ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。",
-      "dv": "2014 年 SBB 第二批首列驶出 Savigliano 工厂；2017 年阿尔斯通完成 SBB 追加订单的最后一列交付。它们与 ETR 600 分别记录，不能把跨国配置直接套用到本国型。",
-      "ft": "SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。",
-      "rl": "同属意大利高速铁路车辆，ETR 600/610 与 ETR 500、ETR 1000 分别建档，不作为速度子型号。",
-      "fam": "New Pendolino",
+      "ov": "2006 年与 ETR 600 同期推出；7 辆编组、主动摆式（8°）；支持 1.5 / 3 kV 直流、25 kV 50 Hz、15 kV 16.7 Hz 四种供电，并配备多国信号系统。 ETR 610 为跨国 EuroCity 服务提供摆式列车技术。阿尔斯通记载其适用于瑞士、意大利和德国，Trenitalia 同时提供 ETR 610 EuroCity 服务。SBB 与 Trenitalia 的座位和客室配置应分别理解。 原始型号技术资料长 187.4 m，SBB 车队页以约 187 m 表示；定员随运营商及改造年份变化。",
+      "dv": "与 ETR 600 同期开发；首列于 2007 年底试验，2009 年开始收入服务。Cisalpino 结束运营后分别归入 Trenitalia 和 SBB；SBB 后续追加采购，并以 RABe 503 / Astoro 名称运营。",
+      "ft": "四电流制、电液主动摆式、三相异步牵引电机 6FJA 3257、多国列控（ETCS L2 + SCMT / ZUB / LZB / Integra-Signum）。 SBB 列车采用摆式技术和电制动；2014 年资料列出 ERTMS/Atlas 信号设备、阅读灯、插座与视频监控。 通用 New Pendolino 平台空重 387 t、满载 421 t 不直接移植到本车型；运行质量单列，避免混淆。",
+      "rl": "ETR 600 的跨国升级版，共享平台；区别于 ETR 600 在于增加 15 kV 16.7 Hz 与多国信号。",
+      "fam": "New Pendolino（Pendolino 第四代）",
       "sr": "it-etr-610",
-      "up": "2026-10-30",
+      "up": "2026-10-31",
       "ct": [
         [
           "IT",
@@ -17951,12 +19763,18 @@
         ],
         [
           "sbb"
+        ],
+        [
+          "cisalpino",
+          null,
+          "历史运营商"
         ]
       ],
       "al": [
         "ETR610",
         "RABe 503",
-        "Astoro"
+        "Astoro",
+        "Cisalpino Due"
       ],
       "sp": {
         "cars": [
@@ -17966,7 +19784,7 @@
           250
         ],
         "seats": [
-          "最多 430（SBB 配置，Alstom 2017）"
+          "402（SBB 现行 Astoro）；最多 430（Alstom 2017 配置）；390 为意大利二手资料历史配置"
         ],
         "braking_system": [
           "电制动；制动能量反馈接触网（SBB 第二批）"
@@ -17975,13 +19793,124 @@
           "ERTMS / Alstom Atlas（SBB 第二批）"
         ],
         "facilities": [
-          "阅读灯、电源插座（SBB）；Trenitalia 列车设 Bar-Bistrò"
+          "餐厅、家庭区、插座、WLAN、移动信号增强器、电子座位预订显示、自行车及行李存放空间（SBB 现行配置）"
         ],
         "accessibility": [
-          "宽通道；Trenitalia 配置设无障碍座位与卫生间"
+          "优先座位、轮椅空间、无障碍卫生间；无低地板入口（SBB）"
         ],
         "seat_classes": [
           "一等、二等（Trenitalia EuroCity）"
+        ],
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "7 辆编组（4 动 3 拖）"
+        ],
+        "axle_arrangement": [
+          null
+        ],
+        "bogie": [
+          null
+        ],
+        "wheel_diameter": [
+          890
+        ],
+        "length_mm": [
+          187000
+        ],
+        "width_mm": [
+          2830
+        ],
+        "height_mm": [
+          4100
+        ],
+        "mass_t": [
+          null
+        ],
+        "loaded_mass_t": [
+          null
+        ],
+        "axle_load_t": [
+          null
+        ],
+        "speed_design": [
+          250
+        ],
+        "speed_test": [
+          null
+        ],
+        "power_total": [
+          5500
+        ],
+        "power_unit": [
+          null
+        ],
+        "tractive_effort_start": [
+          null
+        ],
+        "tractive_effort_cont": [
+          null
+        ],
+        "acceleration": [
+          null
+        ],
+        "transmission": [
+          "交—直—交（VVVF + 三相异步电机）"
+        ],
+        "diesel_engine": [
+          null
+        ],
+        "train_supply": [
+          null
+        ],
+        "power_supply": [
+          "1.5 kV 直流、3 kV 直流、25 kV 50 Hz 交流、15 kV 16⅔ Hz 交流（四电流制，it.wikipedia Cisalpino）"
+        ],
+        "current_collection": [
+          "受电弓（Pantograph）"
+        ],
+        "traction_motor": [
+          "asincrono trifase 6FJA 3257（三相异步电机，it.wikipedia）"
+        ],
+        "converter": [
+          null
+        ],
+        "safety_system": [
+          "多国信号兼容（上述）"
+        ],
+        "interior": [
+          "7 辆编组，第 3 节设餐厅"
+        ],
+        "payload_t": [
+          null
+        ],
+        "tare_t": [
+          null
+        ],
+        "volume_m3": [
+          null
+        ],
+        "axle_count": [
+          null
+        ],
+        "cargo_types": [
+          null
+        ],
+        "loading_mode": [
+          null
+        ],
+        "operating_mass_t": [
+          450
+        ],
+        "bogie_wheelbase": [
+          2700
+        ],
+        "construction_years": [
+          "2006–2011（首批）"
+        ],
+        "tilt_angle": [
+          8
         ]
       },
       "sc": [
@@ -17999,6 +19928,26 @@
           "Eurocity ETR 610",
           "Trenitalia",
           "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        ],
+        [
+          "Elettrotreno Cisalpino ETR.610 — Wikipedia (IT)",
+          "Wikipedia",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        [
+          "New Pendolino — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/New_Pendolino"
+        ],
+        [
+          "FS Class ETR 600 — Wikipedia (EN)",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        [
+          "Astoro: train characteristics and services",
+          "SBB",
+          "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
         ]
       ],
       "specSources": {
@@ -18009,7 +19958,9 @@
           "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
         ],
         "seats": [
-          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet"
+          "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html",
+          "https://www.alstom.com/press-releases-news/2017/3/alstom-delivers-the-last-vehicle-for-sbb-pendolino-fleet",
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
         ],
         "braking_system": [
           "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
@@ -18018,26 +19969,110 @@
           "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
         ],
         "facilities": [
-          "https://www.trenitalia.com/it/eurocity/etr-610.html",
-          "https://www.alstom.com/press-releases-news/2014/5/first-pendolino-etr-610-train-of-the-second-sbb-series-leaves-savigliano-works-"
+          "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
         ],
         "accessibility": [
-          "https://www.trenitalia.com/it/eurocity/etr-610.html"
+          "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
         ],
         "seat_classes": [
           "https://www.trenitalia.com/it/eurocity/etr-610.html"
+        ],
+        "gauge": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "wheel_diameter": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "length_mm": [
+          "https://www.sbb.ch/en/travel-information/services-on-train/our-trains/astoro.html"
+        ],
+        "width_mm": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "height_mm": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "power_total": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "transmission": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "power_supply": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "current_collection": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "traction_motor": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "safety_system": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
+        ],
+        "operating_mass_t": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "bogie_wheelbase": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "construction_years": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610"
+        ],
+        "tilt_angle": [
+          "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.610",
+          "https://en.wikipedia.org/wiki/New_Pendolino",
+          "https://en.wikipedia.org/wiki/FS_Class_ETR_600"
         ]
       },
       "md": [
         [
           "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/b/ba/SBB_ETR_610_Salgesch.jpg",
-          "ETR 610 新潘多利诺跨国摆式动车组：瑞士 Salgesch，SBB 配置",
-          "Kabelleger / David Gubler",
+          "ETR 610，SBB，Salgesch",
+          "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
           "CC BY-SA 3.0",
-          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "https://creativecommons.org/licenses/by-sa/3.0",
           "https://commons.wikimedia.org/wiki/File:SBB_ETR_610_Salgesch.jpg",
           "2011-08-20",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/9f/CIS_ETR610_interior_2nd_class_291109.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/9/9f/CIS_ETR610_interior_2nd_class_291109.jpg",
+          "ETR 610 二等客室，Cisalpino 历史配置",
+          "NAC",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:CIS_ETR610_interior_2nd_class_291109.jpg",
+          "2009-11-29",
+          "interior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/6d/ETR_610-006_%28Januar_2010_in_Brig%29.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/6d/ETR_610-006_%28Januar_2010_in_Brig%29.jpg",
+          "ETR 610.006，SBB，Brig",
+          "Markus Giger",
+          "CC BY-SA 2.5 ch",
+          "https://creativecommons.org/licenses/by-sa/2.5/ch/deed.en",
+          "https://commons.wikimedia.org/wiki/File:ETR_610-006_(Januar_2010_in_Brig).jpg",
+          "2010-01-14",
           "exterior"
         ]
       ],

@@ -8,17 +8,17 @@
     "e": "ETR 460 Pendolino",
     "cat": "high-speed-emu",
     "pw": "electric",
-    "st": "in_service",
-    "fm": "9 辆编组",
-    "iy": null,
+    "st": "limited",
+    "fm": "9 辆固定编组",
+    "iy": 1994,
     "pf": null,
     "up": "2026-10-31",
     "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
-    "ov": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
-    "dv": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
-    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-    "fam": "Pendolino",
+    "ov": "ETR 450 的改进型，布局、电气电子系统全面升级，最高速度保持 250 km/h；采用三相异步牵引电动机与 GTO 逆变器。 Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。 历史最高运营 250 km/h，资料称倾摆停用后限 220 km/h；现行运营商网页仍列车型，不据此断言当前可用列数。",
+    "dv": "1991 年 FS 订购 10 列；1993–1995 建造；1994 年起罗马—米兰—威尼斯等线运营；2013 年起归入 Frecciabianca；2016 年 12 月倾摆系统停用。",
+    "ft": "液压主动倾摆（车端与车尾各 1 个陀螺仪探测），最大倾角 8°；铝合金挤压型材车体；全列仅 13.5 t / 轴；12 台三相异步电机由 GTO-VVVF 逆变器控制。",
+    "rl": "派生出双电流制 ETR 470（增 15 kV 16.7 Hz AC）与 ETR 480 / 485（增 25 kV 50 Hz AC）；并为多国 Pendolino 的母型。",
+    "fam": "Pendolino 系列（第二代）",
     "ct": [
       [
         "IT",
@@ -36,6 +36,11 @@
     "op": [
       [
         "trenitalia"
+      ],
+      [
+        "ferrovie-dello-stato",
+        null,
+        "历史运营商"
       ]
     ],
     "al": [
@@ -47,6 +52,132 @@
       ],
       "seats": [
         477
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "9 辆固定编组"
+      ],
+      "axle_arrangement": [
+        "动车 (1A)(A1)；拖车 2'2'（IT Wiki；DE Wiki 全列串列：(1A)'(A1)'+(1A)'(A1)'+2'2'+2'2'+(1A)'(A1)'+(1A)'(A1)'+2'2'+(1A)'(A1)'+(1A)'(A1)'）"
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        890
+      ],
+      "length_mm": [
+        "列车总长 236,600（DE Wiki）/ 236 m（EN Wiki）；单节长度未找到"
+      ],
+      "width_mm": [
+        null
+      ],
+      "height_mm": [
+        null
+      ],
+      "mass_t": [
+        "406.5（德语资料空重；440 为意大利资料运行质量）"
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        "13.5（EN Wiki）【注：WikiMili 称约 14.5 t / 轴，存冲突】"
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_operating": [
+        250
+      ],
+      "speed_test": [
+        null
+      ],
+      "power_total": [
+        "5880（意大利资料小时功率）；德语资料另记小时 6000、持续 5880，口径待统一"
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        "208（IT Wiki）【来源冲突：DE Wiki 列 260 kN】"
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        "电力制动为电阻制动（reostatico，可回馈模式）；机械制动为盘形制动（dischi），由 Wabcontrol 电空装置控制"
+      ],
+      "transmission": [
+        "三相异步牵引电动机，GTO-VVVF 逆变器"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "3,000 V 直流（单电压，仅意大利网）"
+      ],
+      "current_collection": [
+        "架空接触网 + 受电弓"
+      ],
+      "traction_motor": [
+        "12 台三相异步电动机（IT Wiki）；型号未找到"
+      ],
+      "converter": [
+        "GTO 技术 VVVF 逆变器（每牵引单元 1 台）"
+      ],
+      "control_system": [
+        null
+      ],
+      "safety_system": [
+        "超过 220 km/h 时启用 \"Apparato Controllo Instabilità Carrelli\"（车体 / 转向架失稳监控）"
+      ],
+      "seat_classes": [
+        "一等、二等"
+      ],
+      "interior": [
+        "9 辆编排 BAC1(49)–BB1(52)–RH1(36)+2H–RB(餐 / 吧)–BA2(68)–BB2(69)–RA2(69)–BB2(69)–BAC2(66)（DE Wiki 手册）；二等 2+2 布局"
+      ],
+      "accessibility": [
+        "2 个无障碍座位"
+      ],
+      "facilities": [
+        "餐车 / 吧台（RB）、空调、插座、广播、行李空间；运营商资料列出 3 号车婴儿护理台"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "operating_mass_t": [
+        440
+      ],
+      "construction_years": [
+        "1993–1995"
+      ],
+      "tilt_angle": [
+        8
       ]
     },
     "sc": [
@@ -64,6 +195,21 @@
         "授权实车照片",
         "Wikimedia Commons",
         "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG"
+      ],
+      [
+        "FS Class ETR 460 — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      [
+        "FS ETR.460 — Wikipedia (DE)",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/FS_ETR_460"
+      ],
+      [
+        "Elettrotreno FS ETR.460 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
       ]
     ],
     "specSources": {
@@ -72,22 +218,133 @@
       ],
       "seats": [
         "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "axle_arrangement": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "tractive_effort_start": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "braking_system": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "transmission": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "traction_motor": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "safety_system": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_460",
+        "https://en.wikipedia.org/wiki/ETR_460",
+        "https://de.wikipedia.org/wiki/FS_ETR_460",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/ETR_460"
+      ],
+      "facilities": [
+        "https://www.trenitalia.com/en/connections/frecce/frecciabianca.html"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "operating_mass_t": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "construction_years": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
+      ],
+      "tilt_angle": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.460"
       ]
     },
     "md": [
       [
         "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
         "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
-        "ETR 460 历史涂装实车照片",
+        "ETR 460.34，威尼斯 Santa Lucia",
         "Bahnfrend",
         "CC BY-SA 3.0",
-        "https://creativecommons.org/licenses/by-sa/3.0/",
-        "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia,_2008.JPG",
         "2008-09-26",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/91/FS_ETR460023_RomaTermini_121209.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/91/FS_ETR460023_RomaTermini_121209.jpg",
+        "ETR 460.023，罗马 Termini",
+        "NAC",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:FS_ETR460023_RomaTermini_121209.jpg",
+        "2009-12-12",
         "exterior"
       ]
     ],
-    "rel": []
+    "rel": [
+      "it-etr-450",
+      "it-etr-470",
+      "it-etr-480-485"
+    ]
   },
   "series": {
     "s": "it-etr-460",
@@ -96,7 +353,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "意大利九辆编组摆式动车组，运营商列出 477 个座位。",
-    "hi": "Fiat Ferroviaria 的第二代 Pendolino 摆式电力动车组。Trenitalia 的 Frecciabianca 车型资料列出九辆编组和 477 个座位；不同年代座席布局不应混用。",
+    "hi": "1991 年 FS 订购 10 列；1993–1995 建造；1994 年起罗马—米兰—威尼斯等线运营；2013 年起归入 Frecciabianca；2016 年 12 月倾摆系统停用。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ETR_460-34_at_Venezia_Santa_Lucia%2C_2008.JPG",
     "ms": [
@@ -113,6 +370,41 @@
         "n": "Fiat Ferroviaria",
         "a": "Fiat",
         "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      },
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
+      }
+    ],
+    "operators": [
+      {
+        "s": "ferrovie-dello-stato",
+        "n": "Ferrovie dello Stato"
       }
     ]
   }

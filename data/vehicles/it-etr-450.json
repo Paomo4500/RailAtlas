@@ -9,16 +9,16 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "retired",
-    "fm": "9 辆编组",
+    "fm": "9 辆固定编组（早期 6 / 8 辆）",
     "iy": 1988,
     "pf": null,
     "up": "2026-10-31",
     "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
-    "ov": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
-    "dv": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
-    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-    "fam": "Pendolino",
+    "ov": "基于 1970 年代 Pendolino 项目、ETR 401 原型发展而来；采用铝合金轻量化车体与主动倾摆系统，可在既有弯道线路以更高速度通过。 Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。 最高历史运营速度 250 km/h；2004 年倾摆停用后为 200 km/h。设计速度在不同二手资料中有 250/280 km/h 的差异，280 不应视为认证运营速度。",
+    "dv": "由 ETR 401 试验项目发展，1988 年进入商业运营。15 列车在不同阶段采用过六、八及九辆编组。后期停用倾摆并降低速度；2014 年末至 2015 年初退出日常服务，ETR 450.03 纳入 Fondazione FS 历史车辆。",
+    "ft": "主动倾摆（陀螺仪 + 液压执行），最大倾角 8°；采用直流斩波器（full chopper）连续调速；分布式动力；窄体低矮车身（车高约 3.3 m）。",
+    "rl": "是 ETR 460 / ETR 470 的直接前身；相较 ETR 460 仍使用直流牵引电动机（非三相异步）。",
+    "fam": "Fiat Ferroviaria Pendolino 系列（第一代量产主动倾摆动车组）",
     "ct": [
       [
         "IT",
@@ -31,11 +31,22 @@
         "Fiat Ferroviaria",
         "Fiat",
         "制造商"
+      ],
+      [
+        "ercole-marelli",
+        "Ercole Marelli",
+        "Ercole Marelli",
+        "电气设备"
       ]
     ],
     "op": [
       [
         "trenitalia"
+      ],
+      [
+        "ferrovie-dello-stato",
+        null,
+        "历史运营商"
       ]
     ],
     "al": [
@@ -50,6 +61,129 @@
       ],
       "formation": [
         "历史九辆编组；初期亦有六辆及八辆配置"
+      ],
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "动车 (1A)(A1)；拖车按实际编组区分"
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        "890（动轮）"
+      ],
+      "length_mm": [
+        "带驾驶室车厢 26,900；中间车厢 24,700（IT Wiki）；列车总长 234,000（9 辆编组，DE Wiki）/ 233.9 m（EN Wiki）"
+      ],
+      "width_mm": [
+        2750
+      ],
+      "height_mm": [
+        3297
+      ],
+      "mass_t": [
+        "435（9 辆编组，DE Wiki 信息框 \"Leermasse\"）"
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        12
+      ],
+      "speed_design": [
+        280
+      ],
+      "speed_test": [
+        null
+      ],
+      "power_total": [
+        "小时功率 5568（8 辆动力配置基准）；持续功率 5008"
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        "190–208"
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        null
+      ],
+      "transmission": [
+        "直—直（DC 斩波器）驱动直流牵引电动机；每动车 2 台，传动比 34/63"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "3,000 V 直流（3 kV DC）"
+      ],
+      "current_collection": [
+        "架空接触网 + 受电弓"
+      ],
+      "traction_motor": [
+        "直流牵引电动机，16 台（EN Wiki；IT Wiki：每动车 2 台，全列共 16 台）；具体型号未找到"
+      ],
+      "converter": [
+        "电子斩波器（frazionatore elettronico / full chopper），由 Ercole Marelli 提供"
+      ],
+      "control_system": [
+        null
+      ],
+      "safety_system": [
+        null
+      ],
+      "seats": [
+        "390（126 一等 + 264 二等，信息框基准；历史上曾为 172+218、132+258 等）"
+      ],
+      "seat_classes": [
+        "一等、二等"
+      ],
+      "interior": [
+        "初期仅一等；后引入二等；二等亦为 2+1 布局（IT Wiki）；含 RH 无障碍 / 餐车车厢"
+      ],
+      "accessibility": [
+        "含 RH 无障碍车厢（具体配置未详）"
+      ],
+      "facilities": [
+        "餐车（部分编组）"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "construction_years": [
+        "1985–1992（意大利资料）；清单另记 1987–1992"
+      ],
+      "bogie_wheelbase": [
+        2450
+      ],
+      "tilt_angle": [
+        8
       ]
     },
     "sc": [
@@ -67,6 +201,21 @@
         "授权实车照片",
         "Wikimedia Commons",
         "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg"
+      ],
+      [
+        "FS Class ETR 450 — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      [
+        "FS ETR 450 — Wikipedia (DE)",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/FS_ETR_450"
+      ],
+      [
+        "Elettrotreno FS ETR.450 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
       ]
     ],
     "specSources": {
@@ -78,22 +227,135 @@
       ],
       "formation": [
         "https://en.wikipedia.org/wiki/FS_Class_ETR_450"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "axle_arrangement": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+        "https://en.wikipedia.org/wiki/ETR_450",
+        "https://de.wikipedia.org/wiki/FS_ETR_450",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/FS_ETR_450"
+      ],
+      "height_mm": [
+        "https://de.wikipedia.org/wiki/FS_ETR_450"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+        "https://en.wikipedia.org/wiki/ETR_450",
+        "https://de.wikipedia.org/wiki/FS_ETR_450",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "axle_load_t": [
+        "https://de.wikipedia.org/wiki/FS_ETR_450"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/FS_ETR_450"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+        "https://en.wikipedia.org/wiki/ETR_450",
+        "https://de.wikipedia.org/wiki/FS_ETR_450",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "tractive_effort_start": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "transmission": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "traction_motor": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "converter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "seats": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "interior": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/ETR_450"
+      ],
+      "construction_years": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+        "https://en.wikipedia.org/wiki/ETR_450",
+        "https://de.wikipedia.org/wiki/FS_ETR_450",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "bogie_wheelbase": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
+      ],
+      "tilt_angle": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_450",
+        "https://en.wikipedia.org/wiki/ETR_450",
+        "https://de.wikipedia.org/wiki/FS_ETR_450",
+        "https://it.wikipedia.org/wiki/Elettrotreno_FS_ETR.450"
       ]
     },
     "md": [
       [
         "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
-        "ETR 450 历史涂装实车照片",
+        "ETR 450.06，历史涂装",
         "Marco M.",
         "CC BY 2.0",
-        "https://creativecommons.org/licenses/by/2.0/",
+        "https://creativecommons.org/licenses/by/2.0",
         "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
         "2009-12-09",
         "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/ETR.450_-_interno.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/ETR.450_-_interno.jpg",
+        "ETR 450 客室",
+        "Gianluca Detti",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:ETR.450_-_interno.jpg",
+        "",
+        "interior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pendolino_ETR_450_trenoOK.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pendolino_ETR_450_trenoOK.jpg",
+        "ETR 450，TrenoOK 涂装",
+        "Sandro Baldi",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Pendolino_ETR_450_trenoOK.jpg",
+        "2007-06-09",
+        "exterior"
       ]
     ],
-    "rel": []
+    "rel": [
+      "it-etr-460",
+      "it-etr-470",
+      "it-etr-480-485"
+    ]
   },
   "series": {
     "s": "it-etr-450",
@@ -102,7 +364,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "意大利早期量产摆式动车组，1988 年投运，现已退役。",
-    "hi": "Fiat Ferroviaria 研制的量产 Pendolino 摆式电力动车组，1988 年投入罗马至米兰服务。原采用主动倾摆系统，后期停用倾摆并降低速度，已退出日常运营。",
+    "hi": "由 ETR 401 试验项目发展，1988 年进入商业运营。15 列车在不同阶段采用过六、八及九辆编组。后期停用倾摆并降低速度；2014 年末至 2015 年初退出日常服务，ETR 450.03 纳入 Fondazione FS 历史车辆。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ETR450.06.jpg",
     "ms": [
@@ -119,6 +381,47 @@
         "n": "Fiat Ferroviaria",
         "a": "Fiat",
         "c": null
+      },
+      {
+        "s": "ercole-marelli",
+        "n": "Ercole Marelli",
+        "a": "Ercole Marelli",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "bogie_wheelbase",
+        "n": "转向架轴距",
+        "u": "mm",
+        "g": "basic",
+        "a": "emu",
+        "o": 180,
+        "t": "number"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
+      }
+    ],
+    "operators": [
+      {
+        "s": "ferrovie-dello-stato",
+        "n": "Ferrovie dello Stato"
       }
     ]
   }

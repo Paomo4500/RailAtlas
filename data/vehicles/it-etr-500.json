@@ -8,15 +8,15 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "in_service",
-    "fm": "两端动力车与中间客车",
+    "fm": "2 机车 + 11 客车（推挽式）",
     "iy": null,
     "pf": null,
     "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
-    "ov": "ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。",
-    "dv": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
-    "ft": "动力集中、两端推挽。",
-    "rl": "与 ETR 600 和 ETR 610 属于不同平台。",
-    "fam": "ETR",
+    "ov": "采用两端机车推挽、中间客车无动力的动力集中式布局；设计最高速度 300 km/h（二代部分资料称认证 360 km/h），商业运营最高 300 km/h。 ETR 500 是意大利非摆式高速列车，由 TREVI 联盟研制，现由 Trenitalia 运营。不同批次采用单电压、双电压或三电压供电。 TREVI 联盟成员包括 Ansaldo、Breda、Fiat Ferroviaria、Tecnomasio 和 Firema；后期由 AnsaldoBreda 制造。量产开始服务年份在清单与其他资料中有 1992/1993 差异，年份字段暂保留未知。",
+    "dv": "1983–1985 年设计，1988–2007 年制造；原型车 ETR 500-X（1988，\"Remo\"）、ETR 500-Y（1990，\"Romolo\"）；1992 年投入服务；2000 年起推出双电压 / 三电压型；2008 年起统一品牌 Frecciarossa；2018–2023 年部分改装为 Mercitalia Fast 高速货运。",
+    "ft": "初代为 3 kV 直流单电压；后期为双电压（3 kV DC + 25 kV 50 Hz AC），三电压型再增加 1.5 kV DC（ETR 500 F）；具备 ETCS / ERTMS 等列控。 动力集中、两端推挽。 Trenitalia 当前 Frecciarossa 配置含 11 节客车、574 个座位，提供 Executive、Business、Premium、Standard 四档服务；这些数字不泛指所有历史编组。",
+    "rl": "ETR 1000 是其技术后继者（动力分散、多电流制、设计 400 km/h）；ETR 600 / 610 虽同挂 Frecciarossa 品牌，但技术平台与最高速度不同，并非其子类。",
+    "fam": "FS / Trenitalia 高速电动车组（动力集中式推挽列车）",
     "sr": "it-etr-500",
     "ct": [
       [
@@ -35,6 +35,16 @@
     "op": [
       [
         "trenitalia"
+      ],
+      [
+        "mercitalia",
+        2018,
+        "历史 Mercitalia Fast，2018–2023；并非当前客运服务"
+      ],
+      [
+        "rfi",
+        null,
+        "诊断/测试车辆"
       ]
     ],
     "al": [],
@@ -47,6 +57,120 @@
       ],
       "current_collection": [
         "受电弓"
+      ],
+      "speed_operating": [
+        300
+      ],
+      "formation": [
+        "2 机车 + 11 客车（推挽式）"
+      ],
+      "cars": [
+        13
+      ],
+      "axle_arrangement": [
+        "机车 Bo′Bo′（4 轴动力）；客车 2′2′（拖车）"
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        "机车 1,040"
+      ],
+      "length_mm": [
+        "机车 20,565；客车 26,100；整列 327,600"
+      ],
+      "width_mm": [
+        "机车 3,000；客车 2,845"
+      ],
+      "height_mm": [
+        "机车 4,000；客车 3,800"
+      ],
+      "mass_t": [
+        null
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        null
+      ],
+      "speed_design": [
+        300
+      ],
+      "speed_test": [
+        "362（2009 年诊断车 ETR.500 Y1）；原型车 317 / 321（1989 年）"
+      ],
+      "power_total": [
+        8800
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        "2 × 170 = 340（整列，原文称 \"Sforzo all'avviamento 2×170 kN\"）"
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        null
+      ],
+      "transmission": [
+        null
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "traction_motor": [
+        null
+      ],
+      "converter": [
+        null
+      ],
+      "control_system": [
+        "RS4、SCMT；二代 ETCS（ERTMS）；ETR 500 F 增加 KVB、TVM 430"
+      ],
+      "safety_system": [
+        "SCMT、ETCS、ERTMS"
+      ],
+      "seats": [
+        "574（现行 4 级服务布局，Trenitalia 官网）；早期布局为 187（一等）+ 469（二等）= 656 人"
+      ],
+      "seat_classes": [
+        "Executive / Business / Premium / Standard（现行 4 级）；早期为一等、二等"
+      ],
+      "interior": [
+        "1 号车 Executive；2–4 号车 Business；5 号车 Business + Bistrò；6 号车 Premium；7–11 号车 Standard（来源：Trenitalia 官网）"
+      ],
+      "accessibility": [
+        null
+      ],
+      "facilities": [
+        "FRECCIAbistrò 餐吧车（来源：Trenitalia 官网）；Wi-Fi / 娱乐等未找到明确来源故标注未找到"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        "机车 4 轴；客车 4 轴"
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
       ]
     },
     "sc": [
@@ -54,6 +178,21 @@
         "FS Class ETR 500",
         "Wikipedia",
         "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      [
+        "La flotta Frecciarossa — ETR 500",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      [
+        "Elettrotreno ETR 500 — Wikipedia (Italian)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_ETR_500"
+      ],
+      [
+        "Frecciarossa ETR 500（官方介绍页）",
+        "Trenitalia",
+        "https://www.trenitalia.com/fr/frecce/frecciarossa-etr500.html"
       ]
     ],
     "specSources": {
@@ -65,22 +204,117 @@
       ],
       "current_collection": [
         "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "speed_operating": [
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "axle_arrangement": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "wheel_diameter": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "speed_test": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "tractive_effort_start": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "control_system": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "safety_system": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/ETR_500"
+      ],
+      "axle_count": [
+        "https://en.wikipedia.org/wiki/ETR_500"
       ]
     },
     "md": [
       [
         "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
-        "ETR 500 Frecciarossa",
+        "ETR 500 Frecciarossa，历史红色涂装",
         "Sky",
         "CC BY-SA 4.0",
-        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://creativecommons.org/licenses/by-sa/4.0",
         "https://commons.wikimedia.org/wiki/File:ETR_500_Frecciarossa.jpg",
         "2008-12",
         "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d7/ETR.500_Frecciarossa_nuova_livrea.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d7/ETR.500_Frecciarossa_nuova_livrea.jpg",
+        "ETR 500.40，新涂装，米兰 Rogoredo",
+        "Gisorr650",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:ETR.500_Frecciarossa_nuova_livrea.jpg",
+        "",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/61/Frecciarossa_%28ETR_500%29_train_at_Milano_Centrale_%28Milano%2C_Italy%29_%287706246780%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/61/Frecciarossa_%28ETR_500%29_train_at_Milano_Centrale_%28Milano%2C_Italy%29_%287706246780%29.jpg",
+        "ETR 500，米兰 Centrale，2007 年历史涂装",
+        "photobeppus",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Frecciarossa_(ETR_500)_train_at_Milano_Centrale_(Milano,_Italy)_(7706246780).jpg",
+        "2007-09-08",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9b/ETR_500_frecciarossa_interior_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9b/ETR_500_frecciarossa_interior_01.jpg",
+        "ETR 500 客室行李架",
+        "Hide1228",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:ETR_500_frecciarossa_interior_01.jpg",
+        "2017-02-03",
+        "interior"
       ]
     ],
-    "rel": []
+    "rel": [
+      "it-etr-1000",
+      "it-etr-600",
+      "it-etr-610"
+    ],
+    "up": "2026-10-31"
   },
   "series": {
     "s": "it-etr-500",
@@ -89,7 +323,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "意大利动力集中式高速列车，由两端动力车牵引客车。",
-    "hi": "用于意大利高速铁路；部分车辆曾用于 Mercitalia Fast 货运服务。",
+    "hi": "1983–1985 年设计，1988–2007 年制造；原型车 ETR 500-X（1988，\"Remo\"）、ETR 500-Y（1990，\"Romolo\"）；1992 年投入服务；2000 年起推出双电压 / 三电压型；2008 年起统一品牌 Frecciarossa；2018–2023 年部分改装为 Mercitalia Fast 高速货运。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETR_500_Frecciarossa.jpg",
     "ms": [
@@ -112,6 +346,14 @@
       {
         "s": "trenitalia",
         "n": "Trenitalia"
+      },
+      {
+        "s": "mercitalia",
+        "n": "Mercitalia"
+      },
+      {
+        "s": "rfi",
+        "n": "Rete Ferroviaria Italiana"
       }
     ]
   }

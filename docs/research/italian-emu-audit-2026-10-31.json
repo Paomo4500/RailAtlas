@@ -1,0 +1,2605 @@
+{
+  "input": "italian-emu-input-2026-10-31.md",
+  "date": "2026-10-31",
+  "scope": "8 existing ETR records; document-supported enrichment with primary-source corrections; unknowns remain null",
+  "summaries": [
+    {
+      "id": "it-etr-500",
+      "beforeParameters": 4,
+      "afterParameters": 22,
+      "addedParameters": [
+        "formation",
+        "cars",
+        "axle_arrangement",
+        "wheel_diameter",
+        "length_mm",
+        "width_mm",
+        "height_mm",
+        "speed_design",
+        "speed_test",
+        "power_total",
+        "tractive_effort_start",
+        "control_system",
+        "safety_system",
+        "seats",
+        "seat_classes",
+        "interior",
+        "facilities",
+        "axle_count"
+      ],
+      "remainingUnknown": [
+        "bogie",
+        "mass_t",
+        "loaded_mass_t",
+        "axle_load_t",
+        "power_unit",
+        "tractive_effort_cont",
+        "acceleration",
+        "braking_system",
+        "transmission",
+        "diesel_engine",
+        "train_supply",
+        "traction_motor",
+        "converter",
+        "accessibility",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 4
+    },
+    {
+      "id": "it-etr-1000",
+      "beforeParameters": 9,
+      "afterParameters": 29,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "axle_arrangement",
+        "wheel_diameter",
+        "length_mm",
+        "width_mm",
+        "height_mm",
+        "mass_t",
+        "axle_load_t",
+        "speed_test",
+        "power_total",
+        "acceleration",
+        "braking_system",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "converter",
+        "safety_system",
+        "interior",
+        "bogie_wheelbase"
+      ],
+      "remainingUnknown": [
+        "bogie",
+        "loaded_mass_t",
+        "power_unit",
+        "tractive_effort_start",
+        "tractive_effort_cont",
+        "diesel_engine",
+        "train_supply",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 6
+    },
+    {
+      "id": "it-etr-450",
+      "beforeParameters": 3,
+      "afterParameters": 27,
+      "addedParameters": [
+        "gauge",
+        "axle_arrangement",
+        "wheel_diameter",
+        "length_mm",
+        "width_mm",
+        "height_mm",
+        "mass_t",
+        "axle_load_t",
+        "speed_design",
+        "power_total",
+        "tractive_effort_start",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "converter",
+        "seats",
+        "seat_classes",
+        "interior",
+        "accessibility",
+        "facilities",
+        "construction_years",
+        "bogie_wheelbase",
+        "tilt_angle"
+      ],
+      "remainingUnknown": [
+        "bogie",
+        "loaded_mass_t",
+        "speed_test",
+        "power_unit",
+        "tractive_effort_cont",
+        "acceleration",
+        "braking_system",
+        "diesel_engine",
+        "train_supply",
+        "control_system",
+        "safety_system",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 3
+    },
+    {
+      "id": "it-etr-460",
+      "beforeParameters": 2,
+      "afterParameters": 27,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "axle_arrangement",
+        "wheel_diameter",
+        "length_mm",
+        "mass_t",
+        "axle_load_t",
+        "speed_design",
+        "speed_operating",
+        "power_total",
+        "tractive_effort_start",
+        "braking_system",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "converter",
+        "safety_system",
+        "seat_classes",
+        "interior",
+        "accessibility",
+        "facilities",
+        "operating_mass_t",
+        "construction_years",
+        "tilt_angle"
+      ],
+      "remainingUnknown": [
+        "bogie",
+        "width_mm",
+        "height_mm",
+        "loaded_mass_t",
+        "speed_test",
+        "power_unit",
+        "tractive_effort_cont",
+        "acceleration",
+        "diesel_engine",
+        "train_supply",
+        "control_system",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 2
+    },
+    {
+      "id": "it-etr-470",
+      "beforeParameters": 1,
+      "afterParameters": 24,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "wheel_diameter",
+        "length_mm",
+        "mass_t",
+        "axle_load_t",
+        "speed_design",
+        "speed_operating",
+        "power_total",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "converter",
+        "seats",
+        "seat_classes",
+        "interior",
+        "accessibility",
+        "facilities",
+        "operating_mass_t",
+        "construction_years",
+        "bogie_wheelbase",
+        "tilt_angle"
+      ],
+      "remainingUnknown": [
+        "axle_arrangement",
+        "bogie",
+        "width_mm",
+        "height_mm",
+        "loaded_mass_t",
+        "speed_test",
+        "power_unit",
+        "tractive_effort_start",
+        "tractive_effort_cont",
+        "acceleration",
+        "braking_system",
+        "diesel_engine",
+        "train_supply",
+        "control_system",
+        "safety_system",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 3
+    },
+    {
+      "id": "it-etr-480-485",
+      "beforeParameters": 3,
+      "afterParameters": 21,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "wheel_diameter",
+        "length_mm",
+        "mass_t",
+        "axle_load_t",
+        "speed_design",
+        "power_total",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "seat_classes",
+        "interior",
+        "accessibility",
+        "facilities",
+        "construction_years",
+        "tilt_angle"
+      ],
+      "remainingUnknown": [
+        "axle_arrangement",
+        "bogie",
+        "width_mm",
+        "height_mm",
+        "loaded_mass_t",
+        "speed_test",
+        "power_unit",
+        "tractive_effort_start",
+        "tractive_effort_cont",
+        "acceleration",
+        "braking_system",
+        "diesel_engine",
+        "train_supply",
+        "converter",
+        "control_system",
+        "safety_system",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 3
+    },
+    {
+      "id": "it-etr-600",
+      "beforeParameters": 5,
+      "afterParameters": 26,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "axle_arrangement",
+        "wheel_diameter",
+        "width_mm",
+        "height_mm",
+        "speed_design",
+        "speed_test",
+        "power_total",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "interior",
+        "accessibility",
+        "facilities",
+        "operating_mass_t",
+        "bogie_wheelbase",
+        "construction_years",
+        "tilt_angle",
+        "traction_motor_power"
+      ],
+      "remainingUnknown": [
+        "bogie",
+        "mass_t",
+        "loaded_mass_t",
+        "axle_load_t",
+        "power_unit",
+        "tractive_effort_start",
+        "tractive_effort_cont",
+        "acceleration",
+        "braking_system",
+        "diesel_engine",
+        "train_supply",
+        "converter",
+        "control_system",
+        "safety_system",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 3
+    },
+    {
+      "id": "it-etr-610",
+      "beforeParameters": 8,
+      "afterParameters": 26,
+      "addedParameters": [
+        "gauge",
+        "formation",
+        "wheel_diameter",
+        "length_mm",
+        "width_mm",
+        "height_mm",
+        "speed_design",
+        "power_total",
+        "transmission",
+        "power_supply",
+        "current_collection",
+        "traction_motor",
+        "safety_system",
+        "interior",
+        "operating_mass_t",
+        "bogie_wheelbase",
+        "construction_years",
+        "tilt_angle"
+      ],
+      "remainingUnknown": [
+        "axle_arrangement",
+        "bogie",
+        "mass_t",
+        "loaded_mass_t",
+        "axle_load_t",
+        "speed_test",
+        "power_unit",
+        "tractive_effort_start",
+        "tractive_effort_cont",
+        "acceleration",
+        "diesel_engine",
+        "train_supply",
+        "converter",
+        "payload_t",
+        "tare_t",
+        "volume_m3",
+        "axle_count",
+        "cargo_types",
+        "loading_mode"
+      ],
+      "photosBefore": 1,
+      "photosAfter": 3
+    }
+  ],
+  "documentFieldReview": [
+    {
+      "model": "it-etr-500",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "formation",
+      "document": "2 机车 + 11 客车（推挽式）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "cars",
+      "document": "13（2 台动力机车 + 11 节拖车客车）；注：Trenitalia 官网以「11 节客车」描述编组",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "axle_arrangement",
+      "document": "机车 Bo′Bo′（4 轴动力）；客车 2′2′（拖车）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "bogie",
+      "document": "未找到（资料仅给出机车转向架轴距 3,000 mm、车轮直径 1,040 mm，未列具体型号）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "wheel_diameter",
+      "document": "机车 1,040",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "length_mm",
+      "document": "机车 20,565；客车 26,100；整列 327,600",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "width_mm",
+      "document": "机车 3,000；客车 2,845",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "height_mm",
+      "document": "机车 4,000；客车 3,800",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "mass_t",
+      "document": "598（整列；原文未区分空重 / 满载）",
+      "action": "598 t 未区分质量口径，暂不填入整备质量"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "loaded_mass_t",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "axle_load_t",
+      "document": "机车约 17（由机车粘着质量 68 t ÷ 4 轴推算；原文未直接给出轴重）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "speed_design",
+      "document": "300（一代认证）；二代资料称 360",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "speed_operating",
+      "document": "300",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "speed_test",
+      "document": "362（2009 年诊断车 ETR.500 Y1）；原型车 317 / 321（1989 年）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "power_total",
+      "document": "8,800",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "power_unit",
+      "document": "未找到（整列 8,800 kW 由 2 台 E.404 机车提供，单台机车的精确功率原文未直接给出）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "tractive_effort_start",
+      "document": "2 × 170 = 340（整列，原文称 \"Sforzo all'avviamento 2×170 kN\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "braking_system",
+      "document": "未找到（原文未列具体制动方式，仅列信号 / 安全系统 RS4、SCMT、ETCS）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "transmission",
+      "document": "未找到（资料未明确说明牵引传动方式，实际为交流传动但本清单不编造）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力动车组）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "power_supply",
+      "document": "3 kV DC（单电压 ETR.500）；+ 25 kV 50 Hz AC（双电压型）；+ 1.5 kV DC（三电压型 ETR 500 F）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "current_collection",
+      "document": "受电弓（架空接触网）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "traction_motor",
+      "document": "未找到（仅知整列功率 8,800 kW）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "converter",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "control_system",
+      "document": "RS4、SCMT；二代 ETCS（ERTMS）；ETR 500 F 增加 KVB、TVM 430",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "safety_system",
+      "document": "SCMT、ETCS、ERTMS",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "seats",
+      "document": "574（现行 4 级服务布局，Trenitalia 官网）；早期布局为 187（一等）+ 469（二等）= 656 人",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "seat_classes",
+      "document": "Executive / Business / Premium / Standard（现行 4 级）；早期为一等、二等",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "interior",
+      "document": "1 号车 Executive；2–4 号车 Business；5 号车 Business + Bistrò；6 号车 Premium；7–11 号车 Standard（来源：Trenitalia 官网）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "accessibility",
+      "document": "未找到（原文未明确说明）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "facilities",
+      "document": "FRECCIAbistrò 餐吧车（来源：Trenitalia 官网）；Wi-Fi / 娱乐等未找到明确来源故标注未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "payload_t",
+      "document": "不适用（客运列车）；货运改装型 Mercitalia Fast（2018–2023）参数未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "tare_t",
+      "document": "参见整备质量 598 t",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "volume_m3",
+      "document": "未找到（客运型不适用）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "axle_count",
+      "document": "机车 4 轴；客车 4 轴",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "cargo_types",
+      "document": "不适用（客运）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-500",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "formation",
+      "document": "4M4T",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "cars",
+      "document": "8",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "axle_arrangement",
+      "document": "UIC 分类 B′o B′o + 2′2′ + B′o B′o + 2′2′ + 2′2′ + B′o B′o + 2′2′ + B′o B′o",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "bogie",
+      "document": "未找到（资料仅说明转向架由 Bombardier 提供，未列具体型号）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "wheel_diameter",
+      "document": "920",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "length_mm",
+      "document": "202,000（整列）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "width_mm",
+      "document": "2,924",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "height_mm",
+      "document": "4,080",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "mass_t",
+      "document": "500",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "loaded_mass_t",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "axle_load_t",
+      "document": "17",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "speed_design",
+      "document": "400（商业设计速度 360）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "speed_operating",
+      "document": "300",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "speed_test",
+      "document": "393.8（2016-02-26 都灵–米兰线，意大利铁路速度纪录）；389（2015-11-26 测试）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "power_total",
+      "document": "9,800–10,000",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "power_unit",
+      "document": "未找到（由 16 台电机合计 9,800–10,000 kW 推算单台约 612–625 kW，原文未直接给出单节 / 单台值）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "tractive_effort_start",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "acceleration",
+      "document": "0.7",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "braking_system",
+      "document": "再生制动 + 动力（电阻）制动 + 电空制动",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "transmission",
+      "document": "水冷 IGBT-VVVF 逆变器 + 三相交流异步电机（牵引系统）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力动车组）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "power_supply",
+      "document": "25 kV 50 Hz AC；15 kV 16⅔ Hz AC（未激活）；3,000 V DC；1,500 V DC（多电流制）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "current_collection",
+      "document": "受电弓（架空接触网）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "traction_motor",
+      "document": "16 × 三相交流异步感应电机（具体型号未找到）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "converter",
+      "document": "水冷 IGBT-VVVF（具体型号未找到）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "control_system",
+      "document": "ERTMS / ETCS / SCMT（意大利）；跨境兼容 ASFA、LZB、TVM 430",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "safety_system",
+      "document": "SCMT、ETCS、ERTMS",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "seats",
+      "document": "457（含 2 个轮椅位）；部分来源约 460（来源冲突，见附录 A）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "seat_classes",
+      "document": "Executive / Business / Premium / Standard",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "interior",
+      "document": "1 节 Executive（10 座）、1 节 Business（69 座）、1 节 Business + Bistrò、1 节 Premium（76 座）、4 节 Standard（300 座）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "accessibility",
+      "document": "2 个轮椅位（来源：Wikipedia Frecciarossa 1000）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "facilities",
+      "document": "会议室、Bistrò 餐吧区、免费车载娱乐平台、Wi-Fi",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "payload_t",
+      "document": "不适用（客运列车）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "tare_t",
+      "document": "参见整备质量 500 t",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "axle_count",
+      "document": "8 辆编组，每辆 4 轴，共 32 轴（按 UIC 轴式推算）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-1000",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "formation",
+      "document": "9 辆固定编组（早期 6 / 8 辆）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "cars",
+      "document": "9（早期 6 / 8）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "axle_arrangement",
+      "document": "(1A)(A1)（每辆车）— 来源：IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "bogie",
+      "document": "未找到（仅知转向架轴距 2,450 mm — IT Wiki）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "wheel_diameter",
+      "document": "890（动轮）— IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "length_mm",
+      "document": "带驾驶室车厢 26,900；中间车厢 24,700（IT Wiki）；列车总长 234,000（9 辆编组，DE Wiki）/ 233.9 m（EN Wiki）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "width_mm",
+      "document": "2,750 — DE Wiki（FS ETR 450 信息框）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "height_mm",
+      "document": "3,297 — DE Wiki（FS ETR 450 信息框）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "mass_t",
+      "document": "435（9 辆编组，DE Wiki 信息框 \"Leermasse\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "loaded_mass_t",
+      "document": "未找到（DE Wiki 仅列空重 435 t）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "axle_load_t",
+      "document": "12 — DE Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "speed_design",
+      "document": "280（EN Wiki；DE Wiki 正文亦述平坦线路可达 280）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "speed_operating",
+      "document": "250（1988–2004）；2004 年倾摆停用后降至 200",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "speed_test",
+      "document": "未找到（无明确公开记录）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "power_total",
+      "document": "1 小时 5,568（8 辆基准，EN / DE Wiki）；持续 5,008（EN / DE Wiki，8 辆基准）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "power_unit",
+      "document": "未找到直接数据；16 台牵引电机合计 5,568 kW ⇒ 约 348 kW / 台（按总功率推算，非权威值）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "tractive_effort_start",
+      "document": "190–208 — EN Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "braking_system",
+      "document": "未找到（仅知采用电子斩波器 full chopper 作连续调速；具体机械 / 电制动型式未见于权威来源）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "transmission",
+      "document": "直—直（DC 斩波器）驱动直流牵引电动机；每动车 2 台，传动比 34/63 — IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力动车组）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "power_supply",
+      "document": "3,000 V 直流（3 kV DC）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "current_collection",
+      "document": "架空接触网 + 受电弓",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "traction_motor",
+      "document": "直流牵引电动机，16 台（EN Wiki；IT Wiki：每动车 2 台，全列共 16 台）；具体型号未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "converter",
+      "document": "电子斩波器（frazionatore elettronico / full chopper），由 Ercole Marelli 提供 — IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "control_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "safety_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "seats",
+      "document": "390（126 一等 + 264 二等，信息框基准；历史上曾为 172+218、132+258 等）— EN / IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "seat_classes",
+      "document": "一等、二等",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "interior",
+      "document": "初期仅一等；后引入二等；二等亦为 2+1 布局（IT Wiki）；含 RH 无障碍 / 餐车车厢",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "accessibility",
+      "document": "含 RH 无障碍车厢（具体配置未详）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "facilities",
+      "document": "餐车（部分编组）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-450",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "formation",
+      "document": "9 辆固定编组",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "cars",
+      "document": "9",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "axle_arrangement",
+      "document": "动车 (1A)(A1)；拖车 2'2'（IT Wiki；DE Wiki 全列串列：(1A)'(A1)'+(1A)'(A1)'+2'2'+2'2'+(1A)'(A1)'+(1A)'(A1)'+2'2'+(1A)'(A1)'+(1A)'(A1)'）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "bogie",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "wheel_diameter",
+      "document": "未找到（同平台 ETR 470 为 890 mm，但 ETR 460 权威来源未列，故不录）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "length_mm",
+      "document": "列车总长 236,600（DE Wiki）/ 236 m（EN Wiki）；单节长度未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "width_mm",
+      "document": "未找到（EN / DE / IT 信息框均未列；部分二手资料称约 2,830 mm，但无可靠出处，故不录）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "height_mm",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "mass_t",
+      "document": "406.5（DE Wiki \"Leermasse\"）【来源冲突：EN Wiki 列为 440 t】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "loaded_mass_t",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "axle_load_t",
+      "document": "13.5（EN Wiki）【注：WikiMili 称约 14.5 t / 轴，存冲突】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "speed_design",
+      "document": "250",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "speed_operating",
+      "document": "250（设计 / 原运营）；2016 年 12 月倾摆停用后限 220",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "speed_test",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "power_total",
+      "document": "1 小时 6,000（12×500，DE Wiki）；持续 5,880（12×490，DE Wiki；EN Wiki 亦 5,880）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "power_unit",
+      "document": "牵引电机 12 台，单台约 500 kW（1h）/ 490 kW（持续）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "tractive_effort_start",
+      "document": "208（IT Wiki）【来源冲突：DE Wiki 列 260 kN】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "braking_system",
+      "document": "电力制动为电阻制动（reostatico，可回馈模式）；机械制动为盘形制动（dischi），由 Wabcontrol 电空装置控制 — IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "transmission",
+      "document": "三相异步牵引电动机，GTO-VVVF 逆变器 — IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "power_supply",
+      "document": "3,000 V 直流（单电压，仅意大利网）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "current_collection",
+      "document": "架空接触网 + 受电弓",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "traction_motor",
+      "document": "12 台三相异步电动机（IT Wiki）；型号未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "converter",
+      "document": "GTO 技术 VVVF 逆变器（每牵引单元 1 台）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "control_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "safety_system",
+      "document": "超过 220 km/h 时启用 \"Apparato Controllo Instabilità Carrelli\"（车体 / 转向架失稳监控）— IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "seats",
+      "document": "480（137 一等 + 341 二等 + 2 无障碍，EN Wiki）【来源冲突：DE Wiki 信息框列 134（一）+ 322（二）】",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "seat_classes",
+      "document": "一等、二等",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "interior",
+      "document": "9 辆编排 BAC1(49)–BB1(52)–RH1(36)+2H–RB(餐 / 吧)–BA2(68)–BB2(69)–RA2(69)–BB2(69)–BAC2(66)（DE Wiki 手册）；二等 2+2 布局",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "accessibility",
+      "document": "2 个无障碍座位",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "facilities",
+      "document": "餐车 / 吧台（RB）；特殊拥挤情况下可额外载 140 名站立乘客（餐车除外）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-460",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "formation",
+      "document": "9 辆固定编组（3 独立牵引单元）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "cars",
+      "document": "9（原型 3）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "axle_arrangement",
+      "document": "未找到（DE / IT 信息框未列明确代号；同平台 ETR 460 为动车 (1A)(A1) / 拖车 2'2'，此处不录）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "bogie",
+      "document": "未找到（仅知转向架轴距 2,700 mm — IT Wiki）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "wheel_diameter",
+      "document": "890（动轮）— IT Wiki",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "length_mm",
+      "document": "头车 27,650；中间车 26,900（IT Wiki）；列车总长 236,600（DE Wiki）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "width_mm",
+      "document": "未找到（EN / DE / IT 均未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "height_mm",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "mass_t",
+      "document": "451（DE Wiki \"Leermasse\"）【来源冲突：IT Wiki 列 Massa in servizio 468 t】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "loaded_mass_t",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "axle_load_t",
+      "document": "13.5（DE Wiki：\"Achslast auf 13,5 Tonnen begrenzt\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "speed_design",
+      "document": "250",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "speed_operating",
+      "document": "250【注：DE Wiki 信息框列 200 km/h，应指希腊运营现状限速】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "speed_test",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "power_total",
+      "document": "1 小时 6,600（EN / IT Wiki）【来源冲突：DE Wiki 列 6,000（12×500）】；持续 5,880（EN / IT / DE 一致）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "power_unit",
+      "document": "12 台电机；每独立单元 1 台 2 MW 逆变器（全列 3 台，IT Wiki）；单台约 500 kW（1h）/ 490 kW（持续）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "tractive_effort_start",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "braking_system",
+      "document": "未找到（权威来源未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "transmission",
+      "document": "三相异步牵引电动机，GTO 逆变器（3 台，每台 2 MW）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "power_supply",
+      "document": "3,000 V 直流 + 15 kV 16.7 Hz 交流（原始跨国制式）；希腊改装增加 25 kV 50 Hz 交流",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "current_collection",
+      "document": "架空接触网 + 受电弓（原设计 4 个受电弓）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "traction_motor",
+      "document": "12 台三相异步电动机（3 单元 × 4）；型号未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "converter",
+      "document": "GTO 逆变器，每独立单元 1 台 2 MW（全列 3 台）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "control_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "safety_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "seats",
+      "document": "475（151 一等 + 322 二等 + 2 无障碍，EN / IT Wiki）【来源冲突：DE Wiki 列 151+322=473】",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "seat_classes",
+      "document": "一等、二等",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "interior",
+      "document": "9 辆：3 一等 + 1 餐车 + 5 二等（EN Wiki）；首列车厢编号 BAC001, BB201, RA501, RB401, BB251, BAH101, RA301, BB252, BAC051",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "accessibility",
+      "document": "2 个无障碍座位",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "facilities",
+      "document": "餐车（restaurant coach，约 29 座 — IT Wiki）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-470",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "formation",
+      "document": "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "cars",
+      "document": "9",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "axle_arrangement",
+      "document": "未找到（动力分散式，动车采用 (1A)(A1) 式，参考同平台 ETR 600）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "bogie",
+      "document": "未找到（Fiat Ferroviaria 主动摆式转向架，具体型号未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "wheel_diameter",
+      "document": "890（动轮；来源：it.wikipedia \"Diametro ruote motrici\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "length_mm",
+      "document": "列车总长 236,600（236.6 m，en.wikipedia）；单节长度 未找到",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "width_mm",
+      "document": "未找到（同代 Pendolino 车宽约 2830 mm，未找到 ETR 480 专属来源）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "height_mm",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "mass_t",
+      "document": "409（en.wikipedia，ETR 480）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "loaded_mass_t",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "axle_load_t",
+      "document": "最大 13.5（en.wikipedia \"max axle load\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "speed_design",
+      "document": "250",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "speed_operating",
+      "document": "250",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "speed_test",
+      "document": "未找到（ETR 480 未见公开试验速度记录）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "power_total",
+      "document": "6,000,000 W（6 MW，en.wikipedia）/ 5,880 kW 小时功率 (UIC)（it.wikipedia \"Potenza oraria 5880 kW\"）—— 注：两来源数值不同，分别列出",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "power_unit",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "tractive_effort_start",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "braking_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "transmission",
+      "document": "交—直—交（VVVF 逆变器 + 三相异步电机，具体型号未列）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "diesel_engine",
+      "document": "不适用（纯电力动车组）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "power_supply",
+      "document": "ETR 480 原 3 kV 直流；ETR 485 为 3 kV 直流 + 25 kV 50 Hz 交流（多电流制）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "current_collection",
+      "document": "受电弓（Pantograph）；ETR 485 加装辅助受电弓以兼容 25 kV",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "traction_motor",
+      "document": "三相异步电机（asincrono trifase，it.wikipedia）；数量未找到（由 3 组 UDT 驱动，每组含若干电机）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "converter",
+      "document": "未找到（IGBT / VVVF，具体型号未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "control_system",
+      "document": "未找到（意大利采用 SCMT / SSC / ERTMS，具体未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "safety_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "seats",
+      "document": "ETR 480：480（139 一等 + 341 二等）；ETR 485：489（146 一等 + 343 二等）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "seat_classes",
+      "document": "一等、二等；含 2 个轮椅位；23 个餐车座位",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "interior",
+      "document": "9 辆编组 = 3 一等 + 1 酒吧餐车 + 5 二等（两类配置相同）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "accessibility",
+      "document": "2 个轮椅位",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "facilities",
+      "document": "酒吧 / 餐车（bar-restaurant）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-480-485",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "gauge",
+      "document": "1,435（标准轨）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "formation",
+      "document": "7 辆编组（4 动 3 拖）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "cars",
+      "document": "7",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "axle_arrangement",
+      "document": "(1A)(A1)+(1A)(A1)+2′2′+2′2′+2′2′+(1A)(A1)+(1A)(A1)（it.wikipedia \"Rodiggio\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "bogie",
+      "document": "未找到（主动摆式转向架，具体型号未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "wheel_diameter",
+      "document": "890（it.wikipedia \"Diametro ruote motrici\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "length_mm",
+      "document": "列车总长 187,400（187.4 m）；单节车体长 26,200（26.2 m）；车厢总长 28,200（28.2 m）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "width_mm",
+      "document": "2,830（2.83 m）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "height_mm",
+      "document": "4,100（4.10 m）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "mass_t",
+      "document": "400（it.wikipedia \"Massa in servizio\"）；另平台空重 387 t、满载 421 t（en.wikipedia New Pendolino）",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "loaded_mass_t",
+      "document": "421（满载，含乘客，en.wikipedia New Pendolino）",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "axle_load_t",
+      "document": "最大 16.5（含乘客，en.wikipedia / it.wikipedia）",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "speed_design",
+      "document": "280（it.wikipedia \"Velocità massima omologata 280\"，但商业限速 250）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "speed_operating",
+      "document": "250",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "speed_test",
+      "document": "280（试验中达到，en.wikipedia \"280 km/h reached during test drives\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "power_total",
+      "document": "持续功率 5,664（it.wikipedia \"Potenza continuativa 5664 kW\"，每电机 708 kW）；总装机功率 5,500（en.wikipedia New Pendolino）。注：两来源口径不同（持续 vs 总装机），分别列出",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "power_unit",
+      "document": "708（每电机，it.wikipedia，6 FJA 3257 A 电机）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "tractive_effort_start",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "braking_system",
+      "document": "未找到（具体制动设备型号未列；通常为再生制动 + 盘形制动）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "transmission",
+      "document": "交—直—交（VVVF 逆变器 + 三相异步牵引电机）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "diesel_engine",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "power_supply",
+      "document": "3 kV 直流 及 25 kV 50 Hz 交流（双电流制，politensione e policorrente）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "current_collection",
+      "document": "受电弓（Pantograph）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "traction_motor",
+      "document": "asincrono trifase 6 FJA 3257 A（三相异步电机，it.wikipedia）；电机数量未明确列出（约 8 台）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "converter",
+      "document": "未找到（Sesto San Giovanni 制造，具体型号未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "control_system",
+      "document": "未找到（意大利 SCMT / ERTMS，具体未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "safety_system",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "seats",
+      "document": "432（it.wikipedia：126 Business 含 2 轮椅 + 306 Premium / Standard）；另有 en / Commons 记 430 + 2。注：数值来源略有差异",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "seat_classes",
+      "document": "Business（商务）、Premium、Standard（品牌化席别，对应一 / 二等）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "interior",
+      "document": "7 辆编组，第 3 节设酒吧 / 自助（bar / self service）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "accessibility",
+      "document": "2 个轮椅位（Business 区）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "facilities",
+      "document": "餐吧车、品牌化座席等级",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-600",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "gauge",
+      "document": "1,435（标准轨；Commons / Wikidata 确认）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "formation",
+      "document": "7 辆编组（4 动 3 拖）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "cars",
+      "document": "7",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "axle_arrangement",
+      "document": "未找到（同平台参考 ETR 600 轴式，未列 ETR 610 专属）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "bogie",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "wheel_diameter",
+      "document": "890（it.wikipedia Cisalpino \"Diametro ruote motrici 890 mm\"）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "length_mm",
+      "document": "列车总长 187,400（187.4 m）；单节车体 26,200（26.2 m）；车厢总长 28,200（28.2 m）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "width_mm",
+      "document": "2,830（2.83 m）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "height_mm",
+      "document": "4,100（4.10 m）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "mass_t",
+      "document": "450（it.wikipedia Cisalpino \"Massa in servizio 450 t\"；Commons Wikidata 同 450 t）；另有平台空重 387 t / 满载 421 t（en.wikipedia New Pendolino）。注：质量口径差异见附录 A",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "loaded_mass_t",
+      "document": "421（平台满载值，en.wikipedia）",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "axle_load_t",
+      "document": "16.5（含乘客，en.wikipedia New Pendolino）",
+      "action": "运行质量或平台值不可填入空重/满载字段；运行质量另列"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "speed_design",
+      "document": "250（认证）；公开\"纪录 293 km/h\"属波兰 ED250，非 ETR 610 本身，ETR 610 因超重在哥达线实际限速更低",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "speed_operating",
+      "document": "250",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "speed_test",
+      "document": "未找到（ETR 610 自身公开试验值未列）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "power_total",
+      "document": "5,500,000 W（5.5 MW 持续功率，it.wikipedia；总装机 5500 kW，en.wikipedia New Pendolino）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "power_unit",
+      "document": "未找到（平台每电机 708 kW，参考 ETR 600）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "tractive_effort_start",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "tractive_effort_cont",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "acceleration",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "braking_system",
+      "document": "未找到（具体型号未列）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "transmission",
+      "document": "交—直—交（VVVF + 三相异步电机）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "diesel_engine",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "train_supply",
+      "document": "未找到",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "power_supply",
+      "document": "1.5 kV 直流、3 kV 直流、25 kV 50 Hz 交流、15 kV 16⅔ Hz 交流（四电流制，it.wikipedia Cisalpino）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "current_collection",
+      "document": "受电弓（Pantograph）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "traction_motor",
+      "document": "asincrono trifase 6FJA 3257（三相异步电机，it.wikipedia）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "converter",
+      "document": "未找到（Sesto San Giovanni 制造）",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "control_system",
+      "document": "ETCS Level 2；瑞士 SBB 版另装 SCMT、ZUB、LZB、Integra-Signum（en.wikipedia New Pendolino）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "safety_system",
+      "document": "多国信号兼容（上述）",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "seats",
+      "document": "390（it.wikipedia Cisalpino 原始配置）；另有 FS / SBB 后期配置 431 座（Commons Wikidata \"Maximum capacity 431 sitting\"）及 en.wikipedia New Pendolino 记 430 + 2。注：原始 Cisalpino 390 与后期 431 数值差异",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "seat_classes",
+      "document": "一等、二等（品牌化席别未单列；同平台 ETR 600 为 Business / Premium / Standard）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "interior",
+      "document": "7 辆编组，第 3 节设餐厅",
+      "action": "补入清单有值项，保留口径及冲突文字"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "accessibility",
+      "document": "2 个轮椅位（平台值）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "facilities",
+      "document": "餐车（餐厅，第 3 节）",
+      "action": "保留已有来源和配置；清单值供对照"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "payload_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "tare_t",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "volume_m3",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "axle_count",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "cargo_types",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    },
+    {
+      "model": "it-etr-610",
+      "field": "loading_mode",
+      "document": "不适用",
+      "action": "未知、不适用或推算，保留空值"
+    }
+  ],
+  "photoReview": [
+    {
+      "model": "it-etr-500",
+      "file": "ETR_500_Frecciarossa.jpg",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_500_Frecciarossa.jpg",
+      "author": "Sky",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-500",
+      "file": "ETR.500_Frecciarossa_nuova_livrea.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR.500_Frecciarossa_nuova_livrea.jpg",
+      "author": "Gisorr650",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-500",
+      "file": "Frecciarossa_(ETR_500)_train_at_Milano_Centrale_(Milano,_Italy)_(7706246780).jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Frecciarossa_(ETR_500)_train_at_Milano_Centrale_(Milano,_Italy)_(7706246780).jpg",
+      "author": "photobeppus",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "model": "it-etr-500",
+      "file": "ETR_500_frecciarossa_interior_01.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_500_frecciarossa_interior_01.jpg",
+      "author": "Hide1228",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-1000",
+      "file": "ETR_1000.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_1000.jpg",
+      "author": "ILSA",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-1000",
+      "file": "Frecciarossa_1000_at_InnoTrans_2014.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_at_InnoTrans_2014.jpg",
+      "author": "Björn König",
+      "license": "CC0"
+    },
+    {
+      "model": "it-etr-1000",
+      "file": "AnsaldoBreda_ETR_1000_(15358738200).jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:AnsaldoBreda_ETR_1000_(15358738200).jpg",
+      "author": "julienghien1 from Enghien, Belgique",
+      "license": "CC BY 2.0"
+    },
+    {
+      "model": "it-etr-1000",
+      "file": "Frecciarossa_1000_-_Milano_Centrale.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_-_Milano_Centrale.jpg",
+      "author": "Sabas88",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-1000",
+      "file": "Frecciarossa_1000_Business_Class.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_Business_Class.jpg",
+      "author": "MaxEmanuel",
+      "license": "CC0"
+    },
+    {
+      "model": "it-etr-450",
+      "file": "ETR450.06.jpg",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
+      "author": "Marco M.",
+      "license": "CC BY 2.0"
+    },
+    {
+      "model": "it-etr-450",
+      "file": "ETR.450_-_interno.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR.450_-_interno.jpg",
+      "author": "Gianluca Detti",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "model": "it-etr-450",
+      "file": "Pendolino_ETR_450_trenoOK.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Pendolino_ETR_450_trenoOK.jpg",
+      "author": "Sandro Baldi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-460",
+      "file": "ETR_460-34_at_Venezia_Santa_Lucia,_2008.JPG",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_460-34_at_Venezia_Santa_Lucia,_2008.JPG",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "model": "it-etr-460",
+      "file": "FS_ETR460023_RomaTermini_121209.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:FS_ETR460023_RomaTermini_121209.jpg",
+      "author": "NAC",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-460",
+      "file": "ETR_460_at_Rome_Termini.jpg",
+      "status": "原文件页和许可已核实；图片下载返回 HTTP 429，未目视核实，不入库"
+    },
+    {
+      "model": "it-etr-470",
+      "file": "ETR_470_Cisalpino.jpg",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg",
+      "author": "Sandro Baldi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-470",
+      "file": "The_ETR_470_in_the_Hellenic_Train_livery_(cropped).jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:The_ETR_470_in_the_Hellenic_Train_livery_(cropped).jpg",
+      "author": "NikolasSkevis1",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-470",
+      "file": "CisalpinoETR470_P1090834.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:CisalpinoETR470_P1090834.jpg",
+      "author": "JuergenG",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "model": "it-etr-480-485",
+      "file": "ETR_480_Alta_Velocit.JPEG",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit.JPEG",
+      "author": "Guybrush Threepwood at Italian Wikipedia",
+      "license": "Public domain"
+    },
+    {
+      "model": "it-etr-480-485",
+      "file": "ETR_480_Alta_Velocit_(interno).JPEG",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_480_Alta_Velocit_(interno).JPEG",
+      "author": "Guybrush Threepwood at Italian Wikipedia",
+      "license": "Public domain"
+    },
+    {
+      "model": "it-etr-480-485",
+      "file": "ETR480-10-40A.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR480-10-40A.jpg",
+      "author": "Utente:Jollyroger",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "model": "it-etr-600",
+      "file": "I08_494_Bf_Venezia_S.L.,_ETR_600.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:I08_494_Bf_Venezia_S.L.,_ETR_600.jpg",
+      "author": "Falk2",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-600",
+      "file": "Venetië_Frecciargento_High_Speed_11a_uit_Rome_(10668443663).jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:Veneti%C3%AB_Frecciargento_High_Speed_11a_uit_Rome_(10668443663).jpg",
+      "author": "Rob Dammers",
+      "license": "CC BY 2.0"
+    },
+    {
+      "model": "it-etr-610",
+      "file": "SBB_ETR_610_Salgesch.jpg",
+      "status": "已存在，补核实后的元数据",
+      "page": "https://commons.wikimedia.org/wiki/File:SBB_ETR_610_Salgesch.jpg",
+      "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "model": "it-etr-610",
+      "file": "CIS_ETR610_interior_2nd_class_291109.jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:CIS_ETR610_interior_2nd_class_291109.jpg",
+      "author": "NAC",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "model": "it-etr-610",
+      "file": "ETR_610-006_(Januar_2010_in_Brig).jpg",
+      "status": "新增，目视与文件说明匹配",
+      "page": "https://commons.wikimedia.org/wiki/File:ETR_610-006_(Januar_2010_in_Brig).jpg",
+      "author": "Markus Giger",
+      "license": "CC BY-SA 2.5 ch"
+    }
+  ],
+  "corrections": [
+    "ETR1000 engineering speed 400 vs commercial design 360 and operation 300; manufacturer maximum power 9800 kW",
+    "ETR600 708 kW belongs to one traction motor, not one vehicle",
+    "ETR600/610 platform 387/421 t not imported as model empty/loaded mass",
+    "ETR610 SBB current 402 seats vs historical 390/430, and first revenue service 2009",
+    "ETR480 photo upload dates are not capture dates; keep blank",
+    "ETR460 original file available and licensed but HTTP429 prevented visual check; excluded additional Rome image",
+    "Some document claims remain secondary-source and retain differing values; structural validation does not establish primary-source verification"
+  ],
+  "validation": {
+    "models": 69,
+    "photos": 619,
+    "standardChecks": 22,
+    "extendedChecks": 12,
+    "targetedEightModels": "passed",
+    "browserInteraction": "not performed",
+    "onlineDeployment": false
+  }
+}

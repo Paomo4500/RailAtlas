@@ -9,16 +9,16 @@
     "cat": "high-speed-emu",
     "pw": "electric",
     "st": "limited",
-    "fm": "9 辆编组",
-    "iy": null,
+    "fm": "9 辆固定编组（3 独立牵引单元）",
+    "iy": 1996,
     "pf": null,
     "up": "2026-10-31",
     "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
-    "ov": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
-    "dv": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
-    "ft": "Pendolino 摆式车体平台。参数按资料所述年代及编组记录；缺少可靠核实的功率和尺寸暂不填写。",
-    "rl": "本条与其他 ETR 型号分别建档；480 与 485 为原型及改造关系。",
-    "fam": "Pendolino",
+    "ov": "1996–1997 年建造 9 列 9 编组列车；在 ETR 460 基础上增加交流受电设备，采用电子控制倾摆（非早期陀螺仪方案），最大倾角 8°。 为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。 250 km/h 是原始认证/历史速度等级，不代表希腊线路当前运营速度；希腊使用受线路和车辆可用状态约束。",
+    "dv": "1996 年委托建造 9 列；1997 年投运；2009 年 Cisalpino 解散后由 Trenitalia / SBB 接管；2022 年起部分转希腊 Hellenic Train（将原 3 kV 设备换为 25 kV 50 Hz），2024 年全部停运。",
+    "ft": "双电流制（3 kV DC + 15 kV 16.7 Hz AC，希腊增 25 kV 50 Hz）；12 台三相异步电机由 3 台 GTO 逆变器（各 2 MW）驱动；液压主动倾摆，约 45 km/h 起激活。",
+    "rl": "直接由 ETR 460 发展而来，是 Pendolino 家族中首款跨国多电流制车型。",
+    "fam": "Pendolino 系列（ETR 460 衍生双制式型）",
     "ct": [
       [
         "IT",
@@ -26,6 +26,10 @@
       ],
       [
         "GR",
+        1
+      ],
+      [
+        "CH",
         1
       ]
     ],
@@ -43,6 +47,16 @@
       ],
       [
         "trenitalia"
+      ],
+      [
+        "cisalpino",
+        null,
+        "历史运营商"
+      ],
+      [
+        "sbb",
+        null,
+        "历史运营商"
       ]
     ],
     "al": [
@@ -51,6 +65,138 @@
     "sp": {
       "cars": [
         9
+      ],
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "9 辆固定编组（3 独立牵引单元）"
+      ],
+      "axle_arrangement": [
+        null
+      ],
+      "bogie": [
+        null
+      ],
+      "wheel_diameter": [
+        "890（动轮）"
+      ],
+      "length_mm": [
+        "头车 27,650；中间车 26,900（IT Wiki）；列车总长 236,600（DE Wiki）"
+      ],
+      "width_mm": [
+        null
+      ],
+      "height_mm": [
+        null
+      ],
+      "mass_t": [
+        "451（德语资料空重；468 为运行质量，二者口径不同）"
+      ],
+      "loaded_mass_t": [
+        null
+      ],
+      "axle_load_t": [
+        "13.5（DE Wiki：\"Achslast auf 13,5 Tonnen begrenzt\"）"
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_operating": [
+        250
+      ],
+      "speed_test": [
+        null
+      ],
+      "power_total": [
+        "小时 6600；持续 5880（意大利资料）；德语资料另记小时 6000"
+      ],
+      "power_unit": [
+        null
+      ],
+      "tractive_effort_start": [
+        null
+      ],
+      "tractive_effort_cont": [
+        null
+      ],
+      "acceleration": [
+        null
+      ],
+      "braking_system": [
+        null
+      ],
+      "transmission": [
+        "三相异步牵引电动机，GTO 逆变器（3 台，每台 2 MW）"
+      ],
+      "diesel_engine": [
+        null
+      ],
+      "train_supply": [
+        null
+      ],
+      "power_supply": [
+        "3,000 V 直流 + 15 kV 16.7 Hz 交流（原始跨国制式）；希腊改装增加 25 kV 50 Hz 交流"
+      ],
+      "current_collection": [
+        "架空接触网 + 受电弓（原设计 4 个受电弓）"
+      ],
+      "traction_motor": [
+        "12 台三相异步电动机（3 单元 × 4）；型号未找到"
+      ],
+      "converter": [
+        "GTO 逆变器，每独立单元 1 台 2 MW（全列 3 台）"
+      ],
+      "control_system": [
+        null
+      ],
+      "safety_system": [
+        null
+      ],
+      "seats": [
+        "475（151 一等 + 322 二等 + 2 无障碍，EN / IT Wiki）【来源冲突：DE Wiki 列 151+322=473】"
+      ],
+      "seat_classes": [
+        "一等、二等"
+      ],
+      "interior": [
+        "9 辆：3 一等 + 1 餐车 + 5 二等（EN Wiki）；首列车厢编号 BAC001, BB201, RA501, RB401, BB251, BAH101, RA301, BB252, BAC051"
+      ],
+      "accessibility": [
+        "2 个无障碍座位"
+      ],
+      "facilities": [
+        "餐车 / 酒吧；资料列餐厅约 29 座"
+      ],
+      "payload_t": [
+        null
+      ],
+      "tare_t": [
+        null
+      ],
+      "volume_m3": [
+        null
+      ],
+      "axle_count": [
+        null
+      ],
+      "cargo_types": [
+        null
+      ],
+      "loading_mode": [
+        null
+      ],
+      "operating_mass_t": [
+        468
+      ],
+      "construction_years": [
+        "1996–1997（意大利资料；其他资料含原型期）"
+      ],
+      "bogie_wheelbase": [
+        2700
+      ],
+      "tilt_angle": [
+        8
       ]
     },
     "sc": [
@@ -68,27 +214,154 @@
         "授权实车照片",
         "Wikimedia Commons",
         "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg"
+      ],
+      [
+        "FS Class ETR 470 — Wikipedia (EN)",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      [
+        "FS ETR 470 — Wikipedia (DE)",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/FS_ETR_470"
+      ],
+      [
+        "Elettrotreno Cisalpino ETR.470 — Wikipedia (IT)",
+        "Wikipedia",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
       ]
     ],
     "specSources": {
       "cars": [
         "https://en.wikipedia.org/wiki/FS_Class_ETR_470"
+      ],
+      "gauge": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "wheel_diameter": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/FS_ETR_470"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "current_collection": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "traction_motor": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/ETR_470"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/FS_Class_ETR_470",
+        "https://en.wikipedia.org/wiki/ETR_470",
+        "https://de.wikipedia.org/wiki/FS_ETR_470",
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "operating_mass_t": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "construction_years": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "bogie_wheelbase": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
+      ],
+      "tilt_angle": [
+        "https://it.wikipedia.org/wiki/Elettrotreno_Cisalpino_ETR.470"
       ]
     },
     "md": [
       [
         "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
-        "ETR 470 历史涂装实车照片",
+        "ETR 470，Cisalpino 历史涂装",
         "Sandro Baldi",
         "CC BY-SA 4.0",
-        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://creativecommons.org/licenses/by-sa/4.0",
         "https://commons.wikimedia.org/wiki/File:ETR_470_Cisalpino.jpg",
         "2009-04-07",
         "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/The_ETR_470_in_the_Hellenic_Train_livery_%28cropped%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/The_ETR_470_in_the_Hellenic_Train_livery_%28cropped%29.jpg",
+        "ETR 470.004，Hellenic Train 涂装，雅典",
+        "NikolasSkevis1",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:The_ETR_470_in_the_Hellenic_Train_livery_(cropped).jpg",
+        "",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/39/CisalpinoETR470_P1090834.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/39/CisalpinoETR470_P1090834.jpg",
+        "ETR 470，德国 Horb，Cisalpino 涂装",
+        "JuergenG",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:CisalpinoETR470_P1090834.jpg",
+        "2006-09-09",
+        "exterior"
       ]
     ],
-    "rel": []
+    "rel": [
+      "it-etr-460",
+      "it-etr-480-485"
+    ]
   },
   "series": {
     "s": "it-etr-470",
@@ -97,7 +370,7 @@
     "cn": "意大利",
     "cat": "高速动车组",
     "sm": "原用于意瑞跨境的九辆编组摆式动车组，后部分车辆转往希腊。",
-    "hi": "为意大利与瑞士跨境服务开发的 Pendolino，历史采用 Cisalpino 涂装。后来分属瑞士联邦铁路与 Trenitalia，意大利车辆改造后转往希腊；Hellenic Train 于 2022 年公告开行雅典至塞萨洛尼基服务。当前可用车及停放状态仍需运营商进一步确认。",
+    "hi": "1996 年委托建造 9 列；1997 年投运；2009 年 Cisalpino 解散后由 Trenitalia / SBB 接管；2022 年起部分转希腊 Hellenic Train（将原 3 kV 设备换为 25 kV 50 Hz），2024 年全部停运。",
     "ct": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
     "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ETR_470_Cisalpino.jpg",
     "ms": [
@@ -120,6 +393,14 @@
       {
         "s": "hellenic-train",
         "n": "Hellenic Train"
+      },
+      {
+        "s": "cisalpino",
+        "n": "Cisalpino"
+      },
+      {
+        "s": "sbb",
+        "n": "SBB CFF FFS"
       }
     ],
     "countries": [
@@ -127,6 +408,44 @@
         "c": "GR",
         "n": "希腊",
         "o": 100
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      },
+      {
+        "k": "construction_years",
+        "n": "生产年份",
+        "u": "",
+        "g": "basic",
+        "a": "emu",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "bogie_wheelbase",
+        "n": "转向架轴距",
+        "u": "mm",
+        "g": "basic",
+        "a": "emu",
+        "o": 180,
+        "t": "number"
+      },
+      {
+        "k": "tilt_angle",
+        "n": "车体最大倾摆角",
+        "u": "°",
+        "g": "performance",
+        "a": "emu",
+        "o": 190,
+        "t": "number"
       }
     ]
   }
