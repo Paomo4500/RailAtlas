@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "it-etr-1000",
+    "c": "ETR 1000",
+    "n": "ETR 1000 Frecciarossa 1000 高速动车组",
+    "e": "ETR 1000 Frecciarossa 1000",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆固定编组，动力分散",
+    "iy": 2015,
+    "pf": null,
+    "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
+    "ov": "Frecciarossa 1000 是 Trenitalia 的高速电力动车组，早期由 AnsaldoBreda 与 Bombardier 合作研制。本条收录意大利列车，西班牙同平台车辆不作为同一运营配置处理。",
+    "dv": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+    "ft": "采用分布式牵引，设 16 台电机和 ERTMS/ETCS 列控。设计速度采用 FS 2019 技术说明的 360 km/h 口径；运营速度单独记录为 300 km/h。",
+    "rl": "与 ETR 500 分别建档；ETR 600/610 是不同的摆式平台，不能按速度视为 ETR 1000 子型号。",
+    "fam": "Frecciarossa 1000",
+    "sr": "it-etr-1000",
+    "up": "2026-10-30",
+    "ct": [
+      [
+        "IT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "ansaldobreda",
+        "AnsaldoBreda",
+        "AnsaldoBreda",
+        "早期研制与制造合作方"
+      ],
+      [
+        "bombardier-transportation",
+        "Bombardier Transportation",
+        "Bombardier",
+        "早期研制与制造合作方"
+      ]
+    ],
+    "op": [
+      [
+        "trenitalia",
+        2015
+      ]
+    ],
+    "al": [
+      "Frecciarossa 1000",
+      "ETR1000",
+      "V300 Zefiro"
+    ],
+    "sp": {
+      "cars": [
+        8
+      ],
+      "speed_operating": [
+        300
+      ],
+      "speed_design": [
+        360
+      ],
+      "seats": [
+        "455 座及 2 个行动不便旅客位置（FS 2019 配置）"
+      ],
+      "traction_motor": [
+        "16 台牵引电机，动力分散布置"
+      ],
+      "control_system": [
+        "ERTMS / ETCS"
+      ],
+      "seat_classes": [
+        "Executive、Business、Premium、Standard（FS 2019）"
+      ],
+      "facilities": [
+        "Wi-Fi、电源插座、客室显示屏、空调"
+      ],
+      "accessibility": [
+        "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置"
+      ]
+    },
+    "sc": [
+      [
+        "La flotta Frecciarossa",
+        "Trenitalia",
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      [
+        "Scheda tecnica Frecciarossa 1000（2019）",
+        "FS Italiane",
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      [
+        "首批列车投入运营与试验新闻（2015）",
+        "FS Italiane",
+        "https://www.fsitaliane.it/it/media/comunicati-stampa/2015/11/24/Il-Frecciarossa-1000-raggiunge-385-5-Km-h.html"
+      ],
+      [
+        "Frecciarossa1000 roadshow（2013）",
+        "FS Italiane",
+        "https://www.fsitaliane.it/en/media/events/2013/4/11/Frecciarossa1000-roadshow.html"
+      ]
+    ],
+    "specSources": {
+      "cars": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "speed_operating": [
+        "https://www.trenitalia.com/it/frecciarossa/la-flotta.html"
+      ],
+      "speed_design": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "seats": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "traction_motor": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "control_system": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "seat_classes": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "facilities": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ],
+      "accessibility": [
+        "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/fsnews/comunicati-stampa/2019/dicembre/2019_12_05_NS_Trenitalia_Scheda_tecnica_Frecciarossa_1000.pdf"
+      ]
+    },
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+        "ETR 1000.24，米兰 Centrale 站",
+        "Gisorr650",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_nuova_livrea.jpg",
+        "",
+        "exterior"
+      ]
+    ],
+    "rel": [
+      "it-etr-500"
+    ]
+  },
+  "series": {
+    "s": "it-etr-1000",
+    "n": "ETR 1000 Frecciarossa 1000 高速动车组",
+    "e": "ETR 1000 Frecciarossa 1000",
+    "cn": "意大利",
+    "cat": "高速动车组",
+    "sm": "意大利八辆编组动力分散式高速动车组，意大利商业运营最高速度 300 km/h。",
+    "hi": "2013 年 FS 发布活动介绍制造合作伙伴；2015 年新闻确认首批列车自该年夏季时刻表起投入服务。FS 2019 技术说明列出八辆编组及四种服务等级。",
+    "ct": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frecciarossa_1000_nuova_livrea.jpg",
+    "ms": [
+      "it-etr-1000"
+    ],
+    "ft": false,
+    "family": null,
+    "familyNames": [
+      "Frecciarossa 1000"
+    ]
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "ansaldobreda",
+        "n": "AnsaldoBreda",
+        "a": "AnsaldoBreda",
+        "c": null
+      },
+      {
+        "s": "bombardier-transportation",
+        "n": "Bombardier Transportation",
+        "a": "Bombardier",
+        "c": null
+      }
+    ]
+  }
+}
