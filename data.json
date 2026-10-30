@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "RailAtlas",
-    "version": "0.5.6",
+    "version": "0.5.7",
     "dataVersion": "2026.10",
     "builtAt": "2026-10-30"
   },
@@ -609,7 +609,7 @@
   "series": [
     {
       "s": "cr400af",
-      "n": "CR400AF",
+      "n": "复兴号 CR400AF 型动车组",
       "e": "CR400AF Fuxing EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -629,7 +629,7 @@
     },
     {
       "s": "cr400af-a",
-      "n": "CR400AF-A",
+      "n": "复兴号 CR400AF-A 型动车组",
       "e": "CR400AF-A Fuxing EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -649,7 +649,7 @@
     },
     {
       "s": "cr400af-b",
-      "n": "CR400AF-B",
+      "n": "复兴号 CR400AF-B 型动车组",
       "e": "CR400AF-B Fuxing EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -669,7 +669,7 @@
     },
     {
       "s": "cr400bf",
-      "n": "CR400BF",
+      "n": "复兴号 CR400BF 型动车组",
       "e": "CR400BF Fuxing EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -686,7 +686,7 @@
     },
     {
       "s": "25g",
-      "n": "25G 型客车",
+      "n": "25G 型铁路客车",
       "e": "Type 25G Passenger Coach",
       "cn": "中国",
       "cat": "铁路客车",
@@ -706,7 +706,7 @@
     },
     {
       "s": "25k",
-      "n": "25K 型客车",
+      "n": "25K 型铁路客车",
       "e": "Type 25K Passenger Coach",
       "cn": "中国",
       "cat": "铁路客车",
@@ -726,7 +726,7 @@
     },
     {
       "s": "25t",
-      "n": "25T 型客车",
+      "n": "25T 型铁路客车",
       "e": "Type 25T Passenger Coach",
       "cn": "中国",
       "cat": "铁路客车",
@@ -746,7 +746,7 @@
     },
     {
       "s": "ice-1",
-      "n": "ICE 1",
+      "n": "ICE 1 城际特快动车组",
       "e": "ICE 1 High-Speed Train",
       "cn": "德国",
       "cat": "高速动车组",
@@ -766,7 +766,7 @@
     },
     {
       "s": "ice-2",
-      "n": "ICE 2",
+      "n": "ICE 2 城际特快动车组",
       "e": "ICE 2 High-Speed Train",
       "cn": "德国",
       "cat": "高速动车组",
@@ -786,7 +786,7 @@
     },
     {
       "s": "ice-3",
-      "n": "ICE 3",
+      "n": "ICE 3 城际特快动车组",
       "e": "ICE 3 High-Speed Train",
       "cn": "德国",
       "cat": "高速动车组",
@@ -806,7 +806,7 @@
     },
     {
       "s": "ice-3-velaro-d",
-      "n": "ICE 3 Velaro D",
+      "n": "ICE 3 Velaro D 动车组",
       "e": "ICE 3 Velaro D",
       "cn": "德国",
       "cat": "高速动车组",
@@ -826,7 +826,7 @@
     },
     {
       "s": "ice-t",
-      "n": "ICE T（BR 411 / 415）",
+      "n": "ICE T 摆式动车组",
       "e": "ICE T Tilting Train",
       "cn": "德国",
       "cat": "普通动车组",
@@ -846,7 +846,7 @@
     },
     {
       "s": "ice-4",
-      "n": "ICE 4",
+      "n": "ICE 4 城际特快动车组",
       "e": "ICE 4 High-Speed Train",
       "cn": "德国",
       "cat": "高速动车组",
@@ -866,7 +866,7 @@
     },
     {
       "s": "ice-td",
-      "n": "ICE TD",
+      "n": "ICE TD 柴油摆式动车组",
       "e": "ICE TD Diesel Tilting Train",
       "cn": "德国",
       "cat": "普通动车组",
@@ -886,7 +886,7 @@
     },
     {
       "s": "br-185",
-      "n": "BR 185（TRAXX）",
+      "n": "BR 185 型电力机车",
       "e": "DB Class 185 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -906,7 +906,7 @@
     },
     {
       "s": "br-187",
-      "n": "BR 187（TRAXX）",
+      "n": "BR 187 型电力机车",
       "e": "DB Class 187 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -926,7 +926,7 @@
     },
     {
       "s": "br-620",
-      "n": "LINT 81（BR 620）",
+      "n": "BR 620 型柴油动车组（LINT 81）",
       "e": "DB Class 620 Coradia LINT 81",
       "cn": "德国",
       "cat": "普通动车组",
@@ -946,7 +946,7 @@
     },
     {
       "s": "br-622",
-      "n": "LINT 54（BR 622）",
+      "n": "BR 622 型柴油动车组（LINT 54）",
       "e": "DB Class 622 Coradia LINT 54",
       "cn": "德国",
       "cat": "普通动车组",
@@ -966,7 +966,7 @@
     },
     {
       "s": "crh380a",
-      "n": "CRH380A",
+      "n": "和谐号 CRH380A 型动车组",
       "e": "CRH380A Hexie EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -983,7 +983,7 @@
     },
     {
       "s": "crh2a",
-      "n": "CRH2A",
+      "n": "和谐号 CRH2A 型动车组",
       "e": "CRH2A Hexie EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -1000,7 +1000,7 @@
     },
     {
       "s": "crh5a",
-      "n": "CRH5A",
+      "n": "和谐号 CRH5A 型动车组",
       "e": "CRH5A Hexie EMU",
       "cn": "中国",
       "cat": "高速动车组",
@@ -1017,7 +1017,7 @@
     },
     {
       "s": "cr200j",
-      "n": "CR200J",
+      "n": "复兴号 CR200J 型动力集中动车组",
       "e": "CR200J Fuxing Power-Concentrated EMU",
       "cn": "中国",
       "cat": "动力集中动车组",
@@ -1034,11 +1034,11 @@
     },
     {
       "s": "ic-coach",
-      "n": "IC 城际客车（Bpmz 系列）",
+      "n": "Bpmz 294 型 IC 城际客车",
       "e": "DB Intercity Coach (Bpmz)",
       "cn": "德国",
       "cat": "铁路客车",
-      "sm": "德国铁路城际列车使用的主型客车，最高运行速度 200 km/h，分一等座车、二等座车与餐车等配置。",
+      "sm": "德国铁路 IC 列车使用的二等座开放式客车，设 80 个座位，最高运行速度 200 km/h。",
       "hi": "1990 年代起随 IC 网络扩充而大批制造，替代早期的 Bm 系列客车。2000 年代后部分车辆进行内装翻新，加装电源插座与信息显示；随着 ICE 4 与 IC2 的投入，逐步转用于次要线路。",
       "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/500px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
       "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amsterdam_Zuid_station_Duitse_IC_II.JPG/1280px-Amsterdam_Zuid_station_Duitse_IC_II.JPG",
@@ -1051,7 +1051,7 @@
     },
     {
       "s": "br-101",
-      "n": "BR 101",
+      "n": "BR 101 型电力机车",
       "e": "DB Class 101 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1068,7 +1068,7 @@
     },
     {
       "s": "br-103",
-      "n": "BR 103",
+      "n": "BR 103 型电力机车",
       "e": "DB Class 103 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1085,7 +1085,7 @@
     },
     {
       "s": "br-111",
-      "n": "BR 111",
+      "n": "BR 111 型电力机车",
       "e": "DB Class 111 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1102,7 +1102,7 @@
     },
     {
       "s": "br-112",
-      "n": "BR 112",
+      "n": "BR 112 型电力机车",
       "e": "DB Class 112 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1119,7 +1119,7 @@
     },
     {
       "s": "br-120",
-      "n": "BR 120",
+      "n": "BR 120 型电力机车",
       "e": "DB Class 120 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1136,7 +1136,7 @@
     },
     {
       "s": "br-143",
-      "n": "BR 143",
+      "n": "BR 143 型电力机车",
       "e": "DB Class 143 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1153,7 +1153,7 @@
     },
     {
       "s": "br-145",
-      "n": "BR 145",
+      "n": "BR 145 型电力机车",
       "e": "DB Class 145 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1170,7 +1170,7 @@
     },
     {
       "s": "br-146",
-      "n": "BR 146",
+      "n": "BR 146 型电力机车",
       "e": "DB Class 146 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1187,7 +1187,7 @@
     },
     {
       "s": "br-152",
-      "n": "BR 152",
+      "n": "BR 152 型电力机车",
       "e": "DB Class 152 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1204,7 +1204,7 @@
     },
     {
       "s": "br-182",
-      "n": "BR 182",
+      "n": "BR 182 型电力机车",
       "e": "DB Class 182 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1221,7 +1221,7 @@
     },
     {
       "s": "br-189",
-      "n": "BR 189",
+      "n": "BR 189 型电力机车",
       "e": "DB Class 189 Electric Locomotive",
       "cn": "德国",
       "cat": "电力机车",
@@ -1238,7 +1238,7 @@
     },
     {
       "s": "br-193",
-      "n": "BR 193",
+      "n": "BR 193 型电力机车（Vectron）",
       "e": "DB Class 193 Vectron",
       "cn": "德国",
       "cat": "电力机车",
@@ -1255,7 +1255,7 @@
     },
     {
       "s": "br-218",
-      "n": "BR 218",
+      "n": "BR 218 型内燃机车",
       "e": "DB Class 218 Diesel Locomotive",
       "cn": "德国",
       "cat": "内燃机车",
@@ -1272,7 +1272,7 @@
     },
     {
       "s": "br-232",
-      "n": "BR 232",
+      "n": "BR 232 型内燃机车（“路德米拉”）",
       "e": "DB Class 232 Diesel Locomotive (Ludmilla)",
       "cn": "德国",
       "cat": "内燃机车",
@@ -1289,7 +1289,7 @@
     },
     {
       "s": "br-245",
-      "n": "BR 245",
+      "n": "BR 245 型内燃机车",
       "e": "DB Class 245 Diesel Locomotive",
       "cn": "德国",
       "cat": "内燃机车",
@@ -1306,7 +1306,7 @@
     },
     {
       "s": "br-294",
-      "n": "BR 294",
+      "n": "BR 294 型调车内燃机车",
       "e": "DB Class 294 Shunting Locomotive",
       "cn": "德国",
       "cat": "内燃机车",
@@ -1323,7 +1323,7 @@
     },
     {
       "s": "br-423",
-      "n": "BR 423",
+      "n": "BR 423 型 S-Bahn 动车组",
       "e": "DB Class 423 S-Bahn EMU",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1340,7 +1340,7 @@
     },
     {
       "s": "br-440",
-      "n": "BR 440",
+      "n": "BR 440 型区域动车组（Coradia Continental）",
       "e": "DB Class 440 Coradia Continental",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1357,7 +1357,7 @@
     },
     {
       "s": "br-442",
-      "n": "BR 442",
+      "n": "BR 442 型区域动车组（Talent 2）",
       "e": "DB Class 442 Talent 2",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1374,7 +1374,7 @@
     },
     {
       "s": "br-445",
-      "n": "BR 445",
+      "n": "BR 445 型双层区域动车组（Twindexx Vario）",
       "e": "DB Class 445 Twindexx Vario",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1391,7 +1391,7 @@
     },
     {
       "s": "br-481",
-      "n": "BR 481",
+      "n": "BR 481 型 S-Bahn 动车组",
       "e": "DB Class 481 S-Bahn EMU",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1408,7 +1408,7 @@
     },
     {
       "s": "br-483",
-      "n": "BR 483/484",
+      "n": "BR 483/484 型 S-Bahn 动车组",
       "e": "DB Class 483/484 S-Bahn EMU",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1425,7 +1425,7 @@
     },
     {
       "s": "br-490",
-      "n": "BR 490",
+      "n": "BR 490 型 S-Bahn 动车组",
       "e": "DB Class 490 S-Bahn EMU",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1442,7 +1442,7 @@
     },
     {
       "s": "br-612",
-      "n": "BR 612",
+      "n": "BR 612 型内燃摆式动车组",
       "e": "DB Class 612 RegioSwinger",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1459,7 +1459,7 @@
     },
     {
       "s": "br-628",
-      "n": "BR 628",
+      "n": "BR 628 型内燃动车组",
       "e": "DB Class 628 Diesel Multiple Unit",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1476,7 +1476,7 @@
     },
     {
       "s": "br-642",
-      "n": "BR 642",
+      "n": "BR 642 型区域动车组（Desiro）",
       "e": "DB Class 642 Desiro",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1493,7 +1493,7 @@
     },
     {
       "s": "br-648",
-      "n": "LINT 41（BR 648）",
+      "n": "BR 648 型区域动车组（LINT 41）",
       "e": "DB Class 648 LINT 41",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1510,7 +1510,7 @@
     },
     {
       "s": "br-650",
-      "n": "BR 650",
+      "n": "BR 650 型区域动车组（Regio-Shuttle RS1）",
       "e": "DB Class 650 Regio-Shuttle RS1",
       "cn": "德国",
       "cat": "普通动车组",
@@ -1527,7 +1527,7 @@
     },
     {
       "s": "c80",
-      "n": "C80",
+      "n": "C80 型敞车",
       "e": "C80 Open-Top Wagon",
       "cn": "中国",
       "cat": "铁路货车",
@@ -1544,7 +1544,7 @@
     },
     {
       "s": "df11g",
-      "n": "东风 11G",
+      "n": "东风 11G 型内燃机车",
       "e": "DF11G Diesel Locomotive",
       "cn": "中国",
       "cat": "内燃机车",
@@ -1561,7 +1561,7 @@
     },
     {
       "s": "df4d",
-      "n": "东风 4D",
+      "n": "东风 4D 型内燃机车",
       "e": "DF4D Diesel Locomotive",
       "cn": "中国",
       "cat": "内燃机车",
@@ -1578,7 +1578,7 @@
     },
     {
       "s": "hxd1",
-      "n": "HXD1 型电力机车",
+      "n": "和谐型 HXD1 型电力机车",
       "e": "HXD1 Electric Locomotive",
       "cn": "中国",
       "cat": "电力机车",
@@ -1595,7 +1595,7 @@
     },
     {
       "s": "hxd3",
-      "n": "HXD3 型电力机车",
+      "n": "和谐型 HXD3 型电力机车",
       "e": "HXD3 Electric Locomotive",
       "cn": "中国",
       "cat": "电力机车",
@@ -1612,11 +1612,11 @@
     },
     {
       "s": "n-wagen",
-      "n": "n-Wagen 客车",
+      "n": "n 型客车（“银鱼”客车）",
       "e": "DB n-Wagen (Silberling)",
       "cn": "德国",
       "cat": "铁路客车",
-      "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度 120 km/h，因银色车体被称为“银鱼”。",
+      "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度依车型为 120 或 140 km/h，因银色车体被称为“银鱼”。",
       "hi": "1958 年起制造，1961 年起大批投入运用，总数超过 5,000 节。2000 年代后逐步被动车组替代，目前仅在少量区域线路与旅游列车中运用。",
       "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/500px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
       "cu": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg/1280px-22-34_001_Bnrz_446.0_der_Train_Rental_International.jpg",
@@ -1629,7 +1629,7 @@
     },
     {
       "s": "ss9",
-      "n": "韶山 SS9",
+      "n": "韶山 SS9 型电力机车",
       "e": "SS9 Electric Locomotive",
       "cn": "中国",
       "cat": "电力机车",
@@ -2429,7 +2429,7 @@
     {
       "s": "ic-coach",
       "c": "Bpmz 294",
-      "n": "IC 城际客车（Bpmz 系列）",
+      "n": "Bpmz 294 型 IC 城际客车",
       "e": "DB Intercity Coach (Bpmz)",
       "cat": "passenger-coach",
       "pw": "unpowered",
@@ -2437,10 +2437,10 @@
       "fm": "单节（按编组连挂）",
       "iy": 1990,
       "pf": null,
-      "sm": "德国铁路城际列车使用的主型客车，最高运行速度 200 km/h，分一等座车、二等座车与餐车等配置。",
+      "sm": "德国铁路 IC 列车使用的二等座开放式客车，设 80 个座位，最高运行速度 200 km/h。",
       "ov": "Bpmz 系列是德国铁路 IC 列车使用的主型客车，车体长 26.4 m，采用空气弹簧转向架与密闭式车窗，最高运行速度 200 km/h，可与 BR 101、BR 120 等机车组成推挽编组。",
       "dv": "1990 年代起随 IC 网络扩充而大批制造，替代早期的 Bm 系列客车。2000 年代后部分车辆进行内装翻新，加装电源插座与信息显示；随着 ICE 4 与 IC2 的投入，逐步转用于次要线路。",
-      "ft": "车体为整体承载钢结构，设自动车门与密闭式车窗；一等座车为 2+1 布局，二等座车为 2+2 布局，餐车设吧台与座位区。",
+      "ft": "车体长 26.4 m、宽 2.825 m，开放式二等座客室设 16 个对坐和 64 个顺排座位；配有阅读灯、行李架与两间卫生间。",
       "rl": "与 IC2 双层客车同为德国长途客运车辆；由 BR 101、BR 120 等机车牵引。",
       "fam": "德国铁路客车",
       "sr": "ic-coach",
@@ -2484,7 +2484,7 @@
           26400
         ],
         "width_mm": [
-          2820
+          2825
         ],
         "speed_design": [
           200
@@ -2493,16 +2493,22 @@
           200
         ],
         "seat_classes": [
-          "一等座、二等座、餐车"
+          "二等座"
         ],
         "interior": [
-          "一等座 2+1 布局，二等座 2+2 布局"
+          "开放式客室，16 个对坐座位、64 个顺排座位"
         ],
         "accessibility": [
           "部分车辆设无障碍区与轮椅位"
         ],
         "facilities": [
-          "电源插座、信息显示（翻新后）"
+          "2 间卫生间、阅读灯、行李架、对坐区域电源插座"
+        ],
+        "mass_t": [
+          43
+        ],
+        "seats": [
+          80
         ]
       },
       "md": [
@@ -2627,6 +2633,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "IC 车辆手册：Bpmz 294",
+          "Deutsche Bahn AG",
+          "https://assets.static-bahn.de/dam/jcr%3A7d42e476-6662-4ba1-a7f5-8686d0419056/225824-302431.pdf"
         ]
       ],
       "rel": [
@@ -3823,6 +3834,9 @@
         ],
         "power_total": [
           3720
+        ],
+        "tractive_effort_start": [
+          240
         ]
       },
       "md": [
@@ -3947,6 +3961,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "二手车辆销售技术资料：E 143",
+          "DB Cargo AG",
+          "https://schienenfahrzeuge.dbcargo.com/r/gbzp/gbzp/verkauf"
         ]
       ],
       "rel": [
@@ -4056,6 +4075,9 @@
         ],
         "tractive_effort_start": [
           300
+        ],
+        "train_supply": [
+          "设列车供电装置"
         ]
       },
       "md": [
@@ -4185,6 +4207,11 @@
           "车型技术资料",
           "Wedler Franz Logistik",
           "https://wfl-lok.de/fuhrpark-uebersicht/br-145.html"
+        ],
+        [
+          "二手车辆销售技术资料：E 145",
+          "DB Cargo AG",
+          "https://schienenfahrzeuge.dbcargo.com/r/gbzp/gbzp/verkauf"
         ]
       ],
       "rel": [
@@ -5342,13 +5369,13 @@
           6400
         ],
         "power_supply": [
-          "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz；DC 1.5 kV；DC 3 kV"
+          "AC 15 kV / 16.7 Hz、25 kV / 50 Hz；DC 1500 / 3000 V"
         ],
         "current_collection": [
           "受电弓受流（多制式）"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "4 台三相异步牵引电动机"
         ],
         "converter": [
           "IGBT 牵引变流器"
@@ -5361,6 +5388,15 @@
         ],
         "power_total": [
           6400
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "tractive_effort_cont": [
+          270
+        ],
+        "safety_system": [
+          "ETCS、LZB、PZB；另配各国列控设备"
         ]
       },
       "md": [
@@ -5485,6 +5521,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "BR 189 ES64F4 技术数据",
+          "Akiem",
+          "https://www.akiem.com/wp-content/uploads/2020/09/BR-189-ES64F4-Data-Sheet-EN.pdf"
         ]
       ],
       "rel": [
@@ -5573,7 +5614,7 @@
           "受电弓受流（多制式）"
         ],
         "traction_motor": [
-          "三相交流异步牵引电动机"
+          "4 台三相交流异步牵引电动机"
         ],
         "converter": [
           "IGBT 牵引变流器"
@@ -5597,13 +5638,19 @@
           1250
         ],
         "tractive_effort_cont": [
-          250
+          "Alpha Trains：250／Akiem：240"
         ],
         "power_total": [
           6400
         ],
         "tractive_effort_start": [
-          "300–350"
+          "Akiem：320"
+        ],
+        "safety_system": [
+          "ETCS BL 3.4 Level 1/2、PZB 90、LZB 80；依跨境配置搭载其他国家系统"
+        ],
+        "bogie": [
+          "Siemens SF4"
         ]
       },
       "md": [
@@ -5733,6 +5780,16 @@
           "车型介绍与技术参数",
           "Alpha Trains",
           "https://www.alphatrains.eu/en/fleet/locofinder/?cid=all"
+        ],
+        [
+          "Vectron BR 193 技术数据表",
+          "Akiem",
+          "https://www.akiem.com/wp-content/uploads/2020/09/Fiche-Technique-Vectron-EN.pdf"
+        ],
+        [
+          "MoComp SF4 转向架数据表",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:d468bf71-a481-4c37-babe-1190d835147c/mobility-datasheet-bogies-sf4-en.pdf"
         ]
       ],
       "rel": []
@@ -6291,6 +6348,21 @@
         ],
         "power_total": [
           2252
+        ],
+        "length_mm": [
+          18900
+        ],
+        "width_mm": [
+          2978
+        ],
+        "height_mm": [
+          4385
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "diesel_engine": [
+          "4 × Caterpillar CAT C18"
         ]
       },
       "md": [
@@ -6316,6 +6388,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "Traxx P160 DE ME 技术数据",
+          "Northrail",
+          "https://northrail.com/en/passenger-trains/traxx-deme-traxx-deme-standard"
         ]
       ],
       "rel": [
@@ -6615,7 +6692,7 @@
           1435
         ],
         "formation": [
-          "2 辆动力车 + 12 辆中间车"
+          "长编组：2 辆动力车 + 12 辆中间车／现代化短编组：2 辆动力车 + 9 辆中间车"
         ],
         "axle_arrangement": [
           "Bo-Bo（动力车）"
@@ -6625,9 +6702,6 @@
         ],
         "speed_operating": [
           280
-        ],
-        "speed_test": [
-          406.9
         ],
         "power_total": [
           9600
@@ -6651,22 +6725,22 @@
           "LZB 连续式列车控制（兼容 PZB）"
         ],
         "seats": [
-          703
+          "长编组：703／短编组：503"
         ],
         "seat_classes": [
           "一等座、二等座、餐车"
         ],
         "cars": [
-          14
+          "长编组：14／短编组：11"
         ],
         "length_mm": [
-          358000
+          "长编组：358000／短编组：279000"
         ],
         "mass_t": [
-          782
+          "长编组：782／短编组：627"
         ],
         "accessibility": [
-          "轮椅席位、升降设备"
+          "长编组设 2 个轮椅位及 1 个备用位；现代化短编组设 3 个轮椅位"
         ],
         "facilities": [
           "空调、电源插座、电子座位显示、家庭区域"
@@ -6676,6 +6750,15 @@
         ],
         "axle_load_t": [
           19.5
+        ],
+        "interior": [
+          "一等及二等座客室、餐饮区、幼儿包间"
+        ],
+        "safety_system": [
+          "ETCS、LZB、PZB"
+        ],
+        "converter": [
+          "原晶闸管变流器；改造车采用 ABB BORDLINE CC1500 AC 三电平 IGBT 变流器"
         ]
       },
       "md": [
@@ -6815,6 +6898,11 @@
           "高速列车车型参数汇总",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "BORDLINE CC1500 AC：ICE 1 牵引变流器改造",
+          "ABB",
+          "https://library.e.abb.com/public/0a1eaf810a6b44eda54abfaaf183f8ed/BORDLINE%20PDS%20CC1500%20AC_15kV_M_2400%20ICE1%20RevC%20EN.pdf"
         ]
       ],
       "rel": [
@@ -6933,6 +7021,18 @@
         ],
         "power_unit": [
           4800
+        ],
+        "bogie": [
+          "中间车及控制车：Siemens SF400"
+        ],
+        "wheel_diameter": [
+          "中间车及控制车：920（新轮）／860（磨耗）"
+        ],
+        "interior": [
+          "一等及二等座客室、餐饮区、家庭区域"
+        ],
+        "accessibility": [
+          "2 个轮椅席位"
         ]
       },
       "md": [
@@ -7067,6 +7167,16 @@
           "高速列车车型参数汇总",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "MoComp SF400 转向架数据表",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:ba9778fe-34d8-4f92-ac19-3b0c87400d74/mobility-datasheet-bogies-sf400-en.pdf"
+        ],
+        [
+          "Fahrzeuglexikon 2019：ICE 2",
+          "DB Fernverkehr AG",
+          "https://trovestardata.com/Assets/Collections/4/pdf/Fahrzeuglexikon_2019.pdf"
         ]
       ],
       "rel": [
@@ -7140,7 +7250,7 @@
           8
         ],
         "axle_arrangement": [
-          "Bo-Bo（动车与拖车）"
+          "32 轴，其中 16 轴驱动"
         ],
         "speed_design": [
           330
@@ -7189,6 +7299,18 @@
         ],
         "axle_load_t": [
           16
+        ],
+        "bogie": [
+          "Siemens SF500"
+        ],
+        "wheel_diameter": [
+          "920（新轮）／830（磨耗）"
+        ],
+        "interior": [
+          "一等及二等座客室、20 座餐厅、行李架"
+        ],
+        "accessibility": [
+          "翻新后设 2 个轮椅席位"
         ]
       },
       "md": [
@@ -7328,6 +7450,16 @@
           "高速列车车型参数汇总",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "MoComp SF500 转向架数据表",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:b72ddc5a-fa09-4b3a-8f17-0159e25e8f62/mobility-datasheet-bogies-sf500-en.pdf"
+        ],
+        [
+          "Fahrzeuglexikon 2019：ICE 3 BR 403",
+          "DB Fernverkehr AG",
+          "https://trovestardata.com/Assets/Collections/4/pdf/Fahrzeuglexikon_2019.pdf"
         ]
       ],
       "rel": [
@@ -7412,7 +7544,7 @@
           "三相交流异步牵引电动机"
         ],
         "braking_system": [
-          "再生制动 + 空气制动 + 涡流制动"
+          "再生制动、涡流制动、空气制动"
         ],
         "control_system": [
           "ETCS Level 2（兼容 LZB、PZB 及法国、比利时、荷兰制式）"
@@ -7427,16 +7559,34 @@
           201000
         ],
         "mass_t": [
-          492
+          454
         ],
         "accessibility": [
-          "车载轮椅升降平台"
+          "两侧轮椅升降机、宽通道、盲文指引及座位编号"
         ],
         "width_mm": [
           2950
         ],
         "axle_load_t": [
-          14.2
+          17
+        ],
+        "bogie": [
+          "Siemens SF500"
+        ],
+        "wheel_diameter": [
+          "920（新轮）／830（磨耗）"
+        ],
+        "axle_arrangement": [
+          "Bo′Bo′+2′2′+Bo′Bo′+2′2′+2′2′+Bo′Bo′+2′2′+Bo′Bo′"
+        ],
+        "safety_system": [
+          "ETCS、PZB、LZB、KVB、TVM、Crocodile、ATBL2"
+        ],
+        "interior": [
+          "模块化客室，设行李架及对坐座位"
+        ],
+        "facilities": [
+          "空调、餐饮区、旅客信息显示屏"
         ]
       },
       "md": [
@@ -7576,6 +7726,21 @@
           "高速列车车型参数汇总",
           "国际铁路联盟 UIC",
           "https://www.uic.org/IMG/pdf/20250618_high-speed_rolling_stocks_summary.pdf"
+        ],
+        [
+          "MoComp SF500 转向架数据表",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:b72ddc5a-fa09-4b3a-8f17-0159e25e8f62/mobility-datasheet-bogies-sf500-en.pdf"
+        ],
+        [
+          "Velaro D BR 407 技术数据表",
+          "Siemens AG",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:15bce39e-2f88-4547-9a2b-d202ccb3aa29/factsheet-velaro-hochgeschwindigkeitszuege-d.pdf"
+        ],
+        [
+          "Velaro D 技术事实表",
+          "Siemens AG",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:f87cebe5-71ab-4224-985d-baa30a934ff0/factsheet-velaro-d-de.pdf"
         ]
       ],
       "rel": [
@@ -7696,6 +7861,12 @@
         ],
         "power_total": [
           "BR 411：4000／BR 415：3000"
+        ],
+        "safety_system": [
+          "ETCS 欧洲列车控制系统"
+        ],
+        "interior": [
+          "驾驶室后观景区，7 辆编组设餐饮区"
         ]
       },
       "md": [
@@ -7946,7 +8117,7 @@
           12
         ],
         "speed_design": [
-          250
+          265
         ],
         "speed_operating": [
           265
@@ -8007,6 +8178,12 @@
         ],
         "converter": [
           "动力车牵引变流器"
+        ],
+        "interior": [
+          "一等及二等座客室、餐饮区、家庭区域、地板高度行李空间"
+        ],
+        "axle_arrangement": [
+          "12 辆编组：48 轴，其中 24 轴驱动"
         ]
       },
       "md": [
@@ -8265,6 +8442,18 @@
         ],
         "seats": [
           192
+        ],
+        "width_mm": [
+          "约 3000"
+        ],
+        "interior": [
+          "贯通客室、扩大的登车区域、多用途区域"
+        ],
+        "facilities": [
+          "空调、LED 照明、旅客信息显示及广播"
+        ],
+        "seat_classes": [
+          "慕尼黑配置：二等座"
         ]
       },
       "md": [
@@ -8394,6 +8583,11 @@
           "车型介绍与技术参数",
           "S-Bahn Stuttgart",
           "https://www.s-bahn-stuttgart.de/s-stuttgart/ueber_uns/Unsere_Fahrzeuge-7553244"
+        ],
+        [
+          "ET 423 车辆技术资料",
+          "S-Bahn München",
+          "https://www.s-bahn-muenchen.de/de/ueber-uns/fahrzeuge"
         ]
       ],
       "rel": [
@@ -8983,6 +9177,42 @@
         ],
         "seat_classes": [
           "一等座、二等座"
+        ],
+        "accessibility": [
+          "2 个轮椅席位及陪同座位"
+        ],
+        "interior": [
+          "双层客室、安静区、亲子区、两处多用途区域"
+        ],
+        "facilities": [
+          "空调、旅客信息屏、座位电源、阅读灯、餐桌、视频监控"
+        ],
+        "cars": [
+          "4／6"
+        ],
+        "length_mm": [
+          "动力端车：25900／中间车：26800"
+        ],
+        "width_mm": [
+          "中间车：约 2800"
+        ],
+        "height_mm": [
+          "中间车：约 4600"
+        ],
+        "mass_t": [
+          "动力端车：66／中间车：50"
+        ],
+        "power_unit": [
+          "动力端车短时功率：2300"
+        ],
+        "power_total": [
+          "双动力端车短时总功率：4600"
+        ],
+        "acceleration": [
+          "4 辆编组：1.2"
+        ],
+        "seats": [
+          "动力端车：91／中间车：121"
         ]
       },
       "md": [
@@ -9096,6 +9326,16 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "Netz Mitte：Twindexx 车辆设施",
+          "DB Regio AG",
+          "https://www.s-bahn-mitteldeutschland.de/regional-de/regionen/schleswig-holstein/ueb/netz-mitte/netz-mitte-fahrzeuge"
+        ],
+        [
+          "Münchner Schiene 94：BR 445 技术资料",
+          "EVG Region Bayern",
+          "https://www.evg-online.org/fileadmin/Regionen/Sued_Bayern/2018/MS-94-int.pdf"
         ]
       ],
       "rel": [
@@ -9675,6 +9915,12 @@
         ],
         "interior": [
           "车厢贯通、多用途区域"
+        ],
+        "mass_t": [
+          "单制式：127.4／双制式：134.2"
+        ],
+        "seat_classes": [
+          "二等座"
         ]
       },
       "md": [
@@ -10383,6 +10629,9 @@
         ],
         "diesel_engine": [
           "4 × 390 kW 柴油机"
+        ],
+        "height_mm": [
+          4310
         ]
       },
       "md": [
@@ -10517,6 +10766,11 @@
           "车型技术资料",
           "mobil.nrw",
           "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-620-lint-81.html"
+        ],
+        [
+          "Coradia LINT 54 / 81 技术参数",
+          "Alstom",
+          "https://www.alstom.com/de/press-releases-news/2014/1/vareo-premiere-fur-zukunftsweisende-fahrzeuggeneration-alstom-coradia-lint-im-kolner-dieselnetz"
         ]
       ],
       "rel": [
@@ -10627,6 +10881,9 @@
         ],
         "axle_arrangement": [
           "B′2′ + B′B′"
+        ],
+        "height_mm": [
+          4310
         ]
       },
       "md": [
@@ -10766,6 +11023,11 @@
           "车型技术资料",
           "mobil.nrw",
           "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-622-lint-54.html"
+        ],
+        [
+          "Coradia LINT 54 / 81 技术参数",
+          "Alstom",
+          "https://www.alstom.com/de/press-releases-news/2014/1/vareo-premiere-fur-zukunftsweisende-fahrzeuggeneration-alstom-coradia-lint-im-kolner-dieselnetz"
         ]
       ],
       "rel": [
@@ -11088,19 +11350,31 @@
           2830
         ],
         "mass_t": [
-          68
+          "vlexx：69／ODEG：69.5"
         ],
         "seats": [
-          118
+          "vlexx：129／ODEG：124"
         ],
         "power_total": [
-          630
+          "DB：550／vlexx：630／ODEG：672"
         ],
         "height_mm": [
-          3819
+          "ODEG：4229"
         ],
         "acceleration": [
-          1.1
+          "ODEG：0–50 km/h 平均 0.55"
+        ],
+        "power_unit": [
+          "DB：275／vlexx：315／ODEG：336"
+        ],
+        "interior": [
+          "贯通式低地板客室、多用途区域"
+        ],
+        "facilities": [
+          "空调、旅客信息显示屏及广播、视频监控、紧急通话装置"
+        ],
+        "seat_classes": [
+          "一等座、二等座"
         ]
       },
       "md": [
@@ -11235,6 +11509,16 @@
           "车型技术资料",
           "Siemens",
           "https://www.hoellennetz.de/download/141D6180_d.pdf"
+        ],
+        [
+          "Desiro Classic 车辆数据",
+          "Ostdeutsche Eisenbahn GmbH",
+          "https://www.odeg.de/unternehmen/fahrzeugflotte/desiro-classic"
+        ],
+        [
+          "Desiro Classic 车辆技术数据表",
+          "vlexx GmbH",
+          "https://www.vlexx.de/media/vlexx/downloads/ens/Datenblatt_Desiro_lr.pdf"
         ]
       ],
       "rel": [
@@ -11338,6 +11622,12 @@
         ],
         "power_total": [
           630
+        ],
+        "facilities": [
+          "空调、旅客信息系统、多用途区域"
+        ],
+        "interior": [
+          "低地板客室、轮椅和自行车区域"
         ]
       },
       "md": [
@@ -11467,6 +11757,11 @@
           "车型介绍与技术参数",
           "mobil.nrw",
           "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-648-lint-41.html"
+        ],
+        [
+          "Coradia LINT 41 车辆配置",
+          "Alstom",
+          "https://www.alstom.com/press-releases-news/2006/1/ALSTOM-to-deliver-regional-trains-to-Deutsche-Bahn-20060123"
         ]
       ],
       "rel": [
@@ -11564,6 +11859,27 @@
         ],
         "seats": [
           71
+        ],
+        "width_mm": [
+          2900
+        ],
+        "height_mm": [
+          3700
+        ],
+        "wheel_diameter": [
+          770
+        ],
+        "axle_arrangement": [
+          "B′B′"
+        ],
+        "diesel_engine": [
+          "2 台 MAN 柴油动力包"
+        ],
+        "power_unit": [
+          514
+        ],
+        "safety_system": [
+          "PZB 90 / I60R"
         ]
       },
       "md": [
@@ -11693,6 +12009,11 @@
           "车型介绍与技术参数",
           "S-Bahn Stuttgart",
           "https://www.s-bahn-stuttgart.de/s-stuttgart/ueber_uns/Unsere_Fahrzeuge-7553244"
+        ],
+        [
+          "Regio-Shuttle RS1 技术参数",
+          "Alpha Trains",
+          "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=3&lid=78"
         ]
       ],
       "rel": [
@@ -14264,6 +14585,18 @@
         ],
         "converter": [
           "JF204D 交流主发电机、整流装置"
+        ],
+        "wheel_diameter": [
+          1050
+        ],
+        "width_mm": [
+          3304
+        ],
+        "height_mm": [
+          4736
+        ],
+        "bogie": [
+          "准高速三轴转向架，轮对空心轴弹性驱动"
         ]
       },
       "md": [
@@ -14420,6 +14753,11 @@
           "车型介绍与技术参数",
           "中国中车",
           "https://www.crrcgc.cc/crrcgc/2015-12/04/article_3F676320356943F4A99F4F1B2CCE0019.html"
+        ],
+        [
+          "DF11G Quasi-high Speed Passenger Diesel Locomotive",
+          "中车戚墅堰",
+          "https://www.crrcgc.cc/qsyen/2013-12/29/article_7B8A48693E7D4FB8AFD1EFED5960A152.html"
         ]
       ],
       "rel": []
@@ -14791,6 +15129,9 @@
         ],
         "height_mm": [
           4020
+        ],
+        "bogie": [
+          "每节两台两轴转向架，H 型焊接构架、抱轴式半悬挂"
         ]
       },
       "md": [
@@ -15255,8 +15596,8 @@
       "fm": "单节（按编组连挂）",
       "iy": 1961,
       "pf": null,
-      "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度 120 km/h，因银色车体被称为“银鱼”。",
-      "ov": "n 型客车是德国联邦铁路 1958 年起制造的区域客运客车，采用不锈钢车体与 2+2 座布局，最高运行速度 120 km/h，曾覆盖西德大部分区域线路。",
+      "sm": "德国联邦铁路 1960 年代起使用的主力区域客车，最高运行速度依车型为 120 或 140 km/h，因银色车体被称为“银鱼”。",
+      "ov": "n 型客车是德国联邦铁路 1958 年起制造的区域客运客车，采用不锈钢车体与 2+2 座布局，最高运行速度依车型为 120 或 140 km/h，曾覆盖西德大部分区域线路。",
       "dv": "1958 年起制造，1961 年起大批投入运用，总数超过 5,000 节。2000 年代后逐步被动车组替代，目前仅在少量区域线路与旅游列车中运用。",
       "ft": "车体为不锈钢结构，设手动或自动车门、2+2 座布局与宽敞的站立区；部分车辆改造为控制车，用于推挽编组。",
       "rl": "上承 1930—1950 年代的客车，下接 BR 440、BR 442 等动车组；是德国区域运输的过渡性主力车辆。",
@@ -15302,16 +15643,19 @@
           26400
         ],
         "speed_design": [
-          120
+          140
         ],
         "speed_operating": [
-          120
+          140
         ],
         "seat_classes": [
           "二等座（部分编组含一等座车）"
         ],
         "interior": [
           "2+2 座布局，设站立区"
+        ],
+        "mass_t": [
+          "Bnb 723：33"
         ]
       },
       "md": [
@@ -15425,6 +15769,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "Bnb 723 车辆技术资料",
+          "Eurovapor",
+          "https://www.eurovapor.ch/fahrzeuge/silberlinge-bn-723/2/"
         ]
       ],
       "rel": [
@@ -15538,6 +15887,12 @@
         ],
         "train_supply": [
           "DC 600 V，2 × 400 kW"
+        ],
+        "bogie": [
+          "三轴转向架，牵引电机架承式全悬挂、轮对空心轴六连杆传动"
+        ],
+        "power_unit": [
+          4800
         ]
       },
       "md": [
