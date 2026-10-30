@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "RailAtlas",
-    "version": "0.5.4",
+    "version": "0.5.5",
     "dataVersion": "2026.10",
     "builtAt": "2026-10-30"
   },
@@ -2713,6 +2713,9 @@
         ],
         "control_system": [
           "LZB / PZB"
+        ],
+        "power_total": [
+          6400
         ]
       },
       "md": [
@@ -2940,6 +2943,9 @@
         ],
         "control_system": [
           "LZB / PZB"
+        ],
+        "power_total": [
+          7440
         ]
       },
       "md": [
@@ -3167,6 +3173,9 @@
         ],
         "control_system": [
           "PZB / LZB"
+        ],
+        "power_total": [
+          3720
         ]
       },
       "md": [
@@ -3388,6 +3397,9 @@
         ],
         "control_system": [
           "PZB"
+        ],
+        "power_total": [
+          4220
         ]
       },
       "md": [
@@ -3552,6 +3564,9 @@
         ],
         "control_system": [
           "LZB / PZB"
+        ],
+        "power_total": [
+          6400
         ]
       },
       "md": [
@@ -3773,6 +3788,9 @@
         ],
         "control_system": [
           "PZB"
+        ],
+        "power_total": [
+          3720
         ]
       },
       "md": [
@@ -3997,6 +4015,9 @@
         ],
         "control_system": [
           "PZB / LZB"
+        ],
+        "power_total": [
+          4200
         ]
       },
       "md": [
@@ -4221,6 +4242,9 @@
         ],
         "control_system": [
           "PZB / LZB"
+        ],
+        "power_total": [
+          4200
         ]
       },
       "md": [
@@ -4442,6 +4466,9 @@
         ],
         "control_system": [
           "PZB / LZB"
+        ],
+        "power_total": [
+          6400
         ]
       },
       "md": [
@@ -4568,6 +4595,9 @@
         ],
         "control_system": [
           "PZB / LZB / ETCS"
+        ],
+        "power_total": [
+          6400
         ]
       },
       "md": [
@@ -4787,6 +4817,15 @@
         ],
         "tractive_effort_start": [
           300
+        ],
+        "power_total": [
+          5600
+        ],
+        "height_mm": [
+          "BR 185.1：4238／BR 185.2：4283"
+        ],
+        "tractive_effort_cont": [
+          "BR 185.1：265／BR 185.2：270"
         ]
       },
       "md": [
@@ -5227,6 +5266,9 @@
         ],
         "control_system": [
           "PZB / LZB / ETCS 及多国制式"
+        ],
+        "power_total": [
+          6400
         ]
       },
       "md": [
@@ -5464,6 +5506,12 @@
         ],
         "tractive_effort_cont": [
           250
+        ],
+        "power_total": [
+          6400
+        ],
+        "tractive_effort_start": [
+          "300–350"
         ]
       },
       "md": [
@@ -5905,6 +5953,9 @@
         ],
         "control_system": [
           "PZB"
+        ],
+        "power_total": [
+          2940
         ]
       },
       "md": [
@@ -6114,6 +6165,9 @@
         ],
         "power_unit": [
           2252
+        ],
+        "power_total": [
+          2252
         ]
       },
       "md": [
@@ -6214,13 +6268,31 @@
           "车载柴油机"
         ],
         "transmission": [
-          "液力传动"
+          "Voith 液力传动"
         ],
         "braking_system": [
           "空气制动"
         ],
         "control_system": [
           "调车信号与无线电遥控"
+        ],
+        "length_mm": [
+          14320
+        ],
+        "mass_t": [
+          78.8
+        ],
+        "power_total": [
+          800
+        ],
+        "power_unit": [
+          800
+        ],
+        "tractive_effort_start": [
+          231
+        ],
+        "diesel_engine": [
+          "MTU MB 12 V 652 TZ / TA 10"
         ]
       },
       "md": [
@@ -6345,6 +6417,16 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "Lokomotive Online",
+          "https://lokomotive-online.de/Eingang/Dieselloks/BR294/br294.html"
+        ],
+        [
+          "车型技术资料",
+          "ESU",
+          "https://www.esu.eu/produkte/fruehere-lokomotiven/engineering-edition/baureihe-261-in-h0/"
         ]
       ],
       "rel": [
@@ -7417,6 +7499,21 @@
         ],
         "seat_classes": [
           "一等座、二等座、餐吧"
+        ],
+        "length_mm": [
+          "BR 411：185000"
+        ],
+        "mass_t": [
+          "BR 411：386"
+        ],
+        "seats": [
+          "BR 411：359–376"
+        ],
+        "accessibility": [
+          "轮椅席位"
+        ],
+        "facilities": [
+          "餐厅、旅客信息系统"
         ]
       },
       "md": [
@@ -7585,6 +7682,11 @@
           "Liste der Lokomotiv- und Triebwagenbaureihen der Deutschen Bahn",
           "Wikipedia（德文版）",
           "https://de.wikipedia.org/wiki/Liste_der_Lokomotiv-_und_Triebwagenbaureihen_der_Deutschen_Bahn"
+        ],
+        [
+          "车型技术资料",
+          "DB Fernverkehr",
+          "https://www.bahn.de/service/ueber-uns/zugtypen/ice-t"
         ]
       ],
       "rel": [
@@ -8406,6 +8508,18 @@
         ],
         "power_total": [
           "3 辆 2020／4–5 辆 3030"
+        ],
+        "height_mm": [
+          4260
+        ],
+        "wheel_diameter": [
+          "840 / 770"
+        ],
+        "axle_load_t": [
+          "≤19.1"
+        ],
+        "tractive_effort_start": [
+          "3 辆：140.1／5 辆：211.2"
         ]
       },
       "md": [
@@ -8535,6 +8649,11 @@
           "车型介绍与技术参数",
           "mobil.nrw",
           "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/elektrotriebwagen-br-442-talent-2.html"
+        ],
+        [
+          "车型技术资料",
+          "Alpha Trains",
+          "https://www.alphatrains.eu/en/fleet/trainfinder/?iid=1&lid=70&name=TALENT+2"
         ]
       ],
       "rel": [
@@ -9859,7 +9978,7 @@
       "sm": "阿尔斯通 LINT 81 平台的 3 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。",
       "ov": "阿尔斯通 LINT 81 平台的 3 辆编组柴油动车组，最高运营速度 140 km/h，用于非电气化区域线路。列车采用低地板入口，并设无障碍设施与旅客信息系统。",
       "dv": "2012 年起交付并投入运用，主要配属德国北部与中部的区域运输。其 3 节版本为 BR 622（LINT 81），两者构成同一平台的两种长度。",
-      "ft": "采用多台车底柴油机与机械传动，设空调、座位电源、监控和多用途区域。",
+      "ft": "采用四台车底柴油机与液力传动，设空调、座位电源、监控和多用途区域。",
       "rl": "与 BR 622 同属 LINT 平台，仅编组长度不同；接替 BR 628、BR 648 等老式柴油动车组。",
       "fam": "德国区域动车组",
       "sr": "br-620",
@@ -9910,7 +10029,7 @@
           "车载柴油机"
         ],
         "transmission": [
-          "柴油机械传动"
+          "柴油液力传动"
         ],
         "control_system": [
           "PZB"
@@ -9919,7 +10038,7 @@
           "低地板入口、轮椅及自行车区域"
         ],
         "length_mm": [
-          81000
+          80920
         ],
         "mass_t": [
           140
@@ -9932,6 +10051,18 @@
         ],
         "facilities": [
           "空调、座位电源、视频监控、视听旅客信息系统"
+        ],
+        "width_mm": [
+          2750
+        ],
+        "axle_load_t": [
+          18
+        ],
+        "axle_arrangement": [
+          "B′2′ + B′2′ + B′B′"
+        ],
+        "diesel_engine": [
+          "4 × 390 kW 柴油机"
         ]
       },
       "md": [
@@ -10061,6 +10192,11 @@
           "车型介绍与技术参数",
           "vlexx",
           "https://www.vlexx.de/ueber-uns/fahrzeugflotte/lint-54-81/"
+        ],
+        [
+          "车型技术资料",
+          "mobil.nrw",
+          "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-620-lint-81.html"
         ]
       ],
       "rel": [
@@ -10168,6 +10304,9 @@
         ],
         "diesel_engine": [
           "3 × MTU PowerPack"
+        ],
+        "axle_arrangement": [
+          "B′2′ + B′B′"
         ]
       },
       "md": [
@@ -10302,6 +10441,11 @@
           "Coradia LINT 54 技术参数",
           "Alpha Trains",
           "https://www.alphatrains.eu/en/fleet/trainfinder/index.php?iid=4&lid=87"
+        ],
+        [
+          "车型技术资料",
+          "mobil.nrw",
+          "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-622-lint-54.html"
         ]
       ],
       "rel": [
@@ -10617,6 +10761,12 @@
         ],
         "power_total": [
           630
+        ],
+        "height_mm": [
+          3819
+        ],
+        "acceleration": [
+          1.1
         ]
       },
       "md": [
@@ -10746,6 +10896,11 @@
           "车型介绍与技术参数",
           "mobil.nrw",
           "https://infoportal.mobil.nrw/technik/spnv-fahrzeuge/dieseltriebwagen-br-644-talent-1.html"
+        ],
+        [
+          "车型技术资料",
+          "Siemens",
+          "https://www.hoellennetz.de/download/141D6180_d.pdf"
         ]
       ],
       "rel": [
