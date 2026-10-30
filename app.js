@@ -14,6 +14,15 @@
     { v: 'wagon', n: '货车', cats: ['freight-wagon'] },
     { v: 'other', n: '其他', cats: ['metro', 'light-rail', 'maglev', 'engineering'] },
   ];
+  var SPEED_GROUPS = [
+    { v: 'under-120', n: '低于 120 km/h', min: 0, max: 120 },
+    { v: '120-159', n: '120–159 km/h', min: 120, max: 160 },
+    { v: '160-199', n: '160–199 km/h', min: 160, max: 200 },
+    { v: '200-249', n: '200–249 km/h', min: 200, max: 250 },
+    { v: '250-299', n: '250–299 km/h', min: 250, max: 300 },
+    { v: '300-plus', n: '300 km/h 及以上', min: 300, max: Infinity },
+    { v: 'unknown', n: '暂无速度数据' },
+  ];
   var GROUP_NAMES = {
     basic: '基础参数',
     dimension: '外形与机械参数',
@@ -50,6 +59,12 @@
   }
   function seriesTypes(s) {
     return Array.from(new Set(variantsOf(s).map(function (m) { return groupOf(m.cat).v; })));
+  }
+  function speedGroupOf(m) {
+    var value = m.sp && m.sp.speed_operating;
+    var speed = value && value[0];
+    if (typeof speed !== 'number' || !Number.isFinite(speed) || speed <= 0) return 'unknown';
+    return SPEED_GROUPS.find(function (group) { return speed >= group.min && speed < group.max; }).v;
   }
   function operatorId(name) {
     var op = RA.operators.find(function (o) { return o.s === name || o.n === name; });
@@ -213,12 +228,13 @@
     return '<img src="' + esc(src) + '" alt="' + esc(m[2] || '') + '" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">';
   }
 
-  function seriesCard(s) {
+  function seriesCard(s, variant) {
     var img = s.ct ? '<img src="' + esc(s.ct) + '" alt="" loading="lazy" decoding="async">' : '<span class="media-empty">暂无照片</span>';
     var countries = seriesCountries(s).map(function (id) { return countryName[id] || id; });
     var types = seriesTypes(s).map(function (id) { return TYPE_GROUPS.find(function (g) { return g.v === id; }).n; });
+    var href = '#/series/' + encodeURIComponent(s.s) + (typeof variant === 'string' ? '?variant=' + encodeURIComponent(variant) : '');
     return '<article class="v-card series-card" data-series="' + esc(s.s) + '">' +
-      '<a class="series-card-link" href="#/series/' + encodeURIComponent(s.s) + '"><div class="v-media">' + img + '</div>' +
+      '<a class="series-card-link" href="' + href + '"><div class="v-media">' + img + '</div>' +
       '<div class="v-body"><h3>' + esc(s.n) + '</h3><div class="v-meta">' + esc(countries.join(' / ') + ' · ' + (s.cat || types.join(' / '))) + '</div></div></a></article>';
   }
 
@@ -320,6 +336,7 @@
     var legacy = RA.countries.find(function (c) { return c.n === country; });
     if (legacy) country = legacy.c;
     var type = params.get('type') || '';
+    var speed = params.get('speed') || '';
     var countries = RA.countries.filter(function (c) { return RA.series.some(function (s) { return seriesCountries(s).includes(c.c); }); });
     var types = TYPE_GROUPS.filter(function (g) { return RA.series.some(function (s) { return seriesTypes(s).includes(g.v); }); });
     var cOpts = '<option value="">全部国家 / 地区</option>' + countries.map(function (c) {
@@ -328,16 +345,29 @@
     var tOpts = '<option value="">全部类型</option>' + types.map(function (g) {
       return '<option value="' + g.v + '"' + (type === g.v ? ' selected' : '') + '>' + g.n + '</option>';
     }).join('');
+    var speedOpts = '<option value="">全部速度</option>' + SPEED_GROUPS.filter(function (group) {
+      return RA.models.some(function (m) { return speedGroupOf(m) === group.v; }) || speed === group.v;
+    }).map(function (group) {
+      return '<option value="' + group.v + '"' + (speed === group.v ? ' selected' : '') + '>' + esc(group.n) + '</option>';
+    }).join('');
+    var matchingModels = {};
     var items = RA.series.filter(function (s) {
-      return (!country || seriesCountries(s).includes(country)) && (!type || seriesTypes(s).includes(type));
+      var matched = variantsOf(s).find(function (m) {
+        return (!country || (m.ct || []).some(function (c) { return c[0] === country; })) &&
+          (!type || groupOf(m.cat).v === type) && (!speed || speedGroupOf(m) === speed);
+      });
+      if (matched) matchingModels[s.s] = matched.s;
+      return !!matched;
     });
     return '<div class="page"><div class="wrap"><header class="db-head"><h1>探索</h1></header>' +
       '<form class="explore-bar" data-explore><label class="field"><span>运营国家 / 地区</span><select class="select" name="country">' + cOpts + '</select></label>' +
       '<label class="field"><span>车辆类型</span><select class="select" name="type">' + tOpts + '</select></label>' +
-      ((country || type) ? '<a class="btn btn-sm" href="#/explore">清除筛选</a>' : '') + '</form>' +
+      '<label class="field"><span>速度分类</span><select class="select" name="speed" aria-describedby="speed-classification-note">' + speedOpts + '</select></label>' +
+      ((country || type || speed) ? '<a class="btn btn-sm" href="#/explore">清除筛选</a>' : '') + '</form>' +
+      '<p class="explore-speed-note muted" id="speed-classification-note">按具体型号的最高运营速度分类，显示包含匹配型号的系列。</p>' +
       '<div class="explore-result-head"><span class="result-count" role="status">共 <b>' + items.length + '</b> 个车型系列</span></div>' +
-      (items.length ? '<div class="vehicle-grid">' + items.map(seriesCard).join('') + '</div>' :
-        '<div class="empty"><h3>暂无符合条件的车型</h3><p>请选择其他国家或车辆类型。</p><a class="btn btn-sm" href="#/explore">清除筛选</a></div>') + '</div></div>';
+      (items.length ? '<div class="vehicle-grid">' + items.map(function (s) { return seriesCard(s, speed ? matchingModels[s.s] : null); }).join('') + '</div>' :
+        '<div class="empty"><h3>暂无符合条件的车型</h3><p>请选择其他国家、车辆类型或速度。</p><a class="btn btn-sm" href="#/explore">清除筛选</a></div>') + '</div></div>';
   }
 
   function pageVehicles(params) {
@@ -669,7 +699,7 @@
     if (explore) explore.addEventListener('change', function (e) {
       pendingFocus = '[data-explore] [name="' + e.target.name + '"]';
       var params = new URLSearchParams();
-      ['country', 'type'].forEach(function (name) { var v = explore.elements[name].value; if (v) params.set(name, v); });
+      ['country', 'type', 'speed'].forEach(function (name) { var v = explore.elements[name].value; if (v) params.set(name, v); });
       location.hash = '#/explore?' + params;
     });
     var sortSelect = document.getElementById('sort-select');
