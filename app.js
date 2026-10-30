@@ -342,12 +342,8 @@
   function pageHome() {
     var cards = discoverOrder.slice(0, discoverShown).map(seriesCard).join('');
     return '<div class="page home"><div class="wrap">' +
-      '<section class="home-search" aria-labelledby="home-title">' +
-      '<div class="home-intro"><div><p class="home-eyebrow">THE RAILWAY ATLAS</p>' +
-      '<h1 id="home-title">世界铁路，逐一探索。</h1><p class="home-description">从技术参数到实车影像，找到你感兴趣的车型。</p></div>' +
-      '<a class="home-catalog-count" href="#/vehicles"><strong>' + RA.models.length + '</strong><span>款车型 · 持续收录 ' + icon('arrow') + '</span></a></div>' +
-      searchForm() + '<div class="home-search-hints"><span>不妨搜索</span><a href="#/search?q=ICE%204">ICE 4</a><a href="#/search?q=ETR%201000">ETR 1000</a><a href="#/search?q=CR400AF">CR400AF</a></div></section>' +
-      '<section class="home-discover"><div class="section-head"><div><p class="section-eyebrow">THE COLLECTION</p><h2>发现车型</h2></div><a class="collection-link" href="#/vehicles">浏览全部 ' + icon('arrow') + '</a></div>' +
+      '<section class="home-search" aria-label="车型搜索">' + searchForm() + '</section>' +
+      '<section class="home-discover"><div class="section-head"><h2>发现车型</h2><a class="collection-link" href="#/vehicles">浏览全部 ' + icon('arrow') + '</a></div>' +
       '<div class="vehicle-grid" id="discover-grid">' + cards + '</div>' +
       '<div class="discover-status" id="discover-status">' + (discoverShown < discoverOrder.length ? '继续向下滚动加载更多' : '已浏览全部车型') + '</div>' +
       '</section></div></div>';
