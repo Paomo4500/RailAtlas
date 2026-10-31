@@ -7,7 +7,7 @@
     "ios:prepare": "npm run build:web",
     "ios:sync": "npm run ios:prepare && cap sync ios",
     "ios:open": "cap open ios",
-    "test:ios": "node --test tests/native-storage.mjs tests/native-updates.mjs",
+    "test:ios": "node --test tests/native-*.mjs",
     "build": "python3 build.py"
   },
   "type": "commonjs",

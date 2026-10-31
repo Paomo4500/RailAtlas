@@ -4,6 +4,8 @@
 
 ## 工程入口
 
+最新 App 专用布局为1.2 / build 3（native-3），已安装真机；底部导航、移除网站页眉、返回和左边缘右滑见 [APP-MOBILE-UI.md](APP-MOBILE-UI.md)。本次遵照用户要求没有发布网站。
+
 - Xcode：`ios/App/App.xcodeproj`，scheme 为 `App`。
 - App 名称：RailAtlas；临时开发 Bundle ID：`com.gongziming.railatlas`。正式分发前确认归属和唯一性。
 - Capacitor core / CLI / iOS 8.6.0，Preferences 8.0.1，Browser 8.0.5；npm 锁定版本，iOS 使用 Swift Package Manager。

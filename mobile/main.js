@@ -2,6 +2,7 @@ import { Preferences } from '@capacitor/preferences';
 import { Browser } from '@capacitor/browser';
 import { createStorage } from './storage.mjs';
 import { enableUpdates } from './updates.js';
+import { installMobileShell } from './shell.js';
 
 async function start() {
   window.RAStorage = await createStorage(Preferences, window.localStorage, error => {
@@ -29,6 +30,7 @@ async function start() {
     if (document.visibilityState === 'hidden') window.RAStorage.flush();
   });
   await import('../app.js');
+  installMobileShell();
   enableUpdates().catch(error => console.error('Update initialization failed', error));
 }
 
