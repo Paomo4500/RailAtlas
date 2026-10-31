@@ -12,7 +12,7 @@ assert.ok(cut > 0, 'app.js VM extraction point must remain available');
 const exported = [
   'pageSeries', 'pageExplore', 'pageSearch', 'pageVehicles', 'pageFavorites',
   'pageCompare', 'searchModels', 'favorites', 'comparisons', 'resolveSeriesTarget',
-  'migrateFavoriteEntries', 'speedGroupOf', 'buildDiscoverOrder', 'buildBrowseFamilies'
+  'migrateFavoriteEntries', 'speedGroupOf', 'buildDiscoverOrder', 'buildBrowseFamilies', 'parameterDisplayText', 'specTable', 'specText'
 ];
 function boot(database = data, stored = {}, unavailableStorage = false) {
   const storage = new Map(Object.entries(stored).map(([k, v]) => [k, JSON.stringify(v)]));
@@ -51,7 +51,7 @@ check(`all ${data.models.length} detail pages render their stable ID, model name
     assert.ok(html.includes(`<h2>${escape(model.n)}</h2>`), model.s);
     assert.ok(html.includes('技术参数') && html.includes('制造与运营'), model.s);
     for (const source of model.sc) {
-      assert.ok(html.includes(escape(source[0])), `${model.s}: source title`);
+      assert.ok(html.includes(escape(source[0].replace(/（原清单引文）/g, ''))), `${model.s}: source title`);
       assert.ok(html.includes(escape(source[1])), `${model.s}: source publisher`);
       if (source[2]) assert.ok(html.includes(`href="${escape(source[2])}" target="_blank" rel="noopener noreferrer"`), `${model.s}: source URL`);
     }
@@ -177,7 +177,8 @@ check('saved comparisons preserve existing IDs, discard invalid duplicates and r
   for (const query of ['', 'diff=1']) {
     const html = comparisonApi.pageCompare(params(query));
     for (const id of comparisonApi.comparisons()) assert.ok(html.includes(`data-compare-remove="${id}"`));
-    assert.ok(html.includes('转向架') && html.includes('车轮直径'));
+    if (!query) assert.ok(html.includes('基础参数') && html.includes('轨距'));
+    assert.ok(!html.includes('<span class="na">—</span>'));
     assert.ok(!html.includes('data-compare-remove="25g"'));
   }
 });
@@ -252,6 +253,33 @@ check('qualified operating-speed estimates remain text and never enter numeric f
       assert.equal(api.speedGroupOf(m), 'unknown', m.s);
     }
   }
+});
+
+check('parameter display hides editorial/source notes while preserving values and technical scope', () => {
+  const cases = [
+    ['1,299 人（来源：百度知道/豆瓣）（清单值，待核实）', '1,299 人'],
+    ['持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）（清单值，待核实）', '持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）'],
+    ['与 CR400AF 同平台 10.4 MW 级推算（估算）', '约 10.4 MW'],
+    ['约 883 t 为按 CRH1A 420.4 t 推算的两单元值，非直接来源（估算）', '约 883 t'],
+    ['9,600 kW（与 CRH2B 同，来源：文库/微信）（清单值，待核实）', '9,600 kW'],
+    ['890（动轮；来源：it.wikipedia "Diametro ruote motrici"）', '890（动轮）']
+  ];
+  for (const [raw, expected] of cases) assert.equal(api.parameterDisplayText(raw), expected);
+  assert.equal(api.speedGroupOf({sp:{speed_operating:['350 km/h（估算）']}}), 'unknown');
+});
+
+check('all model tables show only populated parameters and omit empty groups', () => {
+  for (const m of data.models) {
+    const table = api.specTable(m);
+    assert.ok(!table.includes('class="na"'), m.s);
+    const template = category => category === 'electric-locomotive' ? 'loco_electric' : category === 'diesel-locomotive' ? 'loco_diesel' : category === 'steam-locomotive' ? 'loco_steam' : category === 'freight-wagon' ? 'wagon' : category === 'passenger-coach' ? 'coach' : 'emu';
+    for (const d of data.specDefs.filter(d => d.a === 'all' || String(d.a).split(',').includes(template(m.cat)))) {
+      if (!api.specText(m, d.k, d.u)) assert.ok(!table.includes(`<th scope="row">${escape(d.n)}</th>`), `${m.s}/${d.k}`);
+    }
+    const html = api.pageSeries(m.sr, params({variant:m.s}));
+    assert.ok(!html.includes('class="na-text"'), m.s);
+  }
+  assert.equal(api.specTable({...data.models[0],sp:{}}), '');
 });
 
 console.log(`${checks} extended UI logic checks passed (${data.models.length} existing detail pages; exhaustive filter combinations).`);

@@ -3333,6 +3333,11 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
 .variant-tabs a { min-height: 44px; display: inline-flex; align-items: center; }
 .key-metric strong.metric-note { font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
 .technical-specs td { overflow-wrap: anywhere; }
+
+/* Only occupied parameter cards take space. */
+.key-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.key-metrics:empty { display: none; }
+.info-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
 </style>
 </head>
 <body>
@@ -3545,10 +3550,63 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
   function fmt(n) {
     return typeof n === 'number' ? n.toLocaleString('zh-CN') : String(n == null ? '' : n);
   }
+  // Presentation only: keep raw values, provenance and quality metadata intact.
+  function parameterDisplayText(value) {
+    var text = String(value);
+    if (/^原文未列[；;]/.test(text)) return '';
+    if (/^⚠/.test(text)) {
+      var quotations = Array.from(text.matchAll(/「([^」]+)」/g)).map(function (m) {
+        return m[1].replace(/^(?:编组定员|定员为?|牵引功率)\s*/, '').replace(/千瓦/g, 'kW');
+      });
+      if (quotations.length) return Array.from(new Set(quotations)).join(' / ');
+    }
+    var annotation = /来源|清单|待核|估算|推算|推测|存疑|冲突|未找到|未列|未单列|未明示|未确认|原文|信息框|正文|二手资料|一手|惯例|同系|参考|百度|豆瓣|文库|微信|维基|wiki|制造商产品页|技术特点章|概览表|与\s*\S+\s*同/i;
+    // Recover the value from prose that explained how an approximation was obtained.
+    text = text.replace(/^未找到具体原文[（(]基于.*?平台(?:应为|为)?([^）)]+)[）)]/, '$1');
+    text = text.replace(/^.*?推算约\s*([\d,.]+\s*(?:t|kW|MW))/, '约 $1');
+    text = text.replace(/^(约\s*[\d,.]+\s*t)\s*为按.*$/, '$1');
+    text = text.replace(/^(?:与\s*\S+\s*同平台|同动力平台推算约)\s*([\d,.]+\s*(?:MW|kW))\s*级(?:推算)?/, '约 $1');
+    text = text.replace(/^同平台\s*\S+\s*为\s*([\d ]+\s*kW).*$/, '约 $1');
+    text = text.replace(/^(?:维基原文未列；另有二手资料称|维基未列；二手资料称)/, '');
+    text = text.replace(/^未找到具体[（(]常见记\s*([^）)]+)[）)]/, '$1');
+    // Strip source-only parentheses; preserve configuration, dates and physical scope.
+    function cleanNote(inner, whole) {
+      if (!annotation.test(inner)) return whole;
+      var cut = inner.search(/(?:来源\s*[:：]|[,，;；]\s*(?:来源|推算|推测|属推算|非一手|存疑|精确值|具体|维基|未列|未找到|按本系列)|信息框|原文称|EN\s*\/\s*IT\s*Wiki|[A-Z]{2}\s*Wiki)/i);
+      var kept = cut >= 0 ? inner.slice(0, cut).trim() : '';
+      return kept && !annotation.test(kept) ? '（' + kept + '）' : '';
+    }
+    var cleaned = '', start = 0;
+    while (start < text.length) {
+      var open = text.slice(start).search(/[（(]/);
+      if (open < 0) { cleaned += text.slice(start); break; }
+      open += start;
+      cleaned += text.slice(start, open);
+      var depth = 1, end = open + 1;
+      for (; end < text.length && depth; end++) {
+        if (/[（(]/.test(text[end])) depth++;
+        else if (/[）)]/.test(text[end])) depth--;
+      }
+      if (depth) { cleaned += text.slice(open); break; }
+      cleaned += cleanNote(text.slice(open + 1, end - 1), text.slice(open, end));
+      start = end;
+    }
+    text = cleaned;
+    text = text.replace(/【[^】]*(?:来源|冲突|概览|待核|注：)[^】]*】/g, '');
+    text = text.replace(/[,，;；]\s*(?:非直接来源|非一手来源|本文不列.*|未列入|未找到.*|全列电机数量维基.*).*$/g, '');
+    text = text.replace(/(?:[,，;；]\s*)?(?:清单值|资料有冲突|待核实|待核验|估算|属推算|推算|推测|按本系列惯例|惯例)/g, '');
+    text = text.split(/[；;]/).filter(function (clause) {
+      return !/未找到|清单另记|未列入|不列总数|是否含站立待核/.test(clause);
+    }).join('；');
+    text = text.replace(/^(?:常见|同左)\s*/, '').replace(/\s*级\s*$/, '');
+    text = text.replace(/^[，,；;：:\s]+|[，,；;：:\s]+$/g, '');
+    return text;
+  }
   function specText(m, key, unit) {
     var v = m.sp && m.sp[key];
     if (!v || v[0] == null || v[0] === '') return null;
-    var text = typeof v[0] === 'number' ? fmt(v[0]) : String(v[0]);
+    var text = typeof v[0] === 'number' ? fmt(v[0]) : parameterDisplayText(v[0]);
+    if (!text || /^(?:[-—–]+|未知|不适用|未提供|暂无(?:数据)?|N\/A)$/i.test(text.trim())) return null;
     var hasUnit = typeof v[0] === 'string' && /(?:\b(?:mm|km\/h|kW|MW|kN|t|m)\b|人|座|铺|m\/s)/.test(text);
     return { text: text, unit: hasUnit ? '' : unit || '' };
   }
@@ -3663,7 +3721,7 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
     var defs = RA.specDefs.filter(function (d) { return d.a === 'all' || String(d.a).split(',').includes(tpl); });
     var html = '';
     GROUP_ORDER.forEach(function (group) {
-      var items = defs.filter(function (d) { return d.g === group; });
+      var items = defs.filter(function (d) { return d.g === group && specText(m, d.k, d.u); });
       if (!items.length) return;
       html += '<section class="spec-section"><h3>' + GROUP_NAMES[group] + '</h3><table class="technical-specs"><tbody>' + items.map(function (d) {
         var value = specText(m, d.k, d.u);
@@ -3825,7 +3883,7 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
       ['最高运营速度', specText(m, 'speed_operating', 'km/h')],
       [m.cat === 'freight-wagon' ? '载重量' : '功率', specText(m, m.cat === 'freight-wagon' ? 'payload_t' : 'power_total', m.cat === 'freight-wagon' ? 't' : 'kW')],
       ['整备质量', specText(m, 'mass_t', 't')],
-    ];
+    ].filter(function (metric) { return !!metric[1]; });
     var relatedIds = variants.flatMap(function (v) { return v.rel || []; }).map(seriesId).filter(Boolean);
     var related = browse.series.filter(function (x) { return x.s !== s.s && x.ms.some(function (id) { return relatedIds.includes(modelBySlug[id].sr); }); });
     return '<div class="page series-page"><div class="wrap">' +
@@ -3840,14 +3898,14 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
         return '<div class="key-metric"><span>' + x[0] + '</span>' + (x[1] ? '<strong' + (x[1].text.length > 24 ? ' class="metric-note"' : '') + '>' + esc(x[1].text) + '<em>' + esc(x[1].unit) + '</em></strong>' : '<strong class="na-text">—</strong>') + '</div>';
       }).join('') + '</div>' +
       '<div class="meta-chips"><span class="tag tag-status">' + esc(STATUS[m.st] || m.st) + '</span>' + (m.ct || []).map(function (c) { return '<span class="tag">' + esc(countryName[c[0]] || '') + '</span>'; }).join('') + '</div></section>' +
-      '<section class="series-section"><div class="section-head"><h2>简介</h2></div><div class="prose-block"><p>' + esc(m.ov || m.sm) + '</p></div>' + (m.dv ? '<div class="prose-block"><p>' + esc(m.dv) + '</p></div>' : '') + (m.ft ? '<div class="prose-block"><p>' + esc(m.ft) + '</p></div>' : '') + '</section>' +
+      '<section class="series-section"><div class="section-head"><h2>简介</h2></div><div class="prose-block"><p>' + esc((m.ov || m.sm).replace(/[；;][^。]*(?:估算|待核实|清单值)[^。]*[。]?/g, '。')) + '</p></div>' + (m.dv ? '<div class="prose-block"><p>' + esc(m.dv) + '</p></div>' : '') + (m.ft ? '<div class="prose-block"><p>' + esc(m.ft) + '</p></div>' : '') + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>技术参数</h2></div>' + specTable(m) + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>制造与运营</h2></div><div class="info-grid">' +
       '<div class="info-card"><h4>制造商</h4><p>' + esc((m.mf || []).map(function (x) { return x[1]; }).join('、') || '—') + '</p></div>' +
       '<div class="info-card"><h4>运营商</h4><p>' + esc((m.op || []).map(function (x) { return x[0]; }).join('、') || '—') + '</p></div>' +
-      '<div class="info-card"><h4>投入运营</h4><p>' + (m.iy ? m.iy + ' 年' : '—') + '</p></div></div></section>' +
+      (m.iy ? '<div class="info-card"><h4>投入运营</h4><p>' + m.iy + ' 年</p></div>' : '') + '</div></section>' +
       '<section class="series-section"><div class="section-head"><h2>图片</h2></div>' + galleryHtml(m) + '</section>' +
-      '<section class="series-section"><div class="section-head"><h2>参考资料</h2></div>' + ((m.sc && m.sc.length) ? '<ul class="source-list">' + m.sc.map(function (x) { return '<li>' + (x[2] ? '<a href="' + esc(x[2]) + '" target="_blank" rel="noopener noreferrer">' + esc(x[0]) + '</a>' : '<span>' + esc(x[0]) + '</span>') + '<span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>' : '<p class="muted">暂无参考资料。</p>') + '</section>' +
+      '<section class="series-section"><div class="section-head"><h2>参考资料</h2></div>' + ((m.sc && m.sc.length) ? '<ul class="source-list">' + m.sc.map(function (x) { return '<li>' + (x[2] ? '<a href="' + esc(x[2]) + '" target="_blank" rel="noopener noreferrer">' + esc(x[0].replace(/（原清单引文）/g, '')) + '</a>' : '<span>' + esc(x[0].replace(/（原清单引文）/g, '')) + '</span>') + '<span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>' : '<p class="muted">暂无参考资料。</p>') + '</section>' +
       (related.length ? '<section class="series-section"><div class="section-head"><h2>相关车型</h2></div><div class="vehicle-grid">' + related.map(seriesCard).join('') + '</div></section>' : '') +
       '</div></div>';
   }
@@ -3864,12 +3922,13 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
         var groupRows = defs.filter(function (d) { return d.g === group; }).map(function (d) {
           var vals = models.map(function (m) { return specText(m, d.k, d.u); });
           var known = vals.filter(Boolean).map(function (v) { return v.text; });
+          if (!known.length) return '';
           var diff = new Set(known).size > 1;
           var same = known.length === models.length && !diff;
           if (onlyDiff && same) return '';
           visibleRows++;
           return '<tr data-difference="' + diff + '"><th scope="row">' + esc(d.n) + '</th>' + vals.map(function (v) {
-            return '<td data-diff="' + (diff && !!v) + '">' + (v ? esc(v.text) + (v.unit ? '<span class="cmp-unit">' + esc(v.unit) + '</span>' : '') : '<span class="na">—</span>') + '</td>';
+            return '<td data-diff="' + (diff && !!v) + '">' + (v ? esc(v.text) + (v.unit ? '<span class="cmp-unit">' + esc(v.unit) + '</span>' : '') : '') + '</td>';
           }).join('') + '</tr>';
         }).join('');
         return groupRows ? '<tr class="comparison-group"><th scope="rowgroup">' + esc(GROUP_NAMES[group]) + '</th><td colspan="' + models.length + '"></td></tr>' + groupRows : '';
