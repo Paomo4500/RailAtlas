@@ -28,6 +28,9 @@ def build(root=ROOT):
     manifest = {'schemaVersion':1,'version':data['site']['version'], 'models':report['models'],
                 'dataDigest':report['dataDigest'], 'sha256':{name:hashlib.sha256((destination/name).read_bytes()).hexdigest() for name in ('index.html','data.json')}}
     (destination/'manifest.json').write_text(dump(manifest),encoding='utf-8')
+    # A publication always carries the matching App update, from the same source.
+    if (root/'mobile/main.js').exists():
+        subprocess.run(['node', 'scripts/prepare-ios.mjs'], cwd=root, check=True)
     print(f'BUILD PASS: {report["models"]} vehicles, {report["photos"]} photos -> {destination}/index.html')
 
 if __name__ == '__main__':

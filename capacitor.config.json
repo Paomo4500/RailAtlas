@@ -1,0 +1,26 @@
+{
+  "appId": "com.gongziming.railatlas",
+  "appName": "RailAtlas",
+  "webDir": "mobile/www",
+  "backgroundColor": "#000000",
+  "plugins": {
+    "CapacitorUpdater": {
+      "autoUpdate": false,
+      "version": "native-2",
+      "appReadyTimeout": 30000,
+      "responseTimeout": 30,
+      "autoDeleteFailed": false,
+      "autoDeletePrevious": true,
+      "resetWhenUpdate": true,
+      "statsUrl": "",
+      "channelUrl": "",
+      "updateUrl": "",
+      "requireHttps": true
+    }
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#000000",
+    "preferredContentMode": "mobile"
+  }
+}

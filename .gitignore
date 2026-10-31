@@ -7,3 +7,9 @@ __pycache__/
 /releases/
 /.openai/
 /node_modules/
+/mobile/www/
+/ios/App/App/public/
+/ios/App/App/capacitor.config.json
+/ios/DerivedData/
+xcuserdata/
+*.xcuserstate

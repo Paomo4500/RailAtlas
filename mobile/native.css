@@ -1,0 +1,15 @@
+/* Applied only to the bundled iOS client. */
+html { background: #000; }
+body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+.site-header { top: env(safe-area-inset-top); }
+body::before { content: ''; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: #000; z-index: 150; }
+.wrap { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
+.compare-tray { padding-bottom: env(safe-area-inset-bottom); }
+body.has-compare-tray { padding-bottom: calc(190px + env(safe-area-inset-bottom)); }
+body.tray-collapsed { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+.lightbox { padding-top: max(20px, env(safe-area-inset-top)); padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+.ra-toast { margin-bottom: env(safe-area-inset-bottom); }
+input, select, textarea { font-size: max(16px, 1em); }
+.native-startup-error { padding: 40px 24px; }
+.native-startup-error button { padding: 12px 24px; margin-top: 24px; }
+#native-save-error { position: fixed; bottom: calc(16px + env(safe-area-inset-bottom)); left: 16px; right: 16px; padding: 16px; background: #333; color: white; z-index: 300; }
