@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-hbbills-u",
+    "c": "ÖBB Hbbills-u",
+    "n": "ÖBB Hbbills-u 双轴滑动侧壁棚车",
+    "e": "ÖBB Hbbills U",
+    "cat": "freight-wagon",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆无动力货车",
+    "iy": null,
+    "pf": null,
+    "sm": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+    "ov": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "UIC 571-3 特种棚车（Sonderbauart H）",
+    "sr": "at-hbbills-u",
+    "up": "2026-10-31T10:35:27.395947+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [],
+    "op": [
+      [
+        "Rail Cargo Austria AG",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "cars": [
+        1
+      ],
+      "formation": [
+        "单辆无动力货车"
+      ],
+      "axle_count": [
+        2
+      ],
+      "axle_arrangement": [
+        "2轴单轮对"
+      ],
+      "cargo_types": [
+        "托盘货物、纸张及其他需侧面装卸的货物"
+      ],
+      "loading_mode": [
+        "侧壁滑移开启，叉车从侧面装卸"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "cars": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "formation": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "axle_count": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "axle_arrangement": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "cargo_types": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "loading_mode": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ]
+    },
+    "al": [
+      "OEBB Hbbills-u",
+      "奥地利 Hbbills-u"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg/960px-Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+        "Rail Cargo Austria 42 81 247 5 023-6 Hbbills-u Niklasdorf.jpg",
+        "Tobias b köhler",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+        "2015-05-28",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Rail Cargo Group",
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Schiebewandwagen"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Gedeckter_G%C3%BCterwagen"
+      ]
+    ],
+    "rel": [],
+    "manufacturerStatus": "unidentified"
+  },
+  "series": {
+    "s": "at-hbbills-u",
+    "n": "ÖBB Hbbills-u 双轴滑动侧壁棚车",
+    "e": "ÖBB Hbbills U",
+    "cn": "奥地利",
+    "cat": "铁路货车",
+    "sm": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg/960px-Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+    "ms": [
+      "at-hbbills-u"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "rail-cargo-austria",
+        "n": "Rail Cargo Austria AG"
+      }
+    ]
+  }
+}

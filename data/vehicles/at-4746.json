@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-4746",
+    "c": "ÖBB 4746",
+    "n": "ÖBB 4746 型 Cityjet 市郊动车组",
+    "e": "ÖBB Class 4746 Desiro ML Cityjet EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "动力分散 EMU",
+    "iy": 2015,
+    "pf": null,
+    "sm": "ÖBB Cityjet 的 S-Bahn 变体，Siemens Desiro ML 平台，每侧 6 门以适应高乘降频率。",
+    "ov": "3 辆编组 EMU，用于城市快铁/近郊高客流线路，与 4744 同平台仅车门配置不同。",
+    "dv": "作为 Cityjet 计划首批车型 2015 年投用；后续批次（至 2026）增购并增加 USB-A/C、盲道提示等。",
+    "ft": "同 4744 平台（8 电机、IGBT、低地板）；每侧 6 门。",
+    "rl": "",
+    "fam": "Siemens Desiro ML",
+    "sr": "at-4746",
+    "up": "2026-10-31T10:35:27.388907+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2015
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "动力分散 EMU"
+      ],
+      "cars": [
+        3
+      ],
+      "axle_arrangement": [
+        "Bo'Bo' + 2'2' + Bo'Bo'"
+      ],
+      "bogie": [
+        "Typ SF6500，轴距 2300 mm"
+      ],
+      "length_mm": [
+        75152
+      ],
+      "width_mm": [
+        2820
+      ],
+      "height_mm": [
+        4257
+      ],
+      "mass_t": [
+        145
+      ],
+      "axle_load_t": [
+        "< 17"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_total": [
+        2600
+      ],
+      "tractive_effort_start": [
+        170
+      ],
+      "acceleration": [
+        1.1
+      ],
+      "braking_system": [
+        "轮盘制动、压缩空气制动、弹簧储能制动；紧急含磁轨制动"
+      ],
+      "transmission": [
+        "交-直-交，空心轴驱动，IGBT 四象限制动 + 脉冲逆变器"
+      ],
+      "train_supply": [
+        "电暖；具体辅助供电容量未找到"
+      ],
+      "power_supply": [
+        "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~"
+      ],
+      "current_collection": [
+        "受电弓（端部车）"
+      ],
+      "traction_motor": [
+        "8 台三相异步电机"
+      ],
+      "converter": [
+        "IGBT 四象限制动 + 脉冲逆变器"
+      ],
+      "control_system": [
+        "PZB、ETCS Level 2"
+      ],
+      "safety_system": [
+        "上述列车防护系统"
+      ],
+      "seats": [
+        224
+      ],
+      "seat_classes": [
+        "仅二等（2. Klasse）"
+      ],
+      "interior": [
+        "低地板约 65%，地板高 600 mm；3 个多功能区；每侧 6 门"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍 + 标准卫生间、WLAN（后期批次增 USB-A/C、盲道音提示）"
+      ],
+      "facilities": [
+        "空调、LED 头灯、昼夜感应照明"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "formation": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "cars": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "axle_arrangement": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "bogie": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "length_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "width_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "height_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "mass_t": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "axle_load_t": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "speed_design": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "speed_operating": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "power_total": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "tractive_effort_start": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "acceleration": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "braking_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "transmission": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "train_supply": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "power_supply": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "current_collection": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "traction_motor": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "converter": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "control_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "safety_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "seats": [
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ],
+      "seat_classes": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "interior": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "accessibility": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      "facilities": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ]
+    },
+    "al": [
+      "OBB 4746",
+      "OEBB 4746",
+      "奥地利 4746"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg/960px-%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+        "ÖBB 4746（右侧）；左侧为4744",
+        "Novoklimov",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+        "2026-09-21 14:53:47",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+      ],
+      [
+        "ÖBB kompakt 2025/26：区域客运车型",
+        "ÖBB",
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ]
+    ],
+    "rel": [
+      "at-4744"
+    ],
+    "parameterQuality": {
+      "interior": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    },
+    "browseFamily": "oebb-desiro-ml",
+    "browseFamilyName": "ÖBB Desiro ML 系列",
+    "browseFamilyDefault": false
+  },
+  "series": {
+    "s": "at-4746",
+    "n": "ÖBB 4746 型 Cityjet 市郊动车组",
+    "e": "ÖBB Class 4746 Desiro ML Cityjet EMU",
+    "cn": "奥地利",
+    "cat": "普通动车组",
+    "sm": "ÖBB Cityjet 的 S-Bahn 变体，Siemens Desiro ML 平台，每侧 6 门以适应高乘降频率。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg/960px-%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+    "ms": [
+      "at-4746"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

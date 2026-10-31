@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-1016",
+    "c": "ÖBB 1016",
+    "n": "ÖBB 1016 型 Taurus 单系统电力机车",
+    "e": "ÖBB Class 1016 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单机",
+    "iy": 2000,
+    "pf": null,
+    "sm": "1016 是西门子 EuroSprinter 家族 ES64U2 平台的单系统（仅 15 kV 16.7 Hz）电力机车，由 ÖBB 命名为「Taurus」。",
+    "ov": "四轴、Bo′Bo′ 轴式、车体两端设司机室，用于奥地利国内客货运输；与双系统 1116 共享机械与车体平台，仅牵引供电系统为单制式。",
+    "dv": "1997 年 7 月 ÖBB 授标订单（含单系统与双系统），1999 年首台亮相，2000 年起交付投运；1999–2006 年间共交付 ÖBB 332 台（1016 与 1116 合计）。",
+    "ft": "Siemens SIBAS 32 控制、空心轴万向传动（Kardanhohlwellenantrieb）、四台 1 TB 2824-0GC02 牵引电机；具备列车供电（Zugheizung）。",
+    "rl": "",
+    "fam": "Siemens EuroSprinter（欧洲尖啸者）家族 / ES64U 系列",
+    "sr": "at-1016",
+    "up": "2026-10-31T10:35:27.376523+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2000
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "cars": [
+        1
+      ],
+      "axle_arrangement": [
+        "Bo′Bo′"
+      ],
+      "wheel_diameter": [
+        "1150 / 1070（新轮 / 磨耗限）"
+      ],
+      "length_mm": [
+        19280
+      ],
+      "width_mm": [
+        3000
+      ],
+      "height_mm": [
+        4375
+      ],
+      "axle_load_t": [
+        22
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "power_total": [
+        6400
+      ],
+      "power_unit": [
+        6400
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "tractive_effort_cont": [
+        250
+      ],
+      "braking_system": [
+        "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动"
+      ],
+      "transmission": [
+        "电力传动，空心轴万向传动（Kardanhohlwellenantrieb）"
+      ],
+      "train_supply": [
+        "1000 V 16.7 Hz；最大900 kVA"
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC（仅单系统）"
+      ],
+      "current_collection": [
+        "接触网受电，受电弓 Siemens 8 WLO 127（部分早期车设第三受电弓）"
+      ],
+      "traction_motor": [
+        "1 TB 2824-0GC02 × 4"
+      ],
+      "control_system": [
+        "Alstom Atlas ETCS L1/2；LZB、PZB"
+      ],
+      "safety_system": [
+        "Sifa（司机警惕装置）"
+      ],
+      "operating_mass_t": [
+        88
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "formation": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "cars": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "axle_arrangement": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "wheel_diameter": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "length_mm": [
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "height_mm": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "axle_load_t": [
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "power_total": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "power_unit": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "tractive_effort_start": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "tractive_effort_cont": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "braking_system": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "transmission": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "train_supply": [
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ],
+      "power_supply": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "current_collection": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "traction_motor": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ],
+      "safety_system": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ]
+    },
+    "al": [
+      "OBB 1016",
+      "OEBB 1016",
+      "奥地利 1016"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e1/OEBB_1016_LCD.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/OEBB_1016_LCD.jpg/960px-OEBB_1016_LCD.jpg",
+        "OEBB 1016 LCD.jpg",
+        "Murdockcrc",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:OEBB_1016_LCD.jpg",
+        "3 January 2011 (according to Exif data)",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "ÖBB车辆技术数据表",
+        "ÖBB-Produktion",
+        "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+      ]
+    ],
+    "rel": [
+      "at-1116",
+      "at-1216",
+      "br-182"
+    ],
+    "parameterQuality": {
+      "length_mm": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    },
+    "browseFamily": "oebb-es64u2",
+    "browseFamilyName": "ÖBB Taurus ES64U2 系列",
+    "browseFamilyDefault": false,
+    "sourceNotes": {
+      "length_mm": "19280（车钩间距 Länge über Puffer）；注：英文 EuroSprinter 条目列 19.58 m，存在差异"
+    }
+  },
+  "series": {
+    "s": "at-1016",
+    "n": "ÖBB 1016 型 Taurus 单系统电力机车",
+    "e": "ÖBB Class 1016 Electric Locomotive",
+    "cn": "奥地利",
+    "cat": "电力机车",
+    "sm": "1016 是西门子 EuroSprinter 家族 ES64U2 平台的单系统（仅 15 kV 16.7 Hz）电力机车，由 ÖBB 命名为「Taurus」。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/OEBB_1016_LCD.jpg/960px-OEBB_1016_LCD.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e1/OEBB_1016_LCD.jpg",
+    "ms": [
+      "at-1016"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      }
+    ]
+  }
+}

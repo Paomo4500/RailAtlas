@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-4705",
+    "c": "ÖBB 4705",
+    "n": "ÖBB 4705 型 KISS CAT 机场动车组",
+    "e": "ÖBB 4705",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "under_development",
+    "fm": "5辆双层电力动车组",
+    "iy": null,
+    "pf": null,
+    "sm": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+    "ov": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+    "dv": "2022年起签订框架协议并分批订购，区域、长途与机场型采用不同编组和服务配置。",
+    "ft": "双层客室与多用途区域。各型号的座位数、功率和速度分别记录，不使用同平台其他车型的实车照片。",
+    "rl": "",
+    "fam": "Stadler KISS 平台（KISS 160 / KISS 200）",
+    "sr": "at-4705",
+    "up": "2026-10-31T10:35:27.391887+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "stadler-rail",
+        "Stadler Rail AG",
+        "Stadler",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "City Air Terminal Betriebsgesellschaft m.b.H.",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "width_mm": [
+        2800
+      ],
+      "height_mm": [
+        4630
+      ],
+      "transmission": [
+        "电力（交—直—交；受电弓→变流器→牵引电机）"
+      ],
+      "current_collection": [
+        "架空接触网，受电弓"
+      ],
+      "interior": [
+        "双层、多用途区"
+      ],
+      "cars": [
+        5
+      ],
+      "formation": [
+        "5辆双层电力动车组"
+      ],
+      "speed_design": [
+        200
+      ],
+      "power_supply": [
+        "架空接触网供电"
+      ],
+      "wheel_diameter": [
+        920
+      ],
+      "seats": [
+        "约300"
+      ],
+      "seat_classes": [
+        "CAT机场快线"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "width_mm": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "height_mm": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "transmission": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "current_collection": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "interior": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "cars": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "formation": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "speed_design": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "power_supply": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "wheel_diameter": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "seats": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ],
+      "seat_classes": [
+        "https://www.cityairporttrain.com/en/info-service/about-us/",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ]
+    },
+    "al": [
+      "OBB 4705",
+      "OEBB 4705",
+      "奥地利 4705"
+    ],
+    "md": [],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "City Airport Train",
+        "https://www.cityairporttrain.com/en/info-service/about-us/"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Stadler_KISS"
+      ]
+    ],
+    "rel": [
+      "at-4706",
+      "at-4734",
+      "at-4736"
+    ],
+    "mediaStatus": {
+      "state": "not_available",
+      "reason": "尚未找到可核实且许可明确的4705实车照片；不以4706或旧CAT车代替",
+      "checkedAt": "2026-10-31"
+    },
+    "browseFamily": "oebb-kiss",
+    "browseFamilyName": "ÖBB KISS 系列",
+    "browseFamilyDefault": false
+  },
+  "series": {
+    "s": "at-4705",
+    "n": "ÖBB 4705 型 KISS CAT 机场动车组",
+    "e": "ÖBB 4705",
+    "cn": "奥地利",
+    "cat": "普通动车组",
+    "sm": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+    "hi": "",
+    "ct": null,
+    "cu": null,
+    "ms": [
+      "at-4705"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "city-airport-train",
+        "n": "City Air Terminal Betriebsgesellschaft m.b.H."
+      }
+    ],
+    "manufacturers": [
+      {
+        "s": "stadler-rail",
+        "n": "Stadler Rail AG",
+        "a": "Stadler",
+        "c": null
+      }
+    ]
+  }
+}

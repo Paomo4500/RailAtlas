@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-nightjet-ng",
+    "c": "ÖBB Nightjet NG",
+    "n": "ÖBB Nightjet 新一代夜间列车组",
+    "e": "ÖBB Nightjet Ng",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "7辆无动力客车固定编组",
+    "iy": 2023,
+    "pf": null,
+    "sm": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+    "ov": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+    "dv": "2023年12月开始投入载客运用，与既有翻新夜车分开编录。",
+    "ft": "卧铺隔间配独立卫生间和淋浴，无障碍躺卧隔间可经低地板入口到达。",
+    "rl": "",
+    "fam": "Siemens Viaggio Next Level / Vectouro",
+    "sr": "at-nightjet-ng",
+    "up": "2026-10-31T10:35:27.394862+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2023
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "7辆无动力客车固定编组"
+      ],
+      "cars": [
+        7
+      ],
+      "speed_operating": [
+        230
+      ],
+      "train_supply": [
+        "由牵引机车列车供电（具体未找到）"
+      ],
+      "safety_system": [
+        "视频监控系统、NFC 电子门禁"
+      ],
+      "seat_classes": [
+        "卧铺（Comfort / Comfort Plus）、软卧（4 人隔间 + Mini Cabin）、座席"
+      ],
+      "interior": [
+        "卧铺车每间独立卫生间+淋浴；软卧车内嵌床铺、4 人隔间；Mini Cabin 单人睡眠舱（含折叠桌、阅读灯）；座席车双座桶形座椅带扶手、全长头枕、感应充电"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍躺卧隔间与无障碍卫生间"
+      ],
+      "facilities": [
+        "免费Wi-Fi、USB与电源插座、感应充电、车载信息显示、自行车和大件行李区域"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "formation": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "cars": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "speed_operating": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "train_supply": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "safety_system": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "seat_classes": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "interior": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ],
+      "accessibility": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+      ],
+      "facilities": [
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+      ]
+    },
+    "al": [
+      "OEBB Nightjet NG",
+      "奥地利 Nightjet NG"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg/960px-New_generation_nightjet_train_couchette_car_exterior.jpg",
+        "New generation nightjet train couchette car exterior.jpg",
+        "Mark Smith",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:New_generation_nightjet_train_couchette_car_exterior.jpg",
+        "2023-10-03 14:53:38",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+      ],
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+      ],
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+      ]
+    ],
+    "rel": [
+      "at-railjet-2"
+    ],
+    "parameterQuality": {
+      "facilities": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    }
+  },
+  "series": {
+    "s": "at-nightjet-ng",
+    "n": "ÖBB Nightjet 新一代夜间列车组",
+    "e": "ÖBB Nightjet Ng",
+    "cn": "奥地利",
+    "cat": "铁路客车",
+    "sm": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg/960px-New_generation_nightjet_train_couchette_car_exterior.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg",
+    "ms": [
+      "at-nightjet-ng"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

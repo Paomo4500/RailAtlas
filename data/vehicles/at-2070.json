@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-2070",
+    "c": "ÖBB 2070",
+    "n": "ÖBB 2070 型 Hector 柴油液力机车",
+    "e": "ÖBB Class 2070 Diesel-hydraulic Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "不适用（单机）",
+    "iy": 2000,
+    "pf": null,
+    "sm": "ÖBB 2070 是奥地利联邦铁路于 2000–2004 年引进的四轴柴油液力调车机车，绰号「Hector」，用于调车、货运及建筑列车，替换老旧 1040、2048、2060/2062/2067 等型。",
+    "ov": "中间司机室、模块化平台框架布局的柴油液力机车，采用 MaK 统一转向架与 Voith 液力换向变速箱。",
+    "dv": "与 2016 型招标同期，ÖBB 于 1998 年 11 月就 B 类（调车）内燃机车招标；订单经 Siemens 转交 Vossloh/MaK，2000 年末交付首批 60 台，后行使 30 台选择权，共 90 台；另有 6 台作租赁。",
+    "ft": "12 缸 Caterpillar 柴油机 + Voith 液力传动（运行挡/调车挡）；具备直接/间接制动、停放制动；空调司机室、可重联、无线电遥控、自动调车车钩。",
+    "rl": "",
+    "fam": "MaK / Vossloh 柴油液力 G 系列（基于 MaK G1206 标准中间司机室设计）",
+    "sr": "at-2070",
+    "up": "2026-10-31T10:35:27.386375+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "vossloh",
+        "Vossloh Schienenfahrzeugtechnik GmbH",
+        "Vossloh",
+        "制造商"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2000
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "B′B′"
+      ],
+      "bogie": [
+        "MaK-Einheits-Drehgestelle（MaK 统一焊接箱形空心转向架）"
+      ],
+      "wheel_diameter": [
+        "1000（新）/ 920（磨耗）"
+      ],
+      "length_mm": [
+        14130
+      ],
+      "width_mm": [
+        3080
+      ],
+      "height_mm": [
+        4050
+      ],
+      "speed_design": [
+        "100（调车/货运）；另有 45 km/h 调车速度"
+      ],
+      "speed_operating": [
+        100
+      ],
+      "power_total": [
+        "柴油机最大745 kW；驱动功率738 kW"
+      ],
+      "power_unit": [
+        738
+      ],
+      "tractive_effort_start": [
+        233
+      ],
+      "braking_system": [
+        "直接制动 + 间接制动 + 停放制动（direkte und indirekte Bremse sowie Feststellbremse）"
+      ],
+      "transmission": [
+        "Voith L3R4 zseU2 双变矩器液力传动"
+      ],
+      "diesel_engine": [
+        "Caterpillar 3412E DI-TTA，12缸四冲程"
+      ],
+      "control_system": [
+        "Sifa、PZB 90"
+      ],
+      "safety_system": [
+        "Sifa、PZB 90；部分机车装备 Funkfernsteuerung（无线电遥控）、Vielfachsteuerung（重联控制）；个别车加装 SBL 信号、VETAG（Badner Bahn）、防爆设备（OMV 工矿线）"
+      ],
+      "cars": [
+        1
+      ],
+      "operating_mass_t": [
+        72
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "axle_arrangement": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "bogie": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "wheel_diameter": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "length_mm": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "width_mm": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "height_mm": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "speed_design": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "speed_operating": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "power_total": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "power_unit": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "tractive_effort_start": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "braking_system": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "transmission": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "diesel_engine": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "safety_system": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "cars": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+        "https://de.wikipedia.org/wiki/ÖBB_2070",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+        "https://www.loks-aus-kiel.de/"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ]
+    },
+    "al": [
+      "OBB 2070",
+      "OEBB 2070",
+      "奥地利 2070"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg/960px-Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+        "Rangierlok ÖBB 2070 \"Hector\" (3732214466).jpg",
+        "kaffeeeinstein from Berlin, Germany",
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Rangierlok_%C3%96BB_2070_%22Hector%22_(3732214466).jpg",
+        "2008-10-24 15:57",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7c/I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg/960px-I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg",
+        "I09 603 Bf Matzleinsdorfer Platz, 2070 067.jpg",
+        "Falk2",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:I09_603_Bf_Matzleinsdorfer_Platz,_2070_067.jpg",
+        "2012-05-28 10:26",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/ÖBB_2070"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2070"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://www.loks-aus-kiel.de/"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_design": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    }
+  },
+  "series": {
+    "s": "at-2070",
+    "n": "ÖBB 2070 型 Hector 柴油液力机车",
+    "e": "ÖBB Class 2070 Diesel-hydraulic Locomotive",
+    "cn": "奥地利",
+    "cat": "内燃机车",
+    "sm": "ÖBB 2070 是奥地利联邦铁路于 2000–2004 年引进的四轴柴油液力调车机车，绰号「Hector」，用于调车、货运及建筑列车，替换老旧 1040、2048、2060/2062/2067 等型。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg/960px-Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+    "ms": [
+      "at-2070"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ],
+    "manufacturers": [
+      {
+        "s": "vossloh",
+        "n": "Vossloh Schienenfahrzeugtechnik GmbH",
+        "a": "Vossloh",
+        "c": null
+      }
+    ]
+  }
+}

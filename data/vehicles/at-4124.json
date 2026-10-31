@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-4124",
+    "c": "ÖBB 4124",
+    "n": "ÖBB 4124 型 Talent 双电压动车组",
+    "e": "ÖBB Class 4124 Talent EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "4辆铰接式电力动车组",
+    "iy": null,
+    "pf": null,
+    "sm": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+    "ov": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+    "dv": "ÖBB于2000年代引入电动Talent；本记录不采用德国柴油Talent的空重、轴重和加速度。",
+    "ft": "贯通式低地板客室，端部动力转向架与中间雅各布斯转向架。",
+    "rl": "",
+    "fam": "Bombardier Talent 第一代（后继 Talent 2 / Talent 3，ÖBB 另购 Talent 3 为 4758）",
+    "sr": "at-4124",
+    "up": "2026-10-31T10:35:27.391544+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bombardier-transportation",
+        "Bombardier Transportation",
+        "Bombardier",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "width_mm": [
+        2925
+      ],
+      "transmission": [
+        "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+      ],
+      "current_collection": [
+        "架空接触网，受电弓"
+      ],
+      "interior": [
+        "低地板贯通区、多用途区"
+      ],
+      "cars": [
+        4
+      ],
+      "formation": [
+        "4辆铰接式电力动车组"
+      ],
+      "length_mm": [
+        66870
+      ],
+      "power_total": [
+        1520
+      ],
+      "speed_operating": [
+        140
+      ],
+      "speed_design": [
+        140
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+      ],
+      "axle_arrangement": [
+        "Bo′2′2′2′Bo′"
+      ],
+      "seats": [
+        199
+      ],
+      "bogie": [
+        "雅各布斯铰接转向架；两端为动力转向架"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "transmission": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "current_collection": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "interior": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "cars": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "formation": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "length_mm": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "power_total": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "power_supply": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "axle_arrangement": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "seats": [
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ],
+      "bogie": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ]
+    },
+    "al": [
+      "OBB 4124",
+      "OEBB 4124",
+      "奥地利 4124"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/8/80/OBB_4124_Moenchhof.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/OBB_4124_Moenchhof.jpg/960px-OBB_4124_Moenchhof.jpg",
+        "OBB 4124 Moenchhof.jpg",
+        "Herbert Ortner",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:OBB_4124_Moenchhof.jpg",
+        "2011-05-22",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      [
+        "ÖBB kompakt 2025/26：区域客运车型",
+        "ÖBB",
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ]
+    ],
+    "rel": [
+      "at-4023",
+      "at-4024"
+    ],
+    "browseFamily": "oebb-talent-1",
+    "browseFamilyName": "ÖBB Talent 1 系列",
+    "browseFamilyDefault": false
+  },
+  "series": {
+    "s": "at-4124",
+    "n": "ÖBB 4124 型 Talent 双电压动车组",
+    "e": "ÖBB Class 4124 Talent EMU",
+    "cn": "奥地利",
+    "cat": "普通动车组",
+    "sm": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/OBB_4124_Moenchhof.jpg/960px-OBB_4124_Moenchhof.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/8/80/OBB_4124_Moenchhof.jpg",
+    "ms": [
+      "at-4124"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

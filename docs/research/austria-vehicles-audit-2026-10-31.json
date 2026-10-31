@@ -1,0 +1,703 @@
+{
+  "originalCount": 123,
+  "created": [
+    "at-1016",
+    "at-1116",
+    "at-1216",
+    "at-1293",
+    "at-2016",
+    "at-2070",
+    "at-railjet-1",
+    "at-railjet-2",
+    "at-4744",
+    "at-4746",
+    "at-4023",
+    "at-4024",
+    "at-4124",
+    "at-4705",
+    "at-4706",
+    "at-4734",
+    "at-4736",
+    "at-bmpz-railjet",
+    "at-nightjet-ng",
+    "at-sgnss-4552",
+    "at-hbbills-u"
+  ],
+  "records": [
+    {
+      "id": "at-1016",
+      "inputSection": 0,
+      "code": "1016",
+      "omitted": {
+        "bogie": "未找到（来源信息框未列）",
+        "loaded_mass_t": "未找到",
+        "speed_test": "未找到（1016 无专项纪录；1216 有 357 km/h 世界纪录）",
+        "acceleration": "未找到",
+        "diesel_engine": "不适用（电力机车）",
+        "converter": "未找到具体型号（由 SIBAS 32 控制）"
+      },
+      "photos": [
+        {
+          "file": "OEBB_1016_LCD.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:OEBB_1016_LCD.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-1116",
+      "inputSection": 1,
+      "code": "1116",
+      "omitted": {
+        "bogie": "未找到",
+        "loaded_mass_t": "未找到",
+        "speed_test": "未找到",
+        "acceleration": "未找到",
+        "diesel_engine": "不适用",
+        "converter": "未找到具体型号"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-1216",
+      "inputSection": 2,
+      "code": "1216",
+      "omitted": {
+        "bogie": "未找到",
+        "loaded_mass_t": "未找到",
+        "tractive_effort_cont": "未找到（ES64U4 资料页未列）",
+        "acceleration": "未找到",
+        "diesel_engine": "不适用",
+        "train_supply": "未找到（ES64U4 资料页未列明；同系列 U2 为 900 kVA）",
+        "converter": "未找到具体型号（控制 Sibas 32、K-MICRO compact）"
+      },
+      "photos": [
+        {
+          "file": "ÖBB-DB-TN_EC_85_ÖBB_1216_011_Domegliara_20130824.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "Rekord-1216_MIH.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rekord-1216_MIH.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-1293",
+      "inputSection": 3,
+      "code": "1293",
+      "omitted": {
+        "bogie": "未找到",
+        "loaded_mass_t": "未找到",
+        "speed_operating": "同上，依授权（ÖBB 1293 多为 200/230 km/h 包）",
+        "speed_test": "未找到",
+        "acceleration": "未找到",
+        "diesel_engine": "不适用",
+        "train_supply": "未找到（Vectron 列车供电为可选项；ÖBB 1293 是否配置及容量来源未明确）",
+        "converter": "未找到具体型号"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "ÖBB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-2016",
+      "inputSection": 4,
+      "code": "2016",
+      "omitted": {
+        "formation": "不适用（单机）",
+        "cars": "不适用（单节机车）",
+        "bogie": "未找到（来源仅注明转向架轴距 2,700 mm、支点间距 10,362 mm）",
+        "height_mm": "未找到",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到（按 80 t/4 轴估算约 20 t，非官方数据，不填）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "未找到",
+        "power_supply": "不适用（柴油机车，无接触网受流；但具备 400 kW 列车供电 ZS）",
+        "current_collection": "不适用",
+        "traction_motor": "未找到具体型号（四台牵引电动机、单轴驱动）",
+        "converter": "未找到具体型号（原理：柴油发电机带动三相无刷交流同步发电机，经整流与 PWM 逆变供牵引电机）"
+      },
+      "photos": [
+        {
+          "file": "Siemens_ER20,_2016_029,_Österreichische_Bundesbahnen-Holding_AG_(28264900517).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Siemens_ER20,_2016_029,_%C3%96sterreichische_Bundesbahnen-Holding_AG_(28264900517).jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "Wien_Hbf_ÖBB_2016_020_REX8_(53523308637).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Wien_Hbf_%C3%96BB_2016_020_REX8_(53523308637).jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-2070",
+      "inputSection": 5,
+      "code": "2070",
+      "omitted": {
+        "formation": "不适用（单机）",
+        "cars": "不适用",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到（按 72 t/4 轴估算约 18 t，非官方，不填）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "未找到",
+        "train_supply": "未找到（本型为调车/货运机车，无列车供电）",
+        "power_supply": "不适用（柴油机车）",
+        "current_collection": "不适用",
+        "traction_motor": "不适用（液力传动，无牵引电动机）",
+        "converter": "不适用（液力传动）"
+      },
+      "photos": [
+        {
+          "file": "Rangierlok_ÖBB_2070_\"Hector\"_(3732214466).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rangierlok_%C3%96BB_2070_%22Hector%22_(3732214466).jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "I09_603_Bf_Matzleinsdorfer_Platz,_2070_067.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:I09_603_Bf_Matzleinsdorfer_Platz,_2070_067.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-railjet-1",
+      "inputSection": 6,
+      "code": "railjet-1",
+      "omitted": {
+        "axle_arrangement": "不适用（客车无动力轴）；牵引机车 ÖBB 1116/1216 为 Bo'Bo'",
+        "bogie": "未找到具体型号；转向架轴距 2500 mm、转向架构架间距 19.0 m",
+        "wheel_diameter": "未找到（客车数据缺失）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到（仅见功率指标 15 kW/t）",
+        "power_unit": "不适用（客车无动力）",
+        "tractive_effort_start": "未找到（由牵引机车提供）",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "未找到（仅功率指标 15 kW/t）",
+        "transmission": "不适用（客车）；牵引机车为交-直-交传动",
+        "diesel_engine": "不适用（电力牵引）"
+      },
+      "photos": [
+        {
+          "file": "Railjet-Oesterreich.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Railjet-Oesterreich.JPG",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "Railjet_860_approaches_Jenbach,_30.12.2016.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Railjet_860_approaches_Jenbach,_30.12.2016.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-railjet-2",
+      "inputSection": 7,
+      "code": "railjet-2",
+      "omitted": {
+        "axle_arrangement": "不适用（客车无动力轴）；牵引机车 1216/1293 为 Bo'Bo'",
+        "bogie": "未找到",
+        "wheel_diameter": "未找到",
+        "height_mm": "未找到",
+        "mass_t": "未找到",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "speed_test": "未找到（二代未列）",
+        "power_unit": "不适用（客车无动力）",
+        "tractive_effort_start": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "未找到",
+        "braking_system": "未找到具体（应继承一代电空+磁轨+弹簧储能制动，维基未列二代细节）",
+        "transmission": "不适用（客车）；机车交-直-交",
+        "diesel_engine": "不适用",
+        "safety_system": "未找到（二代细节维基未单列）"
+      },
+      "photos": [
+        {
+          "file": "Railjet 2. Generation in Landeck-Zams.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Railjet_2._Generation_in_Landeck-Zams.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4744",
+      "inputSection": 8,
+      "code": "4744",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "loaded_mass_t": "未找到",
+        "speed_test": "未找到",
+        "power_unit": "不适用（8 台电机分布于全列，总 2600 kW）",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用（电力动车组）"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_4744_Desiro_ML_Cityjet_na_nádraží_Attnang-Puchheim.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4746",
+      "inputSection": 9,
+      "code": "4746",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "loaded_mass_t": "未找到",
+        "speed_test": "未找到",
+        "power_unit": "不适用（8 台电机，总 2600 kW）",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_Class_4744_on_the_left_and_ÖBB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4023",
+      "inputSection": 10,
+      "code": "4023",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "height_mm": "未找到（地板高度约 1 130 / 1 190 mm）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未单列 ÖBB 值（参照德铁 643 为 12,8 t、644 为 14,1 t）",
+        "speed_test": "未找到",
+        "power_unit": "未找到（按整车/编组计）",
+        "tractive_effort_start": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "电动型未单列（参照德铁 643 为 0,7、644 为 1,0）",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "traction_motor": "未找到（端部动力转向架各装牵引电机，数量未列）",
+        "converter": "未找到",
+        "control_system": "未找到（ÖBB 区域一般用 PZB/ETCS，来源未明确列）",
+        "safety_system": "未找到",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "ÖBB 4023 Kammer am Attersee 29082026.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4024",
+      "inputSection": 10,
+      "code": "4024",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "height_mm": "未找到（地板高度约 1 130 / 1 190 mm）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未单列 ÖBB 值（参照德铁 643 为 12,8 t、644 为 14,1 t）",
+        "speed_test": "未找到",
+        "power_unit": "未找到（按整车/编组计）",
+        "tractive_effort_start": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "电动型未单列（参照德铁 643 为 0,7、644 为 1,0）",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "traction_motor": "未找到（端部动力转向架各装牵引电机，数量未列）",
+        "converter": "未找到",
+        "control_system": "未找到（ÖBB 区域一般用 PZB/ETCS，来源未明确列）",
+        "safety_system": "未找到",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "OBB_Class_4024_Talent_in_Hallstatt_Station_(2025).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:OBB_Class_4024_Talent_in_Hallstatt_Station_(2025).jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4124",
+      "inputSection": 10,
+      "code": "4124",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "height_mm": "未找到（地板高度约 1 130 / 1 190 mm）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未单列 ÖBB 值（参照德铁 643 为 12,8 t、644 为 14,1 t）",
+        "speed_test": "未找到",
+        "power_unit": "未找到（按整车/编组计）",
+        "tractive_effort_start": "未找到",
+        "tractive_effort_cont": "未找到",
+        "acceleration": "电动型未单列（参照德铁 643 为 0,7、644 为 1,0）",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "traction_motor": "未找到（端部动力转向架各装牵引电机，数量未列）",
+        "converter": "未找到",
+        "control_system": "未找到（ÖBB 区域一般用 PZB/ETCS，来源未明确列）",
+        "safety_system": "未找到",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "OBB 4124 Moenchhof.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:OBB_4124_Moenchhof.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4705",
+      "inputSection": 11,
+      "code": "4705",
+      "omitted": {
+        "axle_load_t": "未找到",
+        "speed_operating": "同上（160 / 200）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "converter": "未找到",
+        "safety_system": "未找到",
+        "accessibility": "未找到单列（平台通用低地板端部，来源未列）",
+        "facilities": "未找到"
+      },
+      "photos": [],
+      "status": "under_development",
+      "primary": "https://www.cityairporttrain.com/en/info-service/about-us/",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4706",
+      "inputSection": 11,
+      "code": "4706",
+      "omitted": {
+        "axle_load_t": "未找到",
+        "speed_operating": "同上（160 / 200）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "converter": "未找到",
+        "safety_system": "未找到",
+        "accessibility": "未找到单列（平台通用低地板端部，来源未列）",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "ÖBB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        },
+        {
+          "file": "L08_959_Innotrans_2026,_4706_604.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:L08_959_Innotrans_2026,_4706_604.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "under_development",
+      "primary": "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4734",
+      "inputSection": 11,
+      "code": "4734",
+      "omitted": {
+        "axle_load_t": "未找到",
+        "speed_operating": "同上（160 / 200）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "converter": "未找到",
+        "safety_system": "未找到",
+        "accessibility": "未找到单列（平台通用低地板端部，来源未列）",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "4734 xxx Stadlauer Ostbahnbruecke.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-4736",
+      "inputSection": 11,
+      "code": "4736",
+      "omitted": {
+        "axle_load_t": "未找到",
+        "speed_operating": "同上（160 / 200）",
+        "speed_test": "未找到",
+        "tractive_effort_cont": "未找到",
+        "diesel_engine": "不适用（电力动车组）",
+        "train_supply": "未找到",
+        "converter": "未找到",
+        "safety_system": "未找到",
+        "accessibility": "未找到单列（平台通用低地板端部，来源未列）",
+        "facilities": "未找到"
+      },
+      "photos": [
+        {
+          "file": "ÖBB 4736 110 in Wien Hbf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-bmpz-railjet",
+      "inputSection": 12,
+      "code": "bmpz-railjet",
+      "omitted": {
+        "wheel_diameter": "未找到",
+        "mass_t": "未单独列出（整车 7 节空重 417.2 t）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "speed_test": "未找到",
+        "power_total": "不适用（无动力）",
+        "power_unit": "不适用",
+        "tractive_effort_start": "不适用",
+        "tractive_effort_cont": "不适用",
+        "acceleration": "不适用",
+        "transmission": "不适用",
+        "diesel_engine": "不适用",
+        "power_supply": "不适用（客车本身无受电，由机车列车供电）",
+        "current_collection": "不适用",
+        "traction_motor": "不适用",
+        "converter": "不适用",
+        "control_system": "未找到",
+        "safety_system": "未找到（注：de.wiki Bremshundertstel 载 Railjet 编组 Bmpz 230 km/h 时制动百分比 161–155%）",
+        "accessibility": "未找到（Railjet 设轮椅位，但 Bmpz 专属未注明）"
+      },
+      "photos": [
+        {
+          "file": "2017-09-12 (176) ÖBB Railjet 73 81 22-90 Bmpz at Bahnhof St. Pölten, Austria.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:2017-09-12_(176)_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten,_Austria.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": null,
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-nightjet-ng",
+      "inputSection": 13,
+      "code": "nightjet-ng",
+      "omitted": {
+        "axle_arrangement": "未找到（四轴客车、2 转向架——推断）",
+        "bogie": "未找到（Siemens Venture 平台）",
+        "wheel_diameter": "未找到",
+        "length_mm": "未找到（单节）；7 节编组总长来源未提供",
+        "width_mm": "未找到",
+        "height_mm": "未找到",
+        "mass_t": "未找到",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "speed_design": "未找到",
+        "speed_test": "未找到",
+        "power_total": "不适用",
+        "power_unit": "不适用",
+        "tractive_effort_start": "不适用",
+        "tractive_effort_cont": "不适用",
+        "acceleration": "不适用",
+        "braking_system": "未找到",
+        "transmission": "不适用",
+        "diesel_engine": "不适用",
+        "power_supply": "不适用（客车本身）",
+        "current_collection": "不适用",
+        "traction_motor": "不适用",
+        "converter": "不适用",
+        "control_system": "未找到"
+      },
+      "photos": [
+        {
+          "file": "New generation nightjet train couchette car exterior.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:New_generation_nightjet_train_couchette_car_exterior.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-sgnss-4552",
+      "inputSection": 14,
+      "code": "sgnss-4552",
+      "omitted": {
+        "bogie": "未找到（标准四轴平车，常见 Y25 型——未确认）",
+        "wheel_diameter": "未找到",
+        "width_mm": "未找到",
+        "height_mm": "未找到",
+        "mass_t": "未找到（公开来源未提供 Sgnss 自重）",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "speed_design": "未找到",
+        "speed_operating": "未找到（现代集装箱平车常 120 km/h，但本研究来源未确认）",
+        "speed_test": "不适用",
+        "power_total": "不适用",
+        "power_unit": "不适用",
+        "tractive_effort_start": "不适用",
+        "tractive_effort_cont": "不适用",
+        "acceleration": "不适用",
+        "braking_system": "未找到",
+        "transmission": "不适用",
+        "diesel_engine": "不适用",
+        "train_supply": "不适用（货车）",
+        "power_supply": "不适用（货车）",
+        "current_collection": "不适用",
+        "traction_motor": "不适用",
+        "converter": "不适用",
+        "control_system": "不适用",
+        "safety_system": "未找到（部分现代货车配远程监测，未确认）",
+        "payload_t": "未找到（来源未提供；注：UIC 标准四轴集装箱平车通常约 60+ t，未确认，不杜撰）",
+        "tare_t": "未找到",
+        "volume_m3": "不适用（平车无封闭容积）；装载长度 Sg[kk]mmss 最小 14500 mm、Sgjkkmmss 14600 mm"
+      },
+      "photos": [
+        {
+          "file": "Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    },
+    {
+      "id": "at-hbbills-u",
+      "inputSection": 15,
+      "code": "hbbills-u",
+      "omitted": {
+        "bogie": "未找到（Habiss 中心销距 16.66 m）",
+        "wheel_diameter": "未找到",
+        "width_mm": "未找到",
+        "height_mm": "未找到",
+        "loaded_mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "speed_design": "未找到",
+        "speed_operating": "未找到",
+        "speed_test": "不适用",
+        "power_total": "不适用",
+        "power_unit": "不适用",
+        "tractive_effort_start": "不适用",
+        "tractive_effort_cont": "不适用",
+        "acceleration": "不适用",
+        "braking_system": "未找到",
+        "transmission": "不适用",
+        "diesel_engine": "不适用",
+        "train_supply": "不适用（货车；冷藏型另带制冷机组，非列车供电）",
+        "power_supply": "不适用",
+        "current_collection": "不适用",
+        "traction_motor": "不适用",
+        "converter": "不适用",
+        "control_system": "不适用",
+        "safety_system": "未找到"
+      },
+      "photos": [
+        {
+          "file": "Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+          "review": "metadata license and author verified; visually inspected on contact sheet"
+        }
+      ],
+      "status": "in_service",
+      "primary": "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf",
+      "sourceScope": "Original checklist bibliography retained; primary operator/manufacturer overrides are linked per field. Unconfirmed generic-platform parameters are omitted."
+    }
+  ],
+  "photoCount": 27,
+  "modelCount": 144,
+  "verificationNotes": [
+    "Railjet 1/2 canonical names follow actual train generations; 8011/8012 preserved only as supplied-checklist search indices, not asserted as official class identifiers.",
+    "Railjet 2 original supplied photographs depict first generation; replaced with genuine second-generation image.",
+    "Bmpz cover replaced with clear 22-90 Bmpz coach image. Nightjet uses a specifically documented new-generation couchette photo instead of generic livery evidence.",
+    "4023/4024/4124 and 4705/4706/4734/4736 separated; all exact-subtype photos checked, 4705 has no substitute photo.",
+    "1293 official fleet sheet authorizes 160 km/h, 200 for 047–051, not generic 230; power/supply/safety scoped to this fleet.",
+    "2070 official sheet distinguishes 745 kW engine from 738 kW drive output, not a DE/EN conflict.",
+    "Hbbills-u has 2 axles, not 4; Habiss length/mass/payload not imported. Manufacturer unconfirmed for both freight wagon records, left empty explicitly.",
+    "Sgnss 4552 dimensions/empty mass/load-speed scope taken from Rail Cargo catalog printed page89; not generic Sgkkmmss.",
+    "CAT4705 operator website schedules November2027; KISS4706 long-distance planned late2026. Both pre-service as of2026-10-31; operating speed and actual first-service year not invented.",
+    "4023 seats151 and approximate52m length, 4024/4124 seats199, Desiro4744/4746 seats254/224 from ÖBB kompakt2025/26 page66 override generic or conflicting checklist values.",
+    "Additional official 1016/1216 fleet sheets separate Dienstgewicht from empty mass; 1216 rated6000kW vs5-minute6400kWBooster, 1016 train supply1000V16.7Hz only."
+  ]
+}

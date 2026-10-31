@@ -282,4 +282,28 @@ check('all model tables show only populated parameters and omit empty groups', (
   assert.equal(api.specTable({...data.models[0],sp:{}}), '');
 });
 
+check('explicit Austrian families keep subtype scope, photo gaps and unpowered trains correct', () => {
+  const families = api.buildBrowseFamilies(data.models, data.series);
+  const kiss = families.byModel['at-4734'];
+  assert.equal(kiss.n, 'ÖBB KISS 系列');
+  assert.equal(kiss.ms.length, 4);
+  assert.equal(kiss.s, 'at-4734');
+  assert.ok(kiss.ct, 'in-service subtype supplies family cover');
+  assert.equal(families.byModel['at-4023'].ms.length, 3);
+  const pending = data.models.find(m => m.s === 'at-4705');
+  assert.equal(pending.st, 'under_development'); assert.equal(pending.md.length, 0);
+  assert.ok(api.pageSeries('at-4705', params()).includes('暂无照片'));
+  for (const id of ['at-railjet-1','at-railjet-2','at-nightjet-ng']) {
+    const model = data.models.find(m => m.s === id);
+    assert.equal(model.pw, 'unpowered'); assert.equal(model.cat, 'passenger-coach');
+    assert.ok(!model.sp.power_total);
+  }
+  const wagon = data.models.find(m => m.s === 'at-hbbills-u');
+  assert.equal(wagon.sp.axle_count[0], 2);
+  const savedApi = boot(data, {'railatlas-favorites-v2':[{id:'at-4706',addedAt:1}], 'railatlas-compare':['at-1016','at-1116']}).api;
+  assert.ok(savedApi.favorites().some(v => v.id === 'at-4706'));
+  assert.ok(savedApi.pageCompare(params()).includes('ÖBB 1016') && savedApi.pageCompare(params()).includes('ÖBB 1116'));
+  assert.ok(!api.pageSeries(wagon.s, params()).includes('<h4>制造商</h4>'));
+});
+
 console.log(`${checks} extended UI logic checks passed (${data.models.length} existing detail pages; exhaustive filter combinations).`);

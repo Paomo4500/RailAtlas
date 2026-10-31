@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-railjet-2",
+    "c": "ÖBB Railjet 2",
+    "n": "ÖBB Railjet 第二代推挽式列车组",
+    "e": "ÖBB Railjet 2",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "9辆客车＋独立牵引机车",
+    "iy": 2024,
+    "pf": null,
+    "sm": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+    "ov": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+    "dv": "2024年首列投入载客运用，车辆在维也纳研发和制造。",
+    "ft": "9 节编组中 7 节为低地板入口（适配 550 mm 站台）；二等车采用连续长椅；控制车端设橡胶风挡过道。",
+    "rl": "",
+    "fam": "Siemens Vectouro（前称 Viaggio Next Level）",
+    "sr": "at-railjet-2",
+    "up": "2026-10-31T10:35:27.387721+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2024
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "9辆客车＋独立牵引机车"
+      ],
+      "cars": [
+        9
+      ],
+      "width_mm": [
+        2850
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "train_supply": [
+        "列车母线（同一代 UIC 四电压）；具体容量未找到"
+      ],
+      "seats": [
+        532
+      ],
+      "seat_classes": [
+        "Business / First（1. Kl）/ Economy（2. Kl）+ Bord-Bistro"
+      ],
+      "interior": [
+        "二等 2+2（连续长椅），含安静区与家庭区；一等 2+1 皮椅；部分六人包厢；全车插座/USB-A"
+      ],
+      "accessibility": [
+        "3个轮椅位，6个自行车位，低地板无障碍入口"
+      ],
+      "facilities": [
+        "Bord-Bistro、插座/USB、安静区/家庭区"
+      ],
+      "length_mm": [
+        "约240000（9辆客车，不含机车）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "formation": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "cars": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "width_mm": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "speed_design": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "speed_operating": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "train_supply": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "seats": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+      ],
+      "seat_classes": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "interior": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "accessibility": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+      ],
+      "facilities": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ],
+      "length_mm": [
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+      ]
+    },
+    "al": [
+      "ÖBB 8012（清单索引）",
+      "Vectouro Railjet",
+      "OEBB Railjet 2",
+      "奥地利 Railjet 2"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg/960px-Railjet_2._Generation_in_Landeck-Zams.jpg",
+        "Railjet 2. Generation in Landeck-Zams.jpg",
+        "Michael1884",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Railjet_2._Generation_in_Landeck-Zams.jpg",
+        "2024-03-30",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+      ]
+    ],
+    "rel": [
+      "at-railjet-1",
+      "at-1293",
+      "at-nightjet-ng"
+    ],
+    "parameterQuality": {
+      "length_mm": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    }
+  },
+  "series": {
+    "s": "at-railjet-2",
+    "n": "ÖBB Railjet 第二代推挽式列车组",
+    "e": "ÖBB Railjet 2",
+    "cn": "奥地利",
+    "cat": "铁路客车",
+    "sm": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg/960px-Railjet_2._Generation_in_Landeck-Zams.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg",
+    "ms": [
+      "at-railjet-2"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

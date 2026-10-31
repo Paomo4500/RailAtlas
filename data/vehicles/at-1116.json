@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-1116",
+    "c": "ÖBB 1116",
+    "n": "ÖBB 1116 型 Taurus 双系统电力机车",
+    "e": "ÖBB Class 1116 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单机",
+    "iy": 2000,
+    "pf": null,
+    "sm": "1116 是 ES64U2 平台的双系统（15 kV 16.7 Hz + 25 kV 50 Hz）电力机车，用于跨境互操作客货运输，ÖBB 命名为 Taurus。",
+    "ov": "与 1016 共享车体与机械平台，增加 25 kV 50 Hz 供电能力以适配跨境运行；功率、速度、质量等参数与 1016 相同（6400 kW、230 km/h）。",
+    "dv": "与 1016 同期（1999–2006），ÖBB 332 台（1016+1116 合计）中 1116 为双系统子集。",
+    "ft": "同 1016（SIBAS 32、空心轴传动、4×1 TB 2824-0GC02、Zugheizung 900 kVA）；起步时牵引变流器发出特有「Taurus 音响」。",
+    "rl": "",
+    "fam": "Siemens EuroSprinter / ES64U2",
+    "sr": "at-1116",
+    "up": "2026-10-31T10:35:27.382717+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2000
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "cars": [
+        1
+      ],
+      "axle_arrangement": [
+        "Bo′Bo′"
+      ],
+      "wheel_diameter": [
+        "1150 / 1070（新/磨耗）"
+      ],
+      "length_mm": [
+        19280
+      ],
+      "width_mm": [
+        3000
+      ],
+      "height_mm": [
+        4375
+      ],
+      "axle_load_t": [
+        22
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "power_total": [
+        6400
+      ],
+      "power_unit": [
+        6400
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "tractive_effort_cont": [
+        250
+      ],
+      "braking_system": [
+        "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动"
+      ],
+      "transmission": [
+        "电力传动，空心轴万向传动"
+      ],
+      "train_supply": [
+        "Zugheizung 900 kVA；1 kV 16.7 Hz、1.5 kV 50 Hz、1 kV 50 Hz"
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+      ],
+      "current_collection": [
+        "接触网，受电弓 Siemens 8 WLO 127"
+      ],
+      "traction_motor": [
+        "1 TB 2824-0GC02 × 4"
+      ],
+      "control_system": [
+        "PZB、LZB、ETCS、EVM、ZUB、Integra-Signum"
+      ],
+      "safety_system": [
+        "Sifa"
+      ],
+      "operating_mass_t": [
+        88
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "formation": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "cars": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "axle_arrangement": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "wheel_diameter": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "length_mm": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "width_mm": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "height_mm": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "axle_load_t": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "speed_design": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "speed_operating": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "power_total": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "power_unit": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "tractive_effort_start": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "tractive_effort_cont": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "braking_system": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "transmission": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "train_supply": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "power_supply": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      "current_collection": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "traction_motor": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "safety_system": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ]
+    },
+    "al": [
+      "OBB 1116",
+      "OEBB 1116",
+      "奥地利 1116"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg/960px-%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+        "ÖBB 1116 with EC 163 on Trisanna Bridge.jpg",
+        "Kabelleger",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+        "2026-05-30 11:20:35",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+      ]
+    ],
+    "rel": [
+      "at-1016",
+      "at-1216",
+      "br-182",
+      "at-railjet-1"
+    ],
+    "parameterQuality": {
+      "power_total": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    },
+    "browseFamily": "oebb-es64u2",
+    "browseFamilyName": "ÖBB Taurus ES64U2 系列",
+    "browseFamilyDefault": true
+  },
+  "series": {
+    "s": "at-1116",
+    "n": "ÖBB 1116 型 Taurus 双系统电力机车",
+    "e": "ÖBB Class 1116 Electric Locomotive",
+    "cn": "奥地利",
+    "cat": "电力机车",
+    "sm": "1116 是 ES64U2 平台的双系统（15 kV 16.7 Hz + 25 kV 50 Hz）电力机车，用于跨境互操作客货运输，ÖBB 命名为 Taurus。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg/960px-%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+    "ms": [
+      "at-1116"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ]
+  }
+}

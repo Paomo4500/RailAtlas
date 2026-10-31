@@ -90,6 +90,20 @@ class PipelineTests(unittest.TestCase):
         self.edit(self.root,'cat','missing-category')
         result=subprocess.run([sys.executable,'build.py'],cwd=self.root,capture_output=True)
         self.assertNotEqual(0,result.returncode);self.assertEqual('prior valid HTML',p.read_text())
+    def test_explicit_pre_service_photo_gap_and_unknown_wagon_maker(self):
+        new_vehicle(self.root);p=self.root/'data/vehicles/zz-test-9000.json';r=read_json(p)
+        r['model']['md']=[];r['series']['ct']=r['series']['cu']=None;save(p,r)
+        with self.assertRaises(DataError):assemble(self.root)
+        r['model']['st']='under_development';r['model']['mediaStatus']={'state':'not_available','reason':'Test-only documented pre-service photo gap'};save(p,r)
+        assemble(self.root)
+        r['model']['st']='in_service';save(p,r)
+        with self.assertRaises(DataError):assemble(self.root)
+        new_vehicle(self.root);r=read_json(p);r['model']['mf']=[];r['model']['cat']='freight-wagon';save(p,r)
+        with self.assertRaises(DataError):assemble(self.root)
+        r['model']['manufacturerStatus']='unidentified';save(p,r);assemble(self.root)
+        r['model']['cat']='electric-locomotive';save(p,r)
+        with self.assertRaises(DataError):assemble(self.root)
+
     def test_conflicting_registry_definitions(self):
         new_vehicle(self.root);p=self.root/'data/vehicles/zz-test-9000.json';r=read_json(p);r['entities']={'countries':[{'c':'CN','n':'wrong'}]};save(p,r)
         with self.assertRaises(DataError):assemble(self.root)
