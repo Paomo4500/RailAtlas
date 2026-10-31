@@ -2203,7 +2203,7 @@
       "e": "CR400AF-C Electric Multiple Unit",
       "cn": "中国",
       "cat": "高速动车组",
-      "sm": "CR400AF-C 是 CR400AF 平台的 8 辆编组智能动车组型号。它与后续 CR400AF-Z 的型号标识不同，本记录不将 Z 型的定员或功率移植为 C 型参数。",
+      "sm": "CR400AF-C 是中车四方研制的 CR400AF 平台 8 辆编组智能动车组型号。C 型与后续量产的 CR400AF-Z 分开建档；借用同平台资料推算的参数均标注为估算。",
       "hi": "",
       "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/CR400AF-C-2214%40SPK_%2820260616135408%29.jpg/960px-CR400AF-C-2214%40SPK_%2820260616135408%29.jpg",
       "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CR400AF-C-2214%40SPK_%2820260616135408%29.jpg",
@@ -19778,11 +19778,11 @@
       "cat": "high-speed-emu",
       "pw": "electric",
       "st": "limited",
-      "fm": "8 辆（4M4T）（注：任务描述记为\"17 辆智能型\"，与公开资料冲突，见文末附录）",
+      "fm": "8 辆（4M4T）",
       "iy": null,
       "pf": null,
-      "sm": "CR400AF-C 是 CR400AF 平台的 8 辆编组智能动车组型号。它与后续 CR400AF-Z 的型号标识不同，本记录不将 Z 型的定员或功率移植为 C 型参数。",
-      "ov": "CR400AF-C 是 CR400AF 平台的 8 辆编组智能动车组型号。它与后续 CR400AF-Z 的型号标识不同，本记录不将 Z 型的定员或功率移植为 C 型参数。",
+      "sm": "CR400AF-C 是中车四方研制的 CR400AF 平台 8 辆编组智能动车组型号。C 型与后续量产的 CR400AF-Z 分开建档；借用同平台资料推算的参数均标注为估算。",
+      "ov": "CR400AF-C 是中车四方研制的 CR400AF 平台 8 辆编组智能动车组型号。C 型与后续量产的 CR400AF-Z 分开建档；借用同平台资料推算的参数均标注为估算。",
       "dv": "",
       "ft": "",
       "rl": "",
@@ -19797,9 +19797,9 @@
       ],
       "mf": [
         [
-          "crrc-changchun",
-          "中车长春轨道客车股份有限公司",
-          "中车长客",
+          "crrc-sifang",
+          "中车青岛四方机车车辆股份有限公司",
+          "中车四方",
           "制造商"
         ]
       ],
@@ -19859,7 +19859,7 @@
           "有"
         ],
         "seats": [
-          "约 578 座（推算，详见第三节）（估算）"
+          "约 578 座（依据同平台配置推算，待核实）"
         ],
         "power_total": [
           "与 CR400AF 同平台 10.4 MW 级推算（估算）"
@@ -19884,6 +19884,9 @@
         ],
         "test_speed_note": [
           "420 km/h"
+        ],
+        "formation": [
+          "8 辆（4M4T）"
         ]
       },
       "specSources": {
@@ -19960,6 +19963,9 @@
           "https://en.wikipedia.org/wiki/China_Railway_CR400AF"
         ],
         "test_speed_note": [
+          "https://en.wikipedia.org/wiki/China_Railway_CR400AF"
+        ],
+        "formation": [
           "https://en.wikipedia.org/wiki/China_Railway_CR400AF"
         ]
       },
@@ -20065,6 +20071,12 @@
           "crrc-changchun",
           "中车长春轨道客车股份有限公司",
           "中车长客",
+          "制造商"
+        ],
+        [
+          "crrc-tangshan",
+          "中车唐山机车车辆有限公司",
+          "中车唐山",
           "制造商"
         ]
       ],
@@ -23782,10 +23794,10 @@
           "制造商"
         ],
         [
-          "crrc-changchun",
-          "中车长春轨道客车股份有限公司",
-          "中车长客",
-          "制造商"
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造/技术合作"
         ]
       ],
       "op": [
