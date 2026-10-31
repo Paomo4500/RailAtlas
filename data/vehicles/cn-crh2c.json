@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh2c",
+    "c": "CRH2C",
+    "n": "和谐号 CRH2C 型动车组",
+    "e": "CRH2C Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（6 动 2 拖，6M2T）",
+    "iy": 2008,
+    "pf": null,
+    "sm": "研发背景：在 CRH2A 的 250 km/h 平台上提速至 350 km/h 级，是武广、郑西等 350 km/h 干线首批主力车型。",
+    "ov": "研发背景：在 CRH2A 的 250 km/h 平台上提速至 350 km/h 级，是武广、郑西等 350 km/h 干线首批主力车型。\n技术来源：川崎重工 E2 系平台改进。\n发展历史：分两阶段推进——一阶段将 4 动 4 拖改为 6 动 2 拖、功率提至 7,200 kW；二阶段换用更大功率牵引电机、改进转向架与头型，功率约 8,208 kW、持续运营 350 km/h。\n设计特点：流线型头型、铝合金车体、无摇枕转向架、SSS400+ 高速受电弓、再生制动。\n运用范围：武广、郑西、京沪（初期）等 300–350 km/h 干线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh2c",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2008
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（6 动 2 拖，6M2T）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "一阶段 2008 年；二阶段 2009–2010 年（至 2011 年共造 60 组，含 3 组高速综合检测列车）"
+      ],
+      "width_mm": [
+        3380
+      ],
+      "height_mm": [
+        3700
+      ],
+      "length_mm": [
+        201400
+      ],
+      "transmission": [
+        "交-直-交"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz"
+      ],
+      "current_collection": [
+        "SSS400+ 型高速受电弓（第 4、6 车厢，两侧加装整流罩）（来源：china-emu CRH2C 一阶段）"
+      ],
+      "control_system": [
+        "CTCS-3（350 km/h 级；早期兼容 CTCS-2）"
+      ],
+      "seat_classes": [
+        "商务座（二阶段增）、一等座、二等座"
+      ],
+      "mass_t": [
+        "一阶段空载 370.8 / 372.8 t（来源：china-emu CRH2C 一阶段）；整备约 380–390 t（推算）（估算）"
+      ],
+      "axle_load_t": [
+        "未找到具体（常见记 ≤15.5 t，非一手来源）（清单值，待核实）"
+      ],
+      "braking_system": [
+        "再生制动 + 电空制动（惯例；维基未列具体）（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "一阶段 365 kW 级 × 24 台（6M2T，每动车 4 电机）合计 7,200 kW；二阶段 大功率电机（单台约 365–422 kW）合计约 8,208 kW（具体型号未找到）（估算）"
+      ],
+      "seats": [
+        "一阶段约 610 人；二阶段约 490–560 人（商务/一等/二等布局调整，常见记二阶段约 494）（精确值未找到，存疑）（估算）"
+      ],
+      "power_total": [
+        "一阶段 7,200 kW（来源：china-emu）；二阶段 8,208 kW（来源：文库「功率达 8208 千瓦」）；另有 8,256 kW 记载（冲突：8208 vs 8256）（资料有冲突，待核实）"
+      ],
+      "body_material": [
+        "铝合金（中空型材）"
+      ],
+      "air_conditioning": [
+        "标配（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "二等 2+3，一阶段含一等；二阶段增商务座（具体未找到）（清单值，待核实）"
+      ],
+      "test_speed_note": [
+        "一阶段 350 km/h（实测）；二阶段 380 km/h 以上（具体未找到精确值）（清单值，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "length_mm": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "current_collection": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "mass_t": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ],
+      "test_speed_note": [
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/d/dc/201607_CRH2C_at_Shiqiao.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/201607_CRH2C_at_Shiqiao.jpg/960px-201607_CRH2C_at_Shiqiao.jpg",
+        "201607 CRH2C at Shiqiao.jpg",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201607_CRH2C_at_Shiqiao.jpg",
+        "2016-07-03 15:51:52",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.china-emu.cn",
+        "https://www.china-emu.cn/EMUs/Model/?detail-22006-101-28.html"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "braking_system": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh2c",
+    "n": "和谐号 CRH2C 型动车组",
+    "e": "CRH2C Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：在 CRH2A 的 250 km/h 平台上提速至 350 km/h 级，是武广、郑西等 350 km/h 干线首批主力车型。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/201607_CRH2C_at_Shiqiao.jpg/960px-201607_CRH2C_at_Shiqiao.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/d/dc/201607_CRH2C_at_Shiqiao.jpg",
+    "ms": [
+      "cn-crh2c"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

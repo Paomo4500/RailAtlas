@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh6f",
+    "c": "CRH6F",
+    "n": "和谐号 CRH6F 型动车组",
+    "e": "CRH6F Electric Multiple Unit",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4M4T）",
+    "iy": 2014,
+    "pf": null,
+    "sm": "CRH6 系列的更低速度、更高密度版本，运营 160 km/h，面向通勤与公交化市域线路，站立密度极大（最大约 2 110 人）。",
+    "ov": "CRH6 系列的更低速度、更高密度版本，运营 160 km/h，面向通勤与公交化市域线路，站立密度极大（最大约 2 110 人）。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh6f",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ],
+      [
+        "crrc-guangdong",
+        "中车广东轨道交通车辆有限公司",
+        "中车广东",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2014
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4M4T）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2014 年"
+      ],
+      "width_mm": [
+        3300
+      ],
+      "height_mm": [
+        3860
+      ],
+      "length_mm": [
+        199500
+      ],
+      "speed_operating": [
+        160
+      ],
+      "transmission": [
+        "交-直-交，IGBT VVVF"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "converter": [
+        "株洲中车时代电气 IGBT VVVF"
+      ],
+      "seat_classes": [
+        "二等（2+2）"
+      ],
+      "accessibility": [
+        "有"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有"
+      ],
+      "seat_layout": [
+        "2+2 非反转座椅；座席约 1 545，最大 2 110"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "production_history": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "body_material": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "toilets": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "air_conditioning": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ],
+      "seat_layout": [
+        "https://en.wikipedia.org/wiki/CRH6"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/10/CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg/960px-CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg",
+        "CRH6F-0230 at Lianyuqiao (20260714091758).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH6F-0230_at_Lianyuqiao_(20260714091758).jpg",
+        "2026-07-14 09:17:58",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/CRH6"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh6f",
+    "n": "和谐号 CRH6F 型动车组",
+    "e": "CRH6F Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "普通动车组",
+    "sm": "CRH6 系列的更低速度、更高密度版本，运营 160 km/h，面向通勤与公交化市域线路，站立密度极大（最大约 2 110 人）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg/960px-CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/1/10/CRH6F-0230_at_Lianyuqiao_%2820260714091758%29.jpg",
+    "ms": [
+      "cn-crh6f"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-guangdong",
+        "n": "中车广东轨道交通车辆有限公司",
+        "a": "中车广东",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "passenger_capacity",
+        "n": "总载客量（含站立）",
+        "u": "人",
+        "g": "passenger",
+        "a": "emu",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      }
+    ]
+  }
+}

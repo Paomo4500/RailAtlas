@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh380cl",
+    "c": "CRH380CL",
+    "n": "和谐号 CRH380CL 型动车组",
+    "e": "CRH380CL Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆（8 动 8 拖，8M8T）",
+    "iy": 2013,
+    "pf": null,
+    "sm": "研发背景：在引进西门子 Velaro 平台（CRH3C / CRH380BL 基础）上由长客研发的新头型长编动车组；关键区别在于牵引系统改用基于日立技术的永济（中车永济/西安日立永济）方案，区别于唐车/长客早期 BL 的西门子授权电机。",
+    "ov": "研发背景：在引进西门子 Velaro 平台（CRH3C / CRH380BL 基础）上由长客研发的新头型长编动车组；关键区别在于牵引系统改用基于日立技术的永济（中车永济/西安日立永济）方案，区别于唐车/长客早期 BL 的西门子授权电机。\n技术平台：车体与转向架沿用西门子 Velaro 衍生（CW400/CW400D）；牵引系统改用日立原设计 IGBT 水冷 VVVF（CII-HHR1460A 牵引变流器）。\n发展历史：2009 年立项（曾称 CRH3-380）；2010 年 12 月铁道部文件将长客 25 列新头型长编单独定型为 CRH380CL；2011–2013 年制造；2013 年投运，主要配属京沪高铁。\n设计特点：新头型（德国 N+P Industrial Design 外观）、YJ-105B 牵引电机、日立牵引变流技术。\n运用线路：京沪高速铁路为主；现配属北京局、上海局等。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh380cl",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2013
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆（8 动 8 拖，8M8T）"
+      ],
+      "cars": [
+        16
+      ],
+      "production_history": [
+        "2013 年 4 月 3 日（信息框投运年份）"
+      ],
+      "bogie": [
+        "CW400 / CW400D 型无摇枕空气弹簧转向架"
+      ],
+      "width_mm": [
+        3265
+      ],
+      "height_mm": [
+        3890
+      ],
+      "transmission": [
+        "交-直-交（日立原设计 IGBT 水冷 VVVF）"
+      ],
+      "braking_system": [
+        "再生制动 + 直通式电空制动"
+      ],
+      "power_supply": [
+        "AC 25 kV、50 Hz（网压 22.5–29 kV 范围输出额定功率）"
+      ],
+      "converter": [
+        "CII-HHR1460A 型（日立原设计 IGBT 水冷 VVVF，多数由西安日立永济代工）"
+      ],
+      "seat_classes": [
+        "商务座（VIP/特等）、一等座、二等座"
+      ],
+      "speed_operating": [
+        "设计最高 380 km/h；现行营运限速 310 km/h（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "中车永济 YJ-105B（全闭式外扇形三相感应交流电动机），单台 615 kW，全列 32 台（按 8M8T、每动轴 1 台推算：8 动车×4 轴=32；32×615=19,680 kW 与信息框吻合）（估算）"
+      ],
+      "seats": [
+        "⚠️ 冲突值——信息框「编组定员 1,053」；正文 CL 小节「定员为 1,015」。按编组表计算（除试制车 5601 外）为 1,015 人，本清单以 1,015 人 为主，并列 1,053（信息框）。试制车 5601 因布局不同略异。（资料有冲突，待核实）"
+      ],
+      "power_total": [
+        "⚠️ 冲突值——信息框「牵引功率 19,680 kW」（恰为 32×615，疑为电机总装车功率）；正文专指 CL 小节「牵引功率 19,200 千瓦」。本清单以正文 19,200 kW 为主，并列 19,680 kW（信息框）。（资料有冲突，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "catering": [
+        "设餐车（CA，第 9 车）"
+      ],
+      "air_conditioning": [
+        "标配（未列具体参数）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "2 辆商务车（VIP）+ 2 辆一等座车 + 11 辆二等座车 + 1 辆餐车 = 16 辆（量产车布局）"
+      ],
+      "test_speed_note": [
+        "420 km/h（信息框；正文称「400 公里以上」）"
+      ],
+      "acceleration_note": [
+        "1.76 km/h/s（信息框）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "cars": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "seat_classes": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "speed_operating": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "seats": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "catering": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "air_conditioning": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "seat_layout": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ],
+      "acceleration_note": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/15/CRH380CL-5618%40BJN_%2820160408104425%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CRH380CL-5618%40BJN_%2820160408104425%29.jpg/960px-CRH380CL-5618%40BJN_%2820160408104425%29.jpg",
+        "CRH380CL-5618@BJN (20160408104425).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH380CL-5618@BJN_(20160408104425).jpg",
+        "2016-04-08 10:44:25",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐号CRH380C型电力动车组"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH380C型电力动车组"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh380cl",
+    "n": "和谐号 CRH380CL 型动车组",
+    "e": "CRH380CL Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：在引进西门子 Velaro 平台（CRH3C / CRH380BL 基础）上由长客研发的新头型长编动车组；关键区别在于牵引系统改用基于日立技术的永济（中车永济/西安日立永济）方案，区别于唐车/长客早期 BL 的西门子授权电机。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CRH380CL-5618%40BJN_%2820160408104425%29.jpg/960px-CRH380CL-5618%40BJN_%2820160408104425%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/1/15/CRH380CL-5618%40BJN_%2820160408104425%29.jpg",
+    "ms": [
+      "cn-crh380cl"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

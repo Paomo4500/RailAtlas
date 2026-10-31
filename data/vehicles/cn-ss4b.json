@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss4b",
+    "c": "SS4B",
+    "n": "SS4B 型电力机车",
+    "e": "SS4B Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "双机重联 2×(Bo-Bo)，可分离独立运行、外重联组16轴",
+    "iy": 1995,
+    "pf": null,
+    "sm": "SS4G 研发背景与技术来源：1991 株机厂仿 8K/6K 微机控制为 SS4-0038 加装实验；1993 起重大改进，吸收 8K/6K 电气技术，车体借鉴 8K 大顶盖高台架，改为不等分三段半控桥、微机控制。",
+    "ov": "SS4G 研发背景与技术来源：1991 株机厂仿 8K/6K 微机控制为 SS4-0038 加装实验；1993 起重大改进，吸收 8K/6K 电气技术，车体借鉴 8K 大顶盖高台架，改为不等分三段半控桥、微机控制。\nSS4B 研发背景与技术来源：1991.11 铁道部下达《韶山4B型设计任务书》，按标准化/系列化/简统化原则在 SS4 成熟技术上加吸收 8K/6K/8G 技术；牵引电机由南车株洲电机与日立制作所联合设计生产（ZD114）。\n设计特点：SS4G 不等分三段半控桥+微机控制+空电联合制动；SS4B 三段不等分半控桥+功率因数补偿+微机控制+故障自动检测+双劈相机+斜拉杆低位牵引，注重免维护高可靠。\n运用范围：SS4G 国铁各大干线；SS4B 神朔、朔黄、大准、包神煤炭专线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss4b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "china-shenhua",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双机重联 2×(Bo-Bo)，可分离独立运行、外重联组16轴"
+      ],
+      "production_history": [
+        "1995.12 首台（0001）；1996.8 运用考核"
+      ],
+      "axle_arrangement": [
+        "2(Bo-Bo)"
+      ],
+      "bogie": [
+        "两轴转向架，中央低位斜拉杆推挽式（参照8K）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "height_mm": [
+        4040
+      ],
+      "mass_t": [
+        184
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "power_supply": [
+        "25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "TSG3-630/25 单臂式（仿8K）"
+      ],
+      "traction_motor": [
+        "ZD114/ZD114A × 8（株洲—日立，800 kW）"
+      ],
+      "control_system": [
+        "微机控制+故障自动检测（源自8K国产化诊断系统）"
+      ],
+      "power_total": [
+        6400
+      ],
+      "length_mm": [
+        "同左（2×16,416 / 2×15,200 mm）（清单值，待核实）"
+      ],
+      "auxiliary_supply": [
+        "双劈相机辅助电路系统"
+      ],
+      "tractive_effort_note": [
+        "起动 628 kN；持续 450 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "axle_arrangement": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html"
+      ],
+      "bogie": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "width_mm": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "height_mm": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "mass_t": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "speed_design": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "current_collection": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "traction_motor": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "control_system": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html"
+      ],
+      "length_mm": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "auxiliary_supply": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "tractive_effort_note": [
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/SS4B_0144.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SS4B_0144.jpg/960px-SS4B_0144.jpg",
+        "SS4B 0144.jpg",
+        "慕尼黑啤酒",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS4B_0144.jpg",
+        "2007-10-24",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/crrcgc/2015-12/08/article_B7F9DD7259DE4C52A43CCFB0375B0C03.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山4B型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss4b",
+    "n": "SS4B 型电力机车",
+    "e": "SS4B Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "SS4G 研发背景与技术来源：1991 株机厂仿 8K/6K 微机控制为 SS4-0038 加装实验；1993 起重大改进，吸收 8K/6K 电气技术，车体借鉴 8K 大顶盖高台架，改为不等分三段半控桥、微机控制。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SS4B_0144.jpg/960px-SS4B_0144.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/2/2f/SS4B_0144.jpg",
+    "ms": [
+      "cn-ss4b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      },
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ],
+    "operators": [
+      {
+        "s": "china-shenhua",
+        "n": "中国神华能源股份有限公司",
+        "a": "神华铁路",
+        "c": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss8",
+    "c": "SS8",
+    "n": "SS8 型电力机车",
+    "e": "SS8 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "单节四轴机车（机车牵引）",
+    "iy": 1995,
+    "pf": null,
+    "sm": "设计特点：框架式整体承载全钢焊接、轻量化（车体 18.1 t）；双侧走廊两端司机室，司机室倾斜 26.15° 减阻；交—直不等分三段半控桥；辅助单—三相旋转劈相机；带 DC600V 列车供电；转向架架悬式二轴，轮对空心轴六连杆，簧下重仅 3 t。",
+    "ov": "设计特点：框架式整体承载全钢焊接、轻量化（车体 18.1 t）；双侧走廊两端司机室，司机室倾斜 26.15° 减阻；交—直不等分三段半控桥；辅助单—三相旋转劈相机；带 DC600V 列车供电；转向架架悬式二轴，轮对空心轴六连杆，簧下重仅 3 t。\n运用范围：广深准高速、京广郑武段提速、京沪/京九/广九直通车（进港东铁线）等干线客运。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss8",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1995
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节四轴机车（机车牵引）"
+      ],
+      "production_history": [
+        "1995年（1995.2 首两台样车，1995.8 正式牵引旅客列车；2001 停产）"
+      ],
+      "axle_arrangement": [
+        "UIC：Bo'Bo'（华氏：0-4-4-0）——四轴，非 Co-Co"
+      ],
+      "bogie": [
+        "两台相同架悬式二轴转向架，轮对空心轴六连杆弹性传动（无单独型号代号）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "height_mm": [
+        4040
+      ],
+      "mass_t": [
+        88
+      ],
+      "axle_load_t": [
+        22
+      ],
+      "length_mm": [
+        17516
+      ],
+      "speed_design": [
+        170
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "braking_system": [
+        "加馈电阻制动（机车动态制动，功率 2,700 kW，制动力 130 kN）；列车电空制动"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "早期 TSG3 630/25 型；后期全数更换为 DSA200 型（部分 DSA150）"
+      ],
+      "traction_motor": [
+        "ZD115 × 4；额定 900 kW（全叠片焊接机座、带补偿绕组六极串励）；原型车曾用 ZD107 800 kW"
+      ],
+      "converter": [
+        "不等分三段半控桥相控整流"
+      ],
+      "control_system": [
+        "晶闸管相控无级调速，晶闸管分路无级磁场削弱；微机控制+LCU"
+      ],
+      "power_total": [
+        3600
+      ],
+      "body_material": [
+        "框架式整体承载全钢焊接（轻量化）"
+      ],
+      "cab_layout": [
+        "两端司机室、双侧走廊，司机室倾斜减阻"
+      ],
+      "auxiliary_supply": [
+        "单—三相旋转劈相机；带 DC600V 列车供电（见下）"
+      ],
+      "test_speed_note": [
+        "240 km/h（1998.6.24 SS8-0001，试验纪录）"
+      ],
+      "tractive_effort_note": [
+        "最大 210 kN；持续 126 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/67/SS8-0191_Hunghom.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/SS8-0191_Hunghom.jpg/960px-SS8-0191_Hunghom.jpg",
+        "SS8-0191 Hunghom.jpg",
+        "Wrightbus",
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS8-0191_Hunghom.jpg",
+        "2009-04-17",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山8型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS8"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss8",
+    "n": "SS8 型电力机车",
+    "e": "SS8 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "设计特点：框架式整体承载全钢焊接、轻量化（车体 18.1 t）；双侧走廊两端司机室，司机室倾斜 26.15° 减阻；交—直不等分三段半控桥；辅助单—三相旋转劈相机；带 DC600V 列车供电；转向架架悬式二轴，轮对空心轴六连杆，簧下重仅 3 t。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/SS8-0191_Hunghom.jpg/960px-SS8-0191_Hunghom.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/67/SS8-0191_Hunghom.jpg",
+    "ms": [
+      "cn-ss8"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

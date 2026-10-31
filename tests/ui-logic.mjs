@@ -12,7 +12,7 @@ assert.ok(cut > 0, 'app.js VM extraction point must remain available');
 const exported = [
   'pageSeries', 'pageExplore', 'pageSearch', 'pageVehicles', 'pageFavorites',
   'pageCompare', 'searchModels', 'favorites', 'comparisons', 'resolveSeriesTarget',
-  'migrateFavoriteEntries', 'speedGroupOf', 'buildDiscoverOrder'
+  'migrateFavoriteEntries', 'speedGroupOf', 'buildDiscoverOrder', 'buildBrowseFamilies'
 ];
 function boot(database = data, stored = {}, unavailableStorage = false) {
   const storage = new Map(Object.entries(stored).map(([k, v]) => [k, JSON.stringify(v)]));
@@ -117,7 +117,7 @@ check('country, type and speed filters intersect correctly for every existing co
           (!country || m.ct.some(c => c[0] === country)) &&
           (!type || categoryGroup(m.cat) === type) &&
           (!speed || speedBucket(m) === speed)
-        ).map(m => m.sr).sort();
+        ).map(m => api.buildBrowseFamilies(data.models, data.series).byModel[m.sr].s).sort();
         const actual = idsInExplore(api.pageExplore(params({ country, type, speed }))).sort();
         assert.deepEqual(actual, [...new Set(expected)], `${country}/${type}/${speed}`);
       }
@@ -210,13 +210,48 @@ check('new in-memory model appears in search, classification, details, discovery
   assert.ok(expandedApi.pageSeries(sample.s, params()).includes('测试用新增车型'));
   for (const view of ['grid', 'list']) {
     const html = expandedApi.pageVehicles(params({ view }));
-    assert.ok(html.includes(`共 <b>${expanded.models.length}</b> 款车型`));
+    assert.ok(html.includes(`${expanded.models.length} 个型号`));
     assert.ok(html.includes(sample.n));
   }
   const discovery = expandedApi.buildDiscoverOrder(expanded.series, { strategy: 'legacy-mixed' }, '2026-10-30', 'test');
   assert.equal(discovery.length, expanded.models.length);
   assert.equal(new Set(discovery.map(s => s.s)).size, expanded.models.length);
   assert.ok(discovery.some(s => s.s === sample.s));
+});
+
+check('small-family cards collapse siblings and retain precise subtype tabs and images', () => {
+  const families = api.buildBrowseFamilies(data.models, data.series);
+  const af = families.byModel['cr400af'];
+  assert.deepEqual(Array.from(af.ms).sort(), ['cr400af', 'cr400af-a', 'cr400af-b', 'cn-cr400af-c'].sort());
+  assert.ok(!af.ms.some(id => data.models.find(m => m.s === id).c.includes('BF')));
+  assert.equal(families.byModel['cr400bf'].ms.length, 4);
+  assert.equal(families.byModel['cn-crh1a'].ms.length, 3);
+  const all = families.series.flatMap(s => s.ms);
+  assert.equal(all.length, data.models.length);
+  assert.equal(new Set(all).size, data.models.length);
+  const grid = api.pageVehicles(params());
+  assert.equal((grid.match(/data-series="cr400af"/g) || []).length, 1);
+  assert.ok(!grid.includes('data-series="cr400af-a"'));
+  const oldLink = api.pageSeries('cr400af-a', params());
+  assert.ok(oldLink.includes('data-variant="cr400af-a"'));
+  assert.ok(oldLink.includes('选择子型号') && oldLink.includes('CR400AF-C'));
+  for (const id of af.ms) {
+    const model = data.models.find(m => m.s === id);
+    const html = api.pageSeries('cr400af', params({ variant: id }));
+    assert.ok(html.includes(`data-variant="${id}"`));
+    assert.ok(html.includes(`src="${escape(model.md[0][0])}"`));
+    assert.ok(html.includes(`data-fav="${id}"`) && html.includes(`data-compare="${id}"`));
+  }
+});
+
+check('qualified operating-speed estimates remain text and never enter numeric filters', () => {
+  for (const m of data.models) {
+    const quality = m.parameterQuality?.speed_operating;
+    if (quality && quality.status !== 'confirmed') {
+      assert.equal(typeof m.sp.speed_operating[0], 'string', m.s);
+      assert.equal(api.speedGroupOf(m), 'unknown', m.s);
+    }
+  }
 });
 
 console.log(`${checks} extended UI logic checks passed (${data.models.length} existing detail pages; exhaustive filter combinations).`);

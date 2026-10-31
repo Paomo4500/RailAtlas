@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df8b",
+    "c": "DF8B",
+    "n": "DF8B 型内燃机车",
+    "e": "DF8B Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单机（支持双机重联）",
+    "iy": 1997,
+    "pf": null,
+    "sm": "研发背景/技术来源：1994 年《铁路主要技术政策》强调提高列车重量；1995 立\"25 t 轴重东风8A\"（后命名东风8B），基于东风8 型，采用原东风9 型的 16V280ZJA 柴油机；戚墅堰联合永济、株洲所、大连所、西南交大、铁科院研制。径向转向架参考 EMD HTCR。",
+    "ov": "研发背景/技术来源：1994 年《铁路主要技术政策》强调提高列车重量；1995 立\"25 t 轴重东风8A\"（后命名东风8B），基于东风8 型，采用原东风9 型的 16V280ZJA 柴油机；戚墅堰联合永济、株洲所、大连所、西南交大、铁科院研制。径向转向架参考 EMD HTCR。\n设计特点：轴重 23+2 t（外置压铁专利，可切 25/23 t）；全钢焊接桁架式侧墙承载（Q345 钢）；双端司机室、双侧内走廊；交—直流传动。\n运用范围：全国 14 个局集团及地方铁路、工矿。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df8b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1997
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（支持双机重联）"
+      ],
+      "production_history": [
+        "1997 年（首两台 6/7 月落成，沪宁线考核）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（UIC）；华氏 0-6-6-0"
+      ],
+      "bogie": [
+        "普通型三轴常规转向架；径向型自导向径向机构（戚墅堰+西南交大）或 HTCR 径向转向架（资阳引进 EMD）"
+      ],
+      "width_mm": [
+        3304
+      ],
+      "height_mm": [
+        4736
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动"
+      ],
+      "diesel_engine": [
+        "16V280ZJA，16 缸 V（缸径 280×行程 285 mm）"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "control_system": [
+        "微机控制（株洲所/时代电气/武汉正远等）；重联线/网络重联"
+      ],
+      "mass_t": [
+        "151.6 t（25 t）/ 143.5 t（23 t）【概览】；技术特点章写 150 t(有压铁)/138 t(无压铁)【冲突：两表述并存】（资料有冲突，待核实）"
+      ],
+      "axle_load_t": [
+        "23+2 t（25 t 有压铁 / 23 t 无压铁）（清单值，待核实）"
+      ],
+      "length_mm": [
+        "机车长 20,900 mm；车钩中心距 22,000 mm（清单值，待核实）"
+      ],
+      "power_total": [
+        "标称 3,100 kW（4,157 马力）；柴油机运用 3,680 kW（5,000 马力）；UIC 标定 3,860 kW（5,250 马力）；高原型海拔 5,100 m 约 2,700 kW（估算）"
+      ],
+      "body_material": [
+        "全钢焊接桁架式侧墙承载；主要骨架 Q345 高强度低合金钢"
+      ],
+      "cab_layout": [
+        "双端司机室、双侧内走廊；2002 下半年起标准化司机室"
+      ],
+      "auxiliary_supply": [
+        "机械—静液压传动 或 交流变频传动"
+      ],
+      "main_generator": [
+        "JF204D 交流同步发电机 + 主整流柜"
+      ],
+      "coupler": [
+        "13 号下作用车钩 + MT-3 牵引缓冲装置 + 排障器"
+      ],
+      "hauled_load": [
+        "设计/试验验证可牵引 5,000 t 级（背景提繁忙干线 5,000–6,000 t）；高原型初期 2,000 t 后 3,000 t"
+      ],
+      "test_speed_note": [
+        "径向型 132 km/h；普通型 5,000 t 重载试验最高 86 km/h"
+      ],
+      "tractive_effort_note": [
+        "试验最大起动 531.995 kN、持续 349.5 kN；概览最大 480 kN、持续 340 kN【冲突：试验/概览两值并存】；高原型最大起动 446.5 kN（清单值，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/30/DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg/1280px-DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg",
+        "DF8B 5191 at Fengtai Depot (August 2007).jpg",
+        "Poeloq",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF8B_5191_at_Fengtai_Depot_(August_2007).jpg",
+        "2007-08-21",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风8B型内燃机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df8b",
+    "n": "DF8B 型内燃机车",
+    "e": "DF8B Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：1994 年《铁路主要技术政策》强调提高列车重量；1995 立\"25 t 轴重东风8A\"（后命名东风8B），基于东风8 型，采用原东风9 型的 16V280ZJA 柴油机；戚墅堰联合永济、株洲所、大连所、西南交大、铁科院研制。径向转向架参考 EMD HTCR。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg/1280px-DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/3/30/DF8B_5191_at_Fengtai_Depot_%28August_2007%29.jpg",
+    "ms": [
+      "cn-df8b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

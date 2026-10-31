@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd2b",
+    "c": "HXD2B",
+    "n": "HXD2B 型电力机车",
+    "e": "HXD2B Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节机车，6 轴（Co-Co，可两台重联）",
+    "iy": 2010,
+    "pf": null,
+    "sm": "研发背景：2006 年铁道部制定 6 轴 9600 kW 大功率交流传动货运方案，大同厂基于阿尔斯通 Prima 平台、以 Prima 6000（BB 47000）为原型开发。",
+    "ov": "研发背景：2006 年铁道部制定 6 轴 9600 kW 大功率交流传动货运方案，大同厂基于阿尔斯通 Prima 平台、以 Prima 6000（BB 47000）为原型开发。\n发展历史：2010 年量产配属。\n设计特点：单节 Co-Co、轴重 25 t、ONIX 变流、Agate 控制、法维莱 Eurotrol 电空制动、再生制动。\n运用范围：华东、华北等干线重载货列。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd2b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2010
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节机车，6 轴（Co-Co，可两台重联）"
+      ],
+      "production_history": [
+        "2010 年（2010-05 批量，2010-09 配属上海局）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'；华氏 0-6-6-0"
+      ],
+      "width_mm": [
+        2850
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "length_mm": [
+        22960
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交，ONIX IGBT 水冷轴控"
+      ],
+      "braking_system": [
+        "踏面制动（单侧双闸瓦）+ 再生制动（电制动 9,600 kW）；法维莱 Eurotrol 微机控制电空制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "current_collection": [
+        "DSA-200 型，车顶 2 台"
+      ],
+      "traction_motor": [
+        "中车永济 YJ90B（阿尔斯通授权），额定 1,224 kW ×6 台（文中亦称单轴功率 1,600 kW）"
+      ],
+      "converter": [
+        "阿尔斯通 ONIX 233 XHP（6500V/600A IGBT，中间直流 3750V）"
+      ],
+      "control_system": [
+        "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）"
+      ],
+      "height_mm": [
+        "≤4,800 mm（降弓状态）（清单值，待核实）"
+      ],
+      "power_total": [
+        "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双端司机室"
+      ],
+      "tractive_effort_note": [
+        "启动 584 kN，持续 455 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/eb/HXD2B-0117.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/HXD2B-0117.jpg/960px-HXD2B-0117.jpg",
+        "HXD2B-0117.jpg",
+        "Luoxingyang000",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD2B-0117.jpg",
+        "2015-09-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐2B型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd2b",
+    "n": "HXD2B 型电力机车",
+    "e": "HXD2B Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2006 年铁道部制定 6 轴 9600 kW 大功率交流传动货运方案，大同厂基于阿尔斯通 Prima 平台、以 Prima 6000（BB 47000）为原型开发。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/HXD2B-0117.jpg/960px-HXD2B-0117.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/eb/HXD2B-0117.jpg",
+    "ms": [
+      "cn-hxd2b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

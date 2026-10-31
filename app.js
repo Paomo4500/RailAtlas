@@ -48,6 +48,42 @@
   var operatorName = {};
   RA.operators.forEach(function (o) { operatorName[o.s] = o.n; });
 
+  // A browse family is a projection; authoritative model/page IDs stay unchanged.
+  // Keep AF/BF and the CRH380 technical branches separate from broad brands.
+  function smallFamilyCode(m) {
+    if (!(m.ct || []).some(function (c) { return c[0] === 'CN'; })) return null;
+    var code = String(m.c).toUpperCase();
+    var match = code.match(/^(CR400[AB]F|CR300[AB]F|CRH380[ABCD]|CRH[12356]|SS[0-9]+|HXD[0-9]+|DF4[BD]|DF7|DF8B|DF11G?|HXN[0-9]+B?)(?=[^0-9]|$)/);
+    return match ? match[1] : null;
+  }
+  function buildBrowseFamilies(models, pages) {
+    var groups = {}, result = [], byModel = {}, original = {};
+    pages.forEach(function (page) { original[page.s] = page; });
+    models.forEach(function (m) {
+      var key = smallFamilyCode(m) || m.s;
+      if (!groups[key]) groups[key] = [];
+      groups[key].push(m);
+    });
+    Object.keys(groups).forEach(function (key) {
+      var members = groups[key].slice().sort(function (a, b) {
+        return (a.c === key ? -1 : b.c === key ? 1 : a.c.localeCompare(b.c, undefined, { numeric: true }));
+      });
+      var first = members[0], page = original[first.sr];
+      if (!page) return;
+      var family = Object.assign({}, page, {
+        ms: members.map(function (m) { return m.s; }),
+        n: members.length > 1 ? key + ' 系列' : page.n,
+        hi: members.length > 1 ? '' : page.hi,
+        sm: members.length > 1 ? '' : page.sm,
+        ft: members.some(function (m) { return original[m.sr] && original[m.sr].ft; })
+      });
+      result.push(family);
+      members.forEach(function (m) { byModel[m.sr] = family; });
+    });
+    return { series: result, byModel: byModel };
+  }
+  var browse = buildBrowseFamilies(RA.models, RA.series);
+
   // Keep display names separate from relationship IDs in the original dataset.
   function variantsOf(s) {
     return s.ms.map(function (id) { return modelBySlug[id]; }).filter(Boolean);
@@ -171,7 +207,9 @@
   function specText(m, key, unit) {
     var v = m.sp && m.sp[key];
     if (!v || v[0] == null || v[0] === '') return null;
-    return { text: typeof v[0] === 'number' ? fmt(v[0]) : String(v[0]), unit: unit || '' };
+    var text = typeof v[0] === 'number' ? fmt(v[0]) : String(v[0]);
+    var hasUnit = typeof v[0] === 'string' && /(?:\b(?:mm|km\/h|kW|MW|kN|t|m)\b|人|座|铺|m\/s)/.test(text);
+    return { text: text, unit: hasUnit ? '' : unit || '' };
   }
   function templateOf(cat) {
     if (cat === 'electric-locomotive') return 'loco_electric';
@@ -250,13 +288,15 @@
   }
 
   function seriesCard(s, variant) {
-    var img = s.ct ? '<img src="' + esc(s.ct) + '" alt="" loading="lazy" decoding="async">' : '<span class="media-empty">暂无照片</span>';
+    var selected = typeof variant === 'string' && s.ms.includes(variant) ? modelBySlug[variant] : null;
+    var cover = selected && selected.md.length ? selected.md[0][1] || selected.md[0][0] : s.ct;
+    var img = cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy" decoding="async">' : '<span class="media-empty">暂无照片</span>';
     var countries = seriesCountries(s).map(function (id) { return countryName[id] || id; });
     var types = seriesTypes(s).map(function (id) { return TYPE_GROUPS.find(function (g) { return g.v === id; }).n; });
     var href = '#/series/' + encodeURIComponent(s.s) + (typeof variant === 'string' ? '?variant=' + encodeURIComponent(variant) : '');
     return '<article class="v-card series-card" data-series="' + esc(s.s) + '">' +
       '<a class="series-card-link" href="' + href + '"><div class="v-media">' + img + '</div>' +
-      '<div class="v-body"><h3>' + esc(s.n) + '</h3><div class="v-meta">' + esc(countries.join(' / ') + ' · ' + (s.cat || types.join(' / '))) + '</div></div></a></article>';
+      '<div class="v-body"><h3>' + esc(s.n) + '</h3><div class="v-meta">' + esc(countries.join(' / ') + ' · ' + (s.cat || types.join(' / '))) + (s.ms.length > 1 ? '<span class="series-model-count">' + s.ms.length + ' 个子型号</span>' : '') + '</div></div></a></article>';
   }
 
   function modelCard(m) {
@@ -330,7 +370,7 @@
     });
     return featured.concat(daily, tail);
   }
-  var discoverOrder = buildDiscoverOrder(RA.series, DISCOVER_POLICY, new Date().toLocaleDateString('en-CA'), String(Date.now()));
+  var discoverOrder = buildDiscoverOrder(browse.series, DISCOVER_POLICY, new Date().toLocaleDateString('en-CA'), String(Date.now()));
   var discoverShown = Math.min(DISCOVER_POLICY.batchSize, discoverOrder.length);
 
   function searchForm(value) {
@@ -370,7 +410,7 @@
       return '<option value="' + group.v + '"' + (speed === group.v ? ' selected' : '') + '>' + esc(group.n) + '</option>';
     }).join('');
     var matchingModels = {};
-    var items = RA.series.filter(function (s) {
+    var items = browse.series.filter(function (s) {
       var matched = variantsOf(s).find(function (m) {
         return (!country || (m.ct || []).some(function (c) { return c[0] === country; })) &&
           (!type || groupOf(m.cat).v === type) && (!speed || speedGroupOf(m) === speed);
@@ -384,15 +424,17 @@
       '<label class="field"><span>速度分类</span><select class="select" name="speed" aria-describedby="speed-classification-note">' + speedOpts + '</select></label>' +
       ((country || type || speed) ? '<a class="btn btn-sm" href="#/explore">清除筛选</a>' : '') + '</form>' +
       '<p class="explore-speed-note muted" id="speed-classification-note">按车型的最高运营速度分类。</p>' +
-      '<div class="explore-result-head"><span class="result-count" role="status">共 <b>' + items.length + '</b> 款车型</span></div>' +
-      (items.length ? '<div class="vehicle-grid">' + items.map(function (s) { return seriesCard(s, speed ? matchingModels[s.s] : null); }).join('') + '</div>' :
+      '<div class="explore-result-head"><span class="result-count" role="status">共 <b>' + items.length + '</b> 个系列</span></div>' +
+      (items.length ? '<div class="vehicle-grid">' + items.map(function (s) { return seriesCard(s, matchingModels[s.s]); }).join('') + '</div>' :
         '<div class="empty"><h3>暂无符合条件的车型</h3><p>请选择其他国家、车辆类型或速度。</p><a class="btn btn-sm" href="#/explore">清除筛选</a></div>') + '</div></div>';
   }
 
   function pageVehicles(params) {
     var sort = ['name', 'year', 'updated'].includes(params.get('sort')) ? params.get('sort') : 'name';
     var state = { sort: sort, view: params.get('view') === 'list' ? 'list' : 'grid' };
-    var items = RA.models.slice();
+    var items = browse.series.map(function (family) {
+      return Object.assign({}, modelBySlug[family.ms[0]], { browseFamily: family });
+    });
     if (sort === 'year') items.sort(function (a, b) { return (b.iy || 0) - (a.iy || 0); });
     else if (sort === 'updated') items.sort(function (a, b) { return String(b.up).localeCompare(String(a.up)); });
     else items.sort(function (a, b) { return String(a.c).localeCompare(String(b.c)); });
@@ -403,13 +445,13 @@
     var body = items.length
       ? (state.view === 'list'
         ? '<div class="vehicle-list">' + items.map(function (m) {
-            return '<a class="v-row" href="#/series/' + encodeURIComponent(m.sr || m.s) + '?variant=' + encodeURIComponent(m.s) + '"><div class="thumb">' + (m.md && m.md.length ? mediaImg(m.md[0]) : '<span class="media-empty">' + esc(m.c) + '</span>') + '</div><div class="name"><b>' + esc(m.n) + '</b><span>' + esc(m.c) + ' · ' + esc(categoryName[m.cat] || '') + '</span></div><div class="cell opt">' + esc((m.mf || []).map(function (x) { return x[2] || x[1]; }).join(' / ')) + '</div><div class="cell">' + (m.ct.length ? esc(countryName[m.ct[0][0]] || '') : '—') + '</div></a>';
+            return '<a class="v-row" href="#/series/' + encodeURIComponent(m.sr || m.s) + '?variant=' + encodeURIComponent(m.s) + '"><div class="thumb">' + (m.md && m.md.length ? mediaImg(m.md[0]) : '<span class="media-empty">' + esc(m.c) + '</span>') + '</div><div class="name"><b>' + esc(m.browseFamily.n) + '</b><span>' + esc(m.c) + ' · ' + esc(categoryName[m.cat] || '') + '</span></div><div class="cell opt">' + esc((m.mf || []).map(function (x) { return x[2] || x[1]; }).join(' / ')) + '</div><div class="cell">' + (m.ct.length ? esc(countryName[m.ct[0][0]] || '') : '—') + '</div></a>';
           }).join('') + '</div>'
-        : '<div class="vehicle-grid">' + items.map(modelCard).join('') + '</div>')
+        : '<div class="vehicle-grid">' + items.map(function (m) { return seriesCard(m.browseFamily); }).join('') + '</div>')
       : '<div class="empty"><h3>暂无收录车型</h3></div>';
 
     return '<div class="page"><div class="wrap"><header class="db-head"><h1>车型数据库</h1><div class="db-search">' + searchForm() + '</div></header>' +
-      '<div class="db-results"><div class="toolbar"><span class="result-count">共 <b>' + items.length + '</b> 款车型</span><div class="spacer"></div>' +
+      '<div class="db-results"><div class="toolbar"><span class="result-count">共 <b>' + items.length + '</b> 个系列 · ' + RA.models.length + ' 个型号</span><div class="spacer"></div>' +
       '<select class="select" id="sort-select" aria-label="车型排序"><option value="name"' + (sort === 'name' ? ' selected' : '') + '>按名称</option><option value="year"' + (sort === 'year' ? ' selected' : '') + '>按投入运营年份</option><option value="updated"' + (sort === 'updated' ? ' selected' : '') + '>按最近更新</option></select>' +
       '<a class="btn btn-sm" href="#/vehicles?' + esc(viewParams.toString()) + '">' + (state.view === 'list' ? '卡片' : '列表') + '</a></div>' + body + '</div></div></div>';
   }
@@ -424,19 +466,19 @@
   }
 
   function pageSeries(slug, params) {
-    var s = seriesBySlug[slug];
+    var s = browse.byModel[slug] || seriesBySlug[slug];
     if (!s) return notFound();
     var variants = s.ms.map(function (x) { return modelBySlug[x]; }).filter(Boolean).sort(function (a, b) { return (a.iy || 9999) - (b.iy || 9999); });
     if (!variants.length) return notFound();
-    var wanted = params.get('variant');
+    var wanted = params.get('variant') || slug;
     var m = variants.filter(function (x) { return x.s === wanted; })[0] || variants[0];
     var photos = m.md || [];
     var main = photos[0];
     var thumbs = photos.map(function (p, i) {
       return '<button type="button" class="hero-thumb" data-hero="' + i + '" aria-label="查看照片 ' + (i + 1) + '" data-on="' + (i === 0) + '"><img src="' + esc(p[1] || p[0]) + '" alt="" loading="lazy"></button>';
     }).join('');
-    var tabs = variants.length > 1 ? '<nav class="variant-tabs">' + variants.map(function (x) {
-      return '<a href="#/series/' + encodeURIComponent(s.s) + '?variant=' + encodeURIComponent(x.s) + '" data-on="' + (x.s === m.s) + '">' + esc(x.c) + '</a>';
+    var tabs = variants.length > 1 ? '<nav class="variant-tabs" aria-label="选择子型号">' + variants.map(function (x) {
+      return '<a href="#/series/' + encodeURIComponent(s.s) + '?variant=' + encodeURIComponent(x.s) + '" aria-current="' + (x.s === m.s ? 'page' : 'false') + '" data-on="' + (x.s === m.s) + '">' + esc(x.c) + '</a>';
     }).join('') + '</nav>' : '';
     var metrics = [
       ['最高运营速度', specText(m, 'speed_operating', 'km/h')],
@@ -444,17 +486,17 @@
       ['整备质量', specText(m, 'mass_t', 't')],
     ];
     var relatedIds = variants.flatMap(function (v) { return v.rel || []; }).map(seriesId).filter(Boolean);
-    var related = RA.series.filter(function (x) { return x.s !== s.s && relatedIds.includes(x.s); });
+    var related = browse.series.filter(function (x) { return x.s !== s.s && x.ms.some(function (id) { return relatedIds.includes(modelBySlug[id].sr); }); });
     return '<div class="page series-page"><div class="wrap">' +
       '<nav class="crumbs"><a href="#/">首页</a><a href="#/vehicles">车型数据库</a><span>' + esc(s.n) + '</span></nav>' +
-      '<header class="series-head"><h1>' + esc(s.n) + '</h1><p class="series-summary">' + esc(s.sm) + '</p><div class="series-meta"><span>' + esc(s.cn) + '</span><span>' + esc(s.cat) + '</span><span>' + variants.length + ' 个型号</span></div></header>' + (s.hi ? '<section class="series-history prose-block"><h2>发展历史</h2><p>' + esc(s.hi) + '</p></section>' : '') + tabs +
+      '<header class="series-head"><h1>' + esc(s.n) + '</h1>' + (s.sm ? '<p class="series-summary">' + esc(s.sm) + '</p>' : '') + '<div class="series-meta"><span>' + esc(s.cn) + '</span><span>' + esc(s.cat) + '</span><span>' + variants.length + ' 个型号</span></div></header>' + (s.hi ? '<section class="series-history prose-block"><h2>发展历史</h2><p>' + esc(s.hi) + '</p></section>' : '') + tabs +
       '<section class="variant-block" data-variant="' + esc(m.s) + '"><div class="variant-title"><div><div class="mono variant-code">' + esc(m.c) + '</div><h2>' + esc(m.n) + '</h2></div>' +
       '<div class="variant-actions"><button type="button" class="btn btn-sm" data-fav="' + esc(m.sr) + '">' + icon('bookmark') + ' 收藏</button><button type="button" class="btn btn-sm" data-compare="' + esc(m.s) + '">' + icon('compare') + ' 加入对比</button></div></div>' +
       '<div class="variant-hero"><figure class="hero-photo">' + (main
         ? '<button type="button" class="hero-photo-open" data-lightbox="0"><img id="hero-photo-img" src="' + esc(main[0]) + '" alt="' + esc(m.n) + '"></button><figcaption id="hero-photo-credit">' + esc([main[3], main[4]].filter(Boolean).join(' · ')) + '</figcaption>'
         : '<span class="media-empty media-empty-lg">' + esc(m.c) + '</span><figcaption>暂无照片</figcaption>') + '</figure>' + (thumbs ? '<div class="hero-thumbs">' + thumbs + '</div>' : '') + '</div>' +
       '<div class="key-metrics">' + metrics.map(function (x) {
-        return '<div class="key-metric"><span>' + x[0] + '</span>' + (x[1] ? '<strong>' + esc(x[1].text) + '<em>' + esc(x[1].unit) + '</em></strong>' : '<strong class="na-text">—</strong>') + '</div>';
+        return '<div class="key-metric"><span>' + x[0] + '</span>' + (x[1] ? '<strong' + (x[1].text.length > 24 ? ' class="metric-note"' : '') + '>' + esc(x[1].text) + '<em>' + esc(x[1].unit) + '</em></strong>' : '<strong class="na-text">—</strong>') + '</div>';
       }).join('') + '</div>' +
       '<div class="meta-chips"><span class="tag tag-status">' + esc(STATUS[m.st] || m.st) + '</span>' + (m.ct || []).map(function (c) { return '<span class="tag">' + esc(countryName[c[0]] || '') + '</span>'; }).join('') + '</div></section>' +
       '<section class="series-section"><div class="section-head"><h2>简介</h2></div><div class="prose-block"><p>' + esc(m.ov || m.sm) + '</p></div>' + (m.dv ? '<div class="prose-block"><p>' + esc(m.dv) + '</p></div>' : '') + (m.ft ? '<div class="prose-block"><p>' + esc(m.ft) + '</p></div>' : '') + '</section>' +
@@ -684,6 +726,9 @@
     return block ? modelBySlug[block.dataset.variant] : null;
   }
   function bindPage() {
+    var tabs = document.querySelector('.variant-tabs');
+    var activeTab = tabs && tabs.querySelector('[data-on="true"]');
+    if (activeTab) tabs.scrollLeft += activeTab.getBoundingClientRect().left - tabs.getBoundingClientRect().left - (tabs.clientWidth - activeTab.offsetWidth) / 2;
     var search = document.querySelector('[data-search-form]');
     if (search) {
       var input = search.querySelector('input');

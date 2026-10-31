@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxn5",
+    "c": "HXN5",
+    "n": "HXN5 型内燃机车",
+    "e": "HXN5 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单机或最多三台重联",
+    "iy": 2008,
+    "pf": null,
+    "sm": "研发背景/技术来源：戚墅堰厂引进重点，选定 GE（2005.11 签 300 台合同）。基于北美\"创新\"系列（Evolution）及 AC6000CW 改进，采用 GEVO-16 柴油机、IGBT 变流器、CCA 系统；GE 代号 ES59ACi（E=Evolution，59=5900 马力，AC=交流，i=国际）。",
+    "ov": "研发背景/技术来源：戚墅堰厂引进重点，选定 GE（2005.11 签 300 台合同）。基于北美\"创新\"系列（Evolution）及 AC6000CW 改进，采用 GEVO-16 柴油机、IGBT 变流器、CCA 系统；GE 代号 ES59ACi（E=Evolution，59=5900 马力，AC=交流，i=国际）。\n设计特点：交—直—交流电传动；单司机室外走廊车架承载；轴重 25 t；微机控制。\n运用范围：哈尔滨、乌鲁木齐、北京、沈阳、西安、上海、昆明、成都、南昌等局；滨洲、滨绥、绥佳、南疆、中欧班列等。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxn5",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "制造商"
+      ],
+      [
+        "ge-transportation",
+        "通用电气运输",
+        "GE",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2008
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机或最多三台重联"
+      ],
+      "production_history": [
+        "2008 年（进口样车抵华试运行）；2009 年 5 月批量配属哈尔滨局"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（UIC）；华氏 0-6-6-0"
+      ],
+      "width_mm": [
+        3119
+      ],
+      "height_mm": [
+        4770
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "length_mm": [
+        22295
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交流电传动（AC-DC-AC）"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动（制动功率 4,004 kW；空气制动克诺尔 CCB II 电空）"
+      ],
+      "diesel_engine": [
+        "GEVO-16，16 缸（V 45°，四冲程涡轮增压）"
+      ],
+      "power_supply": [
+        "交—直—交流电传动（AC-DC-AC）；无接触网"
+      ],
+      "traction_motor": [
+        "5GEB32B1 鼠笼式三相异步，693 kW × 6"
+      ],
+      "control_system": [
+        "GE 综合控制架构（CCA），3 台智能显示器、奔腾 MMX 处理器、ARCNET 局域网"
+      ],
+      "power_total": [
+        4660
+      ],
+      "body_material": [
+        "高强度车架承载式结构；底架双箱形梁及整体承载式燃油箱（牌号未提）"
+      ],
+      "cab_layout": [
+        "单端司机室（单司机室外走廊）；后期双司机室改进型（编号 2001 起）"
+      ],
+      "auxiliary_supply": [
+        "辅助发电机（490 kVA）供主发电机励磁、冷却风机、蓄电池充电、辅助电机"
+      ],
+      "main_generator": [
+        "5GMG201E1 三相交流同步牵引辅助发电机（主 4,690 kVA）；二极管整流，直流输出 1,400 V"
+      ],
+      "hauled_load": [
+        "平直道单机 5,000 t；南疆吐鲁番—库尔勒由 2,200 t 提至 2,800 t"
+      ],
+      "tractive_effort_note": [
+        "持续 565 kN；起动 620 kN（牵引功率 4,003 kW）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/69/HXN5_0399.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/HXN5_0399.JPG/330px-HXN5_0399.JPG",
+        "HXN5 0399.JPG",
+        "BK6126S1",
+        "Public domain",
+        "https://commons.wikimedia.org/wiki/File:HXN5_0399.JPG#Licensing",
+        "https://commons.wikimedia.org/wiki/File:HXN5_0399.JPG",
+        "",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐5型内燃机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxn5",
+    "n": "HXN5 型内燃机车",
+    "e": "HXN5 Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：戚墅堰厂引进重点，选定 GE（2005.11 签 300 台合同）。基于北美\"创新\"系列（Evolution）及 AC6000CW 改进，采用 GEVO-16 柴油机、IGBT 变流器、CCA 系统；GE 代号 ES59ACi（E=Evolution，59=5900 马力，AC=交流，i=国际）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/HXN5_0399.JPG/330px-HXN5_0399.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/69/HXN5_0399.JPG",
+    "ms": [
+      "cn-hxn5"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "ge-transportation",
+        "n": "通用电气运输",
+        "a": "GE",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

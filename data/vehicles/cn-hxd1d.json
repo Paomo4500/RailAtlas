@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd1d",
+    "c": "HXD1D",
+    "n": "HXD1D 型电力机车",
+    "e": "HXD1D Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节 6 轴（Co-Co）；衍生 CR200J 动力集中动车组采用 HXD1D-J",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：2012 年前后国内 6 年未产准高速电力机车，既有准高速机车因供电插座被用于 120 km/h 客车而运用不足；铁道部向南车株机、北车大连下达研制任务。",
+    "ov": "研发背景：2012 年前后国内 6 年未产准高速电力机车，既有准高速机车因供电插座被用于 120 km/h 客车而运用不足；铁道部向南车株机、北车大连下达研制任务。\n发展历史：先造 200 km/h 原型车（后因既有线统一限速 160 km/h 弃用），改良为 160 km/h 方案批量生产；另派生高原双源/纯电动力车 HXD1D-J。\n设计特点：单节 Co-Co、轴重 21 t、交—直—交、IGBT 水冷、CCB II 制动、带 DC600V 列车供电。\n运用范围：京广、沪昆、兰新、青藏等线直达/特快旅客列车。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd1d",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节 6 轴（Co-Co）；衍生 CR200J 动力集中动车组采用 HXD1D-J"
+      ],
+      "production_history": [
+        "2012 年（原型车及首台量产 0001；同年 9 月武汉局试验）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（Co-Co）；华氏 0-6-6-0"
+      ],
+      "bogie": [
+        "ZED-160CO（ZED-160Co）三轴转向架（基于出口乌兹别克 O'Z-Y 转向架改进）"
+      ],
+      "width_mm": [
+        3098
+      ],
+      "height_mm": [
+        4100
+      ],
+      "mass_t": [
+        126
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "length_mm": [
+        22446
+      ],
+      "speed_design": [
+        160
+      ],
+      "transmission": [
+        "交—直—交，IGBT 水冷"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动；CCB II 微机控制电空制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "current_collection": [
+        "TSG15B 型单臂式，车顶 2 台"
+      ],
+      "traction_motor": [
+        "中车株洲电机 YQ-1224 三相异步，额定 1,225 kW ×6 台（直接转矩控制）"
+      ],
+      "converter": [
+        "TGA9C（中车时代电气 IGBT-VVVF，3300V/1200A 水冷）"
+      ],
+      "control_system": [
+        "TGA9C + 直接转矩控制（DTC）；CCB II 制动；司机室 4 摄像头监测"
+      ],
+      "power_total": [
+        "持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双端司机室"
+      ],
+      "test_speed_note": [
+        "180 km/h（定型车）；200 km/h 为原型车设计速度"
+      ],
+      "tractive_effort_note": [
+        "启动 420 kN，持续 324 kN（量产车）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/76/HXD1D0001.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/HXD1D0001.JPG/960px-HXD1D0001.JPG",
+        "HXD1D0001.JPG",
+        "Jucember",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1D0001.JPG",
+        "2012-03-25",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐1D型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd1d",
+    "n": "HXD1D 型电力机车",
+    "e": "HXD1D Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2012 年前后国内 6 年未产准高速电力机车，既有准高速机车因供电插座被用于 120 km/h 客车而运用不足；铁道部向南车株机、北车大连下达研制任务。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/HXD1D0001.JPG/960px-HXD1D0001.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/7/76/HXD1D0001.JPG",
+    "ms": [
+      "cn-hxd1d"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd3b",
+    "c": "HXD3B",
+    "n": "HXD3B 型电力机车",
+    "e": "HXD3B Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节机车，6 轴（Co-Co，可最多 3 台重联）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：2006 年铁道部制定 6 轴 9600 kW 货运方案，2007-02 签 500 台合同；基于 HXD3 平台、借鉴庞巴迪 IORE 型（瑞典 LKAB）。",
+    "ov": "研发背景：2006 年铁道部制定 6 轴 9600 kW 货运方案，2007-02 签 500 台合同；基于 HXD3 平台、借鉴庞巴迪 IORE 型（瑞典 LKAB）。\n发展历史：2009 年量产，货运主力；2014 年部分曾担当客运（K1071/1072），后改回。\n设计特点：单节 Co-Co、轴重 25 t、MITRAC 牵引/控制、IGBT 水冷、单轴控制、CCB II 电空制动。\n运用范围：华北、东北等干线重载货列。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd3b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ],
+      [
+        "bombardier-transportation",
+        "Bombardier Transportation",
+        "Bombardier",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节机车，6 轴（Co-Co，可最多 3 台重联）"
+      ],
+      "production_history": [
+        "2009 年（2008-12 首台下线，2009-10 首批配属上海局试运行）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（Co-Co）；华氏 0-6-6-0"
+      ],
+      "width_mm": [
+        2950
+      ],
+      "height_mm": [
+        4249
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "length_mm": [
+        22781
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交，IGBT 水冷 VVVF，单轴控制"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动（电制动 9,600 kW，制动力 480 kN）+ 空气制动（CCB II）"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "current_collection": [
+        "TSG15 型单臂式，车顶 2 台"
+      ],
+      "traction_motor": [
+        "庞巴迪 MITRAC TM 3800 F（TM-3800N），额定 1,632 kW ×6 台（单轴功率 1,600 kW）"
+      ],
+      "converter": [
+        "庞巴迪 MITRAC TC 3300 AC V07（4500V/600A IGBT 水冷，中间直流 2800V）"
+      ],
+      "control_system": [
+        "庞巴迪 MITRAC 微机控制（TCN+以太网，32 位，重联最多 3 台）"
+      ],
+      "power_total": [
+        "持续 9,600 kW，最大 9,900 kW（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双端司机室"
+      ],
+      "auxiliary_supply": [
+        "3 台 IGBT 辅助变流器（1 CVCF + 2 VVVF）"
+      ],
+      "emergency_braking_distance": [
+        "120 km/h 平直道紧急空制，最大 <1,100 m"
+      ],
+      "hauled_load": [
+        "平原单机牵引 5,500～6,500 t 货列"
+      ],
+      "tractive_effort_note": [
+        "启动 570 kN，持续 506 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "emergency_braking_distance": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/HXD3B0080_20120429.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/HXD3B0080_20120429.jpg/960px-HXD3B0080_20120429.jpg",
+        "HXD3B0080 20120429.jpg",
+        "颐园新居",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:HXD3B0080_20120429.jpg",
+        "2012-04-29",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐3B型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "emergency_braking_distance": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd3b",
+    "n": "HXD3B 型电力机车",
+    "e": "HXD3B Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2006 年铁道部制定 6 轴 9600 kW 货运方案，2007-02 签 500 台合同；基于 HXD3 平台、借鉴庞巴迪 IORE 型（瑞典 LKAB）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/HXD3B0080_20120429.jpg/960px-HXD3B0080_20120429.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/HXD3B0080_20120429.jpg",
+    "ms": [
+      "cn-hxd3b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bombardier-transportation",
+        "n": "Bombardier Transportation",
+        "a": "Bombardier",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "emergency_braking_distance",
+        "n": "紧急制动距离",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 155,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

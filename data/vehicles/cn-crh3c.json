@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh3c",
+    "c": "CRH3C",
+    "n": "和谐号 CRH3C 型动车组",
+    "e": "CRH3C Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4 动 4 拖，4M4T），2 个基本动力单元",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：2004 年招标，西门子（联合唐山）中标时速 300 km 级技术；以西门子为西班牙 Renfe 生产的 Velaro E 为原型，针对中国限界加宽车体。",
+    "ov": "研发背景：2004 年招标，西门子（联合唐山）中标时速 300 km 级技术；以西门子为西班牙 Renfe 生产的 Velaro E 为原型，针对中国限界加宽车体。\n技术来源：西门子 Velaro 平台（Velaro E 派生）。\n发展历史：2008 年下线并创 394.3 km/h 试验纪录；8 月京沪/京津等投运；后唐车联合长客发展长编 CRH380BL。\n设计特点：欧洲强度标准、国产大型中空铝合金焊接车体、电空制动、CTCS-3 列控、流线型头型。\n运用范围：京津、京沪、京广、郑西等 300–350 km/h 干线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh3c",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "制造商"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4 动 4 拖，4M4T），2 个基本动力单元"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2008 年 8 月 1 日（投入运营）；2008 年 4 月 11 日下线"
+      ],
+      "height_mm": [
+        3890
+      ],
+      "axle_load_t": [
+        17
+      ],
+      "transmission": [
+        "交-直-交"
+      ],
+      "braking_system": [
+        "电空制动（来源：百度百科明确「电空制动系统」）"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz"
+      ],
+      "control_system": [
+        "CTCS-3（早期 CTCS-3D，来源：百度百科「装备 CTCS-3D 列车运行控制系统」）"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "width_mm": [
+        "3,265 mm（维基/百度知道；另有 3,257 mm 记载，冲突：3265 vs 3257）（资料有冲突，待核实）"
+      ],
+      "mass_t": [
+        "常见约 480 t，非一手来源（估算）"
+      ],
+      "speed_operating": [
+        "设计 350 km/h；持续运营 310 km/h（现行干线限速值，来源：百度百科）；最高营运 350 km/h（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "西门子 1TB2019-0GC02，550 kW/台（共 16 台），并与中车永济 YJ-105A 混装（来源：百度知道）；合计 8,800 kW（清单值，待核实）"
+      ],
+      "seats": [
+        "557 人（中文维基信息框；另有 601 人记载，冲突：557 vs 601）（资料有冲突，待核实）"
+      ],
+      "power_total": [
+        "8,800 kW（来源：百度文库；16 台电机 × 550 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "大型中空铝合金型材焊接"
+      ],
+      "air_conditioning": [
+        "标配（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "一等 2+2、二等 2+3（具体未找到）（清单值，待核实）"
+      ],
+      "test_speed_note": [
+        "394.3 km/h（2008-06-24，来源：百度百科）（清单值，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "mass_t": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "speed_operating": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ],
+      "test_speed_note": [
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a5/201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/201507_CRH3C_at_Jinhua_Railway_Station.JPG/960px-201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+        "201507 CRH3C at Jinhua Railway Station.JPG",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+        "2015-07-26 19:59:06",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH3C型动车组/64854646"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH3型电力动车组/9754567"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "width_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh3c",
+    "n": "和谐号 CRH3C 型动车组",
+    "e": "CRH3C Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：2004 年招标，西门子（联合唐山）中标时速 300 km 级技术；以西门子为西班牙 Renfe 生产的 Velaro E 为原型，针对中国限界加宽车体。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/201507_CRH3C_at_Jinhua_Railway_Station.JPG/960px-201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/a/a5/201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+    "ms": [
+      "cn-crh3c"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

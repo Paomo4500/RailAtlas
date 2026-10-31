@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd1g",
+    "c": "HXD1G",
+    "n": "HXD1G 型电力机车",
+    "e": "HXD1G Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "双节重联（Bo-Bo+Bo-Bo，8 轴）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：2012-12 铁路总公司提出研制 200 km/h 级快速电力机车，为国铁系统内第二款 200 km/h 级电力机车，国内首款采用永磁电机（PMSM）技术的机车。",
+    "ov": "研发背景：2012-12 铁路总公司提出研制 200 km/h 级快速电力机车，为国铁系统内第二款 200 km/h 级电力机车，国内首款采用永磁电机（PMSM）技术的机车。\n发展历史：2015 年首两组出厂，2017-10 投入兰新客专；2018-12 更名 FXD1；后返厂拆解分析，未批量。\n设计特点：双节重联 8 轴、轴重 19.5 t、永磁同步牵引电机、ZED-200 转向架、构造速度 210 km/h。\n运用范围：兰新客专兰州—乌鲁木齐区间直达特快。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd1g",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双节重联（Bo-Bo+Bo-Bo，8 轴）"
+      ],
+      "production_history": [
+        "2015 年出厂，2017 年投入兰新客专运营"
+      ],
+      "axle_arrangement": [
+        "Bo-Bo+Bo-Bo；华氏 0-4-4-0+0-4-4-0"
+      ],
+      "bogie": [
+        "ZED-200 转向架（轴距 2,900 mm）"
+      ],
+      "width_mm": [
+        3098
+      ],
+      "height_mm": [
+        4050
+      ],
+      "axle_load_t": [
+        19.5
+      ],
+      "length_mm": [
+        35200
+      ],
+      "speed_design": [
+        160
+      ],
+      "transmission": [
+        "交—直—交"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动；列车电磁自动空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "traction_motor": [
+        "YQ-1430（三相异步）/ t Driver-MD39（永磁同步）；单轴功率 1,400 kW"
+      ],
+      "converter": [
+        "中车时代电气 IGBT 水冷（t Power-TI10 系列）"
+      ],
+      "control_system": [
+        "中车时代电气调速系统；LKJ，预留 CTCS"
+      ],
+      "power_total": [
+        11200
+      ],
+      "mass_t": [
+        "2×76 t（约 152 t）（估算）"
+      ],
+      "cab_layout": [
+        "双节重联两端司机室（每节半机车单端司机室）"
+      ],
+      "test_speed_note": [
+        "231 km/h（构造速度 210 km/h）"
+      ],
+      "tractive_effort_note": [
+        "启动 480 kN，持续 424 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ]
+    },
+    "al": [
+      "FXD1"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/2/27/HXD1G_0002%40BCR_%2820160106153224%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/HXD1G_0002%40BCR_%2820160106153224%29.jpg/1280px-HXD1G_0002%40BCR_%2820160106153224%29.jpg",
+        "HXD1G 0002@BCR (20160106153224).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD1G_0002@BCR_(20160106153224).jpg",
+        "2016-01-06 15:32:24",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐1G型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd1g",
+    "n": "HXD1G 型电力机车",
+    "e": "HXD1G Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2012-12 铁路总公司提出研制 200 km/h 级快速电力机车，为国铁系统内第二款 200 km/h 级电力机车，国内首款采用永磁电机（PMSM）技术的机车。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/HXD1G_0002%40BCR_%2820160106153224%29.jpg/1280px-HXD1G_0002%40BCR_%2820160106153224%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/2/27/HXD1G_0002%40BCR_%2820160106153224%29.jpg",
+    "ms": [
+      "cn-hxd1g"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

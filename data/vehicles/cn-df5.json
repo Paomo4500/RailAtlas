@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df5",
+    "c": "DF5",
+    "n": "DF5 型内燃机车",
+    "e": "DF5 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机（调车通常单机）",
+    "iy": 1976,
+    "pf": null,
+    "sm": "研发背景/技术来源：为替代东风2型满足 3,000–4,000 t 大型编组站驼峰调车，在东风4型基础上发展（主电路/励磁初期套用东风4型）。",
+    "ov": "研发背景/技术来源：为替代东风2型满足 3,000–4,000 t 大型编组站驼峰调车，在东风4型基础上发展（主电路/励磁初期套用东风4型）。\n发展历史：一代唐山（1975–1980，8V240ZJ）；二代大连/四方（1984 起，8240ZJ）；三代四方（2002 起，标准化司机室、PLC 控制）。\n设计特点：外走廊式、中梁承载罩式车体；交—直流电传动；Co-Co。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df5",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "制造商"
+      ],
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ],
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1976
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（调车通常单机）"
+      ],
+      "production_history": [
+        "1976 年（唐山厂 0001 号交付北京内燃机务段）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "踏面制动（单侧单闸瓦，带闸瓦间隙自动调节）"
+      ],
+      "diesel_engine": [
+        "一代 8V240ZJ（8 缸 V）；二代 8240ZJ 直列 8 缸（试装 6PA6L-280 直列 6 缸）；后期 8240ZJC 直列 8 缸"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "traction_motor": [
+        "ZQDR-410，410 kW（550 V）"
+      ],
+      "width_mm": [
+        "一代 3,300 mm；二/三代 3,285 mm（清单值，待核实）"
+      ],
+      "height_mm": [
+        "一代 4,550 mm；二代 4,752 mm；三代 4,648.5 mm（清单值，待核实）"
+      ],
+      "mass_t": [
+        "一代 120 t；二代大连 135 t / 四方 138 t；三代 138 t（清单值，待核实）"
+      ],
+      "axle_load_t": [
+        "一代 20 t；二代大连 22.5 t / 四方 23 t；三代 23 t（清单值，待核实）"
+      ],
+      "length_mm": [
+        "一代 16,900 mm；二代 18,800 mm；三代 19,400 mm（清单值，待核实）"
+      ],
+      "speed_design": [
+        "一代 100 km/h；二代大连 80 / 四方 100；三代 100 km/h（清单值，待核实）"
+      ],
+      "control_system": [
+        "功调电阻→电子恒功→微机→三代 PLC（欧姆龙 CQM1H）（清单值，待核实）"
+      ],
+      "power_total": [
+        "8V240ZJ/8240ZJ 1,650 马力（1,210 kW）；8240ZJC 1,800 马力（1,324 kW）；6PA6L-280 试装 2,000 马力（1,470 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "中梁承载罩式车体（具体材质未找到）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "二代仅在长罩端方向左侧设操纵台；三代标准化司机室"
+      ],
+      "auxiliary_supply": [
+        "ZQF-80 起动发电机 110 V 直流；三代可选交流辅助传动"
+      ],
+      "main_generator": [
+        "一/二代 TQFR-3000（2,985 kVA）+ GTF-4800/770；三代 JF208C 无刷励磁（2,570 kVA）+ GZTD70 整流柜"
+      ],
+      "coupler": [
+        "13 号上作用车钩（基本型）；口岸型可换 SA-3 或 13 号"
+      ],
+      "tractive_effort_note": [
+        "一代起动 349 / 持续 302；二代大连 397 / 315.7；二代四方 392.4 / 315.8；三代 435 / 324 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6b/China_Railways_DF5_0007_Kangzhen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/China_Railways_DF5_0007_Kangzhen.jpg/330px-China_Railways_DF5_0007_Kangzhen.jpg",
+        "China Railways DF5 0007 Kangzhen.jpg",
+        "桂段",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_DF5_0007_Kangzhen.jpg",
+        "2012-11-18 14:54:02",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风5型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "width_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "speed_design": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "control_system": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df5",
+    "n": "DF5 型内燃机车",
+    "e": "DF5 Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：为替代东风2型满足 3,000–4,000 t 大型编组站驼峰调车，在东风4型基础上发展（主电路/励磁初期套用东风4型）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/China_Railways_DF5_0007_Kangzhen.jpg/330px-China_Railways_DF5_0007_Kangzhen.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/6b/China_Railways_DF5_0007_Kangzhen.jpg",
+    "ms": [
+      "cn-df5"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

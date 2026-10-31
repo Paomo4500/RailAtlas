@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-cj6",
+    "c": "CJ6",
+    "n": "CJ6 型动车组",
+    "e": "CJ6 Electric Multiple Unit",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "4 辆（2M2T），可重联为 8 辆或扩编为 16 辆",
+    "iy": 2019,
+    "pf": null,
+    "sm": "中车株洲研制的 160 km/h 动力分散式城际动车组，服务于长株潭城际铁路，强调小编组、高密度、快启快停。2 动 2 拖 4 辆短编组，支持重联 / 扩编。",
+    "ov": "中车株洲研制的 160 km/h 动力分散式城际动车组，服务于长株潭城际铁路，强调小编组、高密度、快启快停。2 动 2 拖 4 辆短编组，支持重联 / 扩编。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-cj6",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2019
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "4 辆（2M2T），可重联为 8 辆或扩编为 16 辆"
+      ],
+      "cars": [
+        4
+      ],
+      "production_history": [
+        "2019 年（2019-12-24 长株潭城际投运；2016 样车下线）"
+      ],
+      "bogie": [
+        "ZUD160-B0 / ZUD160-2"
+      ],
+      "width_mm": [
+        3300
+      ],
+      "height_mm": [
+        3880
+      ],
+      "length_mm": [
+        100300
+      ],
+      "speed_operating": [
+        160
+      ],
+      "transmission": [
+        "交-直-交，主辅一体 IGBT VVVF"
+      ],
+      "braking_system": [
+        "架控空气制动 + 电制动（CAN 总线单元）"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "current_collection": [
+        "DSA200"
+      ],
+      "traction_motor": [
+        "YQ-250-4A，额定 250 kW / 最大 322 kW"
+      ],
+      "converter": [
+        "t Power-TI7 主辅一体 IGBT VVVF"
+      ],
+      "control_system": [
+        "CTCS2-200 + LKJ2000"
+      ],
+      "seat_classes": [
+        "二等（2+2）"
+      ],
+      "accessibility": [
+        "有"
+      ],
+      "passenger_capacity": [
+        "额定 681 / 最大 897"
+      ],
+      "axle_load_t": [
+        "自重 14.5 t / 最大 17 t（清单值，待核实）"
+      ],
+      "power_total": [
+        "装机 2 576 kW（电机 YQ-250-4A，额定 250 kW / 最大 322 kW，共 8 台）（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "auxiliary_supply": [
+        "辅助逆变器 + 蓄电池 + 充电机（集成于牵引变流器柜）"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有（顶部送风）"
+      ],
+      "seat_layout": [
+        "2+2；额定 681 / 最大 897（来源：百度百科，量产数据）（清单值，待核实）"
+      ],
+      "test_speed_note": [
+        "180 km/h（设计 160 km/h）"
+      ],
+      "acceleration_note": [
+        "标定起动加速度 2.9 km/h/s（非实际运用情况）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "cars": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "bogie": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "width_mm": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "height_mm": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "length_mm": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "speed_operating": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "braking_system": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "current_collection": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "traction_motor": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "converter": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "control_system": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "seat_classes": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "accessibility": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "passenger_capacity": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "body_material": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "auxiliary_supply": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "toilets": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "air_conditioning": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "seat_layout": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "test_speed_note": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ],
+      "acceleration_note": [
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/3a/CJ6-0601%40BCR_%2820170328163813%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/CJ6-0601%40BCR_%2820170328163813%29.jpg/960px-CJ6-0601%40BCR_%2820170328163813%29.jpg",
+        "CJ6-0601@BCR (20170328163813).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CJ6-0601@BCR_(20170328163813).jpg",
+        "2017-03-28 16:38:13",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/zj/2020-01/07/article_ECE3381CEC224376857C9153F0A86B2F.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.china-emu.cn",
+        "https://www.china-emu.cn/Trains/Model/?para-40060-201-38.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.china-emu.cn",
+        "https://www.china-emu.cn/Trains/Model/Detail-40061-201-S.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CJ6%E5%8A%A8%E8%BD%A6%E7%BB%84/24229612"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-cj6",
+    "n": "CJ6 型动车组",
+    "e": "CJ6 Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "普通动车组",
+    "sm": "中车株洲研制的 160 km/h 动力分散式城际动车组，服务于长株潭城际铁路，强调小编组、高密度、快启快停。2 动 2 拖 4 辆短编组，支持重联 / 扩编。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/CJ6-0601%40BCR_%2820170328163813%29.jpg/960px-CJ6-0601%40BCR_%2820170328163813%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CJ6-0601%40BCR_%2820170328163813%29.jpg",
+    "ms": [
+      "cn-cj6"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "passenger_capacity",
+        "n": "总载客量（含站立）",
+        "u": "人",
+        "g": "passenger",
+        "a": "emu",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1890 @@
+{
+  "originalCount": 69,
+  "created": [
+    "cn-crh1a",
+    "cn-crh1b",
+    "cn-crh1e",
+    "cn-crh2b",
+    "cn-crh2c",
+    "cn-crh2e",
+    "cn-crh3c",
+    "cn-crh380al",
+    "cn-crh380b",
+    "cn-crh380bl",
+    "cn-crh380cl",
+    "cn-crh380d",
+    "cn-cr400af-c",
+    "cn-cr400bf-a",
+    "cn-cr400bf-b",
+    "cn-cr400bf-c",
+    "cn-cr300af",
+    "cn-cr300bf",
+    "cn-crh6a",
+    "cn-crh6f",
+    "cn-cj1",
+    "cn-cj2",
+    "cn-cj6",
+    "cn-ss3",
+    "cn-ss3b",
+    "cn-ss4",
+    "cn-ss4g",
+    "cn-ss4b",
+    "cn-ss7",
+    "cn-ss7e",
+    "cn-ss8",
+    "cn-hxd2",
+    "cn-hxd1b",
+    "cn-hxd1d",
+    "cn-hxd1g",
+    "cn-hxd2b",
+    "cn-hxd2d",
+    "cn-hxd3b",
+    "cn-hxd3c",
+    "cn-hxd3d",
+    "cn-hxd3g",
+    "cn-df4b-passenger",
+    "cn-df4b-freight",
+    "cn-df5",
+    "cn-df7",
+    "cn-df7c",
+    "cn-df7g-erqi",
+    "cn-df7g-sifang",
+    "cn-df8b",
+    "cn-df11",
+    "cn-df12",
+    "cn-hxn3",
+    "cn-hxn5",
+    "cn-hxn5b"
+  ],
+  "records": [
+    {
+      "section": 0,
+      "code": "CRH1A",
+      "id": "cn-crh1a",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "庞巴迪 MITRAC 无摇枕空气弹簧转向架（具体型号未找到）",
+        "mass_t": "420.4 t（整列，来源：豆瓣汇总）",
+        "braking_system": "未找到具体原文（基于庞巴迪平台应为再生制动 + 电空制动，属推算，非一手来源）",
+        "current_collection": "单臂受电弓（具体型号未找到；CRH1B 资料提及受电弓工作高度 5.3–6.5 m，但未给型号）",
+        "converter": "庞巴迪 MITRAC 牵引/网侧变流器（LCM）+ 电机变流器（MCM）（来源：百度教育/文库主电路说明）",
+        "accessibility": "未找到",
+        "seats": "670 人（或 604 人，按批次/布局不同；CRH1A-A 统型 613 人）（来源：百度知道/豆瓣；数值存在冲突，已并列）",
+        "power_total": "5,300 kW（265 kW × 20 台，来源：百度文库/百度知道）",
+        "traction_motor": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 20 台（合计 5,300 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_(December_2006).jpg",
+          "file": "China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_(December_2006).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "420.4 t（整列，来源：豆瓣汇总）",
+          "status": "清单值，待核实"
+        },
+        "braking_system": {
+          "value": "未找到具体原文（基于庞巴迪平台应为再生制动 + 电空制动，属推算，非一手来源）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "670 人（或 604 人，按批次/布局不同；CRH1A-A 统型 613 人）（来源：百度知道/豆瓣；数值存在冲突，已并列）",
+          "status": "资料有冲突，待核实"
+        },
+        "power_total": {
+          "value": "5,300 kW（265 kW × 20 台，来源：百度文库/百度知道）",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 20 台（合计 5,300 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 1,
+      "code": "CRH1B",
+      "id": "cn-crh1b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "庞巴迪 MITRAC 无摇枕转向架（具体型号未找到）",
+        "mass_t": "未找到（约 883 t 为按 CRH1A 420.4 t 推算的两单元值，非直接来源）",
+        "braking_system": "未找到具体原文（基于平台为再生制动 + 电空制动，推算）",
+        "current_collection": "未找到具体型号（资料载在 2、7、10、15 号车厢设受电弓，工作高度 5.3–6.5 m）",
+        "traction_motor": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T，按 CRH1A 每单元 20 台 ×2，合计 11,000 kW）",
+        "accessibility": "未找到",
+        "seats": "1,299 人（来源：百度知道/豆瓣）",
+        "power_total": "11,000 kW（来源：百度百科 CRH1B / 百度文库 CRH1E 均记 11,000 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+          "file": "201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "约 883 t 为按 CRH1A 420.4 t 推算的两单元值，非直接来源",
+          "status": "估算"
+        },
+        "braking_system": {
+          "value": "未找到具体原文（基于平台为再生制动 + 电空制动，推算）",
+          "status": "估算"
+        },
+        "traction_motor": {
+          "value": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T，按 CRH1A 每单元 20 台 ×2，合计 11,000 kW）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "1,299 人（来源：百度知道/豆瓣）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "11,000 kW（来源：百度百科 CRH1B / 百度文库 CRH1E 均记 11,000 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 2,
+      "code": "CRH1E",
+      "id": "cn-crh1e",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "庞巴迪 MITRAC 无摇枕转向架（具体型号未找到）",
+        "mass_t": "未找到",
+        "speed_operating": "设计 250 km/h（来源：百度百科）",
+        "braking_system": "未找到具体原文（基于平台再生制动 + 电空制动，推算）",
+        "current_collection": "未找到具体型号",
+        "traction_motor": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T × 每单元 20 台，合计 11,000 kW）",
+        "accessibility": "未找到",
+        "seats": "618 人（卧铺铺位，来源：豆瓣/百度知道）；CRH1E-NG 软卧模式 642 人、软座模式 908 人（来源：百度百科）",
+        "power_total": "11,000 kW（来源：百度百科 CRH1E / 文库）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH1E-1061@FTP_(20251014064146).jpg",
+          "file": "CRH1E-1061@FTP_(20251014064146).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_operating": {
+          "value": "设计 250 km/h（来源：百度百科）",
+          "status": "清单值，待核实"
+        },
+        "braking_system": {
+          "value": "未找到具体原文（基于平台再生制动 + 电空制动，推算）",
+          "status": "估算"
+        },
+        "traction_motor": {
+          "value": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T × 每单元 20 台，合计 11,000 kW）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "618 人（卧铺铺位，来源：豆瓣/百度知道）；CRH1E-NG 软卧模式 642 人、软座模式 908 人（来源：百度百科）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "11,000 kW（来源：百度百科 CRH1E / 文库）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 3,
+      "code": "CRH2A",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 4,
+      "code": "CRH2B",
+      "id": "cn-crh2b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "四方无摇枕空气弹簧转向架（具体型号未找到）",
+        "mass_t": "未找到（按单元推算约 707 t，非直接来源）",
+        "speed_operating": "持续 250 km/h；最高试验 275 km/h（来源：百度百科 CRH2B）",
+        "braking_system": "再生制动 + 电空制动（惯例；维基未列具体）",
+        "current_collection": "DSA 250（推断：按 CRH2 系列通用；CRH2B 具体型号未找到）",
+        "traction_motor": "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）",
+        "converter": "南车时代 IGBT 牵引变流器（具体型号未找到）",
+        "accessibility": "未找到",
+        "power_total": "9,600 kW（4,800 × 2，来源：微信/文库）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+          "file": "202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "按单元推算约 707 t，非直接来源",
+          "status": "估算"
+        },
+        "speed_operating": {
+          "value": "持续 250 km/h；最高试验 275 km/h（来源：百度百科 CRH2B）",
+          "status": "清单值，待核实"
+        },
+        "braking_system": {
+          "value": "再生制动 + 电空制动（惯例；维基未列具体）",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "9,600 kW（4,800 × 2，来源：微信/文库）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 5,
+      "code": "CRH2C",
+      "id": "cn-crh2c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "四方高速无摇枕转向架（一/二阶段有改进；具体型号未找到）",
+        "mass_t": "一阶段空载 370.8 / 372.8 t（来源：china-emu CRH2C 一阶段）；整备约 380–390 t（推算）",
+        "axle_load_t": "未找到具体（常见记 ≤15.5 t，非一手来源）",
+        "braking_system": "再生制动 + 电空制动（惯例；维基未列具体）",
+        "traction_motor": "一阶段 365 kW 级 × 24 台（6M2T，每动车 4 电机）合计 7,200 kW；二阶段 大功率电机（单台约 365–422 kW）合计约 8,208 kW（具体型号未找到）",
+        "converter": "南车时代 IGBT 牵引变流器（具体型号未找到）",
+        "accessibility": "未找到",
+        "seats": "一阶段约 610 人；二阶段约 490–560 人（商务/一等/二等布局调整，常见记二阶段约 494）（精确值未找到，存疑）",
+        "power_total": "一阶段 7,200 kW（来源：china-emu）；二阶段 8,208 kW（来源：文库「功率达 8208 千瓦」）；另有 8,256 kW 记载（冲突：8208 vs 8256）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:201607_CRH2C_at_Shiqiao.jpg",
+          "file": "201607_CRH2C_at_Shiqiao.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "一阶段空载 370.8 / 372.8 t（来源：china-emu CRH2C 一阶段）；整备约 380–390 t（推算）",
+          "status": "估算"
+        },
+        "axle_load_t": {
+          "value": "未找到具体（常见记 ≤15.5 t，非一手来源）",
+          "status": "清单值，待核实"
+        },
+        "braking_system": {
+          "value": "再生制动 + 电空制动（惯例；维基未列具体）",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "一阶段 365 kW 级 × 24 台（6M2T，每动车 4 电机）合计 7,200 kW；二阶段 大功率电机（单台约 365–422 kW）合计约 8,208 kW（具体型号未找到）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "一阶段约 610 人；二阶段约 490–560 人（商务/一等/二等布局调整，常见记二阶段约 494）（精确值未找到，存疑）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "一阶段 7,200 kW（来源：china-emu）；二阶段 8,208 kW（来源：文库「功率达 8208 千瓦」）；另有 8,256 kW 记载（冲突：8208 vs 8256）",
+          "status": "资料有冲突，待核实"
+        }
+      }
+    },
+    {
+      "section": 6,
+      "code": "CRH2E",
+      "id": "cn-crh2e",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "四方无摇枕空气弹簧转向架（具体型号未找到）",
+        "mass_t": "未找到",
+        "speed_operating": "持续 250 km/h；标称 200 km/h（设计/标定级别）",
+        "braking_system": "再生制动 + 电空制动（惯例；维基未列具体）",
+        "current_collection": "DSA 250（推断：按 CRH2 系列通用；CRH2E 具体型号未找到）",
+        "traction_motor": "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）",
+        "converter": "南车时代 IGBT 牵引变流器（具体型号未找到）",
+        "accessibility": "未找到",
+        "seats": "约 630 人（卧铺；常见记 630 / 642，冲突已并列）（来源：百度文库及汇总）",
+        "power_total": "9,600 kW（与 CRH2B 同，来源：文库/微信）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH2E-2121@GAM_(20190531192004).jpg",
+          "file": "CRH2E-2121@GAM_(20190531192004).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_operating": {
+          "value": "持续 250 km/h；标称 200 km/h（设计/标定级别）",
+          "status": "清单值，待核实"
+        },
+        "braking_system": {
+          "value": "再生制动 + 电空制动（惯例；维基未列具体）",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "约 630 人（卧铺；常见记 630 / 642，冲突已并列）（来源：百度文库及汇总）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "9,600 kW（与 CRH2B 同，来源：文库/微信）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 7,
+      "code": "CRH3C",
+      "id": "cn-crh3c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "西门子 Velaro 平台转向架（具体型号未找到）",
+        "width_mm": "3,265 mm（维基/百度知道；另有 3,257 mm 记载，冲突：3265 vs 3257）",
+        "mass_t": "未找到（常见约 480 t，非一手来源）",
+        "speed_operating": "设计 350 km/h；持续运营 310 km/h（现行干线限速值，来源：百度百科）；最高营运 350 km/h",
+        "current_collection": "单臂高速受电弓（具体型号未找到；西门子 DSA 系列）",
+        "traction_motor": "西门子 1TB2019-0GC02，550 kW/台（共 16 台），并与中车永济 YJ-105A 混装（来源：百度知道）；合计 8,800 kW",
+        "converter": "西门子牵引变流器（具体型号未找到）",
+        "accessibility": "未找到",
+        "seats": "557 人（中文维基信息框；另有 601 人记载，冲突：557 vs 601）",
+        "power_total": "8,800 kW（来源：百度文库；16 台电机 × 550 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+          "file": "201507_CRH3C_at_Jinhua_Railway_Station.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "width_mm": {
+          "value": "3,265 mm（维基/百度知道；另有 3,257 mm 记载，冲突：3265 vs 3257）",
+          "status": "资料有冲突，待核实"
+        },
+        "mass_t": {
+          "value": "常见约 480 t，非一手来源",
+          "status": "估算"
+        },
+        "speed_operating": {
+          "value": "设计 350 km/h；持续运营 310 km/h（现行干线限速值，来源：百度百科）；最高营运 350 km/h",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "西门子 1TB2019-0GC02，550 kW/台（共 16 台），并与中车永济 YJ-105A 混装（来源：百度知道）；合计 8,800 kW",
+          "status": "清单值，待核实"
+        },
+        "seats": {
+          "value": "557 人（中文维基信息框；另有 601 人记载，冲突：557 vs 601）",
+          "status": "资料有冲突，待核实"
+        },
+        "power_total": {
+          "value": "8,800 kW（来源：百度文库；16 台电机 × 550 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 8,
+      "code": "CRH5A",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 9,
+      "code": "CRH380A",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 10,
+      "code": "CRH380AL",
+      "id": "cn-crh380al",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "speed_operating": "设计最高 380 km/h；持续运营 350 km/h；现行限速 310 km/h",
+        "accessibility": "未找到",
+        "seats": "前期 1,028 人；后期 1,061 人",
+        "power_total": "轮周功率 20,440 kW；电机总功率 21,560 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH380AL-2554@TNV_(20241107165637).jpg",
+          "file": "CRH380AL-2554@TNV_(20241107165637).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_operating": {
+          "value": "设计最高 380 km/h；持续运营 350 km/h；现行限速 310 km/h",
+          "status": "清单值，待核实"
+        },
+        "seats": {
+          "value": "前期 1,028 人；后期 1,061 人",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "轮周功率 20,440 kW；电机总功率 21,560 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 11,
+      "code": "CRH380B",
+      "id": "cn-crh380b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "未找到（维基未列）",
+        "axle_load_t": "未找到（维基原文未列；另有二手资料称约 16 t，未列入）",
+        "speed_operating": "设计最高 380 km/h；现行营运限速 310 km/h（维基信息框「营运速度 310」）",
+        "current_collection": "未找到（维基仅标注「拖车带受电弓」，未给型号）",
+        "traction_motor": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW（推算：9,376÷16），全列 16 台",
+        "control_system": "CTCS-3（维基信息框未单列 ATP 型号，按本系列惯例）",
+        "accessibility": "未找到",
+        "power_total": "轮周功率 9,200 kW；电机总功率 9,376 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH380B-3663@SZQ_(20260215152814).jpg",
+          "file": "CRH380B-3663@SZQ_(20260215152814).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "axle_load_t": {
+          "value": "维基原文未列；另有二手资料称约 16 t，未列入",
+          "status": "估算"
+        },
+        "speed_operating": {
+          "value": "设计最高 380 km/h；现行营运限速 310 km/h（维基信息框「营运速度 310」）",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW（推算：9,376÷16），全列 16 台",
+          "status": "估算"
+        },
+        "control_system": {
+          "value": "CTCS-3（维基信息框未单列 ATP 型号，按本系列惯例）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "轮周功率 9,200 kW；电机总功率 9,376 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 12,
+      "code": "CRH380BL",
+      "id": "cn-crh380bl",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "未找到（维基未列）",
+        "axle_load_t": "未找到（维基未列；二手资料称约 16–17 t，未列入）",
+        "speed_operating": "设计最高 380 km/h；现行营运限速 310 km/h",
+        "current_collection": "未找到（维基仅标注「拖车带受电弓」）",
+        "traction_motor": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW，全列 32 台（按 8M8T 倍数推算）",
+        "accessibility": "未找到",
+        "power_total": "轮周功率 18,400 kW；电机总功率 18,752 kW（约为 B 型两倍）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH380BL-3541@BJN_(20170921141132).jpg",
+          "file": "CRH380BL-3541@BJN_(20170921141132).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "axle_load_t": {
+          "value": "维基未列；二手资料称约 16–17 t，未列入",
+          "status": "估算"
+        },
+        "speed_operating": {
+          "value": "设计最高 380 km/h；现行营运限速 310 km/h",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW，全列 32 台（按 8M8T 倍数推算）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "轮周功率 18,400 kW；电机总功率 18,752 kW（约为 B 型两倍）",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 13,
+      "code": "CRH380CL",
+      "id": "cn-crh380cl",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "未找到（维基未列）",
+        "axle_load_t": "未找到（维基未列）",
+        "speed_operating": "设计最高 380 km/h；现行营运限速 310 km/h",
+        "current_collection": "未找到（维基仅标注「拖车带受电弓」）",
+        "traction_motor": "中车永济 YJ-105B（全闭式外扇形三相感应交流电动机），单台 615 kW，全列 32 台（按 8M8T、每动轴 1 台推算：8 动车×4 轴=32；32×615=19,680 kW 与信息框吻合）",
+        "control_system": "未找到（维基信息框仅列牵引变流控制，未列 ATP/CTCS 具体型号；按本系列惯例为 CTCS-3）",
+        "accessibility": "未找到",
+        "seats": "⚠️ 冲突值——信息框「编组定员 1,053」；正文 CL 小节「定员为 1,015」。按编组表计算（除试制车 5601 外）为 1,015 人，本清单以 1,015 人 为主，并列 1,053（信息框）。试制车 5601 因布局不同略异。",
+        "power_total": "⚠️ 冲突值——信息框「牵引功率 19,680 kW」（恰为 32×615，疑为电机总装车功率）；正文专指 CL 小节「牵引功率 19,200 千瓦」。本清单以正文 19,200 kW 为主，并列 19,680 kW（信息框）。"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH380CL-5618@BJN_(20160408104425).jpg",
+          "file": "CRH380CL-5618@BJN_(20160408104425).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_operating": {
+          "value": "设计最高 380 km/h；现行营运限速 310 km/h",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "中车永济 YJ-105B（全闭式外扇形三相感应交流电动机），单台 615 kW，全列 32 台（按 8M8T、每动轴 1 台推算：8 动车×4 轴=32；32×615=19,680 kW 与信息框吻合）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "⚠️ 冲突值——信息框「编组定员 1,053」；正文 CL 小节「定员为 1,015」。按编组表计算（除试制车 5601 外）为 1,015 人，本清单以 1,015 人 为主，并列 1,053（信息框）。试制车 5601 因布局不同略异。",
+          "status": "资料有冲突，待核实"
+        },
+        "power_total": {
+          "value": "⚠️ 冲突值——信息框「牵引功率 19,680 kW」（恰为 32×615，疑为电机总装车功率）；正文专指 CL 小节「牵引功率 19,200 千瓦」。本清单以正文 19,200 kW 为主，并列 19,680 kW（信息框）。",
+          "status": "资料有冲突，待核实"
+        }
+      }
+    },
+    {
+      "section": 14,
+      "code": "CRH380D",
+      "id": "cn-crh380d",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "未找到（维基未列）",
+        "speed_operating": "设计最高 380 km/h；设计运营 350 km/h；现行实际运营 310 km/h",
+        "current_collection": "未找到（维基仅标注「拖车带受电弓」，未给型号）",
+        "traction_motor": "庞巴迪运输制 MJA 280-4，单台 630 kW；全列电机数量维基未明示（按 4M4T 每动轴 1 台推算为 16 台，但原文未确认，不列总数）",
+        "accessibility": "未找到",
+        "power_total": "最大轮周功率 10,000 kW；持续轮周功率 9,600 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+          "file": "CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_operating": {
+          "value": "设计最高 380 km/h；设计运营 350 km/h；现行实际运营 310 km/h",
+          "status": "清单值，待核实"
+        },
+        "traction_motor": {
+          "value": "庞巴迪运输制 MJA 280-4，单台 630 kW；全列电机数量维基未明示（按 4M4T 每动轴 1 台推算为 16 台，但原文未确认，不列总数）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "最大轮周功率 10,000 kW；持续轮周功率 9,600 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 15,
+      "code": "CR400AF",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 16,
+      "code": "CR400AF-A",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 17,
+      "code": "CR400AF-B",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 18,
+      "code": "CR400AF-C",
+      "id": "cn-cr400af-c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "current_collection": "未找到",
+        "seats": "约 578 座（推算，详见第三节）",
+        "power_total": "未找到（与 CR400AF 同平台 10.4 MW 级推算）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400AF-C-2214@SPK_(20260616135408).jpg",
+          "file": "CR400AF-C-2214@SPK_(20260616135408).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400AF-C-2214@SPK_(20260501164925).jpg",
+          "file": "CR400AF-C-2214@SPK_(20260501164925).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "约 578 座（推算，详见第三节）",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "与 CR400AF 同平台 10.4 MW 级推算",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 19,
+      "code": "CR400BF",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 20,
+      "code": "CR400BF-A",
+      "id": "cn-cr400bf-a",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "current_collection": "未找到",
+        "seats": "1 193 座（22 商务 + 148 一等 + 1 023 二等）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400BF-A-5161_at_Lianyuqiao_(2026040115347).jpg",
+          "file": "CR400BF-A-5161_at_Lianyuqiao_(2026040115347).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400BF-A-5083_at_Dongxingqiao_(20260420102826).jpg",
+          "file": "CR400BF-A-5083_at_Dongxingqiao_(20260420102826).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "1 193 座（22 商务 + 148 一等 + 1 023 二等）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 21,
+      "code": "CR400BF-B",
+      "id": "cn-cr400bf-b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "current_collection": "未找到",
+        "seats": "1 283 座（22 商务 + 148 一等 + 1 113 二等）",
+        "power_total": "未找到（同动力平台推算约 20 MW 级）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400BF-B-5104@BJN_(20260620153015).jpg",
+          "file": "CR400BF-B-5104@BJN_(20260620153015).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400BF-B-5105@BJN_(20261022160124).jpg",
+          "file": "CR400BF-B-5105@BJN_(20261022160124).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "1 283 座（22 商务 + 148 一等 + 1 113 二等）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "同动力平台推算约 20 MW 级",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 22,
+      "code": "CR400BF-C",
+      "id": "cn-cr400bf-c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "current_collection": "未找到",
+        "seats": "576 座 或 541 座"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR400BF-C-5145_at_Beijing_North_Station.jpg",
+          "file": "CR400BF-C-5145_at_Beijing_North_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:Speed_display_screen_of_CR400BF-C-5145.jpg",
+          "file": "Speed_display_screen_of_CR400BF-C-5145.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "576 座 或 541 座",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 23,
+      "code": "CR300AF",
+      "id": "cn-cr300af",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "current_collection": "未找到（3 号、6 号车设受电弓，正常 1 弓、重联 2 弓）",
+        "control_system": "未找到（250 km/h 级，推测 CTCS-2 / CTCS-3 兼容）",
+        "seats": "613 座（一等 48 + 二等 565）；特殊编组 598 座"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+          "file": "CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "control_system": {
+          "value": "250 km/h 级，推测 CTCS-2 / CTCS-3 兼容",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "613 座（一等 48 + 二等 565）；特殊编组 598 座",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 24,
+      "code": "CR300BF",
+      "id": "cn-cr300bf",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "axle_load_t": "≤ 17 t（推算同平台；资料未单列，按 CR300 级标注）",
+        "current_collection": "未找到（3 号、6 号车设受电弓）",
+        "control_system": "未找到",
+        "seats": "613 座（一等 48 + 二等 565）",
+        "power_total": "未找到（同平台 CR300AF 为 5 460 kW，可参考；本文不列推算值以免误用）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+          "file": "CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "axle_load_t": {
+          "value": "≤ 17 t（推算同平台；资料未单列，按 CR300 级标注）",
+          "status": "估算"
+        },
+        "seats": {
+          "value": "613 座（一等 48 + 二等 565）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "同平台 CR300AF 为 5 460 kW，可参考；本文不列推算值以免误用",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 25,
+      "code": "CR200J",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 26,
+      "code": "CRH6A",
+      "id": "cn-crh6a",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "braking_system": "未找到（再生制动 + 电空制动为常规配置）",
+        "current_collection": "未找到",
+        "traction_motor": "未找到（株洲中车时代电气 IGBT VVVF 牵引系统）",
+        "control_system": "未找到",
+        "power_total": "未找到（系统为株洲中车时代电气 IGBT VVVF）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH6A-0407_at_Pearl_River_West_Bridge_(20180924132130).jpg",
+          "file": "CRH6A-0407 at Pearl River West Bridge (20180924132130).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:Car_2_interior_of_CRH6A-0216_(20250404110231).jpg",
+          "file": "Car_2_interior_of_CRH6A-0216_(20250404110231).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 27,
+      "code": "CRH6F",
+      "id": "cn-crh6f",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "mass_t": "未找到",
+        "axle_load_t": "未找到",
+        "braking_system": "未找到",
+        "current_collection": "未找到",
+        "traction_motor": "未找到",
+        "control_system": "未找到",
+        "power_total": "未找到（株洲中车时代电气 IGBT VVVF）",
+        "passenger_capacity": "座席 1 545 / 最大载客 2 110"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CRH6F-0230_at_Lianyuqiao_(20260714091758).jpg",
+          "file": "CRH6F-0230_at_Lianyuqiao_(20260714091758).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 28,
+      "code": "CJ1",
+      "id": "cn-cj1",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "braking_system": "未找到",
+        "seats": "616 座（全二等）",
+        "power_total": "装机 5 280 kW（5 300×16？）；轮周牵引功率 5 120 kW",
+        "traction_motor": "单台 300 kW（16 台），装机 5 280 kW",
+        "speed_operating": 250
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CJ1_as_D7725_at_Dalianbei_Railway_Station.jpg",
+          "file": "CJ1_as_D7725_at_Dalianbei_Railway_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "616 座（全二等）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "装机 5 280 kW（5 300×16？）；轮周牵引功率 5 120 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 29,
+      "code": "CJ2",
+      "id": "cn-cj2",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（原文\"暂无数据\"）",
+        "mass_t": "未找到",
+        "braking_system": "未找到",
+        "accessibility": "未找到",
+        "seats": "622 座（一等 70 + 二等 552）",
+        "power_total": "装机 5 520 kW；轮周牵引功率 5 360 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+          "file": "CJ2动车组.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "seats": {
+          "value": "622 座（一等 70 + 二等 552）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "装机 5 520 kW；轮周牵引功率 5 360 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 30,
+      "code": "CJ6",
+      "id": "cn-cj6",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "未找到",
+        "axle_load_t": "自重 14.5 t / 最大 17 t",
+        "power_total": "装机 2 576 kW（电机 YQ-250-4A，额定 250 kW / 最大 322 kW，共 8 台）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CJ6-0601@BCR_(20170328163813).jpg",
+          "file": "CJ6-0601@BCR (20170328163813).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "axle_load_t": {
+          "value": "自重 14.5 t / 最大 17 t",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "装机 2 576 kW（电机 YQ-250-4A，额定 250 kW / 最大 322 kW，共 8 台）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 31,
+      "code": "SS3",
+      "id": "cn-ss3",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "height_mm": "4,700 mm（落弓状态）；车顶平面至轨面 4,380 mm",
+        "current_collection": "单臂式受电弓（车顶两端各一台，具体型号未找到）",
+        "power_total": "持续 4,320 kW；小时 4,800 kW（正文另述小时4,900 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS3_0064_20111102.jpg",
+          "file": "SS3_0064_20111102.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "height_mm": {
+          "value": "4,700 mm（落弓状态）；车顶平面至轨面 4,380 mm",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "持续 4,320 kW；小时 4,800 kW（正文另述小时4,900 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 32,
+      "code": "SS3B",
+      "id": "cn-ss3b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "2 × 138 t = 276 t",
+        "power_total": "2 × 4,320 kW（持续）；2 × 4,800 kW（小时）（正文另述持续 2×4,350 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS3B_5010_20111117.jpg",
+          "file": "SS3B_5010_20111117.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "2 × 138 t = 276 t",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "2 × 4,320 kW（持续）；2 × 4,800 kW（小时）（正文另述持续 2×4,350 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 33,
+      "code": "SS4",
+      "id": "cn-ss4",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "2 × 92 t = 184 t",
+        "length_mm": "单节：16,416 mm（车钩中心距）/ 15,200 mm（车底架长）；双机总：32,832 mm / 30,400 mm",
+        "current_collection": "单臂式受电弓（每节一台，具体型号未找到）",
+        "power_total": "6,400 kW（双机重联总持续功率）；单节推算 3,200 kW（按 8×800 kW 均分两节）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS4_0036_at_Yangpingguan.jpg",
+          "file": "SS4_0036_at_Yangpingguan.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "2 × 92 t = 184 t",
+          "status": "清单值，待核实"
+        },
+        "length_mm": {
+          "value": "单节：16,416 mm（车钩中心距）/ 15,200 mm（车底架长）；双机总：32,832 mm / 30,400 mm",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "6,400 kW（双机重联总持续功率）；单节推算 3,200 kW（按 8×800 kW 均分两节）",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 34,
+      "code": "SS4G",
+      "id": "cn-ss4g",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "length_mm": "双机 32,832 mm（钩距）/ 30,400 mm（架长）",
+        "current_collection": "单臂式（具体型号未找到）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:CNR_SS4G_at_Shanghai_2010.jpg",
+          "file": "CNR_SS4G_at_Shanghai_2010.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "length_mm": {
+          "value": "双机 32,832 mm（钩距）/ 30,400 mm（架长）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 34,
+      "code": "SS4B",
+      "id": "cn-ss4b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "length_mm": "同左（2×16,416 / 2×15,200 mm）",
+        "converter": "不等分三段半控桥",
+        "braking_system": "踏面+加馈电阻（5,300 kW，363 kN）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS4B_0144.jpg",
+          "file": "SS4B_0144.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "length_mm": {
+          "value": "同左（2×16,416 / 2×15,200 mm）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 35,
+      "code": "SS7",
+      "id": "cn-ss7",
+      "action": "added",
+      "omittedAmbiguousParameters": {},
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_SS7_0095_20180513.jpg",
+          "file": "China_Railways_SS7_0095_20180513.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 36,
+      "code": "SS7E",
+      "id": "cn-ss7e",
+      "action": "added",
+      "omittedAmbiguousParameters": {},
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS7E_0113.JPG",
+          "file": "SS7E_0113.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 37,
+      "code": "SS8",
+      "id": "cn-ss8",
+      "action": "added",
+      "omittedAmbiguousParameters": {},
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:SS8-0191_Hunghom.jpg",
+          "file": "SS8-0191_Hunghom.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 38,
+      "code": "SS9",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 39,
+      "code": "HXD1",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 40,
+      "code": "HXD2",
+      "id": "cn-hxd2",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号（基于阿尔斯通 Prima 货运转向架改进）",
+        "height_mm": "未找到",
+        "mass_t": "2×92（100）t（双节 184 / 200 t）",
+        "power_total": "持续 9,600 kW，最大 10,000 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD2-0001.jpg",
+          "file": "HXD2-0001.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "2×92（100）t（双节 184 / 200 t）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "持续 9,600 kW，最大 10,000 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 41,
+      "code": "HXD3",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 42,
+      "code": "HXD1B",
+      "id": "cn-hxd1b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "height_mm": "未找到",
+        "power_total": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_HXD1B_0404.jpg",
+          "file": "China_Railways_HXD1B_0404.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 43,
+      "code": "HXD1D",
+      "id": "cn-hxd1d",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "power_total": "持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD1D0001.JPG",
+          "file": "HXD1D0001.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 44,
+      "code": "HXD1G",
+      "id": "cn-hxd1g",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "2×76 t（约 152 t）",
+        "current_collection": "未找到（原文未列）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD1G_0002@BCR_(20160106153224).jpg",
+          "file": "HXD1G_0002@BCR_(20160106153224).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "2×76 t（约 152 t）",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 45,
+      "code": "HXD2B",
+      "id": "cn-hxd2b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号（两台三轴转向架，\"目\"字构架，单侧刚性直齿传动）",
+        "height_mm": "≤4,800 mm（降弓状态）",
+        "power_total": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD2B-0117.jpg",
+          "file": "HXD2B-0117.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "height_mm": {
+          "value": "≤4,800 mm（降弓状态）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 46,
+      "code": "HXD2D",
+      "id": "cn-hxd2d",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "width_mm": "未找到（原文未列；轮径 1,250 mm，轴距 2,250~2,100 mm）",
+        "height_mm": "未找到",
+        "mass_t": "未找到（按 6×22 t 推算约 132 t，标注「推算」）",
+        "current_collection": "未找到",
+        "control_system": "未找到具体型号",
+        "power_total": "持续 7,200 kW，最大 7,500 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD2D_0001@BCR_(20211114153158).jpg",
+          "file": "HXD2D_0001@BCR_(20211114153158).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "width_mm": {
+          "value": "原文未列；轮径 1,250 mm，轴距 2,250~2,100 mm",
+          "status": "清单值，待核实"
+        },
+        "mass_t": {
+          "value": "按 6×22 t 推算约 132 t，标注「推算」",
+          "status": "估算"
+        },
+        "power_total": {
+          "value": "持续 7,200 kW，最大 7,500 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 47,
+      "code": "HXD3B",
+      "id": "cn-hxd3b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号（结构与 IORE 型大致相同，\"目\"字焊接构架）",
+        "power_total": "持续 9,600 kW，最大 9,900 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD3B0080_20120429.jpg",
+          "file": "HXD3B0080_20120429.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "持续 9,600 kW，最大 9,900 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 48,
+      "code": "HXD3C",
+      "id": "cn-hxd3c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号（两台三轴转向架，\"目\"字构架，单拉杆轴箱定位）",
+        "power_total": "持续 7,200 kW（向列车供电时降为 6,400 kW），最大 7,500 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD3C0323_20111017.jpg",
+          "file": "HXD3C0323_20111017.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "持续 7,200 kW（向列车供电时降为 6,400 kW），最大 7,500 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 49,
+      "code": "HXD3D",
+      "id": "cn-hxd3d",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号（轴距 2,350+2,000 mm）",
+        "power_total": "额定 7,200 kW，最高 7,500 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD3D_0080_at_Shoupakou_(20180302122903).jpg",
+          "file": "HXD3D_0080_at_Shoupakou_(20180302122903).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "额定 7,200 kW，最高 7,500 kW",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 50,
+      "code": "HXD3G",
+      "id": "cn-hxd3g",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体代号",
+        "mass_t": "2×78 t（约 156 t）",
+        "speed_design": "不低于 160 km/h（营运）；构造 210 km/h；试验 241 km/h",
+        "current_collection": "未找到（原文未列）",
+        "control_system": "未找到具体型号（东芝技术体系）；安全系统 LKJ-2000 及 CTCS"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXD3G_0001@BCR_(20170328163010).jpg",
+          "file": "HXD3G_0001@BCR_(20170328163010).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "2×78 t（约 156 t）",
+          "status": "估算"
+        },
+        "speed_design": {
+          "value": "不低于 160 km/h（营运）；构造 210 km/h；试验 241 km/h",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 51,
+      "code": "DF4B（客运型）",
+      "id": "cn-df4b-passenger",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到具体型号（无导框式三轴转向架，目字形构架）",
+        "height_mm": "4,755 mm（概览表）/ 4,725 mm（技术特点章）——【冲突：两值并存，来源均为中文维基东风4B型条目】",
+        "length_mm": "21,100 mm（车钩中心距）；车体长 20,490 mm",
+        "speed_design": "客运型 120 km/h（货运型 100 km/h）",
+        "power_supply": "内燃机车自带柴油发电，无接触网；交—直流电传动（交流同步发电机→硅整流→直流牵引电机）",
+        "current_collection": "不适用",
+        "power_total": "柴油机 3,300 马力（2,430 kW）；机车标称/牵引功率 2,660–2,670 马力（约 1,990 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:DF4B_2589.jpg",
+          "file": "DF4B_2589.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "height_mm": {
+          "value": "4,755 mm（概览表）/ 4,725 mm（技术特点章）——【冲突：两值并存，来源均为中文维基东风4B型条目】",
+          "status": "资料有冲突，待核实"
+        },
+        "length_mm": {
+          "value": "21,100 mm（车钩中心距）；车体长 20,490 mm",
+          "status": "清单值，待核实"
+        },
+        "speed_design": {
+          "value": "客运型 120 km/h（货运型 100 km/h）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "柴油机 3,300 马力（2,430 kW）；机车标称/牵引功率 2,660–2,670 马力（约 1,990 kW）",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 52,
+      "code": "DF4B（货运型）",
+      "id": "cn-df4b-freight",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "height_mm": "4,755 mm / 4,725 mm【冲突：同客运型，并存】",
+        "current_collection": "不适用",
+        "power_total": "3,300 马力（2,430 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:DF4B_1743.JPG",
+          "file": "DF4B 1743.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "height_mm": {
+          "value": "4,755 mm / 4,725 mm【冲突：同客运型，并存】",
+          "status": "资料有冲突，待核实"
+        },
+        "power_total": {
+          "value": "3,300 马力（2,430 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 53,
+      "code": "DF4D",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 54,
+      "code": "DF5",
+      "id": "cn-df5",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到",
+        "width_mm": "一代 3,300 mm；二/三代 3,285 mm",
+        "height_mm": "一代 4,550 mm；二代 4,752 mm；三代 4,648.5 mm",
+        "mass_t": "一代 120 t；二代大连 135 t / 四方 138 t；三代 138 t",
+        "axle_load_t": "一代 20 t；二代大连 22.5 t / 四方 23 t；三代 23 t",
+        "length_mm": "一代 16,900 mm；二代 18,800 mm；三代 19,400 mm",
+        "speed_design": "一代 100 km/h；二代大连 80 / 四方 100；三代 100 km/h",
+        "current_collection": "不适用",
+        "control_system": "功调电阻→电子恒功→微机→三代 PLC（欧姆龙 CQM1H）",
+        "power_total": "8V240ZJ/8240ZJ 1,650 马力（1,210 kW）；8240ZJC 1,800 马力（1,324 kW）；6PA6L-280 试装 2,000 马力（1,470 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_DF5_0007_Kangzhen.jpg",
+          "file": "China_Railways_DF5_0007_Kangzhen.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "width_mm": {
+          "value": "一代 3,300 mm；二/三代 3,285 mm",
+          "status": "清单值，待核实"
+        },
+        "height_mm": {
+          "value": "一代 4,550 mm；二代 4,752 mm；三代 4,648.5 mm",
+          "status": "清单值，待核实"
+        },
+        "mass_t": {
+          "value": "一代 120 t；二代大连 135 t / 四方 138 t；三代 138 t",
+          "status": "清单值，待核实"
+        },
+        "axle_load_t": {
+          "value": "一代 20 t；二代大连 22.5 t / 四方 23 t；三代 23 t",
+          "status": "清单值，待核实"
+        },
+        "length_mm": {
+          "value": "一代 16,900 mm；二代 18,800 mm；三代 19,400 mm",
+          "status": "清单值，待核实"
+        },
+        "speed_design": {
+          "value": "一代 100 km/h；二代大连 80 / 四方 100；三代 100 km/h",
+          "status": "清单值，待核实"
+        },
+        "control_system": {
+          "value": "功调电阻→电子恒功→微机→三代 PLC（欧姆龙 CQM1H）",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "8V240ZJ/8240ZJ 1,650 马力（1,210 kW）；8240ZJC 1,800 马力（1,324 kW）；6PA6L-280 试装 2,000 马力（1,470 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 55,
+      "code": "DF7",
+      "id": "cn-df7",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（无导框式三轴转向架，与东风4 基本相同）",
+        "current_collection": "不适用",
+        "power_total": "2,000 马力（1,470 kW）；标称 1,600 马力（1,180 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_DF7_0140_20191003.jpg",
+          "file": "China_Railways_DF7_0140_20191003.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "power_total": {
+          "value": "2,000 马力（1,470 kW）；标称 1,600 马力（1,180 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 56,
+      "code": "DF7C",
+      "id": "cn-df7c",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（无导框式三轴转向架）",
+        "width_mm": "非模块化 3,344 mm；模块化 3,310 mm",
+        "height_mm": "非模块化 4,750 mm；模块化 4,765 mm",
+        "mass_t": "135 t / 138 t",
+        "axle_load_t": "22.5 t / 23 t（C1/C2/C3/模块化）",
+        "length_mm": "非模块化 18,800 mm；模块化 19,980 mm",
+        "current_collection": "不适用",
+        "power_total": "基础型 2,000 马力（1,470 kW）；C1/C2/部分模块化 2,500 马力（1,840 kW）；宽轨口岸型 3,000 马力（2,200 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+          "file": "China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "width_mm": {
+          "value": "非模块化 3,344 mm；模块化 3,310 mm",
+          "status": "清单值，待核实"
+        },
+        "height_mm": {
+          "value": "非模块化 4,750 mm；模块化 4,765 mm",
+          "status": "清单值，待核实"
+        },
+        "mass_t": {
+          "value": "135 t / 138 t",
+          "status": "清单值，待核实"
+        },
+        "axle_load_t": {
+          "value": "22.5 t / 23 t（C1/C2/C3/模块化）",
+          "status": "清单值，待核实"
+        },
+        "length_mm": {
+          "value": "非模块化 18,800 mm；模块化 19,980 mm",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "基础型 2,000 马力（1,470 kW）；C1/C2/部分模块化 2,500 马力（1,840 kW）；宽轨口岸型 3,000 马力（2,200 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 57,
+      "code": "DF7G（二七厂型）",
+      "id": "cn-df7g-erqi",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（两台三轴转向架，结构与东风7 同）",
+        "current_collection": "不适用",
+        "traction_motor": "ZD109J / ZD124 / ZD109BG；单台功率未找到",
+        "power_total": "1,840 kW（≈2,467 公制马力，按 1 kW≈1.34 推算）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:DF7G-5035_20111004.jpg",
+          "file": "DF7G-5035_20111004.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 58,
+      "code": "DF7G（四方/戚墅堰厂型）",
+      "id": "cn-df7g-sifang",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（结构与东风5/7 相同）",
+        "current_collection": "不适用",
+        "traction_motor": "ZQDR-410 / ZD124 / ZD109J；单台功率未找到",
+        "power_total": "2,000 kW（≈2,680 公制马力，推算）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:201704_DF7G-0039_at_Shanghai_Station.jpg",
+          "file": "201704_DF7G-0039_at_Shanghai_Station.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 59,
+      "code": "DF8B",
+      "id": "cn-df8b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "151.6 t（25 t）/ 143.5 t（23 t）【概览】；技术特点章写 150 t(有压铁)/138 t(无压铁)【冲突：两表述并存】",
+        "axle_load_t": "23+2 t（25 t 有压铁 / 23 t 无压铁）",
+        "length_mm": "机车长 20,900 mm；车钩中心距 22,000 mm",
+        "current_collection": "不适用",
+        "traction_motor": "ZD109C/E/Q × 6；单台功率未找到",
+        "power_total": "标称 3,100 kW（4,157 马力）；柴油机运用 3,680 kW（5,000 马力）；UIC 标定 3,860 kW（5,250 马力）；高原型海拔 5,100 m 约 2,700 kW"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:DF8B_5191_at_Fengtai_Depot_(August_2007).jpg",
+          "file": "DF8B_5191_at_Fengtai_Depot_(August_2007).jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "mass_t": {
+          "value": "151.6 t（25 t）/ 143.5 t（23 t）【概览】；技术特点章写 150 t(有压铁)/138 t(无压铁)【冲突：两表述并存】",
+          "status": "资料有冲突，待核实"
+        },
+        "axle_load_t": {
+          "value": "23+2 t（25 t 有压铁 / 23 t 无压铁）",
+          "status": "清单值，待核实"
+        },
+        "length_mm": {
+          "value": "机车长 20,900 mm；车钩中心距 22,000 mm",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "标称 3,100 kW（4,157 马力）；柴油机运用 3,680 kW（5,000 马力）；UIC 标定 3,860 kW（5,250 马力）；高原型海拔 5,100 m 约 2,700 kW",
+          "status": "估算"
+        }
+      }
+    },
+    {
+      "section": 60,
+      "code": "DF11",
+      "id": "cn-df11",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（同东风9 轮对空心轴驱动方式）",
+        "speed_design": "170 km/h（高原型 153 km/h）；广深执行 157–165 km/h",
+        "current_collection": "不适用",
+        "traction_motor": "ZD106 × 6（直流）；单台功率未找到；机车牵引功率 4,134 马力（3,040 kW）",
+        "power_total": "4,910 马力（3,610 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:DF11-0010_20111017.jpg",
+          "file": "DF11-0010_20111017.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "speed_design": {
+          "value": "170 km/h（高原型 153 km/h）；广深执行 157–165 km/h",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "4,910 马力（3,610 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 61,
+      "code": "DF11G",
+      "action": "existing-preserved"
+    },
+    {
+      "section": 62,
+      "code": "DF12",
+      "id": "cn-df12",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（基于东风4B 改进的无导框式三轴转向架）",
+        "mass_t": "138±3% / 150±3% t",
+        "axle_load_t": "23±3% / 25±3% t（可加压铁至 25 t）",
+        "length_mm": "19,900 mm（车钩中心距）；底架长 18,700 mm",
+        "current_collection": "不适用",
+        "power_total": "柴油机 3,300 马力（2,430 kW）；标称/牵引 2,660 马力（1,985 kW）"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_DF12_0050.jpg",
+          "file": "China_Railways_DF12_0050.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified.",
+      "filledWithQualification": {
+        "axle_load_t": {
+          "value": "23±3% / 25±3% t（可加压铁至 25 t）",
+          "status": "清单值，待核实"
+        },
+        "length_mm": {
+          "value": "19,900 mm（车钩中心距）；底架长 18,700 mm",
+          "status": "清单值，待核实"
+        },
+        "power_total": {
+          "value": "柴油机 3,300 马力（2,430 kW）；标称/牵引 2,660 马力（1,985 kW）",
+          "status": "清单值，待核实"
+        }
+      }
+    },
+    {
+      "section": 63,
+      "code": "HXN3",
+      "id": "cn-hxn3",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "mass_t": "150 ±3% t",
+        "axle_load_t": "25 ±3% t",
+        "current_collection": "不适用"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXN3_0243.JPG",
+          "file": "HXN3_0243.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 64,
+      "code": "HXN5",
+      "id": "cn-hxn5",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（与 NJ2 转向架基本相同；后期双司机室型改轴箱拉杆式）",
+        "current_collection": "不适用"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:HXN5_0399.JPG",
+          "file": "HXN5_0399.JPG",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    },
+    {
+      "section": 65,
+      "code": "HXN5B",
+      "id": "cn-hxn5b",
+      "action": "added",
+      "omittedAmbiguousParameters": {
+        "bogie": "未找到（最小曲线半径 100 m）",
+        "width_mm": "未找到",
+        "height_mm": "未找到",
+        "current_collection": "不适用",
+        "traction_motor": "CDJD113 × 6；单台功率未找到"
+      },
+      "photos": [
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:China_Railways_HXN5B_0150_20160605.jpg",
+          "file": "China_Railways_HXN5B_0150_20160605.jpg",
+          "verification": "Commons imageinfo license metadata + visual contact sheet; identity from number/shape and original description"
+        }
+      ],
+      "sourceScope": "Supplied checklist and linked bibliography; extra primary checks only where manufacturer URL is listed. Not every parameter independently primary-verified."
+    }
+  ],
+  "photoCount": 59,
+  "visualReviewNotes": [
+    "All 59 imported photos visually inspected via labeled contact sheets and individual DF5 image, with Wikimedia imageinfo authorship/licensing.",
+    "SS4 base uses SS4 0036, not the document’s SS4G cover.",
+    "SS4G and SS4B separated; each uses its own photograph.",
+    "DF4B freight uses 1743; 2589 and 3130 are not used as freight-subtype evidence.",
+    "DF7G Sifang photograph is 0039, not the document caption 0059.",
+    "CR400AF-C and BF-C photographs show the C-marked trains; no Z photograph substituted.",
+    "CJ1/CJ2/CJ6 licensed photographs added despite checklist saying unavailable.",
+    "HXN5 public-domain release confirmed on original file Licensing section; license URL points to that declaration."
+  ],
+  "qualificationPolicy": "2026-10-31 user explicitly requested estimates to be filled. Original checklist estimates and unresolved alternative values are rendered as qualified text, with parameterQuality metadata; uncertain operating speed is never made numeric for filters.",
+  "qualifiedParameterCount": 395,
+  "additionalNotesCount": 267
+}

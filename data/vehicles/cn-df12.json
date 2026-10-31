@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df12",
+    "c": "DF12",
+    "n": "DF12 型内燃机车",
+    "e": "DF12 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机",
+    "iy": 1997,
+    "pf": null,
+    "sm": "研发背景/技术来源：1990 年代货运增长需 5,000 t 级列车，1996.05 资阳厂提出在东风4B 型基础上开发 3,300 马力重型调车机车。与东风4B/4C 零部件通用；转向架以滚子摩擦旁承代替平面摩擦旁承，加二系横向阻尼器等改善曲线通过。",
+    "ov": "研发背景/技术来源：1990 年代货运增长需 5,000 t 级列车，1996.05 资阳厂提出在东风4B 型基础上开发 3,300 马力重型调车机车。与东风4B/4C 零部件通用；转向架以滚子摩擦旁承代替平面摩擦旁承，加二系横向阻尼器等改善曲线通过。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df12",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1997
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "production_history": [
+        "1997 年 8 月 GKD4-0001 落成；1997 年 12 月定型 DF12 并考核"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "width_mm": [
+        3256
+      ],
+      "height_mm": [
+        4580
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "踏面制动（单侧单闸瓦、铸铁闸瓦、间隙自动调节）；列车空气制动；停放手制动"
+      ],
+      "diesel_engine": [
+        "16V240ZJB，16 缸 V"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "traction_motor": [
+        "ZQDR-410，410 kW × 6"
+      ],
+      "control_system": [
+        "LK9000（大连所）/ CFWJ-3（资阳）/ LCS32（株洲时代）微机；保留功调电阻励磁备份"
+      ],
+      "axle_load_t": [
+        "23±3% / 25±3% t（可加压铁至 25 t）（清单值，待核实）"
+      ],
+      "length_mm": [
+        "19,900 mm（车钩中心距）；底架长 18,700 mm（清单值，待核实）"
+      ],
+      "power_total": [
+        "柴油机 3,300 马力（2,430 kW）；标称/牵引 2,660 马力（1,985 kW）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "两对角布置操纵台（前进/后退方向），可任选方向操纵；电气室与司机室有中门"
+      ],
+      "auxiliary_supply": [
+        "ZQF-80 起动发电机 110 V 直流；两台 NPT5 空压机"
+      ],
+      "main_generator": [
+        "TQFR-3000（2,985 kVA）+ GTF-4800/770（36×ZP500-20，770 V / 4,800 A）"
+      ],
+      "coupler": [
+        "13 号下作用车钩"
+      ],
+      "hauled_load": [
+        "驼峰 2.5‰ 坡道解编能力 >5,200 t；直取 5,000 t 级重载；小运转平直道牵 4,000 t（平衡 75 km/h）"
+      ],
+      "tractive_effort_note": [
+        "起动 437 kN；持续 317.7 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/China_Railways_DF12_0050.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/China_Railways_DF12_0050.jpg/330px-China_Railways_DF12_0050.jpg",
+        "China Railways DF12 0050.jpg",
+        "Alancrh",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_DF12_0050.jpg",
+        "2008-06-21",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风12型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df12",
+    "n": "DF12 型内燃机车",
+    "e": "DF12 Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：1990 年代货运增长需 5,000 t 级列车，1996.05 资阳厂提出在东风4B 型基础上开发 3,300 马力重型调车机车。与东风4B/4C 零部件通用；转向架以滚子摩擦旁承代替平面摩擦旁承，加二系横向阻尼器等改善曲线通过。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/China_Railways_DF12_0050.jpg/330px-China_Railways_DF12_0050.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/ed/China_Railways_DF12_0050.jpg",
+    "ms": [
+      "cn-df12"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

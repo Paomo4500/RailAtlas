@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxn5b",
+    "c": "HXN5B",
+    "n": "HXN5B 型内燃机车",
+    "e": "HXN5B Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单机",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景/技术来源：戚墅堰在和谐系列基础上研制的大功率交流传动调车机车，适应现代化、重载化需求。",
+    "ov": "研发背景/技术来源：戚墅堰在和谐系列基础上研制的大功率交流传动调车机车，适应现代化、重载化需求。\n设计特点：一体化、系列化设计；交—直—交流电传动；IGBT 水冷 VVVF 变流柜；R12V280ZJ 柴油机。口岸型（2017 起）适应宽轨、CA-3 车钩、高寒。\n运用范围：各大编组站、工矿、港口；北方口岸宽轨调车作业。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxn5b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "production_history": [
+        "2013 年研制成功；2014 年量产"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（UIC）；华氏 0-6-6-0"
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直—交流电传动（AC-DC-AC）"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动"
+      ],
+      "diesel_engine": [
+        "R12V280ZJ，12 缸（缸径 280 × 行程 300 mm）；发动机功率 3,530 kW"
+      ],
+      "power_supply": [
+        "交—直—交流电传动（AC-DC-AC）；无接触网"
+      ],
+      "control_system": [
+        "TGA-22 调速（株洲中车时代电气制 IGBT 水冷 VVVF 变流柜）"
+      ],
+      "power_total": [
+        3530
+      ],
+      "main_generator": [
+        "CDJF212 主辅发电机"
+      ],
+      "coupler": [
+        "准轨 13 号（或 100 型）；口岸型 CA-3 车钩"
+      ],
+      "tractive_effort_note": [
+        "最大 560 kN；持续 540 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "axle_arrangement": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "mass_t": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "speed_design": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "braking_system": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "diesel_engine": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "control_system": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "main_generator": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "coupler": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ],
+      "tractive_effort_note": [
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/China_Railways_HXN5B_0150_20160605.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/China_Railways_HXN5B_0150_20160605.jpg/330px-China_Railways_HXN5B_0150_20160605.jpg",
+        "China Railways HXN5B 0150 20160605.jpg",
+        "Changzhensky",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_HXN5B_0150_20160605.jpg",
+        "2016-06-05 17:06:22",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/qsy/2022-04/18/article_8C8A1DC5816340F2A02AEE2D51D9636A.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐5B型内燃机车"
+      ],
+      [
+        "制造商技术资料",
+        "中国中车",
+        "http://www.crrcgc.cc/qsy/g1105/s19607/t266372.aspx"
+      ],
+      [
+        "制造商技术资料",
+        "中国中车",
+        "http://www.crrcgc.cc/qsy/g12764/s3219/t291976.aspx"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxn5b",
+    "n": "HXN5B 型内燃机车",
+    "e": "HXN5B Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：戚墅堰在和谐系列基础上研制的大功率交流传动调车机车，适应现代化、重载化需求。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/China_Railways_HXN5B_0150_20160605.jpg/330px-China_Railways_HXN5B_0150_20160605.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f8/China_Railways_HXN5B_0150_20160605.jpg",
+    "ms": [
+      "cn-hxn5b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

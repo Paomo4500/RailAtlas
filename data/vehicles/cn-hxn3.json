@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxn3",
+    "c": "HXN3",
+    "n": "HXN3 型内燃机车",
+    "e": "HXN3 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "单机或最多三台重联",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景/技术来源：2003 铁道部\"跨越式发展\"，2004 大功率机车引进方案；大连厂选定 EMD（2005.09 签约 300 台）。基于 EMD SD70MAC / SD90MAC 改进，EMD 内部代号 JT56ACe（J 双司机室、T 涡轮、5 H 系列、6 16 缸、ACe 交流）。技术转让含车体、转向架、柴油机、交流传动。",
+    "ov": "研发背景/技术来源：2003 铁道部\"跨越式发展\"，2004 大功率机车引进方案；大连厂选定 EMD（2005.09 签约 300 台）。基于 EMD SD70MAC / SD90MAC 改进，EMD 内部代号 JT56ACe（J 双司机室、T 涡轮、5 H 系列、6 16 缸、ACe 交流）。技术转让含车体、转向架、柴油机、交流传动。\n设计特点：交—直—交流电传动；双司机室内走廊整体承载车体；电子喷射柴油机；IGBT 牵引变流器；EM2000 微机控制；轴重 25 t。\n运用范围：沈局通辽/锦州/苏家屯（通霍、大郑等）；北京局怀柔北（京承、京通）；高原型青藏格拉段、拉日铁路；神华朔黄黄骅港。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxn3",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ],
+      [
+        "emd",
+        "易安迪",
+        "EMD",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机或最多三台重联"
+      ],
+      "production_history": [
+        "2008 年 7 月首台下线；2009 年 3 月批量配属沈阳局"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "bogie": [
+        "\"HTSC China\"三轴转向架（近 SD70MAC 的 HTSC 径向转向架，取消径向功能）"
+      ],
+      "width_mm": [
+        3370
+      ],
+      "height_mm": [
+        4705
+      ],
+      "length_mm": [
+        22250
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交流电传动（AC-DC-AC）"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动；空气制动为克诺尔 CCB II 微机电空"
+      ],
+      "diesel_engine": [
+        "16V265H，16 缸（EMD，V 45°）"
+      ],
+      "power_supply": [
+        "交—直—交流电传动（AC-DC-AC）；无接触网"
+      ],
+      "traction_motor": [
+        "A2938-5 鼠笼式三相异步（基于西门子 1TB2630 改进），690 kW × 6"
+      ],
+      "control_system": [
+        "EMD EM2000 微机 + FIRE 显示"
+      ],
+      "power_total": [
+        4660
+      ],
+      "body_material": [
+        "桁架式整体承载车体；底架鱼腹结构整体承载式燃油箱（钢材牌号未明）"
+      ],
+      "cab_layout": [
+        "双端司机室、双侧贯通内走廊；司机室整体独立、与车体悬浮式连接"
+      ],
+      "auxiliary_supply": [
+        "主辅发电机同轴副发电机（347 kVA）"
+      ],
+      "main_generator": [
+        "TA20JBF-TA9C 主辅发电机（主 4,403 kVA / 副 347 kVA）；二极管整流，直流输出 2,650 V"
+      ],
+      "hauled_load": [
+        "设计平直道单机 5,000 t；实际单机牵引 10,000 t 煤炭重载（通霍线）；神华两台黄骅港重载调车"
+      ],
+      "tractive_effort_note": [
+        "起动 620 kN；持续 598 kN（按 1,013 mm 轮径）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/90/HXN3_0243.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/HXN3_0243.JPG/330px-HXN3_0243.JPG",
+        "HXN3 0243.JPG",
+        "Tintin0312",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:HXN3_0243.JPG",
+        "2014-02-09 12:26:00",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐3型内燃机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.emdiesels.com",
+        "http://www.emdiesels.com/lms/emdweb/products/jt56ace.jsp"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxn3",
+    "n": "HXN3 型内燃机车",
+    "e": "HXN3 Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：2003 铁道部\"跨越式发展\"，2004 大功率机车引进方案；大连厂选定 EMD（2005.09 签约 300 台）。基于 EMD SD70MAC / SD90MAC 改进，EMD 内部代号 JT56ACe（J 双司机室、T 涡轮、5 H 系列、6 16 缸、ACe 交流）。技术转让含车体、转向架、柴油机、交流传动。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/HXN3_0243.JPG/330px-HXN3_0243.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/90/HXN3_0243.JPG",
+    "ms": [
+      "cn-hxn3"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "emd",
+        "n": "易安迪",
+        "a": "EMD",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

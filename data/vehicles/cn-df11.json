@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df11",
+    "c": "DF11",
+    "n": "DF11 型内燃机车",
+    "e": "DF11 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机（机车自身无编组；曾牵引 11–13 辆编组客车）",
+    "iy": 1994,
+    "pf": null,
+    "sm": "研发背景/技术来源：源于国家\"七五\"攻关东风9 型；1990 铁道部要求戚墅堰在东风9 基础上研制 160 km/h 客运机车。继承东风9 的 16V280ZJA、牵引电机全悬挂、双侧六连杆空心轴驱动；微机控制软/硬件分别由大连所/株洲所基于东风6 EXP 微机开发。",
+    "ov": "研发背景/技术来源：源于国家\"七五\"攻关东风9 型；1990 铁道部要求戚墅堰在东风9 基础上研制 160 km/h 客运机车。继承东风9 的 16V280ZJA、牵引电机全悬挂、双侧六连杆空心轴驱动；微机控制软/硬件分别由大连所/株洲所基于东风6 EXP 微机开发。\n设计特点：全桁架轻量化承载式车体（重视空气动力学）；牵引电机架悬轮对空心轴驱动（圆锥空心轴）；16 位全中文微机控制；交—直流传动。\n运用范围：广深准高速；京沪、京九、京山、沈山、陇海等提速客运主力（前四次大提速）；兰新高原型；后期转高铁热备救援及未电气化支线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df11",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1994
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（机车自身无编组；曾牵引 11–13 辆编组客车）"
+      ],
+      "production_history": [
+        "1994 年 12 月随广深准高速通车运营（1992 首台，1996 鉴定批量）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（UIC）；华氏 0-6-6-0"
+      ],
+      "width_mm": [
+        3304
+      ],
+      "height_mm": [
+        4736
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "length_mm": [
+        21250
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动（列车空气制动）"
+      ],
+      "diesel_engine": [
+        "16V280ZJA，16 缸 V（装车 4,910 马力 / 3,610 kW）"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "control_system": [
+        "16 位微机（全中文显示，恒功励磁、防空转、故障诊断）；软件大连所、硬件株洲所"
+      ],
+      "speed_design": [
+        "170 km/h（高原型 153 km/h）；广深执行 157–165 km/h（清单值，待核实）"
+      ],
+      "power_total": [
+        "4,910 马力（3,610 kW）（清单值，待核实）"
+      ],
+      "main_generator": [
+        "JF204C 同步发电机 + GTF-5010/930 硅整流装置"
+      ],
+      "test_speed_note": [
+        "183 km/h（1994.04 北京环铁，0001 牵引 7 辆创\"中国铁路第一速\"）；另有 173.5/183.7/175.7 km/h 等试验纪录"
+      ],
+      "tractive_effort_note": [
+        "持续 160 kN（高原型 181.5 kN）；起动 245 kN（高原型 277 kN）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c0/DF11-0010_20111017.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/DF11-0010_20111017.jpg/330px-DF11-0010_20111017.jpg",
+        "DF11-0010 20111017.jpg",
+        "颐园新居",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF11-0010_20111017.jpg",
+        "2011-10-17",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风11型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_design": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df11",
+    "n": "DF11 型内燃机车",
+    "e": "DF11 Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：源于国家\"七五\"攻关东风9 型；1990 铁道部要求戚墅堰在东风9 基础上研制 160 km/h 客运机车。继承东风9 的 16V280ZJA、牵引电机全悬挂、双侧六连杆空心轴驱动；微机控制软/硬件分别由大连所/株洲所基于东风6 EXP 微机开发。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/DF11-0010_20111017.jpg/330px-DF11-0010_20111017.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DF11-0010_20111017.jpg",
+    "ms": [
+      "cn-df11"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

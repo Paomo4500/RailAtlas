@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df4b-passenger",
+    "c": "DF4B（客运型）",
+    "n": "DF4B（客运型） 型内燃机车",
+    "e": "DF4B Passenger Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机（可重联，改造型如东风4E 为双机）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景/技术来源：源自 1965 年东风4型与 16V240ZJ 柴油机；早期柴油机缺陷经改进发展出 16V240ZJB。技术攻关参照国外规范（美国伍德沃德 PGEV 调速器、瑞士 ABB 增压器），整车为中国自主设计。",
+    "ov": "研发背景/技术来源：源自 1965 年东风4型与 16V240ZJ 柴油机；早期柴油机缺陷经改进发展出 16V240ZJB。技术攻关参照国外规范（美国伍德沃德 PGEV 调速器、瑞士 ABB 增压器），整车为中国自主设计。\n设计特点：交—直流电传动；16V240ZJB 柴油机；TQFR-3000 牵引发电机；全钢焊接承载车体；拉杆式轴箱转向架；电阻制动+踏面制动。\n客运型与货运型区分：以齿轮传动比与构造速度区分——客运型传动比 3.381（71:21）或 3.75（60:16），构造速度 120 km/h；货运型传动比 4.5（63:14），构造速度 100 km/h。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df4b-passenger",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ],
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（可重联，改造型如东风4E 为双机）"
+      ],
+      "production_history": [
+        "1982 年 12 月首台出厂；1984 年 7 月批量生产"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（UIC）；华氏 0-6-6-0"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "电阻制动 + 踏面制动（JZ-7 型空气制动机）"
+      ],
+      "diesel_engine": [
+        "16V240ZJB 型，16 缸 V 型（50°夹角，缸径 240×行程 275 mm）"
+      ],
+      "traction_motor": [
+        "ZQDR-410 四极串励直流电动机，410 kW（550 V，800 A）；客运型后期 ZQDR-410C（ZD109），480 kW"
+      ],
+      "control_system": [
+        "早期联合调节器油马达恒功率励磁；后期电子/微机励磁（Zilog Z80、ZY2000 等）"
+      ],
+      "height_mm": [
+        "4,755 mm（概览表）/ 4,725 mm（技术特点章）——【冲突：两值并存，来源均为中文维基东风4B型条目】（资料有冲突，待核实）"
+      ],
+      "length_mm": [
+        "21,100 mm（车钩中心距）；车体长 20,490 mm（清单值，待核实）"
+      ],
+      "speed_design": [
+        "客运型 120 km/h（货运型 100 km/h）（清单值，待核实）"
+      ],
+      "power_total": [
+        "柴油机 3,300 马力（2,430 kW）；机车标称/牵引功率 2,660–2,670 马力（约 1,990 kW）（估算）"
+      ],
+      "body_material": [
+        "全钢焊接框架式侧墙承载车体；骨架 16Mn 低合金钢；蒙皮 2.5 mm 钢板"
+      ],
+      "cab_layout": [
+        "双司机室、内走廊式、可双向操纵；顺序：司机室→电气室→动力室→冷却室→司机室"
+      ],
+      "auxiliary_supply": [
+        "ZQF-80 起动发电机，输出 110 V 直流电供蓄电池充电及辅助/控制电路"
+      ],
+      "main_generator": [
+        "TQFR-3000 三相交流同步发电机（2,985 kVA）；GTF-4800/770 硅整流装置（36×ZP500-20）"
+      ],
+      "coupler": [
+        "初期改进下开式 3 号车钩；1990 年后按 TB1595-85 改 13 号下作用车钩"
+      ],
+      "tractive_effort_note": [
+        "客运型起动 327 kN（ZQDR-410）/ 344 kN（ZQDR-410C），持续 243 kN / 232 kN；货运型起动 435 kN，持续 324 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/43/DF4B_2589.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DF4B_2589.jpg/1280px-DF4B_2589.jpg",
+        "DF4B 2589.jpg",
+        "慕尼黑啤酒",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF4B_2589.jpg",
+        "2007-03-03",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "speed_design": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df4b-passenger",
+    "n": "DF4B（客运型） 型内燃机车",
+    "e": "DF4B Passenger Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：源自 1965 年东风4型与 16V240ZJ 柴油机；早期柴油机缺陷经改进发展出 16V240ZJB。技术攻关参照国外规范（美国伍德沃德 PGEV 调速器、瑞士 ABB 增压器），整车为中国自主设计。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DF4B_2589.jpg/1280px-DF4B_2589.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/43/DF4B_2589.jpg",
+    "ms": [
+      "cn-df4b-passenger"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      },
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

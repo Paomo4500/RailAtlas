@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df7g-erqi",
+    "c": "DF7G（二七厂型）",
+    "n": "DF7G（二七厂型） 型内燃机车",
+    "e": "DF7G Erqi Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机",
+    "iy": 2003,
+    "pf": null,
+    "sm": "北京二七机车厂研制的模块化调车机车。采用柴油机与交—直流电传动，5000 段车号对应这一制造分支。与四方/戚墅堰制造的 DF7G 在机械结构、车体及部分设备上存在区别。",
+    "ov": "北京二七机车厂研制的模块化调车机车。采用柴油机与交—直流电传动，5000 段车号对应这一制造分支。与四方/戚墅堰制造的 DF7G 在机械结构、车体及部分设备上存在区别。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df7g-erqi",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "beijing-erqi",
+        "北京二七机车厂",
+        "北京二七",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2003
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "production_history": [
+        "2003 年 10 月批量"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "单侧铸铁闸瓦制动 + 手制动停车制动"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "control_system": [
+        "微机控制系统（未指定品牌）"
+      ],
+      "power_total": [
+        1840
+      ],
+      "length_mm": [
+        19980
+      ],
+      "cab_layout": [
+        "规范化司机室，两组主副操纵台可双向操纵；室顺序 制动→司机→电气→动力→冷却→辅助"
+      ],
+      "auxiliary_supply": [
+        "辅助交流发电机驱动冷却风扇、通风机"
+      ],
+      "main_generator": [
+        "JF208A 三相交流无刷励磁同步发电机 + 硅整流"
+      ],
+      "coupler": [
+        "普通型未找到；口岸型用独联体标准 SA-3 自动车钩（清单值，待核实）"
+      ],
+      "tractive_effort_note": [
+        "起动 435 kN（或 438 kN）/ 持续 317 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      "mass_t": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      "speed_design": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "braking_system": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "control_system": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      "length_mm": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      "cab_layout": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "main_generator": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "coupler": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e2/DF7G-5035_20111004.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/DF7G-5035_20111004.jpg/1280px-DF7G-5035_20111004.jpg",
+        "DF7G-5035 20111004.jpg",
+        "颐园新居",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF7G-5035_20111004.jpg",
+        "2011-10-04",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/en/2016-02/25/article_08AC44E6023A44F58099179497120660.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df7g-erqi",
+    "n": "DF7G（二七厂型） 型内燃机车",
+    "e": "DF7G Erqi Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "北京二七机车厂研制的模块化调车机车。采用柴油机与交—直流电传动，5000 段车号对应这一制造分支。与四方/戚墅堰制造的 DF7G 在机械结构、车体及部分设备上存在区别。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/DF7G-5035_20111004.jpg/1280px-DF7G-5035_20111004.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e2/DF7G-5035_20111004.jpg",
+    "ms": [
+      "cn-df7g-erqi"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "beijing-erqi",
+        "n": "北京二七机车厂",
+        "a": "北京二七",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

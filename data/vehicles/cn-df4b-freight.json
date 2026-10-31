@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df4b-freight",
+    "c": "DF4B（货运型）",
+    "n": "DF4B（货运型） 型内燃机车",
+    "e": "DF4B Freight Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机（可重联）",
+    "iy": 1984,
+    "pf": null,
+    "sm": "DF4B（货运型） 是中国铁路柴油电力牵引车型。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "ov": "DF4B（货运型） 是中国铁路柴油电力牵引车型。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df4b-freight",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ],
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1984
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（可重联）"
+      ],
+      "production_history": [
+        "1984 年批量"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "length_mm": [
+        21100
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "电阻制动 + 踏面制动（JZ-7）"
+      ],
+      "diesel_engine": [
+        "16V240ZJB，16 缸"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "traction_motor": [
+        "ZQDR-410，410 kW"
+      ],
+      "control_system": [
+        "联合调节器油马达 / 后期微机励磁"
+      ],
+      "height_mm": [
+        "4,755 mm / 4,725 mm【冲突：同客运型，并存】（资料有冲突，待核实）"
+      ],
+      "power_total": [
+        "3,300 马力（2,430 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "全钢焊接框架式侧墙承载（16Mn 骨架 + 2.5 mm 蒙皮）"
+      ],
+      "cab_layout": [
+        "双司机室、内走廊式"
+      ],
+      "auxiliary_supply": [
+        "ZQF-80 起动发电机，110 V 直流"
+      ],
+      "main_generator": [
+        "TQFR-3000（2,985 kVA）+ GTF-4800/770"
+      ],
+      "coupler": [
+        "13 号下作用车钩（1990 后）"
+      ],
+      "tractive_effort_note": [
+        "起动 435 kN，持续 324 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7c/DF4B_1743.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DF4B_1743.JPG/960px-DF4B_1743.JPG",
+        "DF4B 1743.JPG",
+        "火车侠01",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:DF4B_1743.JPG",
+        "2010-03-06 09:15:18",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风4B型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df4b-freight",
+    "n": "DF4B（货运型） 型内燃机车",
+    "e": "DF4B Freight Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "DF4B（货运型） 是中国铁路柴油电力牵引车型。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DF4B_1743.JPG/960px-DF4B_1743.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/7/7c/DF4B_1743.JPG",
+    "ms": [
+      "cn-df4b-freight"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      },
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

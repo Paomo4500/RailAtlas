@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd1b",
+    "c": "HXD1B",
+    "n": "HXD1B 型电力机车",
+    "e": "HXD1B Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单节机车，6 轴（Co-Co）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：在 HXD1（8 轴 9600 kW）平台基础上，为满足平原重载快捷货运，2006 年制定 6 轴 9600 kW 方案，2007 年签约定型 HXD1B。",
+    "ov": "研发背景：在 HXD1（8 轴 9600 kW）平台基础上，为满足平原重载快捷货运，2006 年制定 6 轴 9600 kW 方案，2007 年签约定型 HXD1B。\n发展历史：2009 年量产，主要配属武汉、郑州等局担当货运。\n设计特点：单节 Co-Co、轴重 25 t、车体参照西门子为丹麦国铁 EG 3100 型外观、IGBT 水冷变流、CCB II 电空制动。\n运用范围：沪汉蓉、京广等干线重载货列。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd1b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ],
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节机车，6 轴（Co-Co）"
+      ],
+      "production_history": [
+        "2009 年（2009-01 首台下线，2009-07 交付武汉局）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'（Co-Co）；华氏 0-6-6-0"
+      ],
+      "bogie": [
+        "ZED120-Co 型三轴转向架（两台，\"目\"字构架）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        150
+      ],
+      "axle_load_t": [
+        25
+      ],
+      "length_mm": [
+        22670
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交，IGBT 水冷"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动（电制动 9,600 kW）+ 空气制动；CCB II 微机控制电空制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "current_collection": [
+        "TSG15B 型单臂式，车顶 2 台"
+      ],
+      "traction_motor": [
+        "西门子 1TB2822-0SF02 或中车株洲电机 YQ-1633，额定 1,633 kW ×6 台（直接转矩控制）"
+      ],
+      "converter": [
+        "西门子 SIBAC E34-3000（6500V/600A IGBT 水冷）"
+      ],
+      "control_system": [
+        "SIBAS 32 微机 + TCN（WTB/MVB）+ CCB II 制动"
+      ],
+      "power_total": [
+        "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双端司机室"
+      ],
+      "auxiliary_supply": [
+        "2 台 IGBT 辅助逆变器（CVCF + VVVF）"
+      ],
+      "hauled_load": [
+        "平原单机牵引 5,500～6,000 t 货列"
+      ],
+      "test_speed_note": [
+        "132 km/h（2009-05 HXD1B-0002 动力学试验）"
+      ],
+      "tractive_effort_note": [
+        "启动 570 kN，持续 422 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c4/China_Railways_HXD1B_0404.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/China_Railways_HXD1B_0404.jpg/960px-China_Railways_HXD1B_0404.jpg",
+        "China Railways HXD1B 0404.jpg",
+        "Alancrh",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_HXD1B_0404.jpg",
+        "2011-07-26",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐1B型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd1b",
+    "n": "HXD1B 型电力机车",
+    "e": "HXD1B Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：在 HXD1（8 轴 9600 kW）平台基础上，为满足平原重载快捷货运，2006 年制定 6 轴 9600 kW 方案，2007 年签约定型 HXD1B。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/China_Railways_HXD1B_0404.jpg/960px-China_Railways_HXD1B_0404.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/c/c4/China_Railways_HXD1B_0404.jpg",
+    "ms": [
+      "cn-hxd1b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df7g-sifang",
+    "c": "DF7G（四方/戚墅堰厂型）",
+    "n": "DF7G（四方/戚墅堰厂型） 型内燃机车",
+    "e": "DF7G Sifang/Qishuyan Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机",
+    "iy": null,
+    "pf": null,
+    "sm": "四方、戚墅堰制造的 DF7G 调车机车分支，使用 0001 起的车号区间。采用柴油机及交—直流电传动；与二七厂型属于不同制造方案，不能以“内燃”和“电传动”互相对立划分。",
+    "ov": "四方、戚墅堰制造的 DF7G 调车机车分支，使用 0001 起的车号区间。采用柴油机及交—直流电传动；与二七厂型属于不同制造方案，不能以“内燃”和“电传动”互相对立划分。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df7g-sifang",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ],
+      [
+        "crrc-qishuyan",
+        "中车戚墅堰机车有限公司",
+        "中车戚墅堰",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "production_history": [
+        "2002 年 12 月试制；2003 下半年批量"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "单侧铸铁闸瓦 + 手制动"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "control_system": [
+        "日本 OMRON 可编程逻辑控制器（PLC），含故障诊断"
+      ],
+      "power_total": [
+        "1840–2200（按批次）"
+      ],
+      "length_mm": [
+        19400
+      ],
+      "cab_layout": [
+        "规范化司机室，两组操纵台可双向操纵；室顺序 制动→司机→电气→辅助→动力→冷却"
+      ],
+      "auxiliary_supply": [
+        "辅助交流发电机驱动冷却风扇、通风机"
+      ],
+      "main_generator": [
+        "JF208A 无刷励磁同步发电机 + 硅整流"
+      ],
+      "tractive_effort_note": [
+        "起动 435 kN / 持续 324 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "formation": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "production_history": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      "mass_t": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      "speed_design": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      "transmission": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "braking_system": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "power_supply": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "control_system": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "power_total": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      "length_mm": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      "cab_layout": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "main_generator": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/98/201704_DF7G-0039_at_Shanghai_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/201704_DF7G-0039_at_Shanghai_Station.jpg/960px-201704_DF7G-0039_at_Shanghai_Station.jpg",
+        "201704 DF7G-0039 at Shanghai Station.jpg",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201704_DF7G-0039_at_Shanghai_Station.jpg",
+        "2017-04-15 10:03:30",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://crrcgc.cc/qsy/2016-04/22/article_8B425A03F0B149B1AE3CAB103A174798.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风7G型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df7g-sifang",
+    "n": "DF7G（四方/戚墅堰厂型） 型内燃机车",
+    "e": "DF7G Sifang/Qishuyan Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "四方、戚墅堰制造的 DF7G 调车机车分支，使用 0001 起的车号区间。采用柴油机及交—直流电传动；与二七厂型属于不同制造方案，不能以“内燃”和“电传动”互相对立划分。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/201704_DF7G-0039_at_Shanghai_Station.jpg/960px-201704_DF7G-0039_at_Shanghai_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/98/201704_DF7G-0039_at_Shanghai_Station.jpg",
+    "ms": [
+      "cn-df7g-sifang"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

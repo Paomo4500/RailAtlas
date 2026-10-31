@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss3b",
+    "c": "SS3B",
+    "n": "SS3B 型电力机车",
+    "e": "SS3B Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "固定重联十二轴（两节相同六轴机车通过中间车钩、橡胶联挂风挡、电气/空气重联管线连接；无外重联，不能另与一台 SS3B 重联）",
+    "iy": null,
+    "pf": null,
+    "sm": "设计特点：双机重联十二轴，两节间设中间走廊连通，车顶 25 kV 高压连接线；每节取消一个司机室、一台受电弓、一台空压机；主电路交—直，不等分三段半控桥相控；转向架同 SS3 4000系三轴不等轴距；采用 LCU + 微机柜 + TCN 标准（MVB+WTB）网络控制。",
+    "ov": "设计特点：双机重联十二轴，两节间设中间走廊连通，车顶 25 kV 高压连接线；每节取消一个司机室、一台受电弓、一台空压机；主电路交—直，不等分三段半控桥相控；转向架同 SS3 4000系三轴不等轴距；采用 LCU + 微机柜 + TCN 标准（MVB+WTB）网络控制。\n运用范围：成都局贵阳、昆明局昆明、南宁局柳州等机务段；内蒙古东乌、山西孝柳铁路重载煤炭列车。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss3b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ],
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "固定重联十二轴（两节相同六轴机车通过中间车钩、橡胶联挂风挡、电气/空气重联管线连接；无外重联，不能另与一台 SS3B 重联）"
+      ],
+      "production_history": [
+        "2002年（2002.12 首两组出厂，2003.1 试运行；生产期 2002—2011）"
+      ],
+      "axle_arrangement": [
+        "2×(Co'Co')（UIC：Co'Co'+Co'Co'）"
+      ],
+      "bogie": [
+        "三轴不等轴距转向架（与 SS3 4000系相同，无单独型号代号）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "height_mm": [
+        4750
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "length_mm": [
+        42832
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "braking_system": [
+        "踏面制动 + 加馈电阻制动（电气制动轮周功率达 8,000 kW）；电控空气制动"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "DSA200 型（每节司机室后车顶一台）"
+      ],
+      "traction_motor": [
+        "ZQ800-1（ZD103）× 6/节；小时 800 kW，持续 720 kW，额定 1,550 V"
+      ],
+      "converter": [
+        "主变压器低压侧晶闸管不等分三段半控桥相控平滑调压，双拍全波桥式整流"
+      ],
+      "control_system": [
+        "不等分三段半控桥相控无级调压；基于 TCN（MVB+WTB）的分布式网络控制"
+      ],
+      "mass_t": [
+        "2 × 138 t = 276 t（清单值，待核实）"
+      ],
+      "power_total": [
+        "2 × 4,320 kW（持续）；2 × 4,800 kW（小时）（正文另述持续 2×4,350 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "框架式整体承载钢结构，贯通式双侧内走廊"
+      ],
+      "cab_layout": [
+        "每节一端司机室，两节间中间走廊连通"
+      ],
+      "coupler": [
+        "中间车钩（未找到具体型号）（清单值，待核实）"
+      ],
+      "hauled_load": [
+        "4‰ 直线坡道：停坡起动 10,000 t，均衡速度 54 km/h；6‰ 坡道：6,000 t，64 km/h；12‰～13‰ 长大坡道实测牵引 4,000 t"
+      ],
+      "tractive_effort_note": [
+        "持续 2 × 317.8 = 635.6 kN；起动 2 × 470.9 = 941.8 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a2/SS3B_5010_20111117.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SS3B_5010_20111117.jpg/960px-SS3B_5010_20111117.jpg",
+        "SS3B 5010 20111117.jpg",
+        "颐园新居",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS3B_5010_20111117.jpg",
+        "2011-11-17",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山3B型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3B"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss3b",
+    "n": "SS3B 型电力机车",
+    "e": "SS3B Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "设计特点：双机重联十二轴，两节间设中间走廊连通，车顶 25 kV 高压连接线；每节取消一个司机室、一台受电弓、一台空压机；主电路交—直，不等分三段半控桥相控；转向架同 SS3 4000系三轴不等轴距；采用 LCU + 微机柜 + TCN 标准（MVB+WTB）网络控制。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SS3B_5010_20111117.jpg/960px-SS3B_5010_20111117.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/a/a2/SS3B_5010_20111117.jpg",
+    "ms": [
+      "cn-ss3b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      },
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}
