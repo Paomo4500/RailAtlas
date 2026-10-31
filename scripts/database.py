@@ -139,7 +139,8 @@ def assemble(root=ROOT):
         need(m['cat'] in maps['categories'], f'{mid}: unknown category {m["cat"]}')
         need(m['pw'] in ('electric','diesel','steam','unpowered','hybrid','battery','hydrogen','other'), f'{mid}: invalid power')
         need(m['st'] in ('in_service','limited','under_development','retired','preserved'), f'{mid}: invalid status')
-        need(m['ct'] and m['mf'] and m['op'], f'{mid}: country/manufacturer/operator required')
+        manufacturer_unknown = m['cat'] == 'freight-wagon' and m.get('manufacturerStatus') == 'unidentified'
+        need(m['ct'] and (m['mf'] or manufacturer_unknown) and m['op'], f'{mid}: country/manufacturer/operator required')
         for c in m['ct']:
             need(isinstance(c,list) and len(c)>=1 and c[0] in maps['countries'], f'{mid}: unknown country {c}')
         for mf in m['mf']:
@@ -166,7 +167,10 @@ def assemble(root=ROOT):
             need(isinstance(photo,list) and len(photo)>=9, f'{mid}: invalid media tuple')
             need(all(url(photo[i]) for i in (0,1,5,6)) and all(text(photo[i]) for i in (2,3,4,8)), f'{mid}: photo URL/credit/license required')
         if mid not in base_by:
-            need(m['md'], f'{mid}: new vehicle requires a licensed photo')
+            pending_media = m.get('mediaStatus', {})
+            allow_pending = (m['st'] == 'under_development' and isinstance(pending_media, dict) and
+                             pending_media.get('state') == 'not_available' and text(pending_media.get('reason')))
+            need(m['md'] or allow_pending, f'{mid}: new vehicle requires a licensed photo or an explicit pre-service media gap')
         if not m['md']: warnings.append(f'{mid}: no licensed photo yet')
         for key in ('ct','cu'):
             need(s.get(key) is None or url(s.get(key)), f'{mid}: invalid series.{key}')

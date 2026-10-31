@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-1293",
+    "c": "ÖBB 1293",
+    "n": "ÖBB 1293 型 Vectron MS 电力机车",
+    "e": "ÖBB Class 1293 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单机",
+    "iy": 2018,
+    "pf": null,
+    "sm": "1293 是 Siemens Vectron 的多系统（MS）型在 ÖBB 的车型代号，支持欧洲四种主要电气化制式，用于跨境客货运输。",
+    "ov": "模块化、可重构设计，Bo′Bo′ 轴式；ÖBB 框架协议最多 200 台，至 2025 年全部以 MS 型订购。",
+    "dv": "ÖBB 于2017年订购多系统Vectron，2018年开始交付。车队包含不同跨境装备包，不能将通用平台的全部供电和速度选项视为每台机车的配置。",
+    "ft": "牵引控制源自 ES64U4、列车控制包源自 ES64F4；牵引电机挠性支承于构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）；模块化安全设备柜。",
+    "rl": "",
+    "fam": "Siemens Vectron",
+    "sr": "at-1293",
+    "up": "2026-10-31T10:35:27.384752+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2018
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "cars": [
+        1
+      ],
+      "axle_arrangement": [
+        "Bo′Bo′"
+      ],
+      "wheel_diameter": [
+        "1250 / 1160（新轮 / 磨耗）"
+      ],
+      "length_mm": [
+        18980
+      ],
+      "width_mm": [
+        3012
+      ],
+      "height_mm": [
+        4248
+      ],
+      "axle_load_t": [
+        22.5
+      ],
+      "speed_design": [
+        "本车队核准 160 / 200 km/h"
+      ],
+      "power_total": [
+        "交流 6400 kW；3 kV直流 6000 kW"
+      ],
+      "power_unit": [
+        "6400（AC）/ 6000（DC 3 kV）"
+      ],
+      "tractive_effort_start": [
+        340
+      ],
+      "braking_system": [
+        "轮装盘式制动 + 电力再生制动；电制动 240 kN"
+      ],
+      "transmission": [
+        "牵引电机挠性支承于转向架构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）"
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC"
+      ],
+      "current_collection": [
+        "受电弓"
+      ],
+      "traction_motor": [
+        "Siemens 1TB2723-0GA02"
+      ],
+      "control_system": [
+        "Alstom IVC ETCS L1/2；LZB、PZB、MIREL、SCMT、SHP（依装备包）"
+      ],
+      "safety_system": [
+        "模块化安全设备柜与预设计安装点"
+      ],
+      "operating_mass_t": [
+        90
+      ],
+      "speed_operating": [
+        "160 km/h；1293 047–051 为 200 km/h"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "formation": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "cars": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "axle_arrangement": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "wheel_diameter": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "length_mm": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "width_mm": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "height_mm": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "axle_load_t": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "speed_design": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "power_total": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "power_unit": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "tractive_effort_start": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "braking_system": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "transmission": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "power_supply": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "current_collection": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "traction_motor": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "safety_system": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      "speed_operating": [
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ]
+    },
+    "al": [
+      "OBB 1293",
+      "OEBB 1293",
+      "奥地利 1293"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg/960px-%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+        "ÖBB Vectron 1293-001 Knittelfeld 2 2018-10-20.jpg",
+        "Herbert Ortner",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+        "2018-10-20 14:13:41",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/18/%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg/960px-%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+        "ÖBB Vectron 1293 015 - Bhf Rattenberg - Tirol - AT.jpg",
+        "Frans Berkelaar",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+        "2019-09-11 11:20:55",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Siemens_Vectron"
+      ],
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+      ]
+    ],
+    "rel": [
+      "br-193",
+      "at-railjet-2"
+    ],
+    "parameterQuality": {}
+  },
+  "series": {
+    "s": "at-1293",
+    "n": "ÖBB 1293 型 Vectron MS 电力机车",
+    "e": "ÖBB Class 1293 Electric Locomotive",
+    "cn": "奥地利",
+    "cat": "电力机车",
+    "sm": "1293 是 Siemens Vectron 的多系统（MS）型在 ÖBB 的车型代号，支持欧洲四种主要电气化制式，用于跨境客货运输。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg/960px-%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+    "ms": [
+      "at-1293"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-sgnss-4552",
+    "c": "ÖBB Sgnss 4552",
+    "n": "ÖBB Sgnss 4552 型集装箱平车",
+    "e": "ÖBB Sgnss 4552",
+    "cat": "freight-wagon",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆无动力货车",
+    "iy": null,
+    "pf": null,
+    "sm": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+    "ov": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "UIC 571-4 联合运输平车（S 类特种平车）",
+    "sr": "at-sgnss-4552",
+    "up": "2026-10-31T10:35:27.395342+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [],
+    "op": [
+      [
+        "Rail Cargo Austria AG",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "cars": [
+        1
+      ],
+      "formation": [
+        "单辆无动力货车"
+      ],
+      "axle_count": [
+        4
+      ],
+      "axle_arrangement": [
+        "2′2′"
+      ],
+      "length_mm": [
+        19740
+      ],
+      "tare_t": [
+        20.5
+      ],
+      "mass_t": [
+        20.5
+      ],
+      "payload_t": [
+        "D类线路：100 km/h时70 t；120 km/h时60 t"
+      ],
+      "speed_operating": [
+        "100 / 120 km/h（随载重）"
+      ],
+      "cargo_types": [
+        "ISO集装箱、交换箱"
+      ],
+      "loading_mode": [
+        "上部起重吊装；集装箱定位销固定"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "cars": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "formation": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "axle_count": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "axle_arrangement": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "length_mm": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "tare_t": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "mass_t": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "payload_t": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "speed_operating": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "cargo_types": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      "loading_mode": [
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ]
+    },
+    "al": [
+      "OEBB Sgnss 4552",
+      "奥地利 Sgnss 4552"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg/960px-Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+        "Sgnss 31 81 4552 047-0 Hapag-Lloyd Bahnhof Viehhofen.jpg",
+        "Linie29",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+        "2016-04-21 12:49:17",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Rail Cargo Group",
+        "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Flachwagen"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Containertragwagen"
+      ]
+    ],
+    "rel": [],
+    "manufacturerStatus": "unidentified"
+  },
+  "series": {
+    "s": "at-sgnss-4552",
+    "n": "ÖBB Sgnss 4552 型集装箱平车",
+    "e": "ÖBB Sgnss 4552",
+    "cn": "奥地利",
+    "cat": "铁路货车",
+    "sm": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg/960px-Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+    "ms": [
+      "at-sgnss-4552"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "rail-cargo-austria",
+        "n": "Rail Cargo Austria AG"
+      }
+    ]
+  }
+}

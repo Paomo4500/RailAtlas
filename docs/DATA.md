@@ -29,7 +29,7 @@
 
 图片类型：`exterior`、`interior`、`cab`、`detail`、`livery`、`history`、`drawing`。来源的 URL 做语法与引用存在性检查；校验不宣称已验证网络可达、图片内容真实或技术事实正确。现有书刊空 URL、未知图片日期、缺图被保留并显示质量提示。
 
-新参数或公共实体不需要资料 Agent 编辑共享配置。例如在新增车型文件顶层添加：
+新参数或公共实体不需要开发者 编辑共享配置。例如在新增车型文件顶层添加：
 
 ```json
 {
@@ -47,4 +47,8 @@
 
 `config/identity-lock.json` 中仅记录原顺序和必须保留的旧 ID；新 ID 自动加入汇总，不必追加手工总数或原顺序。新条目按稳定 ID 排在旧顺序之后。`tests/fixtures/baseline-data.json` 只作原始快照和旧例外的证据，修改车型只读 data/vehicles。
 
-扩展路径：新增 Agent 继续按文件隔离；i18n 和 specSources 提供语言与来源追踪；rel 保持车型关系；`dist/data.json` + manifest 是未来 iOS/API 的静态消费起点。数万车型时单 HTML 全量加载、客户端模糊搜索和图片列表会成为性能瓶颈，届时应添加分页/搜索索引或 API；本次没有声称做过数万条浏览器压力测试。
+扩展路径：i18n 和 specSources 提供语言与来源追踪；rel 保持车型关系；`dist/data.json` + manifest 是未来 iOS/API 的静态消费起点。数万车型时单 HTML 全量加载、客户端模糊搜索和图片列表会成为性能瓶颈，届时应添加分页/搜索索引或 API；本次没有声称做过数万条浏览器压力测试。
+
+新增可选显示关系字段：`model.browseFamily`（稳定系列关系键）、`browseFamilyName`（显示名）、`browseFamilyDefault`（默认代表型号）。它们仅用于浏览投影，不改变独立车型ID或单车型收藏/对比。
+
+未知信息的明确表达：货车可在制造厂尚未查明时使用 `mf: []` 与 `manufacturerStatus: "unidentified"`；前端隐藏制造商空卡。未投入运营的车型可在 `st: "under_development"` 时使用空 `md`，但必须附 `mediaStatus: {"state":"not_available","reason":"具体缺图原因"}`，并保留可追溯来源；其他新增车型仍要求有授权照片。缺图不允许用其他型号冒充，投运后须补充真实照片。

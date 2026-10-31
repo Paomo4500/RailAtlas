@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-4023",
+    "c": "ÖBB 4023",
+    "n": "ÖBB 4023 型 Talent 三辆编组动车组",
+    "e": "ÖBB Class 4023 Talent EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "3辆铰接式电力动车组",
+    "iy": null,
+    "pf": null,
+    "sm": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+    "ov": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+    "dv": "ÖBB于2000年代引入电动Talent；本记录不采用德国柴油Talent的空重、轴重和加速度。",
+    "ft": "贯通式低地板客室，端部动力转向架与中间雅各布斯转向架。",
+    "rl": "",
+    "fam": "Bombardier Talent 第一代（后继 Talent 2 / Talent 3，ÖBB 另购 Talent 3 为 4758）",
+    "sr": "at-4023",
+    "up": "2026-10-31T10:35:27.390111+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bombardier-transportation",
+        "Bombardier Transportation",
+        "Bombardier",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "width_mm": [
+        2925
+      ],
+      "transmission": [
+        "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+      ],
+      "current_collection": [
+        "架空接触网，受电弓"
+      ],
+      "interior": [
+        "低地板贯通区、多用途区"
+      ],
+      "cars": [
+        3
+      ],
+      "formation": [
+        "3辆铰接式电力动车组"
+      ],
+      "length_mm": [
+        "约52000"
+      ],
+      "power_total": [
+        1440
+      ],
+      "speed_operating": [
+        140
+      ],
+      "speed_design": [
+        140
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC"
+      ],
+      "axle_arrangement": [
+        "Bo′2′2′Bo′"
+      ],
+      "seats": [
+        151
+      ],
+      "bogie": [
+        "雅各布斯铰接转向架；两端为动力转向架"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "transmission": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "current_collection": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "interior": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "cars": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "formation": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "length_mm": [
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ],
+      "power_total": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "power_supply": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "axle_arrangement": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      "seats": [
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ],
+      "bogie": [
+        "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ]
+    },
+    "al": [
+      "OBB 4023",
+      "OEBB 4023",
+      "奥地利 4023"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg/960px-%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+        "ÖBB 4023 Kammer am Attersee 29082026.jpg",
+        "AtterseeMM",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+        "2026-08-28",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      ],
+      [
+        "ÖBB kompakt 2025/26：区域客运车型",
+        "ÖBB",
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ]
+    ],
+    "rel": [
+      "at-4024",
+      "at-4124"
+    ],
+    "browseFamily": "oebb-talent-1",
+    "browseFamilyName": "ÖBB Talent 1 系列",
+    "browseFamilyDefault": false
+  },
+  "series": {
+    "s": "at-4023",
+    "n": "ÖBB 4023 型 Talent 三辆编组动车组",
+    "e": "ÖBB Class 4023 Talent EMU",
+    "cn": "奥地利",
+    "cat": "普通动车组",
+    "sm": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg/960px-%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+    "ms": [
+      "at-4023"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

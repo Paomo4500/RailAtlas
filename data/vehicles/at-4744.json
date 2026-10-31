@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-4744",
+    "c": "ÖBB 4744",
+    "n": "ÖBB 4744 型 Cityjet 区域动车组",
+    "e": "ÖBB Class 4744 Desiro ML Cityjet EMU",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "动力分散 EMU",
+    "iy": 2016,
+    "pf": null,
+    "sm": "ÖBB 区域/近郊电力动车组，Siemens Desiro ML 平台，2015 年起随 Cityjet 品牌投用。",
+    "ov": "3 辆编组 EMU，用于区域（R-Bahn）客运，每侧 4 门，低地板比例约 65%。",
+    "dv": "作为 Cityjet 计划首批车型 2015 年投用；4744（区域变体）2016 年起投运。",
+    "ft": "8 台三相异步牵引电机、IGBT 牵引、空心轴驱动；低地板入口适配 600 mm 站台；全车空调与昼夜感应照明。",
+    "rl": "",
+    "fam": "Siemens Desiro ML",
+    "sr": "at-4744",
+    "up": "2026-10-31T10:35:27.388304+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2016
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "动力分散 EMU"
+      ],
+      "cars": [
+        3
+      ],
+      "axle_arrangement": [
+        "Bo'Bo' + 2'2' + Bo'Bo'"
+      ],
+      "bogie": [
+        "Typ SF6500，轴距 2300 mm"
+      ],
+      "length_mm": [
+        75152
+      ],
+      "width_mm": [
+        2820
+      ],
+      "height_mm": [
+        4257
+      ],
+      "mass_t": [
+        145
+      ],
+      "axle_load_t": [
+        "< 17"
+      ],
+      "speed_design": [
+        160
+      ],
+      "speed_operating": [
+        160
+      ],
+      "power_total": [
+        2600
+      ],
+      "tractive_effort_start": [
+        170
+      ],
+      "acceleration": [
+        1.1
+      ],
+      "braking_system": [
+        "轮盘制动、压缩空气制动、弹簧储能制动；紧急时含磁轨制动"
+      ],
+      "transmission": [
+        "交-直-交，空心轴驱动（Hohlwellenantrieb），基于 IGBT 的四象限制动 + 脉冲逆变器"
+      ],
+      "train_supply": [
+        "电暖（Elektrische Heizung）；具体辅助供电容量未找到"
+      ],
+      "power_supply": [
+        "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~（接触网）"
+      ],
+      "current_collection": [
+        "受电弓（端部车）"
+      ],
+      "traction_motor": [
+        "8 台三相异步电机（Drehstrom-Asynchronmotoren）"
+      ],
+      "converter": [
+        "IGBT 四象限制动 + 脉冲逆变器"
+      ],
+      "control_system": [
+        "PZB、ETCS Level 2（未提及 LZB）"
+      ],
+      "safety_system": [
+        "上述列车防护系统"
+      ],
+      "seats": [
+        254
+      ],
+      "seat_classes": [
+        "仅二等（2. Klasse）"
+      ],
+      "interior": [
+        "低地板比例约 65%，地板高 600 mm ü. SoK；3 个多功能区（轮椅/婴儿车/自行车）"
+      ],
+      "accessibility": [
+        "低地板入口、无障碍卫生间 + 标准卫生间、WLAN；适配 600 mm 站台"
+      ],
+      "facilities": [
+        "空调、LED 头灯、昼夜感应照明、品牌 Cityjet 内饰"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "formation": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "cars": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "axle_arrangement": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "bogie": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "length_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "width_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "height_mm": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "mass_t": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "axle_load_t": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "speed_design": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "speed_operating": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "power_total": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "tractive_effort_start": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "acceleration": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "braking_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "transmission": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "train_supply": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "power_supply": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "current_collection": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "traction_motor": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "converter": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "control_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "safety_system": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "seats": [
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ],
+      "seat_classes": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "interior": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "accessibility": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      "facilities": [
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ]
+    },
+    "al": [
+      "OBB 4744",
+      "OEBB 4744",
+      "奥地利 4744"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg/1280px-%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+        "ÖBB 4744 Desiro ML Cityjet na nádraží Attnang-Puchheim.jpg",
+        "Ladabohac",
+        "CC0",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+        "2024-02-11 11:01:43",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet"
+      ],
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+      ],
+      [
+        "ÖBB kompakt 2025/26：区域客运车型",
+        "ÖBB",
+        "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+      ]
+    ],
+    "rel": [
+      "at-4746"
+    ],
+    "parameterQuality": {
+      "interior": {
+        "status": "qualified",
+        "basis": "提供清单及其技术参考文献"
+      }
+    },
+    "browseFamily": "oebb-desiro-ml",
+    "browseFamilyName": "ÖBB Desiro ML 系列",
+    "browseFamilyDefault": true
+  },
+  "series": {
+    "s": "at-4744",
+    "n": "ÖBB 4744 型 Cityjet 区域动车组",
+    "e": "ÖBB Class 4744 Desiro ML Cityjet EMU",
+    "cn": "奥地利",
+    "cat": "普通动车组",
+    "sm": "ÖBB 区域/近郊电力动车组，Siemens Desiro ML 平台，2015 年起随 Cityjet 品牌投用。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg/1280px-%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+    "ms": [
+      "at-4744"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

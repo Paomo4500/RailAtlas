@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-railjet-1",
+    "c": "ÖBB Railjet 1",
+    "n": "ÖBB Railjet 第一代推挽式列车组",
+    "e": "ÖBB Railjet 1",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "7辆客车＋独立牵引机车",
+    "iy": 2008,
+    "pf": null,
+    "sm": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+    "ov": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+    "dv": "2008年开始商业运营，后续批次的席别和定员有所调整。",
+    "ft": "模块化 Viaggio Comfort 车体（Maribor 制车体、Wien Simmering 总装）；气密通过台；多系统机车实现跨境；列车母线（Zugsammelschiene）为客车供电。",
+    "rl": "",
+    "fam": "Siemens Viaggio Comfort（客车平台）；牵引机车为 Siemens EuroSprinter ES64U2 (ÖBB 1116) / ES64U4 (ÖBB 1216) \"Taurus\"",
+    "sr": "at-railjet-1",
+    "up": "2026-10-31T10:35:27.387158+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2008
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "7辆客车＋独立牵引机车"
+      ],
+      "cars": [
+        7
+      ],
+      "width_mm": [
+        2825
+      ],
+      "height_mm": [
+        4050
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "speed_test": [
+        275
+      ],
+      "braking_system": [
+        "电空制动（带防滑、紧急制动旁路、滚动监控）；磁轨制动（控制车后转向架除外）；弹簧储能制动"
+      ],
+      "train_supply": [
+        "列车母线（Zugsammelschiene）交流 1000 V / 16,7 Hz 或 1500 V / 50 Hz，直流 1500 V 或 3000 V（UIC 四电压制式）；具体供电容量未找到"
+      ],
+      "safety_system": [
+        "上述列车防护系统即为主要安全系统"
+      ],
+      "seats": [
+        "ÖBB 编组 01–51：404 座；编组 52–60：442 座；ČD：442 座"
+      ],
+      "seat_classes": [
+        "Business Class / First Class（1. Kl）/ Economy Class（2. Kl）+ Bordrestaurant（餐车）"
+      ],
+      "interior": [
+        "Economy 2+2、First 1+2、Business 包厢式；气密通过台；空调"
+      ],
+      "accessibility": [
+        "无障碍卫生间（全列）、轮椅升降台（每侧上下车处）、3 个轮椅位（ARbmpz 车厢）、婴儿车区"
+      ],
+      "facilities": [
+        "Bordbistro/小卖部、部分车次插座与信息娱乐系统"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "speed_design": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "speed_test": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "braking_system": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "train_supply": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "safety_system": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "interior": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ],
+      "facilities": [
+        "https://en.wikipedia.org/wiki/Railjet",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ]
+    },
+    "al": [
+      "ÖBB 8011（清单索引）",
+      "Viaggio Comfort Railjet",
+      "OEBB Railjet 1",
+      "奥地利 Railjet 1"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railjet-Oesterreich.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Railjet-Oesterreich.JPG/960px-Railjet-Oesterreich.JPG",
+        "Railjet-Oesterreich.JPG",
+        "Pechristener",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:Railjet-Oesterreich.JPG",
+        "2008-09-16",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg/960px-Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg",
+        "Railjet 860 approaches Jenbach, 30.12.2016.jpg",
+        "Liberaler Humanist",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Railjet_860_approaches_Jenbach,_30.12.2016.jpg",
+        "2016-12-30 14:26:41",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Railjet"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation"
+      ],
+      [
+        "车型技术与运营资料",
+        "Siemens Mobility",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+      ]
+    ],
+    "rel": [
+      "at-railjet-2",
+      "at-bmpz-railjet",
+      "at-1116",
+      "at-1216"
+    ],
+    "parameterQuality": {}
+  },
+  "series": {
+    "s": "at-railjet-1",
+    "n": "ÖBB Railjet 第一代推挽式列车组",
+    "e": "ÖBB Railjet 1",
+    "cn": "奥地利",
+    "cat": "铁路客车",
+    "sm": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Railjet-Oesterreich.JPG/960px-Railjet-Oesterreich.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railjet-Oesterreich.JPG",
+    "ms": [
+      "at-railjet-1"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

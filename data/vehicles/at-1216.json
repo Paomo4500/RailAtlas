@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-1216",
+    "c": "ÖBB 1216",
+    "n": "ÖBB 1216 型 Taurus III 多系统电力机车",
+    "e": "ÖBB Class 1216 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "单机",
+    "iy": 2006,
+    "pf": null,
+    "sm": "1216 是 ES64U4 四电压制式电力机车，ÖBB 称为第三代 Taurus（Taurus III）。",
+    "ov": "在 ES64U2 基础上扩展为四系统（15 kV / 25 kV AC 与 3 kV / 1.5 kV DC），用于泛欧跨境运输；机械平台延续 EuroSprinter。",
+    "dv": "2005 年 3 月 31 日慕尼黑-阿拉赫首发，2005–2011 年制造，2006 年起定期运营；全系列产量约 129 台（含各国运营商）。",
+    "ft": "模块化受电弓布置（交流宽滑板 + 直流窄滑板）、四台牵引电机、万向轴-空心轴驱动；不再产生 U/U2 的起步「Taurus 音响」。",
+    "rl": "",
+    "fam": "Siemens EuroSprinter / ES64U4（第四代多系统）",
+    "sr": "at-1216",
+    "up": "2026-10-31T10:35:27.383910+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2006
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机"
+      ],
+      "cars": [
+        1
+      ],
+      "axle_arrangement": [
+        "Bo′Bo′"
+      ],
+      "wheel_diameter": [
+        "1150 / 1070（新轮 / 磨耗）"
+      ],
+      "length_mm": [
+        19580
+      ],
+      "width_mm": [
+        3019
+      ],
+      "height_mm": [
+        3869
+      ],
+      "axle_load_t": [
+        21.75
+      ],
+      "speed_design": [
+        230
+      ],
+      "speed_operating": [
+        230
+      ],
+      "speed_test": [
+        357
+      ],
+      "power_total": [
+        "额定6000 kW；6400 kW（5分钟Booster）"
+      ],
+      "power_unit": [
+        6000
+      ],
+      "tractive_effort_start": [
+        300
+      ],
+      "braking_system": [
+        "电空制动（Elektropneumatisch）；列车制动为电子调节 + 气动后备"
+      ],
+      "transmission": [
+        "万向轴-空心轴驱动（Kardan-Hohlwellen-Antrieb）"
+      ],
+      "power_supply": [
+        "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC"
+      ],
+      "current_collection": [
+        "模块化受电弓（交流宽滑板 + 内侧直流窄滑板）"
+      ],
+      "traction_motor": [
+        "4 台"
+      ],
+      "control_system": [
+        "Alstom Atlas ETCS L1/2；LZB、PZB；A型SCMT、C型MIREL（按装备）"
+      ],
+      "safety_system": [
+        "Sifa"
+      ],
+      "operating_mass_t": [
+        87
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "formation": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "cars": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "axle_arrangement": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "wheel_diameter": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "length_mm": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "height_mm": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "axle_load_t": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "speed_test": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "power_total": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "power_unit": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "tractive_effort_start": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "braking_system": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "transmission": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "power_supply": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "current_collection": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "traction_motor": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      "safety_system": [
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ]
+    },
+    "al": [
+      "OBB 1216",
+      "OEBB 1216",
+      "奥地利 1216"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG/960px-%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+        "ÖBB-DB-TN EC 85 ÖBB 1216 011 Domegliara 20130824.JPG",
+        "Moliva",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+        "2013-08-24",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/72/Rekord-1216_MIH.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rekord-1216_MIH.jpg/960px-Rekord-1216_MIH.jpg",
+        "Rekord-1216 MIH.jpg",
+        "Sebastian Terfloth User:Sese_Ingolstadt",
+        "CC BY-SA 2.5",
+        "https://creativecommons.org/licenses/by-sa/2.5",
+        "https://commons.wikimedia.org/wiki/File:Rekord-1216_MIH.jpg",
+        "2006-10-13",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "ÖBB车辆技术数据表",
+        "ÖBB-Produktion",
+        "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+      ]
+    ],
+    "rel": [
+      "at-1016",
+      "at-1116",
+      "at-railjet-1"
+    ]
+  },
+  "series": {
+    "s": "at-1216",
+    "n": "ÖBB 1216 型 Taurus III 多系统电力机车",
+    "e": "ÖBB Class 1216 Electric Locomotive",
+    "cn": "奥地利",
+    "cat": "电力机车",
+    "sm": "1216 是 ES64U4 四电压制式电力机车，ÖBB 称为第三代 Taurus（Taurus III）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG/960px-%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+    "ms": [
+      "at-1216"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "operating_mass_t",
+        "n": "运行质量",
+        "u": "t",
+        "g": "dimension",
+        "a": "emu",
+        "o": 160,
+        "t": "number"
+      }
+    ]
+  }
+}

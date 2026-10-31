@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-2016",
+    "c": "ÖBB 2016",
+    "n": "ÖBB 2016 型 Hercules 柴油电力机车",
+    "e": "ÖBB Class 2016 Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "in_service",
+    "fm": "不适用（单机）",
+    "iy": 2002,
+    "pf": null,
+    "sm": "ÖBB 2016 是奥地利联邦铁路于 2002 年起投用的四轴中等功率柴油电力机车，绰号「Hercules」，用于非电气化干线客货运输及调车。",
+    "ov": "基于 Siemens Eurorunner ER20 平台，采用柴油电力传动、单轴驱动（Einzelachsantrieb）。",
+    "dv": "1990 年代末 ÖBB 为替换 2043/2143、2050 等老旧内燃机车公开招标；1999 年先行使选择权，初始订单 40 台，后追加至共 100 台，2002–2004 年制造。",
+    "ft": "2,000 kW 柴油发电机驱动四台牵引电动机；可选配 400 kW 列车供电；配备空气制动+动态制动；最小曲线半径 100 m。",
+    "rl": "",
+    "fam": "Siemens Eurorunner（ER20）",
+    "sr": "at-2016",
+    "up": "2026-10-31T10:35:27.385593+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Produktion GmbH",
+        2002
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "axle_arrangement": [
+        "Bo'Bo'（UIC）"
+      ],
+      "wheel_diameter": [
+        "1100（新）/ 1020（磨耗）"
+      ],
+      "length_mm": [
+        19275
+      ],
+      "width_mm": [
+        2870
+      ],
+      "speed_design": [
+        140
+      ],
+      "speed_operating": [
+        140
+      ],
+      "power_total": [
+        "柴油机2000 kW；牵引1750 kW（不供暖）/1600 kW（供暖）"
+      ],
+      "power_unit": [
+        "2,000（装机）；牵引可用功率 1,750 kW（无列车供电 ZS）/ 1,600 kW（有列车供电 ZS）"
+      ],
+      "tractive_effort_start": [
+        250
+      ],
+      "braking_system": [
+        "间接（空气/气动）制动 + 动态（电）制动；机车制动 SW-GPRmZ+E"
+      ],
+      "transmission": [
+        "柴油电力（dieselelektrisch / diesel-electric）"
+      ],
+      "diesel_engine": [
+        "MTU 16V4000 系列，16缸四冲程"
+      ],
+      "train_supply": [
+        "列车供电（Zugsammelschiene, ZS）400 kW"
+      ],
+      "control_system": [
+        "PZB 90、Sifa、MIREL VZ1（仅 2016 080 与 090 装备）；Eurorunner 通用列控另列 ETCS"
+      ],
+      "safety_system": [
+        "Sifa；PZB 90；2016 080/090增设MIREL VZ1"
+      ],
+      "cars": [
+        1
+      ],
+      "operating_mass_t": [
+        80
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "axle_arrangement": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "wheel_diameter": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "length_mm": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "width_mm": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "speed_design": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "speed_operating": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      "power_total": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      "power_unit": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "tractive_effort_start": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      "braking_system": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "transmission": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "diesel_engine": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      "train_supply": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "control_system": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "safety_system": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      "cars": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+        "https://de.wikipedia.org/wiki/ÖBB_2016",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+        "https://en.wikipedia.org/wiki/Eurorunner",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ],
+      "operating_mass_t": [
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ]
+    },
+    "al": [
+      "OBB 2016",
+      "OEBB 2016",
+      "奥地利 2016"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg/960px-Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+        "Siemens ER20, 2016 029, Österreichische Bundesbahnen-Holding AG (28264900517).jpg",
+        "Janusz Jakubowski from Warsaw, Poland",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Siemens_ER20,_2016_029,_%C3%96sterreichische_Bundesbahnen-Holding_AG_(28264900517).jpg",
+        "2018-07-01 19:58",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ec/Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg/960px-Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg",
+        "Wien Hbf ÖBB 2016 020 REX8 (53523308637).jpg",
+        "Rob Dammers",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Wien_Hbf_%C3%96BB_2016_020_REX8_(53523308637).jpg",
+        "2024-01-26 11:43",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "ÖBB",
+        "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/ÖBB_2016"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/ÖBB_Class_2016"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Eurorunner"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+      ]
+    ],
+    "rel": []
+  },
+  "series": {
+    "s": "at-2016",
+    "n": "ÖBB 2016 型 Hercules 柴油电力机车",
+    "e": "ÖBB Class 2016 Diesel-electric Locomotive",
+    "cn": "奥地利",
+    "cat": "内燃机车",
+    "sm": "ÖBB 2016 是奥地利联邦铁路于 2002 年起投用的四轴中等功率柴油电力机车，绰号「Hercules」，用于非电气化干线客货运输及调车。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg/960px-Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+    "ms": [
+      "at-2016"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-produktion",
+        "n": "ÖBB-Produktion GmbH"
+      }
+    ]
+  }
+}

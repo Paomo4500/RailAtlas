@@ -376,6 +376,15 @@
       "t": "text"
     },
     {
+      "k": "operating_mass_t",
+      "n": "运行质量",
+      "u": "t",
+      "g": "dimension",
+      "a": "emu",
+      "o": 160,
+      "t": "number"
+    },
+    {
       "k": "production_history",
       "n": "制造与投运记录",
       "u": "",
@@ -565,15 +574,6 @@
       "t": "number"
     },
     {
-      "k": "operating_mass_t",
-      "n": "运行质量",
-      "u": "t",
-      "g": "dimension",
-      "a": "emu",
-      "o": 160,
-      "t": "number"
-    },
-    {
       "k": "traction_motor_power",
       "n": "单台牵引电机功率",
       "u": "kW",
@@ -689,6 +689,11 @@
       "o": 60
     },
     {
+      "c": "AT",
+      "n": "奥地利",
+      "o": 120
+    },
+    {
       "c": "ES",
       "n": "西班牙",
       "o": 110
@@ -795,6 +800,18 @@
       "n": "中车齐齐哈尔车辆有限公司",
       "a": "中车齐车",
       "c": 1
+    },
+    {
+      "s": "vossloh",
+      "n": "Vossloh Schienenfahrzeugtechnik GmbH",
+      "a": "Vossloh",
+      "c": null
+    },
+    {
+      "s": "stadler-rail",
+      "n": "Stadler Rail AG",
+      "a": "Stadler",
+      "c": null
     },
     {
       "s": "bst",
@@ -905,6 +922,22 @@
     {
       "s": "db-fernverkehr",
       "n": "德国铁路长途运输公司"
+    },
+    {
+      "s": "oebb-produktion",
+      "n": "ÖBB-Produktion GmbH"
+    },
+    {
+      "s": "oebb-personenverkehr",
+      "n": "ÖBB-Personenverkehr AG"
+    },
+    {
+      "s": "city-airport-train",
+      "n": "City Air Terminal Betriebsgesellschaft m.b.H."
+    },
+    {
+      "s": "rail-cargo-austria",
+      "n": "Rail Cargo Austria AG"
     },
     {
       "s": "china-shenhua",
@@ -2121,6 +2154,321 @@
       "ft": false,
       "family": null,
       "familyNames": []
+    },
+    {
+      "s": "at-1016",
+      "n": "ÖBB 1016 型 Taurus 单系统电力机车",
+      "e": "ÖBB Class 1016 Electric Locomotive",
+      "cn": "奥地利",
+      "cat": "电力机车",
+      "sm": "1016 是西门子 EuroSprinter 家族 ES64U2 平台的单系统（仅 15 kV 16.7 Hz）电力机车，由 ÖBB 命名为「Taurus」。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/OEBB_1016_LCD.jpg/960px-OEBB_1016_LCD.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e1/OEBB_1016_LCD.jpg",
+      "ms": [
+        "at-1016"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-1116",
+      "n": "ÖBB 1116 型 Taurus 双系统电力机车",
+      "e": "ÖBB Class 1116 Electric Locomotive",
+      "cn": "奥地利",
+      "cat": "电力机车",
+      "sm": "1116 是 ES64U2 平台的双系统（15 kV 16.7 Hz + 25 kV 50 Hz）电力机车，用于跨境互操作客货运输，ÖBB 命名为 Taurus。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg/960px-%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+      "ms": [
+        "at-1116"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-1216",
+      "n": "ÖBB 1216 型 Taurus III 多系统电力机车",
+      "e": "ÖBB Class 1216 Electric Locomotive",
+      "cn": "奥地利",
+      "cat": "电力机车",
+      "sm": "1216 是 ES64U4 四电压制式电力机车，ÖBB 称为第三代 Taurus（Taurus III）。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG/960px-%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+      "ms": [
+        "at-1216"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-1293",
+      "n": "ÖBB 1293 型 Vectron MS 电力机车",
+      "e": "ÖBB Class 1293 Electric Locomotive",
+      "cn": "奥地利",
+      "cat": "电力机车",
+      "sm": "1293 是 Siemens Vectron 的多系统（MS）型在 ÖBB 的车型代号，支持欧洲四种主要电气化制式，用于跨境客货运输。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg/960px-%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+      "ms": [
+        "at-1293"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-2016",
+      "n": "ÖBB 2016 型 Hercules 柴油电力机车",
+      "e": "ÖBB Class 2016 Diesel-electric Locomotive",
+      "cn": "奥地利",
+      "cat": "内燃机车",
+      "sm": "ÖBB 2016 是奥地利联邦铁路于 2002 年起投用的四轴中等功率柴油电力机车，绰号「Hercules」，用于非电气化干线客货运输及调车。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg/960px-Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+      "ms": [
+        "at-2016"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-2070",
+      "n": "ÖBB 2070 型 Hector 柴油液力机车",
+      "e": "ÖBB Class 2070 Diesel-hydraulic Locomotive",
+      "cn": "奥地利",
+      "cat": "内燃机车",
+      "sm": "ÖBB 2070 是奥地利联邦铁路于 2000–2004 年引进的四轴柴油液力调车机车，绰号「Hector」，用于调车、货运及建筑列车，替换老旧 1040、2048、2060/2062/2067 等型。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg/960px-Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+      "ms": [
+        "at-2070"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4023",
+      "n": "ÖBB 4023 型 Talent 三辆编组动车组",
+      "e": "ÖBB Class 4023 Talent EMU",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg/960px-%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+      "ms": [
+        "at-4023"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4024",
+      "n": "ÖBB 4024 型 Talent 四辆编组动车组",
+      "e": "ÖBB Class 4024 Talent EMU",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4024是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg/960px-%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+      "ms": [
+        "at-4024"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4124",
+      "n": "ÖBB 4124 型 Talent 双电压动车组",
+      "e": "ÖBB Class 4124 Talent EMU",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/OBB_4124_Moenchhof.jpg/960px-OBB_4124_Moenchhof.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/8/80/OBB_4124_Moenchhof.jpg",
+      "ms": [
+        "at-4124"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4705",
+      "n": "ÖBB 4705 型 KISS CAT 机场动车组",
+      "e": "ÖBB 4705",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+      "hi": "",
+      "ct": null,
+      "cu": null,
+      "ms": [
+        "at-4705"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4706",
+      "n": "ÖBB 4706 型 KISS Railjet 双层动车组",
+      "e": "ÖBB 4706",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4706是Stadler为奥地利制造的6辆KISS双层电力动车组，作为Railjet双层长途列车，计划于2026年底起分批投入维也纳至萨尔茨堡运用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg/960px-%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/2/25/%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+      "ms": [
+        "at-4706"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4734",
+      "n": "ÖBB 4734 型 KISS Cityjet 四辆编组动车组",
+      "e": "ÖBB 4734",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4734是Stadler为奥地利制造的4辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/4734_xxx_Stadlauer_Ostbahnbruecke.jpg/960px-4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/0/02/4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+      "ms": [
+        "at-4734"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4736",
+      "n": "ÖBB 4736 型 KISS Cityjet 六辆编组动车组",
+      "e": "ÖBB 4736",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "4736是Stadler为奥地利制造的6辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%C3%96BB_4736_110_in_Wien_Hbf.jpg/960px-%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+      "ms": [
+        "at-4736"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4744",
+      "n": "ÖBB 4744 型 Cityjet 区域动车组",
+      "e": "ÖBB Class 4744 Desiro ML Cityjet EMU",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "ÖBB 区域/近郊电力动车组，Siemens Desiro ML 平台，2015 年起随 Cityjet 品牌投用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg/1280px-%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+      "ms": [
+        "at-4744"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-4746",
+      "n": "ÖBB 4746 型 Cityjet 市郊动车组",
+      "e": "ÖBB Class 4746 Desiro ML Cityjet EMU",
+      "cn": "奥地利",
+      "cat": "普通动车组",
+      "sm": "ÖBB Cityjet 的 S-Bahn 变体，Siemens Desiro ML 平台，每侧 6 门以适应高乘降频率。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg/960px-%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+      "ms": [
+        "at-4746"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-bmpz-railjet",
+      "n": "ÖBB Bmpz Railjet 二等座开敞式客车",
+      "e": "ÖBB Bmpz Railjet",
+      "cn": "奥地利",
+      "cat": "铁路客车",
+      "sm": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg/960px-2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+      "ms": [
+        "at-bmpz-railjet"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-hbbills-u",
+      "n": "ÖBB Hbbills-u 双轴滑动侧壁棚车",
+      "e": "ÖBB Hbbills U",
+      "cn": "奥地利",
+      "cat": "铁路货车",
+      "sm": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg/960px-Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+      "ms": [
+        "at-hbbills-u"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-nightjet-ng",
+      "n": "ÖBB Nightjet 新一代夜间列车组",
+      "e": "ÖBB Nightjet Ng",
+      "cn": "奥地利",
+      "cat": "铁路客车",
+      "sm": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg/960px-New_generation_nightjet_train_couchette_car_exterior.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg",
+      "ms": [
+        "at-nightjet-ng"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-railjet-1",
+      "n": "ÖBB Railjet 第一代推挽式列车组",
+      "e": "ÖBB Railjet 1",
+      "cn": "奥地利",
+      "cat": "铁路客车",
+      "sm": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Railjet-Oesterreich.JPG/960px-Railjet-Oesterreich.JPG",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railjet-Oesterreich.JPG",
+      "ms": [
+        "at-railjet-1"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-railjet-2",
+      "n": "ÖBB Railjet 第二代推挽式列车组",
+      "e": "ÖBB Railjet 2",
+      "cn": "奥地利",
+      "cat": "铁路客车",
+      "sm": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg/960px-Railjet_2._Generation_in_Landeck-Zams.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg",
+      "ms": [
+        "at-railjet-2"
+      ],
+      "ft": false
+    },
+    {
+      "s": "at-sgnss-4552",
+      "n": "ÖBB Sgnss 4552 型集装箱平车",
+      "e": "ÖBB Sgnss 4552",
+      "cn": "奥地利",
+      "cat": "铁路货车",
+      "sm": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+      "hi": "",
+      "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg/960px-Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+      "cu": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+      "ms": [
+        "at-sgnss-4552"
+      ],
+      "ft": false
     },
     {
       "s": "cn-cj1",
@@ -18180,6 +18528,4713 @@
         "ic-coach",
         "n-wagen"
       ]
+    },
+    {
+      "s": "at-1016",
+      "c": "ÖBB 1016",
+      "n": "ÖBB 1016 型 Taurus 单系统电力机车",
+      "e": "ÖBB Class 1016 Electric Locomotive",
+      "cat": "electric-locomotive",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "单机",
+      "iy": 2000,
+      "pf": null,
+      "sm": "1016 是西门子 EuroSprinter 家族 ES64U2 平台的单系统（仅 15 kV 16.7 Hz）电力机车，由 ÖBB 命名为「Taurus」。",
+      "ov": "四轴、Bo′Bo′ 轴式、车体两端设司机室，用于奥地利国内客货运输；与双系统 1116 共享机械与车体平台，仅牵引供电系统为单制式。",
+      "dv": "1997 年 7 月 ÖBB 授标订单（含单系统与双系统），1999 年首台亮相，2000 年起交付投运；1999–2006 年间共交付 ÖBB 332 台（1016 与 1116 合计）。",
+      "ft": "Siemens SIBAS 32 控制、空心轴万向传动（Kardanhohlwellenantrieb）、四台 1 TB 2824-0GC02 牵引电机；具备列车供电（Zugheizung）。",
+      "rl": "",
+      "fam": "Siemens EuroSprinter（欧洲尖啸者）家族 / ES64U 系列",
+      "sr": "at-1016",
+      "up": "2026-10-31T10:35:27.376523+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2000
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "单机"
+        ],
+        "cars": [
+          1
+        ],
+        "axle_arrangement": [
+          "Bo′Bo′"
+        ],
+        "wheel_diameter": [
+          "1150 / 1070（新轮 / 磨耗限）"
+        ],
+        "length_mm": [
+          19280
+        ],
+        "width_mm": [
+          3000
+        ],
+        "height_mm": [
+          4375
+        ],
+        "axle_load_t": [
+          22
+        ],
+        "speed_design": [
+          230
+        ],
+        "speed_operating": [
+          230
+        ],
+        "power_total": [
+          6400
+        ],
+        "power_unit": [
+          6400
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "tractive_effort_cont": [
+          250
+        ],
+        "braking_system": [
+          "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动"
+        ],
+        "transmission": [
+          "电力传动，空心轴万向传动（Kardanhohlwellenantrieb）"
+        ],
+        "train_supply": [
+          "1000 V 16.7 Hz；最大900 kVA"
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC（仅单系统）"
+        ],
+        "current_collection": [
+          "接触网受电，受电弓 Siemens 8 WLO 127（部分早期车设第三受电弓）"
+        ],
+        "traction_motor": [
+          "1 TB 2824-0GC02 × 4"
+        ],
+        "control_system": [
+          "Alstom Atlas ETCS L1/2；LZB、PZB"
+        ],
+        "safety_system": [
+          "Sifa（司机警惕装置）"
+        ],
+        "operating_mass_t": [
+          88
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "wheel_diameter": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "length_mm": [
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "height_mm": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "axle_load_t": [
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "power_total": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "power_unit": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "tractive_effort_start": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "tractive_effort_cont": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "braking_system": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "transmission": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "train_supply": [
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ],
+        "power_supply": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "current_collection": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "traction_motor": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ],
+        "safety_system": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ]
+      },
+      "al": [
+        "OBB 1016",
+        "OEBB 1016",
+        "奥地利 1016"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/e1/OEBB_1016_LCD.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/OEBB_1016_LCD.jpg/960px-OEBB_1016_LCD.jpg",
+          "OEBB 1016 LCD.jpg",
+          "Murdockcrc",
+          "CC BY 3.0",
+          "https://creativecommons.org/licenses/by/3.0",
+          "https://commons.wikimedia.org/wiki/File:OEBB_1016_LCD.jpg",
+          "3 January 2011 (according to Exif data)",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "ÖBB车辆技术数据表",
+          "ÖBB-Produktion",
+          "https://produktion.oebb.at/dam/jcr:eef430ce-a2bb-48a5-bcb3-a928dcb4f7fb/Datenblatt_Tfz_1016.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Siemens_EuroSprinter"
+        ]
+      ],
+      "rel": [
+        "at-1116",
+        "at-1216",
+        "br-182"
+      ],
+      "parameterQuality": {
+        "length_mm": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      },
+      "browseFamily": "oebb-es64u2",
+      "browseFamilyName": "ÖBB Taurus ES64U2 系列",
+      "browseFamilyDefault": false,
+      "sourceNotes": {
+        "length_mm": "19280（车钩间距 Länge über Puffer）；注：英文 EuroSprinter 条目列 19.58 m，存在差异"
+      }
+    },
+    {
+      "s": "at-1116",
+      "c": "ÖBB 1116",
+      "n": "ÖBB 1116 型 Taurus 双系统电力机车",
+      "e": "ÖBB Class 1116 Electric Locomotive",
+      "cat": "electric-locomotive",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "单机",
+      "iy": 2000,
+      "pf": null,
+      "sm": "1116 是 ES64U2 平台的双系统（15 kV 16.7 Hz + 25 kV 50 Hz）电力机车，用于跨境互操作客货运输，ÖBB 命名为 Taurus。",
+      "ov": "与 1016 共享车体与机械平台，增加 25 kV 50 Hz 供电能力以适配跨境运行；功率、速度、质量等参数与 1016 相同（6400 kW、230 km/h）。",
+      "dv": "与 1016 同期（1999–2006），ÖBB 332 台（1016+1116 合计）中 1116 为双系统子集。",
+      "ft": "同 1016（SIBAS 32、空心轴传动、4×1 TB 2824-0GC02、Zugheizung 900 kVA）；起步时牵引变流器发出特有「Taurus 音响」。",
+      "rl": "",
+      "fam": "Siemens EuroSprinter / ES64U2",
+      "sr": "at-1116",
+      "up": "2026-10-31T10:35:27.382717+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2000
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "单机"
+        ],
+        "cars": [
+          1
+        ],
+        "axle_arrangement": [
+          "Bo′Bo′"
+        ],
+        "wheel_diameter": [
+          "1150 / 1070（新/磨耗）"
+        ],
+        "length_mm": [
+          19280
+        ],
+        "width_mm": [
+          3000
+        ],
+        "height_mm": [
+          4375
+        ],
+        "axle_load_t": [
+          22
+        ],
+        "speed_design": [
+          230
+        ],
+        "speed_operating": [
+          230
+        ],
+        "power_total": [
+          6400
+        ],
+        "power_unit": [
+          6400
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "tractive_effort_cont": [
+          250
+        ],
+        "braking_system": [
+          "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动"
+        ],
+        "transmission": [
+          "电力传动，空心轴万向传动"
+        ],
+        "train_supply": [
+          "Zugheizung 900 kVA；1 kV 16.7 Hz、1.5 kV 50 Hz、1 kV 50 Hz"
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+        ],
+        "current_collection": [
+          "接触网，受电弓 Siemens 8 WLO 127"
+        ],
+        "traction_motor": [
+          "1 TB 2824-0GC02 × 4"
+        ],
+        "control_system": [
+          "PZB、LZB、ETCS、EVM、ZUB、Integra-Signum"
+        ],
+        "safety_system": [
+          "Sifa"
+        ],
+        "operating_mass_t": [
+          88
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "formation": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "cars": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "axle_arrangement": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "wheel_diameter": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "length_mm": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "width_mm": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "height_mm": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "axle_load_t": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "speed_design": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "speed_operating": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "power_total": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "power_unit": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "tractive_effort_start": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "tractive_effort_cont": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "braking_system": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "transmission": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "train_supply": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "power_supply": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        "current_collection": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "traction_motor": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "safety_system": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ]
+      },
+      "al": [
+        "OBB 1116",
+        "OEBB 1116",
+        "奥地利 1116"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg/960px-%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+          "ÖBB 1116 with EC 163 on Trisanna Bridge.jpg",
+          "Kabelleger",
+          "CC BY 4.0",
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg",
+          "2026-05-30 11:20:35",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://produktion.oebb.at/dam/jcr:47dbe927-74ea-47fd-abc2-253c45498ac1/Datenblatt_Tfz_1116.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U2"
+        ]
+      ],
+      "rel": [
+        "at-1016",
+        "at-1216",
+        "br-182",
+        "at-railjet-1"
+      ],
+      "parameterQuality": {
+        "power_total": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      },
+      "browseFamily": "oebb-es64u2",
+      "browseFamilyName": "ÖBB Taurus ES64U2 系列",
+      "browseFamilyDefault": true
+    },
+    {
+      "s": "at-1216",
+      "c": "ÖBB 1216",
+      "n": "ÖBB 1216 型 Taurus III 多系统电力机车",
+      "e": "ÖBB Class 1216 Electric Locomotive",
+      "cat": "electric-locomotive",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "单机",
+      "iy": 2006,
+      "pf": null,
+      "sm": "1216 是 ES64U4 四电压制式电力机车，ÖBB 称为第三代 Taurus（Taurus III）。",
+      "ov": "在 ES64U2 基础上扩展为四系统（15 kV / 25 kV AC 与 3 kV / 1.5 kV DC），用于泛欧跨境运输；机械平台延续 EuroSprinter。",
+      "dv": "2005 年 3 月 31 日慕尼黑-阿拉赫首发，2005–2011 年制造，2006 年起定期运营；全系列产量约 129 台（含各国运营商）。",
+      "ft": "模块化受电弓布置（交流宽滑板 + 直流窄滑板）、四台牵引电机、万向轴-空心轴驱动；不再产生 U/U2 的起步「Taurus 音响」。",
+      "rl": "",
+      "fam": "Siemens EuroSprinter / ES64U4（第四代多系统）",
+      "sr": "at-1216",
+      "up": "2026-10-31T10:35:27.383910+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2006
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "单机"
+        ],
+        "cars": [
+          1
+        ],
+        "axle_arrangement": [
+          "Bo′Bo′"
+        ],
+        "wheel_diameter": [
+          "1150 / 1070（新轮 / 磨耗）"
+        ],
+        "length_mm": [
+          19580
+        ],
+        "width_mm": [
+          3019
+        ],
+        "height_mm": [
+          3869
+        ],
+        "axle_load_t": [
+          21.75
+        ],
+        "speed_design": [
+          230
+        ],
+        "speed_operating": [
+          230
+        ],
+        "speed_test": [
+          357
+        ],
+        "power_total": [
+          "额定6000 kW；6400 kW（5分钟Booster）"
+        ],
+        "power_unit": [
+          6000
+        ],
+        "tractive_effort_start": [
+          300
+        ],
+        "braking_system": [
+          "电空制动（Elektropneumatisch）；列车制动为电子调节 + 气动后备"
+        ],
+        "transmission": [
+          "万向轴-空心轴驱动（Kardan-Hohlwellen-Antrieb）"
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC"
+        ],
+        "current_collection": [
+          "模块化受电弓（交流宽滑板 + 内侧直流窄滑板）"
+        ],
+        "traction_motor": [
+          "4 台"
+        ],
+        "control_system": [
+          "Alstom Atlas ETCS L1/2；LZB、PZB；A型SCMT、C型MIREL（按装备）"
+        ],
+        "safety_system": [
+          "Sifa"
+        ],
+        "operating_mass_t": [
+          87
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "wheel_diameter": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "length_mm": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "height_mm": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "axle_load_t": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "speed_test": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "power_total": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "power_unit": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "tractive_effort_start": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "braking_system": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "transmission": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "power_supply": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "current_collection": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "traction_motor": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        "safety_system": [
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ]
+      },
+      "al": [
+        "OBB 1216",
+        "OEBB 1216",
+        "奥地利 1216"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG/960px-%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+          "ÖBB-DB-TN EC 85 ÖBB 1216 011 Domegliara 20130824.JPG",
+          "Moliva",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB-DB-TN_EC_85_%C3%96BB_1216_011_Domegliara_20130824.JPG",
+          "2013-08-24",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/7/72/Rekord-1216_MIH.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rekord-1216_MIH.jpg/960px-Rekord-1216_MIH.jpg",
+          "Rekord-1216 MIH.jpg",
+          "Sebastian Terfloth User:Sese_Ingolstadt",
+          "CC BY-SA 2.5",
+          "https://creativecommons.org/licenses/by-sa/2.5",
+          "https://commons.wikimedia.org/wiki/File:Rekord-1216_MIH.jpg",
+          "2006-10-13",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "ÖBB车辆技术数据表",
+          "ÖBB-Produktion",
+          "https://produktion.oebb.at/dam/jcr:ca267225-05eb-4487-86b3-a378926d6cc2/1216.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Siemens_ES64U4"
+        ]
+      ],
+      "rel": [
+        "at-1016",
+        "at-1116",
+        "at-railjet-1"
+      ]
+    },
+    {
+      "s": "at-1293",
+      "c": "ÖBB 1293",
+      "n": "ÖBB 1293 型 Vectron MS 电力机车",
+      "e": "ÖBB Class 1293 Electric Locomotive",
+      "cat": "electric-locomotive",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "单机",
+      "iy": 2018,
+      "pf": null,
+      "sm": "1293 是 Siemens Vectron 的多系统（MS）型在 ÖBB 的车型代号，支持欧洲四种主要电气化制式，用于跨境客货运输。",
+      "ov": "模块化、可重构设计，Bo′Bo′ 轴式；ÖBB 框架协议最多 200 台，至 2025 年全部以 MS 型订购。",
+      "dv": "ÖBB 于2017年订购多系统Vectron，2018年开始交付。车队包含不同跨境装备包，不能将通用平台的全部供电和速度选项视为每台机车的配置。",
+      "ft": "牵引控制源自 ES64U4、列车控制包源自 ES64F4；牵引电机挠性支承于构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）；模块化安全设备柜。",
+      "rl": "",
+      "fam": "Siemens Vectron",
+      "sr": "at-1293",
+      "up": "2026-10-31T10:35:27.384752+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2018
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "单机"
+        ],
+        "cars": [
+          1
+        ],
+        "axle_arrangement": [
+          "Bo′Bo′"
+        ],
+        "wheel_diameter": [
+          "1250 / 1160（新轮 / 磨耗）"
+        ],
+        "length_mm": [
+          18980
+        ],
+        "width_mm": [
+          3012
+        ],
+        "height_mm": [
+          4248
+        ],
+        "axle_load_t": [
+          22.5
+        ],
+        "speed_design": [
+          "本车队核准 160 / 200 km/h"
+        ],
+        "power_total": [
+          "交流 6400 kW；3 kV直流 6000 kW"
+        ],
+        "power_unit": [
+          "6400（AC）/ 6000（DC 3 kV）"
+        ],
+        "tractive_effort_start": [
+          340
+        ],
+        "braking_system": [
+          "轮装盘式制动 + 电力再生制动；电制动 240 kN"
+        ],
+        "transmission": [
+          "牵引电机挠性支承于转向架构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）"
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC"
+        ],
+        "current_collection": [
+          "受电弓"
+        ],
+        "traction_motor": [
+          "Siemens 1TB2723-0GA02"
+        ],
+        "control_system": [
+          "Alstom IVC ETCS L1/2；LZB、PZB、MIREL、SCMT、SHP（依装备包）"
+        ],
+        "safety_system": [
+          "模块化安全设备柜与预设计安装点"
+        ],
+        "operating_mass_t": [
+          90
+        ],
+        "speed_operating": [
+          "160 km/h；1293 047–051 为 200 km/h"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "formation": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "cars": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "axle_arrangement": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "wheel_diameter": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "length_mm": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "width_mm": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "height_mm": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "axle_load_t": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "speed_design": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "power_total": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "power_unit": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "tractive_effort_start": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "braking_system": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "transmission": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "power_supply": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "current_collection": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "traction_motor": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "safety_system": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        "speed_operating": [
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ]
+      },
+      "al": [
+        "OBB 1293",
+        "OEBB 1293",
+        "奥地利 1293"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg/960px-%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+          "ÖBB Vectron 1293-001 Knittelfeld 2 2018-10-20.jpg",
+          "Herbert Ortner",
+          "CC BY 4.0",
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293-001_Knittelfeld_2_2018-10-20.jpg",
+          "2018-10-20 14:13:41",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/1/18/%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg/960px-%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+          "ÖBB Vectron 1293 015 - Bhf Rattenberg - Tirol - AT.jpg",
+          "Frans Berkelaar",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_Vectron_1293_015_-_Bhf_Rattenberg_-_Tirol_-_AT.jpg",
+          "2019-09-11 11:20:55",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://produktion.oebb.at/dam/jcr:6d18c8fa-5078-422d-b7c5-0a865ac08b44/Datenblatt_Tfz-1293.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Siemens_Vectron"
+        ],
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:187443e1-48ca-449e-9542-31b8c449f454/version:1537171714/mo-vectron-technikbroschuere-de.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://www.alphatrains.eu/downloads/fleet/loco/alpha_data_sheet_loco_vectron_ms.pdf"
+        ]
+      ],
+      "rel": [
+        "br-193",
+        "at-railjet-2"
+      ],
+      "parameterQuality": {}
+    },
+    {
+      "s": "at-2016",
+      "c": "ÖBB 2016",
+      "n": "ÖBB 2016 型 Hercules 柴油电力机车",
+      "e": "ÖBB Class 2016 Diesel-electric Locomotive",
+      "cat": "diesel-locomotive",
+      "pw": "diesel",
+      "st": "in_service",
+      "fm": "不适用（单机）",
+      "iy": 2002,
+      "pf": null,
+      "sm": "ÖBB 2016 是奥地利联邦铁路于 2002 年起投用的四轴中等功率柴油电力机车，绰号「Hercules」，用于非电气化干线客货运输及调车。",
+      "ov": "基于 Siemens Eurorunner ER20 平台，采用柴油电力传动、单轴驱动（Einzelachsantrieb）。",
+      "dv": "1990 年代末 ÖBB 为替换 2043/2143、2050 等老旧内燃机车公开招标；1999 年先行使选择权，初始订单 40 台，后追加至共 100 台，2002–2004 年制造。",
+      "ft": "2,000 kW 柴油发电机驱动四台牵引电动机；可选配 400 kW 列车供电；配备空气制动+动态制动；最小曲线半径 100 m。",
+      "rl": "",
+      "fam": "Siemens Eurorunner（ER20）",
+      "sr": "at-2016",
+      "up": "2026-10-31T10:35:27.385593+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2002
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "axle_arrangement": [
+          "Bo'Bo'（UIC）"
+        ],
+        "wheel_diameter": [
+          "1100（新）/ 1020（磨耗）"
+        ],
+        "length_mm": [
+          19275
+        ],
+        "width_mm": [
+          2870
+        ],
+        "speed_design": [
+          140
+        ],
+        "speed_operating": [
+          140
+        ],
+        "power_total": [
+          "柴油机2000 kW；牵引1750 kW（不供暖）/1600 kW（供暖）"
+        ],
+        "power_unit": [
+          "2,000（装机）；牵引可用功率 1,750 kW（无列车供电 ZS）/ 1,600 kW（有列车供电 ZS）"
+        ],
+        "tractive_effort_start": [
+          250
+        ],
+        "braking_system": [
+          "间接（空气/气动）制动 + 动态（电）制动；机车制动 SW-GPRmZ+E"
+        ],
+        "transmission": [
+          "柴油电力（dieselelektrisch / diesel-electric）"
+        ],
+        "diesel_engine": [
+          "MTU 16V4000 系列，16缸四冲程"
+        ],
+        "train_supply": [
+          "列车供电（Zugsammelschiene, ZS）400 kW"
+        ],
+        "control_system": [
+          "PZB 90、Sifa、MIREL VZ1（仅 2016 080 与 090 装备）；Eurorunner 通用列控另列 ETCS"
+        ],
+        "safety_system": [
+          "Sifa；PZB 90；2016 080/090增设MIREL VZ1"
+        ],
+        "cars": [
+          1
+        ],
+        "operating_mass_t": [
+          80
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "axle_arrangement": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "wheel_diameter": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "length_mm": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "width_mm": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "speed_design": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "speed_operating": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        "power_total": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        "power_unit": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "tractive_effort_start": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        "braking_system": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "transmission": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "diesel_engine": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        "train_supply": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "safety_system": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        "cars": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf.",
+          "https://de.wikipedia.org/wiki/ÖBB_2016",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016",
+          "https://en.wikipedia.org/wiki/Eurorunner",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ]
+      },
+      "al": [
+        "OBB 2016",
+        "OEBB 2016",
+        "奥地利 2016"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg/960px-Siemens_ER20%2C_2016_029%2C_%C3%96sterreichische_Bundesbahnen-Holding_AG_%2828264900517%29.jpg",
+          "Siemens ER20, 2016 029, Österreichische Bundesbahnen-Holding AG (28264900517).jpg",
+          "Janusz Jakubowski from Warsaw, Poland",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0",
+          "https://commons.wikimedia.org/wiki/File:Siemens_ER20,_2016_029,_%C3%96sterreichische_Bundesbahnen-Holding_AG_(28264900517).jpg",
+          "2018-07-01 19:58",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/ec/Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg/960px-Wien_Hbf_%C3%96BB_2016_020_REX8_%2853523308637%29.jpg",
+          "Wien Hbf ÖBB 2016 020 REX8 (53523308637).jpg",
+          "Rob Dammers",
+          "CC BY 2.0",
+          "https://creativecommons.org/licenses/by/2.0",
+          "https://commons.wikimedia.org/wiki/File:Wien_Hbf_%C3%96BB_2016_020_REX8_(53523308637).jpg",
+          "2024-01-26 11:43",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/2016.pdf."
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/ÖBB_2016"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2016"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Eurorunner"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "http://kochleo.at/assets/applets/Beschreibung__2016_fur_HomP-PDF.pdf"
+        ]
+      ],
+      "rel": []
+    },
+    {
+      "s": "at-2070",
+      "c": "ÖBB 2070",
+      "n": "ÖBB 2070 型 Hector 柴油液力机车",
+      "e": "ÖBB Class 2070 Diesel-hydraulic Locomotive",
+      "cat": "diesel-locomotive",
+      "pw": "diesel",
+      "st": "in_service",
+      "fm": "不适用（单机）",
+      "iy": 2000,
+      "pf": null,
+      "sm": "ÖBB 2070 是奥地利联邦铁路于 2000–2004 年引进的四轴柴油液力调车机车，绰号「Hector」，用于调车、货运及建筑列车，替换老旧 1040、2048、2060/2062/2067 等型。",
+      "ov": "中间司机室、模块化平台框架布局的柴油液力机车，采用 MaK 统一转向架与 Voith 液力换向变速箱。",
+      "dv": "与 2016 型招标同期，ÖBB 于 1998 年 11 月就 B 类（调车）内燃机车招标；订单经 Siemens 转交 Vossloh/MaK，2000 年末交付首批 60 台，后行使 30 台选择权，共 90 台；另有 6 台作租赁。",
+      "ft": "12 缸 Caterpillar 柴油机 + Voith 液力传动（运行挡/调车挡）；具备直接/间接制动、停放制动；空调司机室、可重联、无线电遥控、自动调车车钩。",
+      "rl": "",
+      "fam": "MaK / Vossloh 柴油液力 G 系列（基于 MaK G1206 标准中间司机室设计）",
+      "sr": "at-2070",
+      "up": "2026-10-31T10:35:27.386375+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "vossloh",
+          "Vossloh Schienenfahrzeugtechnik GmbH",
+          "Vossloh",
+          "制造商"
+        ],
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Produktion GmbH",
+          2000
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "axle_arrangement": [
+          "B′B′"
+        ],
+        "bogie": [
+          "MaK-Einheits-Drehgestelle（MaK 统一焊接箱形空心转向架）"
+        ],
+        "wheel_diameter": [
+          "1000（新）/ 920（磨耗）"
+        ],
+        "length_mm": [
+          14130
+        ],
+        "width_mm": [
+          3080
+        ],
+        "height_mm": [
+          4050
+        ],
+        "speed_design": [
+          "100（调车/货运）；另有 45 km/h 调车速度"
+        ],
+        "speed_operating": [
+          100
+        ],
+        "power_total": [
+          "柴油机最大745 kW；驱动功率738 kW"
+        ],
+        "power_unit": [
+          738
+        ],
+        "tractive_effort_start": [
+          233
+        ],
+        "braking_system": [
+          "直接制动 + 间接制动 + 停放制动（direkte und indirekte Bremse sowie Feststellbremse）"
+        ],
+        "transmission": [
+          "Voith L3R4 zseU2 双变矩器液力传动"
+        ],
+        "diesel_engine": [
+          "Caterpillar 3412E DI-TTA，12缸四冲程"
+        ],
+        "control_system": [
+          "Sifa、PZB 90"
+        ],
+        "safety_system": [
+          "Sifa、PZB 90；部分机车装备 Funkfernsteuerung（无线电遥控）、Vielfachsteuerung（重联控制）；个别车加装 SBL 信号、VETAG（Badner Bahn）、防爆设备（OMV 工矿线）"
+        ],
+        "cars": [
+          1
+        ],
+        "operating_mass_t": [
+          72
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "axle_arrangement": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "bogie": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "wheel_diameter": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "length_mm": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "width_mm": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "height_mm": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "speed_design": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "speed_operating": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "power_total": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "power_unit": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "tractive_effort_start": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "braking_system": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "transmission": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "diesel_engine": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        "control_system": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "safety_system": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "cars": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf",
+          "https://de.wikipedia.org/wiki/ÖBB_2070",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070",
+          "https://www.loks-aus-kiel.de/"
+        ],
+        "operating_mass_t": [
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ]
+      },
+      "al": [
+        "OBB 2070",
+        "OEBB 2070",
+        "奥地利 2070"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg/960px-Rangierlok_%C3%96BB_2070_%22Hector%22_%283732214466%29.jpg",
+          "Rangierlok ÖBB 2070 \"Hector\" (3732214466).jpg",
+          "kaffeeeinstein from Berlin, Germany",
+          "CC BY-SA 2.0",
+          "https://creativecommons.org/licenses/by-sa/2.0",
+          "https://commons.wikimedia.org/wiki/File:Rangierlok_%C3%96BB_2070_%22Hector%22_(3732214466).jpg",
+          "2008-10-24 15:57",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/7/7c/I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg/960px-I09_603_Bf_Matzleinsdorfer_Platz%2C_2070_067.jpg",
+          "I09 603 Bf Matzleinsdorfer Platz, 2070 067.jpg",
+          "Falk2",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:I09_603_Bf_Matzleinsdorfer_Platz,_2070_067.jpg",
+          "2012-05-28 10:26",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://produktion.oebb.at/dam/jcr:eece5136-6d9c-4fbe-9f0b-4f75561a4795/Datenblatt_Tfz_2070.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/ÖBB_2070"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/ÖBB_Class_2070"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://www.loks-aus-kiel.de/"
+        ]
+      ],
+      "rel": [],
+      "parameterQuality": {
+        "speed_design": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      }
+    },
+    {
+      "s": "at-4023",
+      "c": "ÖBB 4023",
+      "n": "ÖBB 4023 型 Talent 三辆编组动车组",
+      "e": "ÖBB Class 4023 Talent EMU",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "3辆铰接式电力动车组",
+      "iy": null,
+      "pf": null,
+      "sm": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "ov": "4023是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用3辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "dv": "ÖBB于2000年代引入电动Talent；本记录不采用德国柴油Talent的空重、轴重和加速度。",
+      "ft": "贯通式低地板客室，端部动力转向架与中间雅各布斯转向架。",
+      "rl": "",
+      "fam": "Bombardier Talent 第一代（后继 Talent 2 / Talent 3，ÖBB 另购 Talent 3 为 4758）",
+      "sr": "at-4023",
+      "up": "2026-10-31T10:35:27.390111+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "bombardier-transportation",
+          "Bombardier Transportation",
+          "Bombardier",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2925
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "低地板贯通区、多用途区"
+        ],
+        "cars": [
+          3
+        ],
+        "formation": [
+          "3辆铰接式电力动车组"
+        ],
+        "length_mm": [
+          "约52000"
+        ],
+        "power_total": [
+          1440
+        ],
+        "speed_operating": [
+          140
+        ],
+        "speed_design": [
+          140
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC"
+        ],
+        "axle_arrangement": [
+          "Bo′2′2′Bo′"
+        ],
+        "seats": [
+          151
+        ],
+        "bogie": [
+          "雅各布斯铰接转向架；两端为动力转向架"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "transmission": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "current_collection": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "interior": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "length_mm": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "power_total": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "power_supply": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "seats": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "bogie": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ]
+      },
+      "al": [
+        "OBB 4023",
+        "OEBB 4023",
+        "奥地利 4023"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg/960px-%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+          "ÖBB 4023 Kammer am Attersee 29082026.jpg",
+          "AtterseeMM",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_4023_Kammer_am_Attersee_29082026.jpg",
+          "2026-08-28",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "ÖBB kompakt 2025/26：区域客运车型",
+          "ÖBB",
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ]
+      ],
+      "rel": [
+        "at-4024",
+        "at-4124"
+      ],
+      "browseFamily": "oebb-talent-1",
+      "browseFamilyName": "ÖBB Talent 1 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-4024",
+      "c": "ÖBB 4024",
+      "n": "ÖBB 4024 型 Talent 四辆编组动车组",
+      "e": "ÖBB Class 4024 Talent EMU",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "4辆铰接式电力动车组",
+      "iy": null,
+      "pf": null,
+      "sm": "4024是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "ov": "4024是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。用于奥地利区域铁路与市郊客运。",
+      "dv": "ÖBB于2000年代引入电动Talent；本记录不采用德国柴油Talent的空重、轴重和加速度。",
+      "ft": "贯通式低地板客室，端部动力转向架与中间雅各布斯转向架。",
+      "rl": "",
+      "fam": "Bombardier Talent 第一代（后继 Talent 2 / Talent 3，ÖBB 另购 Talent 3 为 4758）",
+      "sr": "at-4024",
+      "up": "2026-10-31T10:35:27.390841+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "bombardier-transportation",
+          "Bombardier Transportation",
+          "Bombardier",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2925
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "低地板贯通区、多用途区"
+        ],
+        "cars": [
+          4
+        ],
+        "formation": [
+          "4辆铰接式电力动车组"
+        ],
+        "length_mm": [
+          66870
+        ],
+        "power_total": [
+          1520
+        ],
+        "speed_operating": [
+          140
+        ],
+        "speed_design": [
+          140
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC"
+        ],
+        "axle_arrangement": [
+          "Bo′2′2′2′Bo′"
+        ],
+        "seats": [
+          199
+        ],
+        "bogie": [
+          "雅各布斯铰接转向架；两端为动力转向架"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "transmission": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "current_collection": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "interior": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "length_mm": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "power_total": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "power_supply": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "seats": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "bogie": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ]
+      },
+      "al": [
+        "OBB 4024",
+        "OEBB 4024",
+        "奥地利 4024"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/a/a7/%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg/960px-%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+          "ÖBB Talent 4024 135 7 Buchs AG 20230712.jpg",
+          "Moliva",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_Talent_4024_135_7_Buchs_AG_20230712.jpg",
+          "2023-07-12",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/6b/OBB_Class_4024_Talent_in_Hallstatt_Station_%282025%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/OBB_Class_4024_Talent_in_Hallstatt_Station_%282025%29.jpg/960px-OBB_Class_4024_Talent_in_Hallstatt_Station_%282025%29.jpg",
+          "OBB Class 4024 Talent in Hallstatt Station (2025).jpg",
+          "Diganagata",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:OBB_Class_4024_Talent_in_Hallstatt_Station_(2025).jpg",
+          "2025-01-01 16:05:49",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "ÖBB kompakt 2025/26：区域客运车型",
+          "ÖBB",
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ]
+      ],
+      "rel": [
+        "at-4023",
+        "at-4124"
+      ],
+      "browseFamily": "oebb-talent-1",
+      "browseFamilyName": "ÖBB Talent 1 系列",
+      "browseFamilyDefault": true
+    },
+    {
+      "s": "at-4124",
+      "c": "ÖBB 4124",
+      "n": "ÖBB 4124 型 Talent 双电压动车组",
+      "e": "ÖBB Class 4124 Talent EMU",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "4辆铰接式电力动车组",
+      "iy": null,
+      "pf": null,
+      "sm": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+      "ov": "4124是ÖBB使用的Bombardier Talent第一代区域电力动车组，采用4辆铰接编组。4124具有15/25 kV双电压能力，可用于跨境运用。",
+      "dv": "ÖBB于2000年代引入电动Talent；本记录不采用德国柴油Talent的空重、轴重和加速度。",
+      "ft": "贯通式低地板客室，端部动力转向架与中间雅各布斯转向架。",
+      "rl": "",
+      "fam": "Bombardier Talent 第一代（后继 Talent 2 / Talent 3，ÖBB 另购 Talent 3 为 4758）",
+      "sr": "at-4124",
+      "up": "2026-10-31T10:35:27.391544+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "bombardier-transportation",
+          "Bombardier Transportation",
+          "Bombardier",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2925
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "低地板贯通区、多用途区"
+        ],
+        "cars": [
+          4
+        ],
+        "formation": [
+          "4辆铰接式电力动车组"
+        ],
+        "length_mm": [
+          66870
+        ],
+        "power_total": [
+          1520
+        ],
+        "speed_operating": [
+          140
+        ],
+        "speed_design": [
+          140
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+        ],
+        "axle_arrangement": [
+          "Bo′2′2′2′Bo′"
+        ],
+        "seats": [
+          199
+        ],
+        "bogie": [
+          "雅各布斯铰接转向架；两端为动力转向架"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "transmission": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "current_collection": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "interior": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "length_mm": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "power_total": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "power_supply": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        "seats": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "bogie": [
+          "https://de.wikipedia.org/wiki/Bombardier_Talent",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ]
+      },
+      "al": [
+        "OBB 4124",
+        "OEBB 4124",
+        "奥地利 4124"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/8/80/OBB_4124_Moenchhof.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/OBB_4124_Moenchhof.jpg/960px-OBB_4124_Moenchhof.jpg",
+          "OBB 4124 Moenchhof.jpg",
+          "Herbert Ortner",
+          "CC BY 3.0",
+          "https://creativecommons.org/licenses/by/3.0",
+          "https://commons.wikimedia.org/wiki/File:OBB_4124_Moenchhof.jpg",
+          "2011-05-22",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Bombardier_Talent"
+        ],
+        [
+          "ÖBB kompakt 2025/26：区域客运车型",
+          "ÖBB",
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ]
+      ],
+      "rel": [
+        "at-4023",
+        "at-4024"
+      ],
+      "browseFamily": "oebb-talent-1",
+      "browseFamilyName": "ÖBB Talent 1 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-4705",
+      "c": "ÖBB 4705",
+      "n": "ÖBB 4705 型 KISS CAT 机场动车组",
+      "e": "ÖBB 4705",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "under_development",
+      "fm": "5辆双层电力动车组",
+      "iy": null,
+      "pf": null,
+      "sm": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+      "ov": "4705是Stadler为奥地利制造的5辆KISS双层电力动车组，用于CAT机场快线，运营商计划从2027年11月投入使用。",
+      "dv": "2022年起签订框架协议并分批订购，区域、长途与机场型采用不同编组和服务配置。",
+      "ft": "双层客室与多用途区域。各型号的座位数、功率和速度分别记录，不使用同平台其他车型的实车照片。",
+      "rl": "",
+      "fam": "Stadler KISS 平台（KISS 160 / KISS 200）",
+      "sr": "at-4705",
+      "up": "2026-10-31T10:35:27.391887+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "stadler-rail",
+          "Stadler Rail AG",
+          "Stadler",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "City Air Terminal Betriebsgesellschaft m.b.H.",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2800
+        ],
+        "height_mm": [
+          4630
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "双层、多用途区"
+        ],
+        "cars": [
+          5
+        ],
+        "formation": [
+          "5辆双层电力动车组"
+        ],
+        "speed_design": [
+          200
+        ],
+        "power_supply": [
+          "架空接触网供电"
+        ],
+        "wheel_diameter": [
+          920
+        ],
+        "seats": [
+          "约300"
+        ],
+        "seat_classes": [
+          "CAT机场快线"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "width_mm": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "height_mm": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "transmission": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "current_collection": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "interior": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "cars": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "formation": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_design": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_supply": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "wheel_diameter": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seats": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seat_classes": [
+          "https://www.cityairporttrain.com/en/info-service/about-us/",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      },
+      "al": [
+        "OBB 4705",
+        "OEBB 4705",
+        "奥地利 4705"
+      ],
+      "md": [],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "City Airport Train",
+          "https://www.cityairporttrain.com/en/info-service/about-us/"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      ],
+      "rel": [
+        "at-4706",
+        "at-4734",
+        "at-4736"
+      ],
+      "mediaStatus": {
+        "state": "not_available",
+        "reason": "尚未找到可核实且许可明确的4705实车照片；不以4706或旧CAT车代替",
+        "checkedAt": "2026-10-31"
+      },
+      "browseFamily": "oebb-kiss",
+      "browseFamilyName": "ÖBB KISS 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-4706",
+      "c": "ÖBB 4706",
+      "n": "ÖBB 4706 型 KISS Railjet 双层动车组",
+      "e": "ÖBB 4706",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "under_development",
+      "fm": "6辆双层电力动车组",
+      "iy": null,
+      "pf": null,
+      "sm": "4706是Stadler为奥地利制造的6辆KISS双层电力动车组，作为Railjet双层长途列车，计划于2026年底起分批投入维也纳至萨尔茨堡运用。",
+      "ov": "4706是Stadler为奥地利制造的6辆KISS双层电力动车组，作为Railjet双层长途列车，计划于2026年底起分批投入维也纳至萨尔茨堡运用。",
+      "dv": "2022年起签订框架协议并分批订购，区域、长途与机场型采用不同编组和服务配置。",
+      "ft": "双层客室与多用途区域。各型号的座位数、功率和速度分别记录，不使用同平台其他车型的实车照片。",
+      "rl": "",
+      "fam": "Stadler KISS 平台（KISS 160 / KISS 200）",
+      "sr": "at-4706",
+      "up": "2026-10-31T10:35:27.392612+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "stadler-rail",
+          "Stadler Rail AG",
+          "Stadler",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2800
+        ],
+        "height_mm": [
+          4630
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "双层、多用途区"
+        ],
+        "cars": [
+          6
+        ],
+        "formation": [
+          "6辆双层电力动车组"
+        ],
+        "speed_design": [
+          200
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+        ],
+        "wheel_diameter": [
+          920
+        ],
+        "length_mm": [
+          159860
+        ],
+        "mass_t": [
+          323
+        ],
+        "operating_mass_t": [
+          391
+        ],
+        "seats": [
+          "434＋73折叠座"
+        ],
+        "seat_classes": [
+          "一等、二等"
+        ],
+        "control_system": [
+          "LZB；ETCS Baseline 3.6"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "width_mm": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "height_mm": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "transmission": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "current_collection": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "interior": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "cars": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "formation": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_design": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_supply": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "wheel_diameter": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "length_mm": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "mass_t": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "operating_mass_t": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seats": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seat_classes": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "control_system": [
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      },
+      "al": [
+        "OBB 4706",
+        "OEBB 4706",
+        "奥地利 4706"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/2/25/%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg/960px-%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+          "ÖBB 4706 603 auf Testfahrten im Bahnhof Floridsdorf.jpg",
+          "EliVog",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_4706_603_auf_Testfahrten_im_Bahnhof_Floridsdorf.jpg",
+          "2026-04-22 08:55:24",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/b/bc/L08_959_Innotrans_2026%2C_4706_604.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/L08_959_Innotrans_2026%2C_4706_604.jpg/960px-L08_959_Innotrans_2026%2C_4706_604.jpg",
+          "L08 959 Innotrans 2026, 4706 604.jpg",
+          "Falk2",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:L08_959_Innotrans_2026,_4706_604.jpg",
+          "2026-09-25",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Stadler",
+          "https://www.stadlerrail.com/en/media/media-releases/premiere-in-vienna-stadler-and-oebb-present-new-double-deck-train-for-long-distance-transport"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      ],
+      "rel": [
+        "at-4705",
+        "at-4734",
+        "at-4736"
+      ],
+      "browseFamily": "oebb-kiss",
+      "browseFamilyName": "ÖBB KISS 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-4734",
+      "c": "ÖBB 4734",
+      "n": "ÖBB 4734 型 KISS Cityjet 四辆编组动车组",
+      "e": "ÖBB 4734",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "4辆双层电力动车组",
+      "iy": 2026,
+      "pf": null,
+      "sm": "4734是Stadler为奥地利制造的4辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "ov": "4734是Stadler为奥地利制造的4辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "dv": "2022年起签订框架协议并分批订购，区域、长途与机场型采用不同编组和服务配置。",
+      "ft": "双层客室与多用途区域。各型号的座位数、功率和速度分别记录，不使用同平台其他车型的实车照片。",
+      "rl": "",
+      "fam": "Stadler KISS 平台（KISS 160 / KISS 200）",
+      "sr": "at-4734",
+      "up": "2026-10-31T10:35:27.393193+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "stadler-rail",
+          "Stadler Rail AG",
+          "Stadler",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2026
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2800
+        ],
+        "height_mm": [
+          4630
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "双层、多用途区"
+        ],
+        "cars": [
+          4
+        ],
+        "formation": [
+          "4辆双层电力动车组"
+        ],
+        "speed_design": [
+          160
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+        ],
+        "wheel_diameter": [
+          920
+        ],
+        "speed_operating": [
+          160
+        ],
+        "length_mm": [
+          106940
+        ],
+        "power_total": [
+          "持续4000 kW；小时4800 kW"
+        ],
+        "seats": [
+          "318＋53折叠座"
+        ],
+        "tractive_effort_start": [
+          380
+        ],
+        "seat_classes": [
+          "二等"
+        ],
+        "control_system": [
+          "ETCS Baseline 3.6"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "width_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "height_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "transmission": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "current_collection": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "interior": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "cars": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "formation": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_design": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_supply": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "wheel_diameter": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_operating": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "length_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_total": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seats": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "tractive_effort_start": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seat_classes": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "control_system": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      },
+      "al": [
+        "OBB 4734",
+        "OEBB 4734",
+        "奥地利 4734"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/0/02/4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/4734_xxx_Stadlauer_Ostbahnbruecke.jpg/960px-4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+          "4734 xxx Stadlauer Ostbahnbruecke.jpg",
+          "Linie29",
+          "CC BY 4.0",
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://commons.wikimedia.org/wiki/File:4734_xxx_Stadlauer_Ostbahnbruecke.jpg",
+          "2026-10-01 08:53:50",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      ],
+      "rel": [
+        "at-4705",
+        "at-4706",
+        "at-4736"
+      ],
+      "browseFamily": "oebb-kiss",
+      "browseFamilyName": "ÖBB KISS 系列",
+      "browseFamilyDefault": true
+    },
+    {
+      "s": "at-4736",
+      "c": "ÖBB 4736",
+      "n": "ÖBB 4736 型 KISS Cityjet 六辆编组动车组",
+      "e": "ÖBB 4736",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "6辆双层电力动车组",
+      "iy": 2026,
+      "pf": null,
+      "sm": "4736是Stadler为奥地利制造的6辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "ov": "4736是Stadler为奥地利制造的6辆KISS双层电力动车组，用于Cityjet区域和市郊客运。",
+      "dv": "2022年起签订框架协议并分批订购，区域、长途与机场型采用不同编组和服务配置。",
+      "ft": "双层客室与多用途区域。各型号的座位数、功率和速度分别记录，不使用同平台其他车型的实车照片。",
+      "rl": "",
+      "fam": "Stadler KISS 平台（KISS 160 / KISS 200）",
+      "sr": "at-4736",
+      "up": "2026-10-31T10:35:27.393737+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "stadler-rail",
+          "Stadler Rail AG",
+          "Stadler",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2026
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "width_mm": [
+          2800
+        ],
+        "height_mm": [
+          4630
+        ],
+        "transmission": [
+          "电力（交—直—交；受电弓→变流器→牵引电机）"
+        ],
+        "current_collection": [
+          "架空接触网，受电弓"
+        ],
+        "interior": [
+          "双层、多用途区"
+        ],
+        "cars": [
+          6
+        ],
+        "formation": [
+          "6辆双层电力动车组"
+        ],
+        "speed_design": [
+          160
+        ],
+        "power_supply": [
+          "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+        ],
+        "wheel_diameter": [
+          920
+        ],
+        "speed_operating": [
+          160
+        ],
+        "length_mm": [
+          159860
+        ],
+        "power_total": [
+          "持续4000 kW；小时5200 kW"
+        ],
+        "seats": [
+          "518＋73折叠座"
+        ],
+        "tractive_effort_start": [
+          380
+        ],
+        "seat_classes": [
+          "二等"
+        ],
+        "control_system": [
+          "ETCS Baseline 3.6"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "width_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "height_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "transmission": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "current_collection": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "interior": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "cars": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "formation": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_design": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_supply": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "wheel_diameter": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "speed_operating": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "length_mm": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "power_total": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seats": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "tractive_effort_start": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "seat_classes": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ],
+        "control_system": [
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      },
+      "al": [
+        "OBB 4736",
+        "OEBB 4736",
+        "奥地利 4736"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/c/c9/%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%C3%96BB_4736_110_in_Wien_Hbf.jpg/960px-%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+          "ÖBB 4736 110 in Wien Hbf.jpg",
+          "Modswag",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_4736_110_in_Wien_Hbf.jpg",
+          "2026-05-06 11:06:01",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://oebb-newsletter-public.web.oebb.at/message/a21c5ffd-3066-423b-9e13-a6129ae70b4e/805635ff-92fa-4020-b362-65bc95b283b1/b645d384-1ef2-484f-ad7c-e5d657650f7e"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4705/4706/4734/4736"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Stadler_KISS"
+        ]
+      ],
+      "rel": [
+        "at-4705",
+        "at-4706",
+        "at-4734"
+      ],
+      "browseFamily": "oebb-kiss",
+      "browseFamilyName": "ÖBB KISS 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-4744",
+      "c": "ÖBB 4744",
+      "n": "ÖBB 4744 型 Cityjet 区域动车组",
+      "e": "ÖBB Class 4744 Desiro ML Cityjet EMU",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "动力分散 EMU",
+      "iy": 2016,
+      "pf": null,
+      "sm": "ÖBB 区域/近郊电力动车组，Siemens Desiro ML 平台，2015 年起随 Cityjet 品牌投用。",
+      "ov": "3 辆编组 EMU，用于区域（R-Bahn）客运，每侧 4 门，低地板比例约 65%。",
+      "dv": "作为 Cityjet 计划首批车型 2015 年投用；4744（区域变体）2016 年起投运。",
+      "ft": "8 台三相异步牵引电机、IGBT 牵引、空心轴驱动；低地板入口适配 600 mm 站台；全车空调与昼夜感应照明。",
+      "rl": "",
+      "fam": "Siemens Desiro ML",
+      "sr": "at-4744",
+      "up": "2026-10-31T10:35:27.388304+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2016
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "动力分散 EMU"
+        ],
+        "cars": [
+          3
+        ],
+        "axle_arrangement": [
+          "Bo'Bo' + 2'2' + Bo'Bo'"
+        ],
+        "bogie": [
+          "Typ SF6500，轴距 2300 mm"
+        ],
+        "length_mm": [
+          75152
+        ],
+        "width_mm": [
+          2820
+        ],
+        "height_mm": [
+          4257
+        ],
+        "mass_t": [
+          145
+        ],
+        "axle_load_t": [
+          "< 17"
+        ],
+        "speed_design": [
+          160
+        ],
+        "speed_operating": [
+          160
+        ],
+        "power_total": [
+          2600
+        ],
+        "tractive_effort_start": [
+          170
+        ],
+        "acceleration": [
+          1.1
+        ],
+        "braking_system": [
+          "轮盘制动、压缩空气制动、弹簧储能制动；紧急时含磁轨制动"
+        ],
+        "transmission": [
+          "交-直-交，空心轴驱动（Hohlwellenantrieb），基于 IGBT 的四象限制动 + 脉冲逆变器"
+        ],
+        "train_supply": [
+          "电暖（Elektrische Heizung）；具体辅助供电容量未找到"
+        ],
+        "power_supply": [
+          "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~（接触网）"
+        ],
+        "current_collection": [
+          "受电弓（端部车）"
+        ],
+        "traction_motor": [
+          "8 台三相异步电机（Drehstrom-Asynchronmotoren）"
+        ],
+        "converter": [
+          "IGBT 四象限制动 + 脉冲逆变器"
+        ],
+        "control_system": [
+          "PZB、ETCS Level 2（未提及 LZB）"
+        ],
+        "safety_system": [
+          "上述列车防护系统"
+        ],
+        "seats": [
+          254
+        ],
+        "seat_classes": [
+          "仅二等（2. Klasse）"
+        ],
+        "interior": [
+          "低地板比例约 65%，地板高 600 mm ü. SoK；3 个多功能区（轮椅/婴儿车/自行车）"
+        ],
+        "accessibility": [
+          "低地板入口、无障碍卫生间 + 标准卫生间、WLAN；适配 600 mm 站台"
+        ],
+        "facilities": [
+          "空调、LED 头灯、昼夜感应照明、品牌 Cityjet 内饰"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "formation": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "cars": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "axle_arrangement": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "bogie": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "length_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "width_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "height_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "mass_t": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "axle_load_t": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "speed_design": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "speed_operating": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "power_total": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "tractive_effort_start": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "acceleration": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "braking_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "transmission": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "train_supply": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "power_supply": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "current_collection": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "traction_motor": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "converter": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "control_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "safety_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "seats": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "seat_classes": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "interior": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "accessibility": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        "facilities": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ]
+      },
+      "al": [
+        "OBB 4744",
+        "OEBB 4744",
+        "奥地利 4744"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg/1280px-%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+          "ÖBB 4744 Desiro ML Cityjet na nádraží Attnang-Puchheim.jpg",
+          "Ladabohac",
+          "CC0",
+          "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_4744_Desiro_ML_Cityjet_na_n%C3%A1dra%C5%BE%C3%AD_Attnang-Puchheim.jpg",
+          "2024-02-11 11:01:43",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_4744/4746/4748"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/%C3%96BB_Cityjet"
+        ],
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:9680ef2a-1386-4cb6-9fe9-b7a907e58698/datenblatt-desiro-ml-oebb-cityjet-d.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege"
+        ],
+        [
+          "ÖBB kompakt 2025/26：区域客运车型",
+          "ÖBB",
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ]
+      ],
+      "rel": [
+        "at-4746"
+      ],
+      "parameterQuality": {
+        "interior": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      },
+      "browseFamily": "oebb-desiro-ml",
+      "browseFamilyName": "ÖBB Desiro ML 系列",
+      "browseFamilyDefault": true
+    },
+    {
+      "s": "at-4746",
+      "c": "ÖBB 4746",
+      "n": "ÖBB 4746 型 Cityjet 市郊动车组",
+      "e": "ÖBB Class 4746 Desiro ML Cityjet EMU",
+      "cat": "conventional-emu",
+      "pw": "electric",
+      "st": "in_service",
+      "fm": "动力分散 EMU",
+      "iy": 2015,
+      "pf": null,
+      "sm": "ÖBB Cityjet 的 S-Bahn 变体，Siemens Desiro ML 平台，每侧 6 门以适应高乘降频率。",
+      "ov": "3 辆编组 EMU，用于城市快铁/近郊高客流线路，与 4744 同平台仅车门配置不同。",
+      "dv": "作为 Cityjet 计划首批车型 2015 年投用；后续批次（至 2026）增购并增加 USB-A/C、盲道提示等。",
+      "ft": "同 4744 平台（8 电机、IGBT、低地板）；每侧 6 门。",
+      "rl": "",
+      "fam": "Siemens Desiro ML",
+      "sr": "at-4746",
+      "up": "2026-10-31T10:35:27.388907+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2015
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "动力分散 EMU"
+        ],
+        "cars": [
+          3
+        ],
+        "axle_arrangement": [
+          "Bo'Bo' + 2'2' + Bo'Bo'"
+        ],
+        "bogie": [
+          "Typ SF6500，轴距 2300 mm"
+        ],
+        "length_mm": [
+          75152
+        ],
+        "width_mm": [
+          2820
+        ],
+        "height_mm": [
+          4257
+        ],
+        "mass_t": [
+          145
+        ],
+        "axle_load_t": [
+          "< 17"
+        ],
+        "speed_design": [
+          160
+        ],
+        "speed_operating": [
+          160
+        ],
+        "power_total": [
+          2600
+        ],
+        "tractive_effort_start": [
+          170
+        ],
+        "acceleration": [
+          1.1
+        ],
+        "braking_system": [
+          "轮盘制动、压缩空气制动、弹簧储能制动；紧急含磁轨制动"
+        ],
+        "transmission": [
+          "交-直-交，空心轴驱动，IGBT 四象限制动 + 脉冲逆变器"
+        ],
+        "train_supply": [
+          "电暖；具体辅助供电容量未找到"
+        ],
+        "power_supply": [
+          "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~"
+        ],
+        "current_collection": [
+          "受电弓（端部车）"
+        ],
+        "traction_motor": [
+          "8 台三相异步电机"
+        ],
+        "converter": [
+          "IGBT 四象限制动 + 脉冲逆变器"
+        ],
+        "control_system": [
+          "PZB、ETCS Level 2"
+        ],
+        "safety_system": [
+          "上述列车防护系统"
+        ],
+        "seats": [
+          224
+        ],
+        "seat_classes": [
+          "仅二等（2. Klasse）"
+        ],
+        "interior": [
+          "低地板约 65%，地板高 600 mm；3 个多功能区；每侧 6 门"
+        ],
+        "accessibility": [
+          "低地板入口、无障碍 + 标准卫生间、WLAN（后期批次增 USB-A/C、盲道音提示）"
+        ],
+        "facilities": [
+          "空调、LED 头灯、昼夜感应照明"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "formation": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "cars": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "axle_arrangement": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "bogie": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "length_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "width_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "height_mm": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "mass_t": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "axle_load_t": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "speed_design": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "speed_operating": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "power_total": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "tractive_effort_start": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "acceleration": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "braking_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "transmission": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "train_supply": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "power_supply": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "current_collection": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "traction_motor": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "converter": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "control_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "safety_system": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "seats": [
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ],
+        "seat_classes": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "interior": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "accessibility": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        "facilities": [
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ]
+      },
+      "al": [
+        "OBB 4746",
+        "OEBB 4746",
+        "奥地利 4746"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg/960px-%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+          "ÖBB 4746（右侧）；左侧为4744",
+          "Novoklimov",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:%C3%96BB_Class_4744_on_the_left_and_%C3%96BB_Class_4746_on_the_right_at_Wien_Hauptbahnhof_01.jpg",
+          "2026-09-21 14:53:47",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/cityjet"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/ÖBB_4744/4746/4748"
+        ],
+        [
+          "ÖBB kompakt 2025/26：区域客运车型",
+          "ÖBB",
+          "https://static.web.oebb.at/bericht/2025/zahlen-daten-fakten/66/"
+        ]
+      ],
+      "rel": [
+        "at-4744"
+      ],
+      "parameterQuality": {
+        "interior": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      },
+      "browseFamily": "oebb-desiro-ml",
+      "browseFamilyName": "ÖBB Desiro ML 系列",
+      "browseFamilyDefault": false
+    },
+    {
+      "s": "at-bmpz-railjet",
+      "c": "ÖBB Bmpz（Railjet）",
+      "n": "ÖBB Bmpz Railjet 二等座开敞式客车",
+      "e": "ÖBB Bmpz Railjet",
+      "cat": "passenger-coach",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "单辆（中间车）",
+      "iy": 2008,
+      "pf": null,
+      "sm": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+      "ov": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+      "dv": "随2008年开始商业运营的第一代Railjet投入使用。",
+      "ft": "SF400 转向架（基于 SGP Modularwagen 平台），盘式制动，气动二系悬挂；设计速度 250 km/h、运营 230 km/h。",
+      "rl": "",
+      "fam": "Siemens Viaggio Comfort（基于 SGP/ÖBB Modularwagen 平台）",
+      "sr": "at-bmpz-railjet",
+      "up": "2026-10-31T10:35:27.394473+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2008
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "单辆（中间车）"
+        ],
+        "cars": [
+          1
+        ],
+        "bogie": [
+          "Siemens SF400（基于 SGP Modularwagen 平台；转向架轴距 2500 mm，中心销距 19 m）"
+        ],
+        "length_mm": [
+          26500
+        ],
+        "width_mm": [
+          2825
+        ],
+        "height_mm": [
+          4050
+        ],
+        "speed_design": [
+          250
+        ],
+        "speed_operating": [
+          230
+        ],
+        "braking_system": [
+          "盘式制动、磁轨制动及停放制动"
+        ],
+        "train_supply": [
+          "由牵引机车经列车供电母线供电（具体电压/容量未找到；Viaggio Comfort 空调由 Liebherr 供应）"
+        ],
+        "seats": [
+          80
+        ],
+        "seat_classes": [
+          "二等（Economy Class）"
+        ],
+        "interior": [
+          "开敞式（Großraum），2+2 座椅"
+        ],
+        "facilities": [
+          "空调、电源插座、车载信息显示（Bmpz 专属细节未找到）"
+        ],
+        "axle_arrangement": [
+          "2′2′"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "formation": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "cars": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "bogie": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "length_mm": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "width_mm": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "height_mm": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "speed_design": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "speed_operating": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "braking_system": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "train_supply": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "seats": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "seat_classes": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "interior": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "facilities": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ],
+        "axle_arrangement": [
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ]
+      },
+      "al": [
+        "OEBB Bmpz（Railjet）",
+        "奥地利 Bmpz（Railjet）"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg/960px-2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+          "2017-09-12 (176) ÖBB Railjet 73 81 22-90 Bmpz at Bahnhof St. Pölten, Austria.jpg",
+          "GT1976",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:2017-09-12_(176)_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten,_Austria.jpg",
+          "2017-09-12 13:30:55",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+        ]
+      ],
+      "rel": [
+        "at-railjet-1"
+      ]
+    },
+    {
+      "s": "at-hbbills-u",
+      "c": "ÖBB Hbbills-u",
+      "n": "ÖBB Hbbills-u 双轴滑动侧壁棚车",
+      "e": "ÖBB Hbbills U",
+      "cat": "freight-wagon",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "单辆无动力货车",
+      "iy": null,
+      "pf": null,
+      "sm": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+      "ov": "Rail Cargo Austria的Hbbills-u为双轴滑动侧壁棚车，照片对应2475编号段。它与四轴Habiss不是同一车型；本记录不移植Habiss的21.7米长度、29吨自重、载重及容积。",
+      "dv": "",
+      "ft": "",
+      "rl": "",
+      "fam": "UIC 571-3 特种棚车（Sonderbauart H）",
+      "sr": "at-hbbills-u",
+      "up": "2026-10-31T10:35:27.395947+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [],
+      "op": [
+        [
+          "Rail Cargo Austria AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "cars": [
+          1
+        ],
+        "formation": [
+          "单辆无动力货车"
+        ],
+        "axle_count": [
+          2
+        ],
+        "axle_arrangement": [
+          "2轴单轮对"
+        ],
+        "cargo_types": [
+          "托盘货物、纸张及其他需侧面装卸的货物"
+        ],
+        "loading_mode": [
+          "侧壁滑移开启，叉车从侧面装卸"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "cars": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "formation": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "axle_count": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "axle_arrangement": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "cargo_types": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "loading_mode": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ]
+      },
+      "al": [
+        "OEBB Hbbills-u",
+        "奥地利 Hbbills-u"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg/960px-Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+          "Rail Cargo Austria 42 81 247 5 023-6 Hbbills-u Niklasdorf.jpg",
+          "Tobias b köhler",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0",
+          "https://commons.wikimedia.org/wiki/File:Rail_Cargo_Austria_42_81_247_5_023-6_Hbbills-u_Niklasdorf.jpg",
+          "2015-05-28",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Rail Cargo Group",
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Schiebewandwagen"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Gedeckter_G%C3%BCterwagen"
+        ]
+      ],
+      "rel": [],
+      "manufacturerStatus": "unidentified"
+    },
+    {
+      "s": "at-nightjet-ng",
+      "c": "ÖBB Nightjet NG",
+      "n": "ÖBB Nightjet 新一代夜间列车组",
+      "e": "ÖBB Nightjet Ng",
+      "cat": "passenger-coach",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "7辆无动力客车固定编组",
+      "iy": 2023,
+      "pf": null,
+      "sm": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+      "ov": "ÖBB与Siemens合作的新一代Nightjet为机车牵引的固定7辆夜间客车组，由2辆卧铺车、3辆躺卧车、1辆多功能车和1辆座席车组成。设Mini Cabin单人睡眠舱，不属于动力分散式动车组。",
+      "dv": "2023年12月开始投入载客运用，与既有翻新夜车分开编录。",
+      "ft": "卧铺隔间配独立卫生间和淋浴，无障碍躺卧隔间可经低地板入口到达。",
+      "rl": "",
+      "fam": "Siemens Viaggio Next Level / Vectouro",
+      "sr": "at-nightjet-ng",
+      "up": "2026-10-31T10:35:27.394862+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2023
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "7辆无动力客车固定编组"
+        ],
+        "cars": [
+          7
+        ],
+        "speed_operating": [
+          230
+        ],
+        "train_supply": [
+          "由牵引机车列车供电（具体未找到）"
+        ],
+        "safety_system": [
+          "视频监控系统、NFC 电子门禁"
+        ],
+        "seat_classes": [
+          "卧铺（Comfort / Comfort Plus）、软卧（4 人隔间 + Mini Cabin）、座席"
+        ],
+        "interior": [
+          "卧铺车每间独立卫生间+淋浴；软卧车内嵌床铺、4 人隔间；Mini Cabin 单人睡眠舱（含折叠桌、阅读灯）；座席车双座桶形座椅带扶手、全长头枕、感应充电"
+        ],
+        "accessibility": [
+          "低地板入口、无障碍躺卧隔间与无障碍卫生间"
+        ],
+        "facilities": [
+          "免费Wi-Fi、USB与电源插座、感应充电、车载信息显示、自行车和大件行李区域"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "formation": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "cars": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "speed_operating": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "train_supply": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "safety_system": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "seat_classes": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "interior": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ],
+        "accessibility": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+        ],
+        "facilities": [
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+        ]
+      },
+      "al": [
+        "OEBB Nightjet NG",
+        "奥地利 Nightjet NG"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/New_generation_nightjet_train_couchette_car_exterior.jpg/960px-New_generation_nightjet_train_couchette_car_exterior.jpg",
+          "New generation nightjet train couchette car exterior.jpg",
+          "Mark Smith",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:New_generation_nightjet_train_couchette_car_exterior.jpg",
+          "2023-10-03 14:53:38",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+        ],
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "http://www.nightjet.com/en/komfortkategorien/nightjet-neue-generation"
+        ],
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:97d1a939-d136-43ea-b089-2696c02da99d/PR2018080276MODE.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:13e600ec-d340-4072-b59f-b5be9b1f5d6d/HQMOPR202102226134EN.pdf"
+        ]
+      ],
+      "rel": [
+        "at-railjet-2"
+      ],
+      "parameterQuality": {
+        "facilities": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      }
+    },
+    {
+      "s": "at-railjet-1",
+      "c": "ÖBB Railjet 1",
+      "n": "ÖBB Railjet 第一代推挽式列车组",
+      "e": "ÖBB Railjet 1",
+      "cat": "passenger-coach",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "7辆客车＋独立牵引机车",
+      "iy": 2008,
+      "pf": null,
+      "sm": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+      "ov": "第一代Railjet由7辆无动力客车组成推挽式列车，客车采用Siemens Viaggio Comfort平台，牵引动力由单独编录的1116或1216机车提供。",
+      "dv": "2008年开始商业运营，后续批次的席别和定员有所调整。",
+      "ft": "模块化 Viaggio Comfort 车体（Maribor 制车体、Wien Simmering 总装）；气密通过台；多系统机车实现跨境；列车母线（Zugsammelschiene）为客车供电。",
+      "rl": "",
+      "fam": "Siemens Viaggio Comfort（客车平台）；牵引机车为 Siemens EuroSprinter ES64U2 (ÖBB 1116) / ES64U4 (ÖBB 1216) \"Taurus\"",
+      "sr": "at-railjet-1",
+      "up": "2026-10-31T10:35:27.387158+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2008
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "7辆客车＋独立牵引机车"
+        ],
+        "cars": [
+          7
+        ],
+        "width_mm": [
+          2825
+        ],
+        "height_mm": [
+          4050
+        ],
+        "speed_design": [
+          230
+        ],
+        "speed_operating": [
+          230
+        ],
+        "speed_test": [
+          275
+        ],
+        "braking_system": [
+          "电空制动（带防滑、紧急制动旁路、滚动监控）；磁轨制动（控制车后转向架除外）；弹簧储能制动"
+        ],
+        "train_supply": [
+          "列车母线（Zugsammelschiene）交流 1000 V / 16,7 Hz 或 1500 V / 50 Hz，直流 1500 V 或 3000 V（UIC 四电压制式）；具体供电容量未找到"
+        ],
+        "safety_system": [
+          "上述列车防护系统即为主要安全系统"
+        ],
+        "seats": [
+          "ÖBB 编组 01–51：404 座；编组 52–60：442 座；ČD：442 座"
+        ],
+        "seat_classes": [
+          "Business Class / First Class（1. Kl）/ Economy Class（2. Kl）+ Bordrestaurant（餐车）"
+        ],
+        "interior": [
+          "Economy 2+2、First 1+2、Business 包厢式；气密通过台；空调"
+        ],
+        "accessibility": [
+          "无障碍卫生间（全列）、轮椅升降台（每侧上下车处）、3 个轮椅位（ARbmpz 车厢）、婴儿车区"
+        ],
+        "facilities": [
+          "Bordbistro/小卖部、部分车次插座与信息娱乐系统"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "formation": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "cars": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "width_mm": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "height_mm": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "speed_design": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "speed_operating": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "speed_test": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "braking_system": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "train_supply": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "safety_system": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "seats": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "seat_classes": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "interior": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "accessibility": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ],
+        "facilities": [
+          "https://en.wikipedia.org/wiki/Railjet",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ]
+      },
+      "al": [
+        "ÖBB 8011（清单索引）",
+        "Viaggio Comfort Railjet",
+        "OEBB Railjet 1",
+        "奥地利 Railjet 1"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railjet-Oesterreich.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Railjet-Oesterreich.JPG/960px-Railjet-Oesterreich.JPG",
+          "Railjet-Oesterreich.JPG",
+          "Pechristener",
+          "CC BY-SA 3.0",
+          "https://creativecommons.org/licenses/by-sa/3.0",
+          "https://commons.wikimedia.org/wiki/File:Railjet-Oesterreich.JPG",
+          "2008-09-16",
+          "exterior"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg/960px-Railjet_860_approaches_Jenbach%2C_30.12.2016.jpg",
+          "Railjet 860 approaches Jenbach, 30.12.2016.jpg",
+          "Liberaler Humanist",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Railjet_860_approaches_Jenbach,_30.12.2016.jpg",
+          "2016-12-30 14:26:41",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Railjet"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Railjet_1._Generation"
+        ],
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://assets.new.siemens.com/siemens/assets/api/uuid:6b653a06dc7bdfb13914ef2596e2b1b7030017ac/viaggio-comfort-oebbrailjet-german.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "ÖBB",
+          "https://www.oebb.at/de/reiseplanung-services/im-zug/unsere-zuege/railjet"
+        ]
+      ],
+      "rel": [
+        "at-railjet-2",
+        "at-bmpz-railjet",
+        "at-1116",
+        "at-1216"
+      ],
+      "parameterQuality": {}
+    },
+    {
+      "s": "at-railjet-2",
+      "c": "ÖBB Railjet 2",
+      "n": "ÖBB Railjet 第二代推挽式列车组",
+      "e": "ÖBB Railjet 2",
+      "cat": "passenger-coach",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "9辆客车＋独立牵引机车",
+      "iy": 2024,
+      "pf": null,
+      "sm": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+      "ov": "第二代Railjet采用Siemens新一代长途客车平台，9辆无动力客车组成推挽式列车，设低地板入口、开放式客室与包厢。2024年投入载客运用。",
+      "dv": "2024年首列投入载客运用，车辆在维也纳研发和制造。",
+      "ft": "9 节编组中 7 节为低地板入口（适配 550 mm 站台）；二等车采用连续长椅；控制车端设橡胶风挡过道。",
+      "rl": "",
+      "fam": "Siemens Vectouro（前称 Viaggio Next Level）",
+      "sr": "at-railjet-2",
+      "up": "2026-10-31T10:35:27.387721+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [
+        [
+          "siemens-mobility",
+          "西门子交通",
+          "Siemens Mobility",
+          "制造商"
+        ]
+      ],
+      "op": [
+        [
+          "ÖBB-Personenverkehr AG",
+          2024
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "formation": [
+          "9辆客车＋独立牵引机车"
+        ],
+        "cars": [
+          9
+        ],
+        "width_mm": [
+          2850
+        ],
+        "speed_design": [
+          230
+        ],
+        "speed_operating": [
+          230
+        ],
+        "train_supply": [
+          "列车母线（同一代 UIC 四电压）；具体容量未找到"
+        ],
+        "seats": [
+          532
+        ],
+        "seat_classes": [
+          "Business / First（1. Kl）/ Economy（2. Kl）+ Bord-Bistro"
+        ],
+        "interior": [
+          "二等 2+2（连续长椅），含安静区与家庭区；一等 2+1 皮椅；部分六人包厢；全车插座/USB-A"
+        ],
+        "accessibility": [
+          "3个轮椅位，6个自行车位，低地板无障碍入口"
+        ],
+        "facilities": [
+          "Bord-Bistro、插座/USB、安静区/家庭区"
+        ],
+        "length_mm": [
+          "约240000（9辆客车，不含机车）"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "formation": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "cars": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "width_mm": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "speed_design": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "speed_operating": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "train_supply": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "seats": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+        ],
+        "seat_classes": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "interior": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "accessibility": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+        ],
+        "facilities": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ],
+        "length_mm": [
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+        ]
+      },
+      "al": [
+        "ÖBB 8012（清单索引）",
+        "Vectouro Railjet",
+        "OEBB Railjet 2",
+        "奥地利 Railjet 2"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Railjet_2._Generation_in_Landeck-Zams.jpg/960px-Railjet_2._Generation_in_Landeck-Zams.jpg",
+          "Railjet 2. Generation in Landeck-Zams.jpg",
+          "Michael1884",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Railjet_2._Generation_in_Landeck-Zams.jpg",
+          "2024-03-30",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Siemens Mobility",
+          "https://press.siemens.com/global/en/pressrelease/obb-puts-first-new-generation-railjet-siemens-mobility-service-and-orders-19-more"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Railjet_2._Generation"
+        ]
+      ],
+      "rel": [
+        "at-railjet-1",
+        "at-1293",
+        "at-nightjet-ng"
+      ],
+      "parameterQuality": {
+        "length_mm": {
+          "status": "qualified",
+          "basis": "提供清单及其技术参考文献"
+        }
+      }
+    },
+    {
+      "s": "at-sgnss-4552",
+      "c": "ÖBB Sgnss 4552",
+      "n": "ÖBB Sgnss 4552 型集装箱平车",
+      "e": "ÖBB Sgnss 4552",
+      "cat": "freight-wagon",
+      "pw": "unpowered",
+      "st": "in_service",
+      "fm": "单辆无动力货车",
+      "iy": null,
+      "pf": null,
+      "sm": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+      "ov": "Rail Cargo Austria使用的四轴集装箱平车，本记录限定为4552型。缓冲器间长19.74米，适合ISO集装箱和交换箱运输，允许载重随线路等级及速度而变化。",
+      "dv": "",
+      "ft": "",
+      "rl": "",
+      "fam": "UIC 571-4 联合运输平车（S 类特种平车）",
+      "sr": "at-sgnss-4552",
+      "up": "2026-10-31T10:35:27.395342+00:00",
+      "ct": [
+        [
+          "AT",
+          1
+        ]
+      ],
+      "mf": [],
+      "op": [
+        [
+          "Rail Cargo Austria AG",
+          null
+        ]
+      ],
+      "sp": {
+        "gauge": [
+          1435
+        ],
+        "cars": [
+          1
+        ],
+        "formation": [
+          "单辆无动力货车"
+        ],
+        "axle_count": [
+          4
+        ],
+        "axle_arrangement": [
+          "2′2′"
+        ],
+        "length_mm": [
+          19740
+        ],
+        "tare_t": [
+          20.5
+        ],
+        "mass_t": [
+          20.5
+        ],
+        "payload_t": [
+          "D类线路：100 km/h时70 t；120 km/h时60 t"
+        ],
+        "speed_operating": [
+          "100 / 120 km/h（随载重）"
+        ],
+        "cargo_types": [
+          "ISO集装箱、交换箱"
+        ],
+        "loading_mode": [
+          "上部起重吊装；集装箱定位销固定"
+        ]
+      },
+      "specSources": {
+        "gauge": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "cars": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "formation": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "axle_count": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "axle_arrangement": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "length_mm": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "tare_t": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "mass_t": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "payload_t": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "speed_operating": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "cargo_types": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        "loading_mode": [
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ]
+      },
+      "al": [
+        "OEBB Sgnss 4552",
+        "奥地利 Sgnss 4552"
+      ],
+      "md": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg/960px-Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+          "Sgnss 31 81 4552 047-0 Hapag-Lloyd Bahnhof Viehhofen.jpg",
+          "Linie29",
+          "CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0",
+          "https://commons.wikimedia.org/wiki/File:Sgnss_31_81_4552_047-0_Hapag-Lloyd_Bahnhof_Viehhofen.jpg",
+          "2016-04-21 12:49:17",
+          "exterior"
+        ]
+      ],
+      "sc": [
+        [
+          "车型技术与运营资料",
+          "Rail Cargo Group",
+          "https://www.railcargo.com/dam/jcr:8a794421-0d13-4c29-ab8d-6954a0a57c0b/wagen_folder.pdf"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Flachwagen"
+        ],
+        [
+          "车型技术与运营资料",
+          "Wikipedia",
+          "https://de.wikipedia.org/wiki/Containertragwagen"
+        ]
+      ],
+      "rel": [],
+      "manufacturerStatus": "unidentified"
     },
     {
       "s": "cn-cj1",

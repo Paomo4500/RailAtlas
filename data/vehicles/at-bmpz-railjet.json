@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "at-bmpz-railjet",
+    "c": "ÖBB Bmpz（Railjet）",
+    "n": "ÖBB Bmpz Railjet 二等座开敞式客车",
+    "e": "ÖBB Bmpz Railjet",
+    "cat": "passenger-coach",
+    "pw": "unpowered",
+    "st": "in_service",
+    "fm": "单辆（中间车）",
+    "iy": 2008,
+    "pf": null,
+    "sm": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+    "ov": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+    "dv": "随2008年开始商业运营的第一代Railjet投入使用。",
+    "ft": "SF400 转向架（基于 SGP Modularwagen 平台），盘式制动，气动二系悬挂；设计速度 250 km/h、运营 230 km/h。",
+    "rl": "",
+    "fam": "Siemens Viaggio Comfort（基于 SGP/ÖBB Modularwagen 平台）",
+    "sr": "at-bmpz-railjet",
+    "up": "2026-10-31T10:35:27.394473+00:00",
+    "ct": [
+      [
+        "AT",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "siemens-mobility",
+        "西门子交通",
+        "Siemens Mobility",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "ÖBB-Personenverkehr AG",
+        2008
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单辆（中间车）"
+      ],
+      "cars": [
+        1
+      ],
+      "bogie": [
+        "Siemens SF400（基于 SGP Modularwagen 平台；转向架轴距 2500 mm，中心销距 19 m）"
+      ],
+      "length_mm": [
+        26500
+      ],
+      "width_mm": [
+        2825
+      ],
+      "height_mm": [
+        4050
+      ],
+      "speed_design": [
+        250
+      ],
+      "speed_operating": [
+        230
+      ],
+      "braking_system": [
+        "盘式制动、磁轨制动及停放制动"
+      ],
+      "train_supply": [
+        "由牵引机车经列车供电母线供电（具体电压/容量未找到；Viaggio Comfort 空调由 Liebherr 供应）"
+      ],
+      "seats": [
+        80
+      ],
+      "seat_classes": [
+        "二等（Economy Class）"
+      ],
+      "interior": [
+        "开敞式（Großraum），2+2 座椅"
+      ],
+      "facilities": [
+        "空调、电源插座、车载信息显示（Bmpz 专属细节未找到）"
+      ],
+      "axle_arrangement": [
+        "2′2′"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "formation": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "cars": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "bogie": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "length_mm": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "width_mm": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "height_mm": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "speed_design": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "speed_operating": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "braking_system": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "train_supply": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "seats": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "seat_classes": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "interior": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "facilities": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ],
+      "axle_arrangement": [
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ]
+    },
+    "al": [
+      "OEBB Bmpz（Railjet）",
+      "奥地利 Bmpz（Railjet）"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg/960px-2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+        "2017-09-12 (176) ÖBB Railjet 73 81 22-90 Bmpz at Bahnhof St. Pölten, Austria.jpg",
+        "GT1976",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:2017-09-12_(176)_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten,_Austria.jpg",
+        "2017-09-12 13:30:55",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://de.wikipedia.org/wiki/Railjet_1._Generation"
+      ],
+      [
+        "车型技术与运营资料",
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Siemens_Viaggio_Comfort"
+      ]
+    ],
+    "rel": [
+      "at-railjet-1"
+    ]
+  },
+  "series": {
+    "s": "at-bmpz-railjet",
+    "n": "ÖBB Bmpz Railjet 二等座开敞式客车",
+    "e": "ÖBB Bmpz Railjet",
+    "cn": "奥地利",
+    "cat": "铁路客车",
+    "sm": "本记录限定为第一代Railjet的Viaggio Comfort二等中间客车Bmpz，不泛指所有使用Bmpz字母标记的ÖBB客车。采用2+2开放式座椅布局，与一等车、餐车和控制车共同组成固定编组。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg/960px-2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/fa/2017-09-12_%28176%29_%C3%96BB_Railjet_73_81_22-90_Bmpz_at_Bahnhof_St._P%C3%B6lten%2C_Austria.jpg",
+    "ms": [
+      "at-bmpz-railjet"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "countries": [
+      {
+        "c": "AT",
+        "n": "奥地利",
+        "o": 120
+      }
+    ],
+    "operators": [
+      {
+        "s": "oebb-personenverkehr",
+        "n": "ÖBB-Personenverkehr AG"
+      }
+    ]
+  }
+}

@@ -51,6 +51,7 @@
   // A browse family is a projection; authoritative model/page IDs stay unchanged.
   // Keep AF/BF and the CRH380 technical branches separate from broad brands.
   function smallFamilyCode(m) {
+    if (m.browseFamily) return m.browseFamily;
     if (!(m.ct || []).some(function (c) { return c[0] === 'CN'; })) return null;
     var code = String(m.c).toUpperCase();
     var match = code.match(/^(CR400[AB]F|CR300[AB]F|CRH380[ABCD]|CRH[12356]|SS[0-9]+|HXD[0-9]+|DF4[BD]|DF7|DF8B|DF11G?|HXN[0-9]+B?)(?=[^0-9]|$)/);
@@ -68,11 +69,11 @@
       var members = groups[key].slice().sort(function (a, b) {
         return (a.c === key ? -1 : b.c === key ? 1 : a.c.localeCompare(b.c, undefined, { numeric: true }));
       });
-      var first = members[0], page = original[first.sr];
+      var first = members.find(function (m) { return m.browseFamilyDefault; }) || members[0], page = original[first.sr];
       if (!page) return;
       var family = Object.assign({}, page, {
         ms: members.map(function (m) { return m.s; }),
-        n: members.length > 1 ? key + ' 系列' : page.n,
+        n: members.length > 1 ? first.browseFamilyName || key + ' 系列' : page.n,
         hi: members.length > 1 ? '' : page.hi,
         sm: members.length > 1 ? '' : page.sm,
         ft: members.some(function (m) { return original[m.sr] && original[m.sr].ft; })
@@ -464,7 +465,7 @@
     }).join('');
     var matchingModels = {};
     var items = browse.series.filter(function (s) {
-      var matched = variantsOf(s).find(function (m) {
+      var matched = variantsOf(s).sort(function (a, b) { return a.s === s.s ? -1 : b.s === s.s ? 1 : 0; }).find(function (m) {
         return (!country || (m.ct || []).some(function (c) { return c[0] === country; })) &&
           (!type || groupOf(m.cat).v === type) && (!speed || speedGroupOf(m) === speed);
       });
@@ -486,7 +487,7 @@
     var sort = ['name', 'year', 'updated'].includes(params.get('sort')) ? params.get('sort') : 'name';
     var state = { sort: sort, view: params.get('view') === 'list' ? 'list' : 'grid' };
     var items = browse.series.map(function (family) {
-      return Object.assign({}, modelBySlug[family.ms[0]], { browseFamily: family });
+      return Object.assign({}, modelBySlug[family.s] || modelBySlug[family.ms[0]], { browseFamily: family });
     });
     if (sort === 'year') items.sort(function (a, b) { return (b.iy || 0) - (a.iy || 0); });
     else if (sort === 'updated') items.sort(function (a, b) { return String(b.up).localeCompare(String(a.up)); });
@@ -555,7 +556,7 @@
       '<section class="series-section"><div class="section-head"><h2>简介</h2></div><div class="prose-block"><p>' + esc((m.ov || m.sm).replace(/[；;][^。]*(?:估算|待核实|清单值)[^。]*[。]?/g, '。')) + '</p></div>' + (m.dv ? '<div class="prose-block"><p>' + esc(m.dv) + '</p></div>' : '') + (m.ft ? '<div class="prose-block"><p>' + esc(m.ft) + '</p></div>' : '') + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>技术参数</h2></div>' + specTable(m) + '</section>' +
       '<section class="series-section"><div class="section-head"><h2>制造与运营</h2></div><div class="info-grid">' +
-      '<div class="info-card"><h4>制造商</h4><p>' + esc((m.mf || []).map(function (x) { return x[1]; }).join('、') || '—') + '</p></div>' +
+      (m.mf.length ? '<div class="info-card"><h4>制造商</h4><p>' + esc(m.mf.map(function (x) { return x[1]; }).join('、')) + '</p></div>' : '') +
       '<div class="info-card"><h4>运营商</h4><p>' + esc((m.op || []).map(function (x) { return x[0]; }).join('、') || '—') + '</p></div>' +
       (m.iy ? '<div class="info-card"><h4>投入运营</h4><p>' + m.iy + ' 年</p></div>' : '') + '</div></section>' +
       '<section class="series-section"><div class="section-head"><h2>图片</h2></div>' + galleryHtml(m) + '</section>' +
