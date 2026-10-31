@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-cj2",
+    "c": "CJ2",
+    "n": "CJ2 型动车组",
+    "e": "CJ2 Electric Multiple Unit",
+    "cat": "conventional-emu",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "8 辆（4M4T）",
+    "iy": null,
+    "pf": null,
+    "sm": "中车唐山基于 CRH3 / CRH380B 平台研制的 250 km/h 城际动车组，耐高寒（≤-40℃）、抗风沙（>11 级），智能化诊断与远程监测，拥有完全自主知识产权。",
+    "ov": "中车唐山基于 CRH3 / CRH380B 平台研制的 250 km/h 城际动车组，耐高寒（≤-40℃）、抗风沙（>11 级），智能化诊断与远程监测，拥有完全自主知识产权。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-cj2",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4M4T）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2013 年下线（2013-04-18）；2019-10-14 获型号合格证与制造许可证"
+      ],
+      "width_mm": [
+        3300
+      ],
+      "height_mm": [
+        3900
+      ],
+      "axle_load_t": [
+        "最大 17"
+      ],
+      "length_mm": [
+        201300
+      ],
+      "speed_operating": [
+        250
+      ],
+      "transmission": [
+        "交-直-交，IGBT VVVF"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "current_collection": [
+        "DSA250"
+      ],
+      "traction_motor": [
+        "单台约 300 kW（16 台）；装机 5 520 kW"
+      ],
+      "converter": [
+        "IGBT VVVF"
+      ],
+      "control_system": [
+        "CTCS2-200C + LKJ2000"
+      ],
+      "seat_classes": [
+        "一等 / 二等"
+      ],
+      "seats": [
+        "622 座（一等 70 + 二等 552）（清单值，待核实）"
+      ],
+      "power_total": [
+        "装机 5 520 kW；轮周牵引功率 5 360 kW（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有"
+      ],
+      "seat_layout": [
+        "一等 70 / 二等 552；定员 622"
+      ],
+      "test_speed_note": [
+        "275 km/h"
+      ],
+      "acceleration_note": [
+        "标定起动加速度 2.088 km/h/s（非实际运用情况）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "cars": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "width_mm": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "height_mm": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "length_mm": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "speed_operating": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "current_collection": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "traction_motor": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "converter": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "control_system": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "seat_classes": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "seats": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "body_material": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "toilets": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "air_conditioning": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "seat_layout": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "test_speed_note": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ],
+      "acceleration_note": [
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ]
+    },
+    "al": [
+      "CJ-2",
+      "CRH3G"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/3/3e/CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg/960px-CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+        "CJ2动车组.jpg",
+        "Lhzss8",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+        "18 March 2018 (according to Exif data)",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/Portals/141/AttachUpload/pdf/20160516102354/%E5%94%90%E5%B1%B1%E5%85%AC%E5%8F%B8%E5%AE%A3%E4%BC%A0%E7%94%BB%E5%86%8C.pdf"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.china-emu.cn",
+        "https://www.china-emu.cn/Trains/Model/?para-40020-201-3.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CJ2%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84/64075701"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-cj2",
+    "n": "CJ2 型动车组",
+    "e": "CJ2 Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "普通动车组",
+    "sm": "中车唐山基于 CRH3 / CRH380B 平台研制的 250 km/h 城际动车组，耐高寒（≤-40℃）、抗风沙（>11 级），智能化诊断与远程监测，拥有完全自主知识产权。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg/960px-CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/3/3e/CJ2%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+    "ms": [
+      "cn-cj2"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

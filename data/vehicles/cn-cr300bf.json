@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-cr300bf",
+    "c": "CR300BF",
+    "n": "复兴号 CR300BF 型动车组",
+    "e": "CR300BF Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4M4T；02/04/05/07 动，01/03/06/08 拖）",
+    "iy": 2020,
+    "pf": null,
+    "sm": "复兴号 250 km/h 速度级，长客 / 唐山平台，外观白底金飘带，与 CR300AF 同级不同厂。",
+    "ov": "复兴号 250 km/h 速度级，长客 / 唐山平台，外观白底金飘带，与 CR300AF 同级不同厂。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-cr300bf",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-tangshan",
+        "中车唐山机车车辆有限公司",
+        "中车唐山",
+        "制造商"
+      ],
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2020
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4M4T；02/04/05/07 动，01/03/06/08 拖）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2020 年（2020-12-24 南京南—赣榆首发，C3887 次）"
+      ],
+      "width_mm": [
+        3360
+      ],
+      "height_mm": [
+        4050
+      ],
+      "mass_t": [
+        431.3
+      ],
+      "length_mm": [
+        208950
+      ],
+      "speed_operating": [
+        250
+      ],
+      "transmission": [
+        "交-直-交，IGBT 水冷 VVVF"
+      ],
+      "braking_system": [
+        "再生制动 + 直通电空制动"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "traction_motor": [
+        "YJ-305A 鼠笼式三相异步（中车永济），4×4 台共 16 台"
+      ],
+      "converter": [
+        "北京纵横机电 TKD510A/B-2000、株洲中车时代电气 t Power-TI32、中车永济 YGZN2Q282 等 IGBT 水冷 VVVF"
+      ],
+      "seat_classes": [
+        "一等 / 二等（标准版无商务座）"
+      ],
+      "accessibility": [
+        "有"
+      ],
+      "axle_load_t": [
+        "≤ 17 t（推算同平台；资料未单列，按 CR300 级标注）（估算）"
+      ],
+      "seats": [
+        "613 座（一等 48 + 二等 565）（清单值，待核实）"
+      ],
+      "power_total": [
+        "同平台 CR300AF 为 5 460 kW，可参考；本文不列推算值以免误用（估算）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "catering": [
+        "有"
+      ],
+      "wifi": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有"
+      ],
+      "seat_layout": [
+        "一等 48 / 二等 565（613）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "production_history": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "braking_system": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "traction_motor": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "body_material": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "toilets": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "catering": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "wifi": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "air_conditioning": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ],
+      "seat_layout": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f5/CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg/960px-CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+        "CR300BF-5001 at Lanshanxi Railway Station 20260606.jpg",
+        "4084470 0.smil",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+        "2026-06-06 07:10:57",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railway_CR300BF"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CR300%E5%9E%8B%E5%A4%8D%E5%85%B4%E5%8F%B7%E5%8A%A8%E8%BD%A6%E7%BB%84/55548802"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "axle_load_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "wifi": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-cr300bf",
+    "n": "复兴号 CR300BF 型动车组",
+    "e": "CR300BF Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "复兴号 250 km/h 速度级，长客 / 唐山平台，外观白底金飘带，与 CR300AF 同级不同厂。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg/960px-CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f5/CR300BF-5001_at_Lanshanxi_Railway_Station_20260606.jpg",
+    "ms": [
+      "cn-cr300bf"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "wifi",
+        "n": "Wi-Fi",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 158,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      }
+    ]
+  }
+}

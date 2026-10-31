@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh380al",
+    "c": "CRH380AL",
+    "n": "和谐号 CRH380AL 型动车组",
+    "e": "CRH380AL Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆（14 动 2 拖，14M2T）",
+    "iy": 2011,
+    "pf": null,
+    "sm": "研发背景：CRH380A 的 16 辆长编组扩展型，满足京沪等干线大运量需求。",
+    "ov": "研发背景：CRH380A 的 16 辆长编组扩展型，满足京沪等干线大运量需求。\n技术平台：与 CRH380A 同源（CRH2/川崎平台）。\n发展历史：分三阶段生产——一阶段 2010 年 30 组；二阶段 2011 年 7 月 70 组（统型化，定员 1061）；三阶段 2015 年 13 组。\n设计特点：7 个动力单元、56 台牵引电机；低阻力头型；持续运营 350 km/h。\n运用线路：京沪高速铁路及多局干线主力车次。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh380al",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2011
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆（14 动 2 拖，14M2T）"
+      ],
+      "cars": [
+        16
+      ],
+      "production_history": [
+        "2011 年 6 月 30 日"
+      ],
+      "bogie": [
+        "SWMB-400 / SWTB-400 无摇枕空气弹簧转向架"
+      ],
+      "width_mm": [
+        3380
+      ],
+      "height_mm": [
+        3700
+      ],
+      "mass_t": [
+        890
+      ],
+      "axle_load_t": [
+        16
+      ],
+      "length_mm": [
+        403000
+      ],
+      "transmission": [
+        "交-直-交（IGBT 水冷 VVVF）"
+      ],
+      "braking_system": [
+        "再生制动 + 直通式电空制动（含停放制动，后期批次增加）"
+      ],
+      "power_supply": [
+        "AC 25 kV、50 Hz"
+      ],
+      "current_collection": [
+        "DSA350 型（部分批次资料称 DSA350/DSA380，维基载 DSA350）"
+      ],
+      "traction_motor": [
+        "YQ-365 或 永济 YJ-92B（385 kW 级）；全列 56 台"
+      ],
+      "converter": [
+        "南车时代 CI 系列 IGBT 水冷 VVVF（维基未列具体型号）"
+      ],
+      "control_system": [
+        "CTCS-3"
+      ],
+      "seat_classes": [
+        "商务座（VIP）、一等座、二等座"
+      ],
+      "speed_operating": [
+        "设计最高 380 km/h；持续运营 350 km/h；现行限速 310 km/h（清单值，待核实）"
+      ],
+      "seats": [
+        "前期 1,028 人；后期 1,061 人（清单值，待核实）"
+      ],
+      "power_total": [
+        "轮周功率 20,440 kW；电机总功率 21,560 kW（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "catering": [
+        "设餐车（含吧台）"
+      ],
+      "air_conditioning": [
+        "标配（未列具体参数）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "前期商务 28 + 一等 162 + 二等 838 = 1,028 人；后期（二阶段统型）商务 26 + 一等 112 + 二等 923 = 1,061 人；含 1 辆商务车（VIP）、2 辆一等、10 辆二等、另有餐车"
+      ],
+      "test_speed_note": [
+        "486.1 km/h（2010-12-03 京沪高铁试验）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "cars": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "seat_classes": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "speed_operating": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "seats": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "catering": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "air_conditioning": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "seat_layout": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/48/CRH380AL-2554%40TNV_%2820241107165637%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/CRH380AL-2554%40TNV_%2820241107165637%29.jpg/960px-CRH380AL-2554%40TNV_%2820241107165637%29.jpg",
+        "CRH380AL-2554@TNV (20241107165637).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH380AL-2554@TNV_(20241107165637).jpg",
+        "2024-11-07 16:56:37",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐号CRH380A型电力动车组"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CRH380AL型动车组"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh380al",
+    "n": "和谐号 CRH380AL 型动车组",
+    "e": "CRH380AL Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：CRH380A 的 16 辆长编组扩展型，满足京沪等干线大运量需求。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/CRH380AL-2554%40TNV_%2820241107165637%29.jpg/960px-CRH380AL-2554%40TNV_%2820241107165637%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/48/CRH380AL-2554%40TNV_%2820241107165637%29.jpg",
+    "ms": [
+      "cn-crh380al"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

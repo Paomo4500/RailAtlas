@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss3",
+    "c": "SS3",
+    "n": "SS3 型电力机车",
+    "e": "SS3 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "单节六轴机车（常双机重联牵引重载，但机车本体系单节）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景与技术来源：1970年代株洲所试制成功大功率可控硅（晶闸管），铁道部决定以韶山1型为基础改为晶闸管级间平滑调压（即 SS3），再研制八轴机车（SS4）。技术来源于学习法国进口 6G 型电力机车，总结 SS1/SS2 经验；早期因大功率晶闸管制造薄弱，采用“调压开关调压向全相控调压过渡”的级间相控方案。",
+    "ov": "研发背景与技术来源：1970年代株洲所试制成功大功率可控硅（晶闸管），铁道部决定以韶山1型为基础改为晶闸管级间平滑调压（即 SS3），再研制八轴机车（SS4）。技术来源于学习法国进口 6G 型电力机车，总结 SS1/SS2 经验；早期因大功率晶闸管制造薄弱，采用“调压开关调压向全相控调压过渡”的级间相控方案。\n设计特点：双边内走廊、两端司机室；框架式整体承载结构（轻量化）；主电路交—直流电传动，早期为8级级间相控，4000系改为晶闸管不等分三段半控桥全相控无级调压；转向架两台三轴，4000系采用平行拉杆牵引装置（牵引点高由750 mm降至460 mm）；六台 ZQ800-1 串励脉流牵引电机抱轴式悬挂。\n运用范围：宝成、成昆、成渝、川黔、贵昆等山区铁路；曾参与大秦铁路万吨重载试验（双机总重逾1万吨）。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss3",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ],
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ],
+      [
+        "taiyuan-locomotive",
+        "太原机车车辆厂",
+        "太原厂",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴机车（常双机重联牵引重载，但机车本体系单节）"
+      ],
+      "production_history": [
+        "1979年研制成功，1986年批量生产（生产期 1978—2007）"
+      ],
+      "axle_arrangement": [
+        "UIC：Co'Co'；华氏：0-6-6-0"
+      ],
+      "bogie": [
+        "三轴转向架（首台曾用均衡梁组合式后弃用；后期独立悬挂；4000系平行拉杆牵引装置，无单独型号代号）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "length_mm": [
+        21416
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直（交—直流电传动）"
+      ],
+      "braking_system": [
+        "踏面制动 + 电阻制动（4000系为加馈电阻制动，电阻制动功率约4,000 kW）；列车空气制动"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "traction_motor": [
+        "ZQ800-1（ZD103）× 6；小时功率 800 kW，持续 720 kW，额定电压 1,550 V"
+      ],
+      "converter": [
+        "双拍全波桥式整流；早期低压侧调压开关+晶闸管相控，4000系为不等分三段半控桥相控无级调压"
+      ],
+      "control_system": [
+        "早期8级级间晶闸管相控平滑调压；4000系全相控平滑调压，恒流限制控制"
+      ],
+      "height_mm": [
+        "4,700 mm（落弓状态）；车顶平面至轨面 4,380 mm（清单值，待核实）"
+      ],
+      "power_total": [
+        "持续 4,320 kW；小时 4,800 kW（正文另述小时4,900 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "框架式整体承载钢结构（轻量化，具体牌号未找到）（清单值，待核实）"
+      ],
+      "door_configuration": [
+        "两端司机室门（具体数量未找到）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "两端司机室、双侧内走廊"
+      ],
+      "emergency_braking_distance": [
+        "大秦线万吨试验“不到800 m”（双机重联10,698 t，1990年）"
+      ],
+      "hauled_load": [
+        "双机重联万吨级：1983年试验总重 10,081 t；1990年 10,698 t（大秦铁路）"
+      ],
+      "acceleration_note": [
+        "0.367 km/h/s（设计值）"
+      ],
+      "tractive_effort_note": [
+        "起动 470 kN；持续 317.8 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "door_configuration": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "emergency_braking_distance": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "acceleration_note": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/SS3_0064_20111102.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/SS3_0064_20111102.jpg/960px-SS3_0064_20111102.jpg",
+        "SS3 0064 20111102.jpg",
+        "颐园新居",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS3_0064_20111102.jpg",
+        "2011-11-02",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山3型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS3"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "door_configuration": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "emergency_braking_distance": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss3",
+    "n": "SS3 型电力机车",
+    "e": "SS3 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景与技术来源：1970年代株洲所试制成功大功率可控硅（晶闸管），铁道部决定以韶山1型为基础改为晶闸管级间平滑调压（即 SS3），再研制八轴机车（SS4）。技术来源于学习法国进口 6G 型电力机车，总结 SS1/SS2 经验；早期因大功率晶闸管制造薄弱，采用“调压开关调压向全相控调压过渡”的级间相控方案。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/SS3_0064_20111102.jpg/960px-SS3_0064_20111102.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/2/2c/SS3_0064_20111102.jpg",
+    "ms": [
+      "cn-ss3"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      },
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      },
+      {
+        "s": "taiyuan-locomotive",
+        "n": "太原机车车辆厂",
+        "a": "太原厂",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "door_configuration",
+        "n": "车门配置",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 151,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "emergency_braking_distance",
+        "n": "紧急制动距离",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 155,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

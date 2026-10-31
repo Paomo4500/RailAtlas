@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-cr400bf-c",
+    "c": "CR400BF-C",
+    "n": "复兴号 CR400BF-C 型动车组",
+    "e": "CR400BF-C Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4M4T）（注：任务描述记为\"智能型\"，与公开资料一致；但请注意 CR400BF-B 才是 17 辆，C 为 8 辆智能型，见附录）",
+    "iy": 2019,
+    "pf": null,
+    "sm": "CR400BF-C 是中国铁路城际与干线客运动车组。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "ov": "CR400BF-C 是中国铁路城际与干线客运动车组。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-cr400bf-c",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-changchun",
+        "中车长春轨道客车股份有限公司",
+        "中车长客",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2019
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4M4T）（注：任务描述记为\"智能型\"，与公开资料一致；但请注意 CR400BF-B 才是 17 辆，C 为 8 辆智能型，见附录）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2019 年（2019-12-30 京张高铁）"
+      ],
+      "width_mm": [
+        3360
+      ],
+      "height_mm": [
+        4050
+      ],
+      "axle_load_t": [
+        "< 17"
+      ],
+      "length_mm": [
+        211000
+      ],
+      "speed_operating": [
+        350
+      ],
+      "transmission": [
+        "交-直-交，水冷 IGBT-VVVF"
+      ],
+      "braking_system": [
+        "再生制动 + 直通电空制动"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "traction_motor": [
+        "YJ-268A / YJ-305A；总功率 10.14 MW"
+      ],
+      "converter": [
+        "株洲中车时代电气 水冷 IGBT-VVVF"
+      ],
+      "control_system": [
+        "CTCS-3 + ATO"
+      ],
+      "seat_classes": [
+        "商务 / 一等 / 二等"
+      ],
+      "accessibility": [
+        "有"
+      ],
+      "power_total": [
+        10140
+      ],
+      "seats": [
+        "576 座 或 541 座（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "catering": [
+        "有"
+      ],
+      "wifi": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有"
+      ],
+      "seat_layout": [
+        "商务 10 / 一等 28 / 二等 538（576）或 商务 10 / 一等 28 / 二等 503（541）"
+      ],
+      "test_speed_note": [
+        "420 km/h"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "production_history": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "braking_system": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "traction_motor": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "control_system": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "body_material": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "toilets": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "catering": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "wifi": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "air_conditioning": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "seat_layout": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ],
+      "test_speed_note": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4f/CR400BF-C-5145_at_Beijing_North_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CR400BF-C-5145_at_Beijing_North_Station.jpg/960px-CR400BF-C-5145_at_Beijing_North_Station.jpg",
+        "CR400BF-C-5145 at Beijing North Station.jpg",
+        "Vikarna",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR400BF-C-5145_at_Beijing_North_Station.jpg",
+        "2020-01-08 11:27:56",
+        "exterior"
+      ],
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/8/8e/Speed_display_screen_of_CR400BF-C-5145.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Speed_display_screen_of_CR400BF-C-5145.jpg/960px-Speed_display_screen_of_CR400BF-C-5145.jpg",
+        "Speed display screen of CR400BF-C-5145.jpg",
+        "Vikarna",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Speed_display_screen_of_CR400BF-C-5145.jpg",
+        "2020-01-08 12:21:29",
+        "interior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railway_CR400BF"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "wifi": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-cr400bf-c",
+    "n": "复兴号 CR400BF-C 型动车组",
+    "e": "CR400BF-C Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "CR400BF-C 是中国铁路城际与干线客运动车组。本记录以该型号为范围，具体配置随生产批次和运营任务不同。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CR400BF-C-5145_at_Beijing_North_Station.jpg/960px-CR400BF-C-5145_at_Beijing_North_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/4f/CR400BF-C-5145_at_Beijing_North_Station.jpg",
+    "ms": [
+      "cn-cr400bf-c"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "wifi",
+        "n": "Wi-Fi",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 158,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

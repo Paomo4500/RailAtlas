@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh1a",
+    "c": "CRH1A",
+    "n": "和谐号 CRH1A 型动车组",
+    "e": "CRH1A Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（5 动 3 拖，5M3T）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "研发背景：2004 年铁道部第一轮时速 200 km 级动车组招标，庞巴迪（联合四方）中标，基于其 Regina 及后续 ZEFIRO 平台研制，主要服务既有线提速及城际线路。",
+    "ov": "研发背景：2004 年铁道部第一轮时速 200 km 级动车组招标，庞巴迪（联合四方）中标，基于其 Regina 及后续 ZEFIRO 平台研制，主要服务既有线提速及城际线路。\n技术引进来源：庞巴迪（加拿大/瑞典）Regina 型动车组平台；后期「统型」CRH1A-A 采用 ZEFIRO 250 平台（铝合金鼓型车体）。\n发展历史：2007 年起批量交付；2010 年原铁道部追加 40 列（CRH1-081A～120A），取消初期限速达 250 km/h；2012 年后推出基于 ZEFIRO 的「统型」CRH1A-A（定员 613）。\n设计特点：不锈钢车体（早期）/ 铝合金鼓型（A 型），动力分散、交-直-交传动，再生制动。\n运用范围：广深、沪杭、福厦、海南东环、广珠等既有线及城际线路。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh1a",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bst",
+        "青岛四方庞巴迪铁路运输设备有限公司",
+        "四方庞巴迪",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（5 动 3 拖，5M3T）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2007 年（首批 2007 年交付，2008 年前后投入运营）"
+      ],
+      "width_mm": [
+        3328
+      ],
+      "height_mm": [
+        4040
+      ],
+      "axle_load_t": [
+        "≤16"
+      ],
+      "transmission": [
+        "交-直-交（IGBT 牵引变流器）"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz，架空接触网取电"
+      ],
+      "control_system": [
+        "CTCS-2（200–250 km/h 级线路适用）"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "mass_t": [
+        "420.4 t（整列，来源：豆瓣汇总）（清单值，待核实）"
+      ],
+      "braking_system": [
+        "未找到具体原文（基于庞巴迪平台应为再生制动 + 电空制动，属推算，非一手来源）（估算）"
+      ],
+      "seats": [
+        "670 人（或 604 人，按批次/布局不同；CRH1A-A 统型 613 人）（来源：百度知道/豆瓣；数值存在冲突，已并列）（资料有冲突，待核实）"
+      ],
+      "power_total": [
+        "5,300 kW（265 kW × 20 台，来源：百度文库/百度知道）（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 20 台（合计 5,300 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "不锈钢（早期 CRH1A）；铝合金（CRH1A-A）"
+      ],
+      "auxiliary_supply": [
+        "辅助变流器（ACM）供电（来源：主电路说明；具体参数未找到）（清单值，待核实）"
+      ],
+      "air_conditioning": [
+        "标配动车组空调（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "二等座 2+3；部分一等座 2+2（具体布局未找到）（清单值，待核实）"
+      ],
+      "acceleration_note": [
+        "2.16 km/h/s（来源：百度知道）（清单值，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "mass_t": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "auxiliary_supply": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ],
+      "acceleration_note": [
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/95/China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg/960px-China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg",
+        "China Railways CRH1-003A at Shenzhen Railway Station (December 2006).jpg",
+        "User:Bvehk",
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_(December_2006).jpg",
+        "2006-12-29",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CRH1A-A型动车组/64586586"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "braking_system": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh1a",
+    "n": "和谐号 CRH1A 型动车组",
+    "e": "CRH1A Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：2004 年铁道部第一轮时速 200 km 级动车组招标，庞巴迪（联合四方）中标，基于其 Regina 及后续 ZEFIRO 平台研制，主要服务既有线提速及城际线路。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg/960px-China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/95/China_Railways_CRH1-003A_at_Shenzhen_Railway_Station_%28December_2006%29.jpg",
+    "ms": [
+      "cn-crh1a"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bst",
+        "n": "青岛四方庞巴迪铁路运输设备有限公司",
+        "a": "四方庞巴迪",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

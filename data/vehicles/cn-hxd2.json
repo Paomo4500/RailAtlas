@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd2",
+    "c": "HXD2",
+    "n": "HXD2 型电力机车",
+    "e": "HXD2 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "双节重联（两节完全相同的单端司机室 4 轴半机车连挂成 8 轴）",
+    "iy": 2007,
+    "pf": null,
+    "sm": "研发背景：2004 年技术引进，大同厂与阿尔斯通合作，基于阿尔斯通 Prima 平台、以法国国铁 BB 27000 为原型。2005 年签 180 台合同。",
+    "ov": "研发背景：2004 年技术引进，大同厂与阿尔斯通合作，基于阿尔斯通 Prima 平台、以法国国铁 BB 27000 为原型。2005 年签 180 台合同。\n发展历史：首批 12 台阿尔斯通贝尔福工厂制造并技术转让，后续散件组装及国产化；派生神华/白俄用车（庞巴迪 MITRAC 控制）。\n设计特点：双节重联 8 轴、ONIX 变流、Agate 微机控制、踏面+再生制动、Locotrol 多机牵引。\n运用范围：大秦、通霍等煤运专线及干线货运。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd2",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ],
+      [
+        "alstom",
+        "阿尔斯通运输",
+        "Alstom",
+        "制造/技术合作"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2007
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双节重联（两节完全相同的单端司机室 4 轴半机车连挂成 8 轴）"
+      ],
+      "production_history": [
+        "2007 年（2007-12-04 投入大秦铁路）"
+      ],
+      "axle_arrangement": [
+        "Bo-Bo+Bo-Bo（UIC）；华氏 0-4-4-0+0-4-4-0"
+      ],
+      "width_mm": [
+        2850
+      ],
+      "axle_load_t": [
+        "23（25）（标准 23 ，可加压铁至 25 ）"
+      ],
+      "speed_design": [
+        120
+      ],
+      "transmission": [
+        "交—直—交，IGBT 水冷 VVVF"
+      ],
+      "braking_system": [
+        "踏面制动（单侧双闸瓦）+ 再生制动（电制动 10,000 kW）+ 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "current_collection": [
+        "DSA-200 型，每节 1 台"
+      ],
+      "traction_motor": [
+        "阿尔斯通 6FRA-4567B 或国产中车永济 YJ-90A（A1），额定 1,275 kW ×8 台"
+      ],
+      "converter": [
+        "阿尔斯通 ONIX 233 XHP（3300V/1200A IGBT）；国产 YGZN2Q214/239；东芝 COV100-A0（部分）"
+      ],
+      "control_system": [
+        "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）；深度国产化用自主系统"
+      ],
+      "mass_t": [
+        "2×92（100）t（双节 184 / 200 t）（清单值，待核实）"
+      ],
+      "power_total": [
+        "持续 9,600 kW，最大 10,000 kW（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "每节半机车为单端司机室"
+      ],
+      "hauled_load": [
+        "单机牵引 1 万吨；双机重联牵引 2 万吨组合列车"
+      ],
+      "tractive_effort_note": [
+        "启动 700（760）kN，持续 514（554）kN（括号内为 25 t 轴重工况）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1c/HXD2-0001.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/HXD2-0001.jpg/960px-HXD2-0001.jpg",
+        "HXD2-0001.jpg",
+        "慕尼黑啤酒",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:HXD2-0001.jpg",
+        "2007-10-24",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐2型电力机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd2",
+    "n": "HXD2 型电力机车",
+    "e": "HXD2 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2004 年技术引进，大同厂与阿尔斯通合作，基于阿尔斯通 Prima 平台、以法国国铁 BB 27000 为原型。2005 年签 180 台合同。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/HXD2-0001.jpg/960px-HXD2-0001.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HXD2-0001.jpg",
+    "ms": [
+      "cn-hxd2"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss7",
+    "c": "SS7",
+    "n": "SS7 型电力机车",
+    "e": "SS7 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "单节六轴机车（机车牵引）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景与技术来源：1980年代末电气化多为山区铁路（宝成、成渝、贵昆等），弯道多、半径小（250～350 m），SS1/SS3 的 Co-Co 轮缘钢轨磨耗严重，Bo-Bo-Bo 轴式优越性明显；株机所1989设 Bo-Bo-Bo 走行部课题。吸收8K、6K型技术：Bo-Bo-Bo 转向架（借鉴6K）、两段相控整流桥（沿用8K）、复励电机、再生制动、功率因数补偿；受电弓 TSG3（仿8K）或 LV-2600III（仿6K 法维莱）。",
+    "ov": "研发背景与技术来源：1980年代末电气化多为山区铁路（宝成、成渝、贵昆等），弯道多、半径小（250～350 m），SS1/SS3 的 Co-Co 轮缘钢轨磨耗严重，Bo-Bo-Bo 轴式优越性明显；株机所1989设 Bo-Bo-Bo 走行部课题。吸收8K、6K型技术：Bo-Bo-Bo 转向架（借鉴6K）、两段相控整流桥（沿用8K）、复励电机、再生制动、功率因数补偿；受电弓 TSG3（仿8K）或 LV-2600III（仿6K 法维莱）。\n设计特点：框架式整体承载、双侧走廊两端司机室；Bo-Bo-Bo 无摇枕转向架、Z型低牵引拉杆；交—直传动，复励电机无级磁场削弱（恒功44～80 km/h）；微机防空转（Intel 8098）。\n运用范围：宝成、同蒲、南昆、湘桂、黎湛、河茂、陇海、襄渝、西康、孝柳等铁路。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss7",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴机车（机车牵引）"
+      ],
+      "production_history": [
+        "1992.12 首台出厂；1993.3 宝成线考核；1996 批量"
+      ],
+      "axle_arrangement": [
+        "UIC：Bo'Bo'Bo'（三台二轴转向架，全动轴）"
+      ],
+      "bogie": [
+        "无摇枕转向架（借鉴6K，旁承弹簧承载）；中间转向架横向位移220 mm；固定轴距2,880 mm"
+      ],
+      "width_mm": [
+        3105
+      ],
+      "height_mm": [
+        4120
+      ],
+      "mass_t": [
+        138
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "length_mm": [
+        22016
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "braking_system": [
+        "踏面制动 + 再生制动（电制动功率 4,000 kW）；列车空气制动"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "TSG3 型（仿8K）或 LV-2600III 型（仿6K 法维莱）单臂式"
+      ],
+      "traction_motor": [
+        "ZD111 × 6（客运型 ZD120 × 6）；ZD111 复励脉流，持续 800 kW/台"
+      ],
+      "converter": [
+        "晶闸管两段串联相控整流桥（一段半控+一段全控）"
+      ],
+      "control_system": [
+        "两段串联相控无级调速，恒流起动、准恒速运行；微机防空转（16位 8098）"
+      ],
+      "power_total": [
+        4800
+      ],
+      "body_material": [
+        "框架式整体承载钢结构"
+      ],
+      "cab_layout": [
+        "两端司机室、双侧走廊"
+      ],
+      "auxiliary_supply": [
+        "主变压器预留 800 kVA、1,500 V×2 交流供电绕组（列车供电功能未开放）；车体通风"
+      ],
+      "tractive_effort_note": [
+        "起动 485 kN；持续 351 kN（客运型起动310 kN）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5d/China_Railways_SS7_0095_20180513.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/China_Railways_SS7_0095_20180513.jpg/960px-China_Railways_SS7_0095_20180513.jpg",
+        "China Railways SS7 0095 20180513.jpg",
+        "Changzhensky",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_SS7_0095_20180513.jpg",
+        "2018-05-13 13:23:38",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山7型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss7",
+    "n": "SS7 型电力机车",
+    "e": "SS7 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景与技术来源：1980年代末电气化多为山区铁路（宝成、成渝、贵昆等），弯道多、半径小（250～350 m），SS1/SS3 的 Co-Co 轮缘钢轨磨耗严重，Bo-Bo-Bo 轴式优越性明显；株机所1989设 Bo-Bo-Bo 走行部课题。吸收8K、6K型技术：Bo-Bo-Bo 转向架（借鉴6K）、两段相控整流桥（沿用8K）、复励电机、再生制动、功率因数补偿；受电弓 TSG3（仿8K）或 LV-2600III（仿6K 法维莱）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/China_Railways_SS7_0095_20180513.jpg/960px-China_Railways_SS7_0095_20180513.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/5/5d/China_Railways_SS7_0095_20180513.jpg",
+    "ms": [
+      "cn-ss7"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

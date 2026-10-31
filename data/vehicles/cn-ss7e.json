@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss7e",
+    "c": "SS7E",
+    "n": "SS7E 型电力机车",
+    "e": "SS7E Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "单节六轴机车（曾牵引 17 节客车）",
+    "iy": 2001,
+    "pf": null,
+    "sm": "研发背景与技术来源：依铁道部《【2002】24号》SS7E 设计任务书，为满足大提速；借鉴 SS7D 成熟技术，转向架由 SS7 系列 Bo-Bo-Bo 改为 Co-Co，驱动同 SS8（架承式全悬挂、双侧六连杆轮对空心轴）；北车大同/大连与南车株机所联合研制。",
+    "ov": "研发背景与技术来源：依铁道部《【2002】24号》SS7E 设计任务书，为满足大提速；借鉴 SS7D 成熟技术，转向架由 SS7 系列 Bo-Bo-Bo 改为 Co-Co，驱动同 SS8（架承式全悬挂、双侧六连杆轮对空心轴）；北车大同/大连与南车株机所联合研制。\n运用范围：宝鸡—西安—郑州长交路；兰—郑、西—京西、武—京等特快；后期转配西安局，模块化机车用于昆明城际特快。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss7e",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2001
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节六轴机车（曾牵引 17 节客车）"
+      ],
+      "production_history": [
+        "2001年底首台（0001）；2002.2 陇海线考核（生产期 2001—2006）"
+      ],
+      "axle_arrangement": [
+        "UIC：Co'Co'；华氏：0-6-6-0"
+      ],
+      "bogie": [
+        "六轴 Co-Co，架承式全悬挂，双侧六连杆轮对空心轴驱动（与 SS8 基本相同）"
+      ],
+      "width_mm": [
+        3105
+      ],
+      "height_mm": [
+        4123
+      ],
+      "mass_t": [
+        126
+      ],
+      "axle_load_t": [
+        21
+      ],
+      "length_mm": [
+        22016
+      ],
+      "speed_design": [
+        170
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "braking_system": [
+        "踏面制动 + 加馈电阻制动（电制动功率 4,000 kW，制动力 150 kN / 10～96 km/h）"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "current_collection": [
+        "DSA200 型"
+      ],
+      "traction_motor": [
+        "ZD120A × 6；单台 800 kW"
+      ],
+      "converter": [
+        "三段不等分半控整流桥"
+      ],
+      "control_system": [
+        "相控无级调压（三段不等分半控整流桥）；微机控制+LCU"
+      ],
+      "power_total": [
+        4800
+      ],
+      "body_material": [
+        "框架式整体承载钢结构，流线型司机室"
+      ],
+      "cab_layout": [
+        "两端司机室（流线型）"
+      ],
+      "auxiliary_supply": [
+        "四象限交流辅助变流器（国内直流传动机车首次）；2 套 DC600V 列车供电（见下）"
+      ],
+      "test_speed_note": [
+        "200.3 km/h（瞬时，京广试验）；持续 187 km/h"
+      ],
+      "tractive_effort_note": [
+        "持续 171 kN；起动 245 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "current_collection": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b3/SS7E_0113.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/SS7E_0113.JPG/960px-SS7E_0113.JPG",
+        "SS7E 0113.JPG",
+        "Jucember",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS7E_0113.JPG",
+        "2010-02-27",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山7E型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS7"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss7e",
+    "n": "SS7E 型电力机车",
+    "e": "SS7E Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景与技术来源：依铁道部《【2002】24号》SS7E 设计任务书，为满足大提速；借鉴 SS7D 成熟技术，转向架由 SS7 系列 Bo-Bo-Bo 改为 Co-Co，驱动同 SS8（架承式全悬挂、双侧六连杆轮对空心轴）；北车大同/大连与南车株机所联合研制。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/SS7E_0113.JPG/960px-SS7E_0113.JPG",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/b/b3/SS7E_0113.JPG",
+    "ms": [
+      "cn-ss7e"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

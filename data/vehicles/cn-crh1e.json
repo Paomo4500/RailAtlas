@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh1e",
+    "c": "CRH1E",
+    "n": "和谐号 CRH1E 型动车组",
+    "e": "CRH1E Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆（10 动 6 拖，10M6T）",
+    "iy": 2009,
+    "pf": null,
+    "sm": "研发背景：基于庞巴迪 ZEFIRO 250 平台研制的长编组卧铺动车组，是世界上第一种时速 250 km 的高速卧铺动车组。",
+    "ov": "研发背景：基于庞巴迪 ZEFIRO 250 平台研制的长编组卧铺动车组，是世界上第一种时速 250 km 的高速卧铺动车组。\n技术来源：庞巴迪 ZEFIRO 250 平台。\n发展历史：2007 年 10 月获原铁道部订单，2009 年 10 月首列出厂、11 月投运；2014 年按《铁总运（2014）150 号》调整编号为 CRH1E-1061～1075；2015 年推出 CRH1E-NG（铝合金车体、可转换软卧包厢）。\n设计特点：不锈钢车体（原）/ 铝合金（NG），夏芬伯格式车钩，动力分散、交-直-交传动。\n运用范围：京沪、沪深、沪港、成渝、京蓉、蓉珠等夕发朝至线路。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh1e",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bst",
+        "青岛四方庞巴迪铁路运输设备有限公司",
+        "四方庞巴迪",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2009
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆（10 动 6 拖，10M6T）"
+      ],
+      "cars": [
+        16
+      ],
+      "production_history": [
+        "2009 年 11 月（京沪线投入运营）"
+      ],
+      "width_mm": [
+        3328
+      ],
+      "height_mm": [
+        4040
+      ],
+      "axle_load_t": [
+        "≤16"
+      ],
+      "transmission": [
+        "交-直-交"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz"
+      ],
+      "converter": [
+        "庞巴迪 MITRAC LCM/MCM"
+      ],
+      "control_system": [
+        "CTCS-2"
+      ],
+      "seat_classes": [
+        "软卧（卧铺）"
+      ],
+      "speed_operating": [
+        "设计 250 km/h（来源：百度百科）（清单值，待核实）"
+      ],
+      "braking_system": [
+        "未找到具体原文（基于平台再生制动 + 电空制动，推算）（估算）"
+      ],
+      "traction_motor": [
+        "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T × 每单元 20 台，合计 11,000 kW）（估算）"
+      ],
+      "seats": [
+        "618 人（卧铺铺位，来源：豆瓣/百度知道）；CRH1E-NG 软卧模式 642 人、软座模式 908 人（来源：百度百科）（清单值，待核实）"
+      ],
+      "power_total": [
+        "11,000 kW（来源：百度百科 CRH1E / 文库）（清单值，待核实）"
+      ],
+      "body_material": [
+        "不锈钢（原）；铝合金（CRH1E-NG）"
+      ],
+      "auxiliary_supply": [
+        "辅助变流器（ACM）（具体参数未找到）（清单值，待核实）"
+      ],
+      "catering": [
+        "设餐车（卧铺动车组）"
+      ],
+      "air_conditioning": [
+        "标配（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "软卧铺位（具体未找到）（清单值，待核实）"
+      ],
+      "acceleration_note": [
+        "2.16 km/h/s（同系）（估算，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "converter": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "speed_operating": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "auxiliary_supply": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "catering": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      "acceleration_note": [
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5b/CRH1E-1061%40FTP_%2820251014064146%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/CRH1E-1061%40FTP_%2820251014064146%29.jpg/960px-CRH1E-1061%40FTP_%2820251014064146%29.jpg",
+        "CRH1E-1061@FTP (20251014064146).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH1E-1061@FTP_(20251014064146).jpg",
+        "2025-10-14 06:41:46",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "braking_system": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh1e",
+    "n": "和谐号 CRH1E 型动车组",
+    "e": "CRH1E Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：基于庞巴迪 ZEFIRO 250 平台研制的长编组卧铺动车组，是世界上第一种时速 250 km 的高速卧铺动车组。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/CRH1E-1061%40FTP_%2820251014064146%29.jpg/960px-CRH1E-1061%40FTP_%2820251014064146%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/5/5b/CRH1E-1061%40FTP_%2820251014064146%29.jpg",
+    "ms": [
+      "cn-crh1e"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bst",
+        "n": "青岛四方庞巴迪铁路运输设备有限公司",
+        "a": "四方庞巴迪",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

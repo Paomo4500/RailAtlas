@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh380d",
+    "c": "CRH380D",
+    "n": "和谐号 CRH380D 型动车组",
+    "e": "CRH380D Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4 动 4 拖，4M4T；可两组重联为 16 辆）",
+    "iy": 2015,
+    "pf": null,
+    "sm": "技术平台：庞巴迪 Zefiro 380（与 A/B/C 系列平台均不同）。",
+    "ov": "技术平台：庞巴迪 Zefiro 380（与 A/B/C 系列平台均不同）。\n发展历史：原合同含 16 辆大编组计划后取消，变更为 50 列 8 辆编组；最终生产 85 列 8 辆编组（共 680 辆）。\n设计特点：庞巴迪 MITRAC 牵引控制、FLEXX Speed 转向架、4,160 mm 较高车体（为系列中最高）。\n运用线路：沪宁、合宁、沪杭、杭深线、京杭、京甬、成渝客专、渝贵铁路等；配属上海局（49 列）、成都局（36 列）。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh380d",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bst",
+        "青岛四方庞巴迪铁路运输设备有限公司",
+        "四方庞巴迪",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2015
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4 动 4 拖，4M4T；可两组重联为 16 辆）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2014 年 4 月 19 日投运；2015 年 5 月 20 日起正式载客"
+      ],
+      "bogie": [
+        "庞巴迪 FLEXX Speed 高速转向架"
+      ],
+      "width_mm": [
+        3358
+      ],
+      "height_mm": [
+        4160
+      ],
+      "axle_load_t": [
+        17
+      ],
+      "length_mm": [
+        215300
+      ],
+      "transmission": [
+        "交-直-交（庞巴迪 MITRAC TC1120 15 W AE LM IGBT-VVVF）"
+      ],
+      "braking_system": [
+        "电空制动（盘形制动）+ 电阻制动 + 再生制动"
+      ],
+      "power_supply": [
+        "单相 AC 25 kV、50 Hz"
+      ],
+      "control_system": [
+        "CTCS-3（维基记为 CTCS-300 / 中国列车控制系统）"
+      ],
+      "seat_classes": [
+        "商务座、一等座、二等座"
+      ],
+      "seats": [
+        556
+      ],
+      "speed_operating": [
+        "设计最高 380 km/h；设计运营 350 km/h；现行实际运营 310 km/h（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "庞巴迪运输制 MJA 280-4，单台 630 kW；全列电机数量维基未明示（按 4M4T 每动轴 1 台推算为 16 台，但原文未确认，不列总数）（估算）"
+      ],
+      "power_total": [
+        "最大轮周功率 10,000 kW；持续轮周功率 9,600 kW（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金（庞巴迪 Zefiro 轻量化车体）"
+      ],
+      "catering": [
+        "设二等/餐车（ZEC，第 5 车）"
+      ],
+      "air_conditioning": [
+        "标配（未列具体参数）（清单值，待核实）"
+      ],
+      "test_speed_note": [
+        "422 km/h（信息框；研发章节称原合同预计 420 km/h）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "cars": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "seat_classes": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "seats": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "speed_operating": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "catering": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "air_conditioning": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ],
+      "test_speed_note": [
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/c/ce/CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/CRH380D-1516_at_Shanghai_Railway_Station.jpg/960px-CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+        "CRH380D-1516 at Shanghai Railway Station.jpg",
+        "TNLHK",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+        "24 December 2025 (according to Exif data)",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐号CRH380D型电力动车组"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH380D型电力动车组"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh380d",
+    "n": "和谐号 CRH380D 型动车组",
+    "e": "CRH380D Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "技术平台：庞巴迪 Zefiro 380（与 A/B/C 系列平台均不同）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/CRH380D-1516_at_Shanghai_Railway_Station.jpg/960px-CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/c/ce/CRH380D-1516_at_Shanghai_Railway_Station.jpg",
+    "ms": [
+      "cn-crh380d"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bst",
+        "n": "青岛四方庞巴迪铁路运输设备有限公司",
+        "a": "四方庞巴迪",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

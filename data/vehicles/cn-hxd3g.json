@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd3g",
+    "c": "HXD3G",
+    "n": "HXD3G 型电力机车",
+    "e": "HXD3G Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "双节重联（Bo-Bo+Bo-Bo，8 轴）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：2012-12 国铁开展时速 200 km 电力机车研发，北车大连研制；继 Re465、FXD1 后国铁第三款 200 km/h 级机车。",
+    "ov": "研发背景：2012-12 国铁开展时速 200 km 电力机车研发，北车大连研制；继 Re465、FXD1 后国铁第三款 200 km/h 级机车。\n发展历史：2016-04 首台下线，单机试验达 241 km/h 打破 SS8 纪录；2017-10 与 HXD1G 同步投兰新客专；2018-11 获证、12 月更名 FXD3；衍生 FXD3-J 用于 CR200J（单节功率 5600 kW，为双节一半）。\n设计特点：双节重联 8 轴、轴重 19.5 t、单轴功率 1400 kW、整车 11200 kW、东芝 COV113-A0 变流（IEGT 水冷）、六连杆中空轴架悬驱动、构造速度 210 km/h。\n运用范围：兰新客专兰州—乌鲁木齐区间 Z41/42、Z105/106 等。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd3g",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-dalian",
+        "中车大连机车车辆有限公司",
+        "中车大连",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双节重联（Bo-Bo+Bo-Bo，8 轴）"
+      ],
+      "production_history": [
+        "2016 年出厂（2017-10-22 投入兰新客专）"
+      ],
+      "axle_arrangement": [
+        "Bo-Bo+Bo-Bo；华氏 0-4-4-0+0-4-4-0"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "height_mm": [
+        3950
+      ],
+      "axle_load_t": [
+        19.5
+      ],
+      "length_mm": [
+        37735
+      ],
+      "transmission": [
+        "交—直—交流（IEGT 水冷 VVVF）"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动（制动力 305 kN）"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "traction_motor": [
+        "YJ-227A（东芝 SEA-113），三相异步，额定 1,430 kW ×8 台；六连杆中空轴架悬驱动"
+      ],
+      "converter": [
+        "东芝 COV113-A0（IEGT 水冷 VVVF，大连东芝代工）"
+      ],
+      "power_total": [
+        11200
+      ],
+      "mass_t": [
+        "2×78 t（约 156 t）（估算）"
+      ],
+      "speed_design": [
+        "不低于 160 km/h（营运）；构造 210 km/h；试验 241 km/h（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双节重联两端司机室（每节半机车单端司机室）"
+      ],
+      "test_speed_note": [
+        "241 km/h（单机，打破 SS8 中国机车速度纪录）"
+      ],
+      "tractive_effort_note": [
+        "启动 480 kN，持续 424 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "formation": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "production_history": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "axle_arrangement": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "width_mm": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "height_mm": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "axle_load_t": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "length_mm": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "transmission": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "braking_system": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "power_supply": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "traction_motor": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "converter": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "power_total": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "mass_t": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "speed_design": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "cab_layout": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "test_speed_note": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ],
+      "tractive_effort_note": [
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ]
+    },
+    "al": [
+      "FXD3"
+    ],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/4/49/HXD3G_0001%40BCR_%2820170328163010%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/HXD3G_0001%40BCR_%2820170328163010%29.jpg/1280px-HXD3G_0001%40BCR_%2820170328163010%29.jpg",
+        "HXD3G 0001@BCR (20170328163010).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD3G_0001@BCR_(20170328163010).jpg",
+        "2017-03-28 16:30:10",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "制造商技术资料",
+        "中国中车",
+        "https://www.crrcgc.cc/dl/2017-11/07/article_A6927C9728C443259C210FE003A3951E.html"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐3G型电力机车"
+      ],
+      [
+        "制造商技术资料",
+        "中国中车",
+        "http://www.crrcgc.cc/dl/g8425/s16249/t288858.aspx"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.toshiba.co.jp",
+        "http://www.toshiba.co.jp/sis/railwaysystem/en/products/catalog/pdf/c6ToshibaLocomotive.pdf"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "speed_design": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd3g",
+    "n": "HXD3G 型电力机车",
+    "e": "HXD3G Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：2012-12 国铁开展时速 200 km 电力机车研发，北车大连研制；继 Re465、FXD1 后国铁第三款 200 km/h 级机车。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/HXD3G_0001%40BCR_%2820170328163010%29.jpg/1280px-HXD3G_0001%40BCR_%2820170328163010%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/4/49/HXD3G_0001%40BCR_%2820170328163010%29.jpg",
+    "ms": [
+      "cn-hxd3g"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

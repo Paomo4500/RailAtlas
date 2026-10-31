@@ -3318,3 +3318,9 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
   .home-search .search-shell { gap: 8px; padding-left: 12px; }
   .home-search .search-shell .btn { padding-inline: 12px; }
 }
+
+/* Family cards keep counts readable beside their country/category. */
+.series-model-count { display: inline-block; margin-left: 10px; color: var(--text); white-space: nowrap; }
+.variant-tabs a { min-height: 44px; display: inline-flex; align-items: center; }
+.key-metric strong.metric-note { font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
+.technical-specs td { overflow-wrap: anywhere; }

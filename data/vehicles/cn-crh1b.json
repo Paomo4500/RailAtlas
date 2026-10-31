@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh1b",
+    "c": "CRH1B",
+    "n": "和谐号 CRH1B 型动车组",
+    "e": "CRH1B Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆（10 动 6 拖，10M6T）",
+    "iy": 2009,
+    "pf": null,
+    "sm": "研发背景：在 CRH1A 基础上扩编为 16 辆长编组，基于庞巴迪 ZEFIRO 250 平台，适应大运力干线。",
+    "ov": "研发背景：在 CRH1A 基础上扩编为 16 辆长编组，基于庞巴迪 ZEFIRO 250 平台，适应大运力干线。\n技术来源：庞巴迪 ZEFIRO 250 平台。\n发展历史：2009 年前后投运；2012 年原铁道部将 CRH1E 订单中第 16–20 列按 CRH1E 头型制造成大编组，形成「CRH1B(1E头型)」，CRH1B 总数增至 25 列。\n设计特点：不锈钢车体（后期部分铝合金）、动力分散、交-直-交传动。\n运用范围：京沪、沪深、沪杭甬及东南沿海等干线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh1b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "bst",
+        "青岛四方庞巴迪铁路运输设备有限公司",
+        "四方庞巴迪",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2009
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆（10 动 6 拖，10M6T）"
+      ],
+      "cars": [
+        16
+      ],
+      "production_history": [
+        "2009 年（前后投入运营）"
+      ],
+      "width_mm": [
+        3328
+      ],
+      "height_mm": [
+        4040
+      ],
+      "axle_load_t": [
+        "≤16"
+      ],
+      "transmission": [
+        "交-直-交"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz"
+      ],
+      "converter": [
+        "庞巴迪 MITRAC LCM/MCM"
+      ],
+      "control_system": [
+        "CTCS-2"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "mass_t": [
+        "约 883 t 为按 CRH1A 420.4 t 推算的两单元值，非直接来源（估算）"
+      ],
+      "braking_system": [
+        "未找到具体原文（基于平台为再生制动 + 电空制动，推算）（估算）"
+      ],
+      "traction_motor": [
+        "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T，按 CRH1A 每单元 20 台 ×2，合计 11,000 kW）（估算）"
+      ],
+      "seats": [
+        "1,299 人（来源：百度知道/豆瓣）（清单值，待核实）"
+      ],
+      "power_total": [
+        "11,000 kW（来源：百度百科 CRH1B / 百度文库 CRH1E 均记 11,000 kW）（清单值，待核实）"
+      ],
+      "body_material": [
+        "不锈钢"
+      ],
+      "auxiliary_supply": [
+        "辅助变流器（ACM）（具体参数未找到）（清单值，待核实）"
+      ],
+      "catering": [
+        "设餐车（长编组，具体未找到）（清单值，待核实）"
+      ],
+      "air_conditioning": [
+        "标配（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "一等 2+2、二等 2+3（具体未找到）（清单值，待核实）"
+      ],
+      "acceleration_note": [
+        "2.16 km/h/s（同系）（估算，待核实）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "converter": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "mass_t": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "auxiliary_supply": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "catering": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ],
+      "acceleration_note": [
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f7/201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/201806_CRH1B-1058_at_Hangzhoudong_Station.jpg/960px-201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+        "201806 CRH1B-1058 at Hangzhoudong Station.jpg",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+        "2018-06-03 17:59:19",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CRH1B型电力动车组/64971924"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/CRH1E型动车组/64753488"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.china-emu.cn",
+        "https://www.china-emu.cn/Trains/Model/Detail-21005-101-M.html"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "braking_system": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "acceleration_note": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh1b",
+    "n": "和谐号 CRH1B 型动车组",
+    "e": "CRH1B Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：在 CRH1A 基础上扩编为 16 辆长编组，基于庞巴迪 ZEFIRO 250 平台，适应大运力干线。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/201806_CRH1B-1058_at_Hangzhoudong_Station.jpg/960px-201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f7/201806_CRH1B-1058_at_Hangzhoudong_Station.jpg",
+    "ms": [
+      "cn-crh1b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bst",
+        "n": "青岛四方庞巴迪铁路运输设备有限公司",
+        "a": "四方庞巴迪",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "acceleration_note",
+        "n": "起动加速度（含原始单位）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 164,
+        "t": "text"
+      }
+    ]
+  }
+}

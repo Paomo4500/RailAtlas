@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-ss4",
+    "c": "SS4",
+    "n": "SS4 型电力机车",
+    "e": "SS4 Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "limited",
+    "fm": "双机重联 8 轴（两节相同四轴机车经中间车钩+橡胶风挡连接；两端设重联装置，可再与另一台八轴机车重联）",
+    "iy": 1985,
+    "pf": null,
+    "sm": "研发背景与技术来源：1980年代初铁路负荷重，1983 国家经贸委下达“铁路重载列车成套技术研究”。基础型由株机厂/株机所研制；1980年代中期中国引进 8K、6K、8G 型机车技术，1993 改进型（SS4G）吸收 8K/6K 电气技术、车体仿 8K 采用大顶盖高台架。",
+    "ov": "研发背景与技术来源：1980年代初铁路负荷重，1983 国家经贸委下达“铁路重载列车成套技术研究”。基础型由株机厂/株机所研制；1980年代中期中国引进 8K、6K、8G 型机车技术，1993 改进型（SS4G）吸收 8K/6K 电气技术、车体仿 8K 采用大顶盖高台架。\n发展历史：1985.9 首台落成（当时国内最大功率货运机车）；1988.6 通过国家级鉴定；1989 批量（国家科技进步一等奖）；1993 从 0159 起重大改进为 SS4G；1995/1997 衍生 SS4B、SS4C。\n设计特点：双侧纵向内走廊、斜对称布置；整体承载式低合金高强度钢板全焊接；四台两轴转向架，电机抱轴式半悬挂；主电路晶闸管多段桥相控整流；DK-1 型电空制动机。\n运用范围：宝成、京包、大秦、侯月、太焦等干线货运；大秦曾用于 5,000 t～2 万吨重载组合列车。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-ss4",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-zhuzhou",
+        "中车株洲电力机车有限公司",
+        "中车株机",
+        "制造商"
+      ],
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        1985
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "双机重联 8 轴（两节相同四轴机车经中间车钩+橡胶风挡连接；两端设重联装置，可再与另一台八轴机车重联）"
+      ],
+      "production_history": [
+        "1985.9 首台（0001）落成；1989 批量生产；1993 起 SS4 改型（SS4G）批量"
+      ],
+      "axle_arrangement": [
+        "2×(Bo-Bo)（UIC：Bo-Bo+Bo-Bo；华氏：0-4-4-0+0-4-4-0）"
+      ],
+      "bogie": [
+        "四台两轴转向架（基础型平行牵引杆；改进型推挽式中间单斜拉杆；无单独型号代号，二者车体接口不通用）"
+      ],
+      "width_mm": [
+        3100
+      ],
+      "height_mm": [
+        4040
+      ],
+      "axle_load_t": [
+        23
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直"
+      ],
+      "braking_system": [
+        "踏面制动 + 加馈电阻制动（电制动功率 5,570 kW，制动力 363 kN）；改进型增空电联合制动"
+      ],
+      "power_supply": [
+        "单相交流 25 kV / 50 Hz"
+      ],
+      "traction_motor": [
+        "ZD105 / ZD105A × 8（台）；单台 800 kW 串励直流"
+      ],
+      "converter": [
+        "晶闸管多段桥相控整流"
+      ],
+      "control_system": [
+        "基础型：经济四段半控桥晶闸管相控平滑调压，恒压/恒流控制；改进型 SS4G：不等分三段半控桥，恒流准恒速控制，微机控制"
+      ],
+      "mass_t": [
+        "2 × 92 t = 184 t（清单值，待核实）"
+      ],
+      "length_mm": [
+        "单节：16,416 mm（车钩中心距）/ 15,200 mm（车底架长）；双机总：32,832 mm / 30,400 mm（清单值，待核实）"
+      ],
+      "power_total": [
+        "6,400 kW（双机重联总持续功率）；单节推算 3,200 kW（按 8×800 kW 均分两节）（估算）"
+      ],
+      "body_material": [
+        "整体承载式低合金高强度钢板全焊接（非承载件用铝合金）"
+      ],
+      "cab_layout": [
+        "每节两端司机室、双侧纵向内走廊"
+      ],
+      "auxiliary_supply": [
+        "传统劈相机及电容分相起动的单—三相变流（每节1台劈相机）"
+      ],
+      "coupler": [
+        "中间车钩（两节连接），机车两端设重联装置（具体型号未找到）（清单值，待核实）"
+      ],
+      "hauled_load": [
+        "未给出单机固定吨位；用于长大列车重载，大秦铁路曾以 4 台 SS4 组成 2 万吨组合列车（4×5,000 t）"
+      ],
+      "tractive_effort_note": [
+        "起动 628 kN；持续 436.5 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "bogie": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "body_material": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "hauled_load": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/SS4_0036_at_Yangpingguan.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS4_0036_at_Yangpingguan.jpg/960px-SS4_0036_at_Yangpingguan.jpg",
+        "SS4 0036 at Yangpingguan.jpg",
+        "Jucember",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0",
+        "https://commons.wikimedia.org/wiki/File:SS4_0036_at_Yangpingguan.jpg",
+        "2012-08-02",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/韶山4型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railways_SS4"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "hauled_load": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-ss4",
+    "n": "SS4 型电力机车",
+    "e": "SS4 Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景与技术来源：1980年代初铁路负荷重，1983 国家经贸委下达“铁路重载列车成套技术研究”。基础型由株机厂/株机所研制；1980年代中期中国引进 8K、6K、8G 型机车技术，1993 改进型（SS4G）吸收 8K/6K 电气技术、车体仿 8K 采用大顶盖高台架。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SS4_0036_at_Yangpingguan.jpg/960px-SS4_0036_at_Yangpingguan.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/9/9e/SS4_0036_at_Yangpingguan.jpg",
+    "ms": [
+      "cn-ss4"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "hauled_load",
+        "n": "牵引重量（条件相关）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 162,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

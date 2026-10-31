@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-crh2b",
+    "c": "CRH2B",
+    "n": "和谐号 CRH2B 型动车组",
+    "e": "CRH2B Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "16 辆（8 动 8 拖，8M8T），4 个基本动力单元",
+    "iy": 2008,
+    "pf": null,
+    "sm": "研发背景：在 CRH2A 基础上扩编为 16 辆长编组，由 4 个基本动力单元组成，适应大运力干线。",
+    "ov": "研发背景：在 CRH2A 基础上扩编为 16 辆长编组，由 4 个基本动力单元组成，适应大运力干线。\n技术来源：川崎重工 E2 系平台。\n发展历史：2008 年 6 月 29 日下线，8 月 1 日投入运营；2017 年 7 月起逐步配属武汉局。\n运用范围：京沪、沪汉蓉、沪昆等干线。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-crh2b",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2008
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "16 辆（8 动 8 拖，8M8T），4 个基本动力单元"
+      ],
+      "cars": [
+        16
+      ],
+      "production_history": [
+        "2008 年 8 月 1 日"
+      ],
+      "width_mm": [
+        3380
+      ],
+      "height_mm": [
+        3700
+      ],
+      "axle_load_t": [
+        "≤14 （部分资料 ≤15.5 ）"
+      ],
+      "transmission": [
+        "交-直-交"
+      ],
+      "power_supply": [
+        "单相交流 25 kV、50 Hz"
+      ],
+      "control_system": [
+        "CTCS-2"
+      ],
+      "seat_classes": [
+        "一等座、二等座"
+      ],
+      "seats": [
+        1230
+      ],
+      "mass_t": [
+        "按单元推算约 707 t，非直接来源（估算）"
+      ],
+      "speed_operating": [
+        "持续 250 km/h；最高试验 275 km/h（来源：百度百科 CRH2B）（清单值，待核实）"
+      ],
+      "braking_system": [
+        "再生制动 + 电空制动（惯例；维基未列具体）（清单值，待核实）"
+      ],
+      "traction_motor": [
+        "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）（估算）"
+      ],
+      "power_total": [
+        "9,600 kW（4,800 × 2，来源：微信/文库）（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金（中空型材）"
+      ],
+      "catering": [
+        "设餐车（长编组）"
+      ],
+      "air_conditioning": [
+        "标配（具体参数未找到）（清单值，待核实）"
+      ],
+      "seat_layout": [
+        "一等 2+2、二等 2+3（具体未找到）（清单值，待核实）"
+      ],
+      "test_speed_note": [
+        "275 km/h（见上）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "formation": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "cars": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "production_history": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "width_mm": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "height_mm": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "axle_load_t": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "transmission": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "power_supply": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "control_system": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "seat_classes": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "seats": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "mass_t": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "speed_operating": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "braking_system": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "traction_motor": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "power_total": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "body_material": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "catering": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "air_conditioning": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "seat_layout": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ],
+      "test_speed_note": [
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7d/202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg/960px-202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+        "202308 CRH2B-2013 as C3864 at Jiangdu Station.jpg",
+        "MNXANL",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+        "2023-08-28 13:11:52",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH2B型电力动车组/64965552"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baike.baidu.com",
+        "https://baike.baidu.com/item/和谐号CRH2型电力动车组/5626837"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "speed_operating": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "braking_system": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "traction_motor": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-crh2b",
+    "n": "和谐号 CRH2B 型动车组",
+    "e": "CRH2B Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "研发背景：在 CRH2A 基础上扩编为 16 辆长编组，由 4 个基本动力单元组成，适应大运力干线。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg/960px-202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/7/7d/202308_CRH2B-2013_as_C3864_at_Jiangdu_Station.jpg",
+    "ms": [
+      "cn-crh2b"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}

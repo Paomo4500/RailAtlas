@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-hxd2d",
+    "c": "HXD2D",
+    "n": "HXD2D 型电力机车",
+    "e": "HXD2D Electric Locomotive",
+    "cat": "electric-locomotive",
+    "pw": "electric",
+    "st": "under_development",
+    "fm": "单节 6 轴（Co-Co）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景：北车大连、南车株洲 2012 年起先后研发 HXD1D/HXD3D 客运机车；北车大同 2013 年才启动同级客运机车研发，采用 HXD2 车系技术，时速 160 km/h。",
+    "ov": "研发背景：北车大连、南车株洲 2012 年起先后研发 HXD1D/HXD3D 客运机车；北车大同 2013 年才启动同级客运机车研发，采用 HXD2 车系技术，时速 160 km/h。\n发展历史：因不明原因一直未获批准生产并封存厂内；2015-11 送往北京环铁与 HXD1G/HXD3G 同测；2018 年中车永济将其三相异步电机更换为永磁直驱电机并重新下线，作永磁直驱测试平台。\n设计特点：单节 Co-Co、轴重 22 t、轮径 1,250 mm、IGBT 水冷 VVVF（永济制变流、永济制电机）；后改永磁直驱。\n运用范围：无（试验/测试车）。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-hxd2d",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-datong",
+        "中车大同电力机车有限公司",
+        "中车大同",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单节 6 轴（Co-Co）"
+      ],
+      "production_history": [
+        "2013 年研制（试制车）"
+      ],
+      "axle_arrangement": [
+        "Co'Co'；华氏 0-6-6-0"
+      ],
+      "axle_load_t": [
+        22
+      ],
+      "length_mm": [
+        22960
+      ],
+      "speed_design": [
+        170
+      ],
+      "transmission": [
+        "交—直—交，IGBT 水冷 VVVF"
+      ],
+      "braking_system": [
+        "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动"
+      ],
+      "power_supply": [
+        "AC 25 kV 50 Hz"
+      ],
+      "traction_motor": [
+        "改造前 YJ-288A 三相异步；改造后 YJ-286B 永磁电动机（中车永济制）"
+      ],
+      "converter": [
+        "中车永济电机（具体型号未列）"
+      ],
+      "width_mm": [
+        "原文未列；轮径 1,250 mm，轴距 2,250~2,100 mm（清单值，待核实）"
+      ],
+      "mass_t": [
+        "按 6×22 t 推算约 132 t，标注「推算」（估算）"
+      ],
+      "power_total": [
+        "持续 7,200 kW，最大 7,500 kW（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "双端司机室"
+      ],
+      "tractive_effort_note": [
+        "启动 500 kN，持续 324 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "converter": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车",
+        "http://www.trainnets.com/archives/9945"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/HXD2D_0001%40BCR_%2820211114153158%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/HXD2D_0001%40BCR_%2820211114153158%29.jpg/1280px-HXD2D_0001%40BCR_%2820211114153158%29.jpg",
+        "HXD2D 0001@BCR (20211114153158).jpg",
+        "N509FZ",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:HXD2D_0001@BCR_(20211114153158).jpg",
+        "2021-11-14 15:31:58",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/和谐2D型电力机车"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "www.trainnets.com",
+        "http://www.trainnets.com/archives/9945"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "width_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "mass_t": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-hxd2d",
+    "n": "HXD2D 型电力机车",
+    "e": "HXD2D Electric Locomotive",
+    "cn": "中国",
+    "cat": "电力机车",
+    "sm": "研发背景：北车大连、南车株洲 2012 年起先后研发 HXD1D/HXD3D 客运机车；北车大同 2013 年才启动同级客运机车研发，采用 HXD2 车系技术，时速 160 km/h。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/HXD2D_0001%40BCR_%2820211114153158%29.jpg/1280px-HXD2D_0001%40BCR_%2820211114153158%29.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/6/66/HXD2D_0001%40BCR_%2820211114153158%29.jpg",
+    "ms": [
+      "cn-hxd2d"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "crrc-datong",
+        "n": "中车大同电力机车有限公司",
+        "a": "中车大同",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-df7c",
+    "c": "DF7C",
+    "n": "DF7C 型内燃机车",
+    "e": "DF7C Diesel-electric Locomotive",
+    "cat": "diesel-locomotive",
+    "pw": "diesel",
+    "st": "limited",
+    "fm": "单机（调车）",
+    "iy": null,
+    "pf": null,
+    "sm": "研发背景/技术来源：为改善与东风4B 的零部件通用性，二七厂 1990 起在东风7/7B 基础上换装大连 12V240/275 系列柴油机（取代 240/260 系列）。",
+    "ov": "研发背景/技术来源：为改善与东风4B 的零部件通用性，二七厂 1990 起在东风7/7B 基础上换装大连 12V240/275 系列柴油机（取代 240/260 系列）。\n运用范围：较东风7 扩展至上海、济南、南昌、成都等全国各局及路外厂矿。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-df7c",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "beijing-erqi",
+        "北京二七机车厂",
+        "北京二七",
+        "制造商"
+      ],
+      [
+        "crrc-ziyang",
+        "中车资阳机车有限公司",
+        "中车资阳",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        null
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "单机（调车）"
+      ],
+      "production_history": [
+        "1991 年（原型 5001/5002 落成配属上海局南翔）；1992 批量"
+      ],
+      "axle_arrangement": [
+        "Co'Co'"
+      ],
+      "speed_design": [
+        100
+      ],
+      "transmission": [
+        "交—直流电传动"
+      ],
+      "braking_system": [
+        "踏面制动；电阻制动为无/选配/有（依子型号）"
+      ],
+      "diesel_engine": [
+        "基础型 12V240ZJE/ZJ6/ZJ6D；改进型 12V240ZJ6F（2,500 马力）/ZJ6E（3,000 马力口岸）/ZJ6B/L，均 12 缸 V"
+      ],
+      "power_supply": [
+        "交—直流电传动；无接触网"
+      ],
+      "traction_motor": [
+        "ZQDR-410A，410 kW（550 V，800 A）"
+      ],
+      "control_system": [
+        "非模块化 EQDH 电子恒功 + 功调电阻；模块化 EQT2000 微机"
+      ],
+      "width_mm": [
+        "非模块化 3,344 mm；模块化 3,310 mm（清单值，待核实）"
+      ],
+      "height_mm": [
+        "非模块化 4,750 mm；模块化 4,765 mm（清单值，待核实）"
+      ],
+      "mass_t": [
+        "135 t / 138 t（清单值，待核实）"
+      ],
+      "axle_load_t": [
+        "22.5 t / 23 t（C1/C2/C3/模块化）（清单值，待核实）"
+      ],
+      "length_mm": [
+        "非模块化 18,800 mm；模块化 19,980 mm（清单值，待核实）"
+      ],
+      "power_total": [
+        "基础型 2,000 马力（1,470 kW）；C1/C2/部分模块化 2,500 马力（1,840 kW）；宽轨口岸型 3,000 马力（2,200 kW）（清单值，待核实）"
+      ],
+      "cab_layout": [
+        "非模块化双对角操纵台；模块化/东风7C3 标准化司机室"
+      ],
+      "auxiliary_supply": [
+        "ZQF-80 起动发电机 110 V 直流；蓄电池 96 V"
+      ],
+      "main_generator": [
+        "非模块化 TQFR-3000 + GTF-4800/770；模块化可选 JF208A 无刷励磁 + DF-J81A 整流柜"
+      ],
+      "coupler": [
+        "13 号上开式（标准）；宽轨口岸 SA-3 型"
+      ],
+      "tractive_effort_note": [
+        "基础型起动 428 kN、持续 308 kN"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "formation": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "production_history": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "axle_arrangement": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "speed_design": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "transmission": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "braking_system": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "diesel_engine": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "power_supply": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "traction_motor": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "control_system": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "width_mm": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "height_mm": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "mass_t": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "axle_load_t": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "length_mm": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "power_total": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "cab_layout": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "auxiliary_supply": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "main_generator": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "coupler": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ],
+      "tractive_effort_note": [
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/5/55/China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/China_Railways_DF7C_5230_Wuchang_20110726.jpg/1280px-China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+        "China Railways DF7C 5230 Wuchang 20110726.jpg",
+        "Alancrh",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+        "2011-07-26 07:46:59",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "zh.wikipedia.org",
+        "https://zh.wikipedia.org/wiki/东风7C型柴油机车"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "width_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "height_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "mass_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "axle_load_t": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "length_mm": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "power_total": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "cab_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "auxiliary_supply": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "main_generator": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "coupler": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "tractive_effort_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-df7c",
+    "n": "DF7C 型内燃机车",
+    "e": "DF7C Diesel-electric Locomotive",
+    "cn": "中国",
+    "cat": "内燃机车",
+    "sm": "研发背景/技术来源：为改善与东风4B 的零部件通用性，二七厂 1990 起在东风7/7B 基础上换装大连 12V240/275 系列柴油机（取代 240/260 系列）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/China_Railways_DF7C_5230_Wuchang_20110726.jpg/1280px-China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/5/55/China_Railways_DF7C_5230_Wuchang_20110726.jpg",
+    "ms": [
+      "cn-df7c"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "beijing-erqi",
+        "n": "北京二七机车厂",
+        "a": "北京二七",
+        "c": null
+      },
+      {
+        "s": "crrc-ziyang",
+        "n": "中车资阳机车有限公司",
+        "a": "中车资阳",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "cab_layout",
+        "n": "司机室布局",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 152,
+        "t": "text"
+      },
+      {
+        "k": "auxiliary_supply",
+        "n": "辅助供电",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 153,
+        "t": "text"
+      },
+      {
+        "k": "main_generator",
+        "n": "主发电机与整流",
+        "u": "",
+        "g": "electrical",
+        "a": "all",
+        "o": 154,
+        "t": "text"
+      },
+      {
+        "k": "coupler",
+        "n": "车钩类型",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 161,
+        "t": "text"
+      },
+      {
+        "k": "tractive_effort_note",
+        "n": "牵引力（起动/持续）",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 165,
+        "t": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "s": "cn-cr300af",
+    "c": "CR300AF",
+    "n": "复兴号 CR300AF 型动车组",
+    "e": "CR300AF Electric Multiple Unit",
+    "cat": "high-speed-emu",
+    "pw": "electric",
+    "st": "in_service",
+    "fm": "8 辆（4M4T）",
+    "iy": 2020,
+    "pf": null,
+    "sm": "复兴号 250 km/h 速度级（第三类复兴号），定位低于 CR400 系列、高于 CR200J，用于干线及城际 250 km/h 线路。外观天蓝底色（CR300AF 红飘带、CR300BF 金飘带）。",
+    "ov": "复兴号 250 km/h 速度级（第三类复兴号），定位低于 CR400 系列、高于 CR200J，用于干线及城际 250 km/h 线路。外观天蓝底色（CR300AF 红飘带、CR300BF 金飘带）。",
+    "dv": "",
+    "ft": "",
+    "rl": "",
+    "fam": "",
+    "sr": "cn-cr300af",
+    "up": "2026-10-31T10:00:00Z",
+    "ct": [
+      [
+        "CN",
+        1
+      ]
+    ],
+    "mf": [
+      [
+        "crrc-sifang",
+        "中车青岛四方机车车辆股份有限公司",
+        "中车四方",
+        "制造商"
+      ],
+      [
+        "bst",
+        "青岛四方庞巴迪铁路运输设备有限公司",
+        "四方庞巴迪",
+        "制造商"
+      ],
+      [
+        "crrc-puzhen",
+        "中车南京浦镇车辆有限公司",
+        "中车浦镇",
+        "制造商"
+      ]
+    ],
+    "op": [
+      [
+        "中国国家铁路集团有限公司",
+        2020
+      ]
+    ],
+    "sp": {
+      "gauge": [
+        1435
+      ],
+      "formation": [
+        "8 辆（4M4T）"
+      ],
+      "cars": [
+        8
+      ],
+      "production_history": [
+        "2020 年（2020-12-25 昆明南—大理首发）"
+      ],
+      "width_mm": [
+        3360
+      ],
+      "height_mm": [
+        4050
+      ],
+      "mass_t": [
+        427
+      ],
+      "axle_load_t": [
+        "≤ 17"
+      ],
+      "length_mm": [
+        208950
+      ],
+      "speed_operating": [
+        250
+      ],
+      "transmission": [
+        "交-直-交，IGBT 水冷 VVVF（株洲中车时代电气）"
+      ],
+      "braking_system": [
+        "再生制动 + 直通电空制动"
+      ],
+      "power_supply": [
+        "25 kV 50 Hz 交流"
+      ],
+      "traction_motor": [
+        "中车株洲电机 鼠笼式三相异步交流牵引电动机（4×4 台，共 16 台）；单台功率未单列"
+      ],
+      "converter": [
+        "株洲中车时代电气 t Power-TI31/TI45、北京纵横机电 TKD510C-2000 等 IGBT 水冷 VVVF"
+      ],
+      "seat_classes": [
+        "一等 / 二等（标准版无商务座）"
+      ],
+      "accessibility": [
+        "有"
+      ],
+      "power_total": [
+        5460
+      ],
+      "control_system": [
+        "250 km/h 级，推测 CTCS-2 / CTCS-3 兼容（估算）"
+      ],
+      "seats": [
+        "613 座（一等 48 + 二等 565）；特殊编组 598 座（清单值，待核实）"
+      ],
+      "body_material": [
+        "铝合金"
+      ],
+      "toilets": [
+        "有"
+      ],
+      "catering": [
+        "有（二等 / 餐座合造车）"
+      ],
+      "wifi": [
+        "有"
+      ],
+      "air_conditioning": [
+        "有"
+      ],
+      "seat_layout": [
+        "一等 48 / 二等 565（标准 613）；特殊编组 商务 5 / 一等 28 / 二等 565（598，车号 1005~1009 及海南东环版）"
+      ],
+      "test_speed_note": [
+        "275 km/h（设计速度 300 km/h）"
+      ]
+    },
+    "specSources": {
+      "gauge": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "formation": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "cars": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "production_history": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "width_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "height_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "mass_t": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "axle_load_t": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "length_mm": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "speed_operating": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "transmission": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "braking_system": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "power_supply": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "traction_motor": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "converter": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "seat_classes": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "accessibility": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "power_total": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "control_system": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "seats": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "body_material": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "toilets": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "catering": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "wifi": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "air_conditioning": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "seat_layout": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ],
+      "test_speed_note": [
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ]
+    },
+    "al": [],
+    "md": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f9/CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CR300AF-2041_at_Shanghai_Railway_Station.jpg/960px-CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+        "CR300AF-2041 at Shanghai Railway Station.jpg",
+        "Shwangtianyuan",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+        "2021-05-16 14:28:35",
+        "exterior"
+      ]
+    ],
+    "sc": [
+      [
+        "车型参考资料（原清单引文）",
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/China_Railway_CR300AF"
+      ],
+      [
+        "车型参考资料（原清单引文）",
+        "baijiahao.baidu.com",
+        "http://baijiahao.baidu.com/s?id=1687389020222686491"
+      ]
+    ],
+    "rel": [],
+    "parameterQuality": {
+      "control_system": {
+        "status": "estimated",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seats": {
+        "status": "unverified",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "body_material": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "toilets": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "catering": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "wifi": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "air_conditioning": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "seat_layout": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      },
+      "test_speed_note": {
+        "status": "checklist",
+        "basis": "用户提供的中国铁路车型清单及其参考文献；非独立实测"
+      }
+    }
+  },
+  "series": {
+    "s": "cn-cr300af",
+    "n": "复兴号 CR300AF 型动车组",
+    "e": "CR300AF Electric Multiple Unit",
+    "cn": "中国",
+    "cat": "高速动车组",
+    "sm": "复兴号 250 km/h 速度级（第三类复兴号），定位低于 CR400 系列、高于 CR200J，用于干线及城际 250 km/h 线路。外观天蓝底色（CR300AF 红飘带、CR300BF 金飘带）。",
+    "hi": "",
+    "ct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CR300AF-2041_at_Shanghai_Railway_Station.jpg/960px-CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+    "cu": "https://upload.wikimedia.org/wikipedia/commons/f/f9/CR300AF-2041_at_Shanghai_Railway_Station.jpg",
+    "ms": [
+      "cn-cr300af"
+    ],
+    "ft": false
+  },
+  "entities": {
+    "manufacturers": [
+      {
+        "s": "bst",
+        "n": "青岛四方庞巴迪铁路运输设备有限公司",
+        "a": "四方庞巴迪",
+        "c": null
+      }
+    ],
+    "specDefs": [
+      {
+        "k": "production_history",
+        "n": "制造与投运记录",
+        "u": "",
+        "g": "basic",
+        "a": "all",
+        "o": 99,
+        "t": "text"
+      },
+      {
+        "k": "body_material",
+        "n": "车体材质",
+        "u": "",
+        "g": "dimension",
+        "a": "all",
+        "o": 150,
+        "t": "text"
+      },
+      {
+        "k": "toilets",
+        "n": "卫生间",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 156,
+        "t": "text"
+      },
+      {
+        "k": "catering",
+        "n": "餐饮设施",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 157,
+        "t": "text"
+      },
+      {
+        "k": "wifi",
+        "n": "Wi-Fi",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 158,
+        "t": "text"
+      },
+      {
+        "k": "air_conditioning",
+        "n": "空调",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 159,
+        "t": "text"
+      },
+      {
+        "k": "seat_layout",
+        "n": "座位布局",
+        "u": "",
+        "g": "passenger",
+        "a": "emu",
+        "o": 160,
+        "t": "text"
+      },
+      {
+        "k": "test_speed_note",
+        "n": "试验最高速度记录",
+        "u": "",
+        "g": "performance",
+        "a": "all",
+        "o": 163,
+        "t": "text"
+      }
+    ]
+  }
+}
