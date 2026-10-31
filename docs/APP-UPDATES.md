@@ -35,6 +35,9 @@ npx cap sync ios
 
 - 12 项存储及更新策略测试通过；10 项数据流水线测试通过；原有网页逻辑回归通过。
 - iOS 模拟器原生编译通过。
-- 发布、真实下载与激活结果完成后记录在本节；未完成前不视为自动更新端到端验收通过。
+- Sites 第17版已成功发布，源提交 59a2037ec655a37541c8c8c15a366ad0013b0389，回滚目标为第16版。
+- 模拟器用独立临时旧版测试包，从线上下载446968字节 ZIP；原生校验通过，进入后台后激活版本 1fc4616ef1589e25512a671aeb8f36c5cd61b07a276029cb1ef0401b61588122，notifyAppReady 确认成功。页面正常，原 CR400AF 收藏和对比保留。
+- iPhone 已覆盖安装1.1 / build 2。首次 GUI 构建使用旧 SPM 依赖缓存，出现 UNIMPLEMENTED；关闭重开工程并按新依赖图完整构建后，签名包包含更新插件。真机日志确认 notifyAppReady 成功，读取线上清单并输出 RailAtlas update: current。
+- 本轮未向线上投放故障包做回退演练；原生超时回退由插件提供，策略拒绝和下载失败不激活已通过单元测试。模拟器已关闭。
 
 官方参考：[插件](https://github.com/Cap-go/capacitor-updater)、[API](https://capgo.app/docs/plugins/updater/api/)、[Apple 审核规则](https://developer.apple.com/app-store/review/guidelines/)。
