@@ -3324,3 +3324,8 @@ body.tray-collapsed .ra-toast { bottom: 76px; }
 .variant-tabs a { min-height: 44px; display: inline-flex; align-items: center; }
 .key-metric strong.metric-note { font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
 .technical-specs td { overflow-wrap: anywhere; }
+
+/* Only occupied parameter cards take space. */
+.key-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.key-metrics:empty { display: none; }
+.info-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
