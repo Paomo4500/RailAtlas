@@ -81,3 +81,6 @@ npm run ios:open
 2026-11-01：App 1.3/build4/native-4 接入真正系统UITabBarController及原生玻璃搜索、筛选和排序控件；统一首页与可取消的边缘返回见 APP-MOBILE-UI.md。SceneDelegate是实际启动入口。此次只安装App，没有部署网站或OTA。
 
 2026-11-01 解锁后最终启动检查：1.3/build4已在真机启动；控制台确认系统UITabBarController、RailAtlasShell setState/setForms及native-4 notifyAppReady成功。旧线上包被兼容检查拒绝，未覆盖新版。此检查不替代全部真机手势验收。
+
+
+2026-11-01：App 1.4/build5/native-5 已覆盖安装并启动。恢复原生纵向回弹，加入协调原生表单定位的页面快照过渡，重排对比页比例，复用子型号缓存并保持滚动位置。25项App检查及网页/数据回归通过，模拟器与真机构建通过。真机日志记录顶部/底部回弹越界，视觉手感和逐帧流畅度未完成真机专项；具体边界见 APP-MOBILE-UI.md。网站和OTA未发布。

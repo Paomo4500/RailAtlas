@@ -45,3 +45,6 @@ npx cap sync ios
 - 本轮未向线上投放故障包做回退演练；原生超时回退由插件提供，策略拒绝和下载失败不激活已通过单元测试。模拟器已关闭。
 
 官方参考：[插件](https://github.com/Cap-go/capacitor-updater)、[API](https://capgo.app/docs/plugins/updater/api/)、[Apple 审核规则](https://developer.apple.com/app-store/review/guidelines/)。
+
+
+2026-11-01：当前安装壳为1.4/build5/native-5。页面过渡新增原生beginTransition/endTransition桥接方法，因此提高兼容代号；旧native-2线上包不能覆盖此壳。此次只覆盖安装App，没有发布网站或更新ZIP，后续OTA必须匹配native-5。

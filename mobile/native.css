@@ -113,3 +113,27 @@ body.native-compare { padding-bottom: calc(var(--native-dock) + var(--device-bot
 /* Restore reading space between the card edge and both text lines. */
 .unified-home .v-body { padding: 13px 14px 16px; }
 @media (max-width:360px) { .unified-home .v-body { padding:12px; } }
+
+/* Native UIScrollView owns vertical rubber banding; keep document scroll restoration immediate. */
+html.native-shell { scroll-behavior: auto; overscroll-behavior-y: auto; }
+.native-shell body { overscroll-behavior-y: auto; }
+.native-compare .db-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:22px; gap:16px; }
+.native-compare .db-head h1 { font-size:25px; margin:0; }
+.native-compare .db-head .result-count { font-size:13px; white-space:nowrap; }
+.native-compare .compare-add { margin:0 0 20px; padding:0; border:0; }
+.native-compare .compare-add > label { display:block; font-size:13px; margin-bottom:10px; }
+.native-compare .compare-add .search-shell { height:54px; min-height:54px; }
+.native-compare .compare-selected:empty { display:none; }
+.native-compare .compare-selected { margin:0 0 22px; padding:0; border:0; gap:8px; }
+.native-compare .compare-controls { margin:18px 0; }
+.native-compare .compare-empty { padding:24px 20px; margin:12px 0 0; border:1px solid #252525; border-radius:18px; background:#101010; }
+.native-compare .compare-empty h3 { font-size:17px; line-height:1.5; margin:0 0 8px; }
+.native-compare .compare-empty p { color:#999; font-size:13px; line-height:1.7; margin:0; }
+.native-shell .series-card-link { display:block; }
+.native-shell .series-card-link:active .v-media { transform:scale(.985); }
+.native-shell .v-media { transition:transform .18s ease-out; }
+@media (prefers-reduced-motion:reduce) { .native-shell .series-card-link:active .v-media { transform:none; } }
+/* Keep model photographs at a stable height while another submodel's image decodes. */
+.native-shell .hero-photo-open { aspect-ratio:4 / 3; display:grid; place-items:center; overflow:hidden; }
+.native-shell .hero-photo-open img { width:100%; height:100%; max-height:none; object-fit:contain; }
+.native-shell .variant-tabs a { transition:background-color .26s ease-in-out,color .26s ease-in-out,border-color .26s ease-in-out; }

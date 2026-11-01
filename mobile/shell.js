@@ -38,11 +38,11 @@ export function installMobileShell() {
     previews.set(navigation.state().route, { copy, scroll: window.scrollY });
     if (previews.size > 24) previews.delete(previews.keys().next().value);
   }
-  let formsPending = false;
+  let formsPending = false, formsTask = Promise.resolve();
   function syncForms() {
-    if (!native || formsPending) return;
+    if (!native || formsPending) return formsTask;
     formsPending = true;
-    requestAnimationFrame(() => {
+    formsTask = new Promise(resolve => requestAnimationFrame(() => {
       formsPending = false;
       const suggestions = document.getElementById('search-suggestions');
       const suggesting = suggestions && !suggestions.hidden;
@@ -50,12 +50,12 @@ export function installMobileShell() {
       const search = document.querySelector('.unified-home .search-shell');
       if (search && !overlayOpen()) {
         const rect = search.getBoundingClientRect();
-        forms.push({id: 'query', rect: {x:rect.x,y:rect.y,width:rect.width,height:rect.height}, value:search.querySelector('input').value});
+        forms.push({id: 'query', rect: {x:rect.x,y:rect.y + window.scrollY,width:rect.width,height:rect.height}, value:search.querySelector('input').value});
         for (const [id, selector] of [['country','[data-home-filters] [name="country"]'],['type','[data-home-filters] [name="type"]'],['speed','[data-home-filters] [name="speed"]'],['sort','#home-sort']]) {
           const control = document.querySelector(selector);
           if (!control) continue;
           const box = control.getBoundingClientRect();
-          forms.push({id, rect:{x:box.x,y:box.y,width:box.width,height:box.height}, hidden:!!suggesting,
+          forms.push({id, rect:{x:box.x,y:box.y + window.scrollY,width:box.width,height:box.height}, hidden:!!suggesting,
             label:control.selectedOptions[0]?.textContent, options:[...control.options].map(o=>({value:o.value,label:o.textContent,selected:o.selected}))});
         }
       }
@@ -63,11 +63,12 @@ export function installMobileShell() {
         const compareSearch = document.querySelector('.compare-add .search-shell');
         if (compareSearch) {
           const rect = compareSearch.getBoundingClientRect();
-          forms.push({id:'compareQuery',rect:{x:rect.x,y:rect.y,width:rect.width,height:rect.height},value:compareSearch.querySelector('input').value,placeholder:'添加对比车型'});
+          forms.push({id:'compareQuery',rect:{x:rect.x,y:rect.y + window.scrollY,width:rect.width,height:rect.height},value:compareSearch.querySelector('input').value,placeholder:'添加对比车型'});
         }
       }
-      NativeShell.setForms({forms}).catch(console.error);
-    });
+      NativeShell.setForms({forms}).catch(console.error).finally(resolve);
+    }));
+    return formsTask;
   }
   function sync() {
     const state = navigation.state();
@@ -95,16 +96,35 @@ export function installMobileShell() {
     sync();
     requestAnimationFrame(() => {
       window.scrollTo({ top: state.scroll, behavior: 'instant' });
-      if (animate && !reduced.matches) document.getElementById('main')?.animate([{ opacity: .72, transform: 'translateY(7px)' }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'ease-out' });
+      if (animate && !reduced.matches) document.getElementById('main')?.animate([{ opacity: .85, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 280, easing: 'cubic-bezier(.2,.75,.25,1)' });
     });
   }
-  function goBack(animate = true) {
-    if (busy || !navigation.state().canBack) return;
-    remember(); apply(navigation.back(window.scrollY), animate);
+  const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
+  async function navigate(change, kind = 'push') {
+    if (busy) return;
+    busy = true;
+    remember();
+    let captured = false;
+    try {
+      if (native) { await NativeShell.beginTransition(); captured = true; }
+      apply(change(), !native);
+      await nextFrame();
+      await nextFrame();
+      await syncForms();
+      if (captured) { await NativeShell.endTransition({kind}); captured = false; }
+    } catch (error) { console.error('Page transition failed', error); }
+    finally {
+      if (captured) await NativeShell.endTransition({kind:'tab'}).catch(console.error);
+      busy = false;
+    }
+  }
+  function goBack() {
+    if (!navigation.state().canBack) return;
+    navigate(() => navigation.back(window.scrollY), 'back');
   }
   function select(id) {
-    if (busy || id === navigation.state().active) return;
-    remember(); apply(navigation.select(id, window.scrollY));
+    if (id === navigation.state().active) return;
+    navigate(() => navigation.select(id, window.scrollY), 'tab');
   }
   back.addEventListener('click', () => goBack());
   bar.addEventListener('click', e => { const b = e.target.closest('[data-native-tab]'); if (b) select(b.dataset.nativeTab); });
@@ -113,13 +133,17 @@ export function installMobileShell() {
     const route = e.target.closest('a[href]')?.getAttribute('href');
     if (!route?.startsWith('#/')) return;
     e.preventDefault(); e.stopImmediatePropagation();
-    remember(); apply(navigation.visit(canonicalRoute(route), window.scrollY));
+    const target = canonicalRoute(route);
+    const kind = e.target.closest('.variant-tabs') ? 'variant' : e.target.closest('.v-card,.v-row,.favorite-row') ? 'card' :
+      tabs.some(t => t.route === target.split('?')[0]) ? 'tab' : 'push';
+    navigate(() => navigation.visit(target, window.scrollY), kind);
   }, true);
   // Capture hash changes made by existing forms before the shared renderer runs.
   window.addEventListener('hashchange', e => {
     if (applying) return;
     e.stopImmediatePropagation();
     remember(); apply(navigation.visit(location.hash || '#/', window.scrollY), false);
+    requestAnimationFrame(() => requestAnimationFrame(syncForms));
   }, true);
   new MutationObserver(sync).observe(app, { childList: true });
   document.addEventListener('click', () => requestAnimationFrame(sync));

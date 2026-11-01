@@ -8,7 +8,9 @@ public class RailAtlasShellPlugin: CAPPlugin, CAPBridgedPlugin {
     public let jsName = "RailAtlasShell"
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "setState", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "setForms", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "setForms", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "beginTransition", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "endTransition", returnType: CAPPluginReturnPromise)
     ]
     weak var host: RailAtlasViewController?
     @objc func setState(_ call: CAPPluginCall) {
@@ -20,6 +22,15 @@ public class RailAtlasShellPlugin: CAPPlugin, CAPBridgedPlugin {
     @objc func setForms(_ call: CAPPluginCall) {
         let forms = call.getArray("forms", JSObject.self) ?? []
         DispatchQueue.main.async { [weak self] in self?.host?.updateForms(forms); call.resolve() }
+    }
+    @objc func beginTransition(_ call: CAPPluginCall) {
+        DispatchQueue.main.async { [weak self] in self?.host?.beginTransition(); call.resolve() }
+    }
+    @objc func endTransition(_ call: CAPPluginCall) {
+        DispatchQueue.main.async { [weak self] in
+            guard let host = self?.host else { call.resolve(); return }
+            host.endTransition(kind: call.getString("kind") ?? "push") { call.resolve() }
+        }
     }
     func event(_ name: String, _ data: JSObject) { notifyListeners(name, data: data) }
 }
@@ -64,8 +75,9 @@ class RailAtlasTabController: UITabBarController, UITabBarControllerDelegate {
         content.didMove(toParent: host)
     }
     func tabBarController(_ tabBarController: UITabBarController, shouldSelect viewController: UIViewController) -> Bool {
-        attach(to: viewController)
-        return true
+        UISelectionFeedbackGenerator().selectionChanged()
+        content.shell.event("select", ["id": ids[viewController.tabBarItem.tag]])
+        return false // JS captures the old screen, restores the new layout, then selects the native tab.
     }
     func tabBarController(_ tabBarController: UITabBarController, didSelect viewController: UIViewController) {
         UISelectionFeedbackGenerator().selectionChanged()
@@ -73,7 +85,7 @@ class RailAtlasTabController: UITabBarController, UITabBarControllerDelegate {
     }
     func updateShell(active: String, hidden: Bool) {
         if let index = ids.firstIndex(of: active), let host = viewControllers?[index] {
-            selectedIndex = index
+            if selectedIndex != index { selectedIndex = index }
             attach(to: host)
         }
         contentHidden = hidden
@@ -93,17 +105,26 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
     weak var tabHost: RailAtlasTabController?
     private var controls: [String: UIView] = [:]
     private var frames: [String: CGRect] = [:]
-    private var anchorOffset: CGFloat = 0
+    private var transitionSnapshot: UIView?
+    private var animatingTransition = false
     private func scrollOffset() -> CGFloat {
         guard let scroll = webView?.scrollView else { return 0 }
         return scroll.contentOffset.y + scroll.adjustedContentInset.top
     }
     private var scrollObservation: NSKeyValueObservation?
     private var queryField: UISearchTextField?
+    #if DEBUG
+    private var overscrollEdge: String?
+    #endif
     override func capacitorDidLoad() {
         shell.host = self
         bridge?.registerPluginInstance(shell)
         webView?.allowsBackForwardNavigationGestures = false
+        webView?.scrollView.bounces = true
+        webView?.scrollView.alwaysBounceVertical = true
+        webView?.scrollView.alwaysBounceHorizontal = false
+        webView?.scrollView.isDirectionalLockEnabled = true
+        webView?.scrollView.decelerationRate = .normal
         scrollObservation = webView?.scrollView.observe(\.contentOffset, options: [.new]) { [weak self] _, _ in self?.positionForms() }
     }
     private func glassSearch(id: String) -> UIView {
@@ -146,7 +167,6 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
             controls.removeValue(forKey: id)?.removeFromSuperview()
             frames.removeValue(forKey: id)
         }
-        anchorOffset = scrollOffset()
         for form in forms {
             guard let id = form["id"] as? String, let rect = form["rect"] as? JSObject,
                   let x = rect["x"] as? Double, let y = rect["y"] as? Double,
@@ -193,13 +213,65 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
             }
         }
         positionForms()
+        if let snapshot = transitionSnapshot { tabHost?.view.bringSubviewToFront(snapshot) }
     }
     private func positionForms() {
-        let delta = scrollOffset() - anchorOffset
+        guard !animatingTransition else { return }
+        let offset = scrollOffset()
+        #if DEBUG
+        if let scroll = webView?.scrollView {
+            let maximum = max(0, scroll.contentSize.height - scroll.bounds.height + scroll.adjustedContentInset.top + scroll.adjustedContentInset.bottom)
+            let edge: String? = offset < -5 ? "top" : offset > maximum + 5 ? "bottom" : nil
+            if let edge = edge, edge != overscrollEdge { NSLog("RailAtlas native rubber band: %@", edge) }
+            overscrollEdge = edge
+        }
+        #endif
         for (id, control) in controls {
             guard var frame = frames[id] else { continue }
-            frame.origin.y -= delta
+            frame.origin.y -= offset
             control.frame = view.convert(frame, to: tabHost?.view)
+        }
+    }
+    func beginTransition() {
+        transitionSnapshot?.removeFromSuperview()
+        guard let root = tabHost?.view else { return }
+        root.endEditing(true)
+        let snapshot = UIView(frame: root.bounds)
+        snapshot.isUserInteractionEnabled = false
+        snapshot.clipsToBounds = true
+        snapshot.backgroundColor = .black
+        if let bar = tabHost?.tabBar, !bar.isHidden {
+            snapshot.frame.size.height = bar.convert(bar.bounds, to: root).minY
+        }
+        if let image = root.snapshotView(afterScreenUpdates: false) {
+            image.frame = root.bounds
+            snapshot.addSubview(image)
+        }
+        root.addSubview(snapshot)
+        transitionSnapshot = snapshot
+    }
+    func endTransition(kind: String, completion: @escaping () -> Void) {
+        let old = transitionSnapshot
+        transitionSnapshot = nil
+        animatingTransition = true
+        let reduce = UIAccessibility.isReduceMotionEnabled
+        let push = kind == "push" || kind == "card"
+        let back = kind == "back"
+        let transform: CGAffineTransform = reduce ? .identity :
+            push ? CGAffineTransform(translationX: kind == "card" ? 18 : 28, y: kind == "card" ? 10 : 0).scaledBy(x: kind == "card" ? 0.985 : 1, y: kind == "card" ? 0.985 : 1) :
+            back ? CGAffineTransform(translationX: -24, y: 0) : .identity
+        let moving = [view!] + Array(controls.values)
+        for item in moving { item.transform = transform; item.alpha = reduce || kind == "tab" ? 0.7 : 1 }
+        UIView.animate(withDuration: reduce ? 0.14 : kind == "tab" || kind == "variant" ? 0.26 : 0.34,
+                       delay: 0, options: [.curveEaseInOut, .beginFromCurrentState]) {
+            for item in moving { item.transform = .identity; item.alpha = 1 }
+            old?.alpha = 0
+            if !reduce { old?.transform = back ? CGAffineTransform(translationX: 100, y: 0) : push ? CGAffineTransform(scaleX: 0.98, y: 0.98) : .identity }
+        } completion: { _ in
+            old?.removeFromSuperview()
+            self.animatingTransition = false
+            self.positionForms()
+            completion()
         }
     }
     @objc private func queryChanged(_ field: UITextField) { shell.event("form", ["id": field.accessibilityIdentifier ?? "query", "value": field.text ?? "", "submit": false]) }

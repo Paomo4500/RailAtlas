@@ -973,8 +973,10 @@
     var previousPath = currentRoute.split('?')[0];
     var preserve = keepScroll || (previousPath === '#' + path && path !== '/search');
     var y = preserve ? window.scrollY : scrollPositions[raw] || 0;
+    var reusable = window.RANative && !keepScroll && !/^\/(favorites|compare)$/.test(path) && pageCache.get(raw);
     var body = '', active = '', match;
-    if (path === '/') { body = pageHome(); active = '/'; }
+    if (reusable && path !== '/') { active = '/vehicles'; }
+    else if (path === '/') { body = pageHome(); active = '/'; }
     else if (path === '/explore') { body = pageExplore(params); active = '/explore'; }
     else if (path === '/vehicles') { body = pageVehicles(params); active = '/vehicles'; }
     else if (path === '/search') { body = pageSearch(params); active = '/vehicles'; }
@@ -995,9 +997,9 @@
       active = '/vehicles';
     } else body = notFound();
     currentRoute = raw;
-    app.innerHTML = header(active) + '<main id="main">' + body + '</main>' + (path === '/' ? '' : footer()) + tray();
-    var cachedHome = window.RANative && !/^\/(favorites|compare)$/.test(path) && !keepScroll && pageCache.get(raw);
-    if (cachedHome) document.getElementById('main').replaceWith(cachedHome);
+    if (reusable) document.getElementById('main').replaceWith(reusable);
+    else app.innerHTML = header(active) + '<main id="main">' + body + '</main>' + (path === '/' ? '' : footer()) + tray();
+    var cachedHome = reusable;
     syncBadges();
     if (!cachedHome) bindPage();
     if (path === '/') setupInfinite();

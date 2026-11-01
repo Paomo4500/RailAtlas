@@ -70,3 +70,12 @@ test('short edge swipes now complete while tiny drags still cancel on different 
     assert.equal(isBackSwipe({startX:4,dx:25,dy:2,duration:450,width}),false);
   }
 });
+
+test('switching variants preserves the visible position without stacking submodel history', () => {
+  const n = createNavigation();
+  n.visit('#/series/crh380b?variant=crh380bl', 2400);
+  n.visit('#/series/crh380b?variant=crh380b', 165);
+  assert.equal(n.state().scroll, 165);
+  assert.equal(n.previous().route, '#/');
+  assert.equal(n.back(180).scroll, 2400);
+});

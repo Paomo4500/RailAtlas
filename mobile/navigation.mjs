@@ -26,7 +26,7 @@ export function createNavigation(initial = '#/') {
       const stack = stacks[active];
       const ancestor = stack.findIndex(e => e.route === route);
       if (ancestor >= 0) stack.splice(ancestor + 1);
-      else if (pathOf(route) === pathOf(top().route)) stack[stack.length - 1] = { route, scroll: 0 };
+      else if (pathOf(route) === pathOf(top().route)) stack[stack.length - 1] = { route, scroll: pathOf(route).startsWith('#/series/') ? Math.max(0, scroll || 0) : 0 };
       else stack.push({ route, scroll: 0 });
       // Bound detail history without losing the root return destination.
       if (stack.length > 8) stack.splice(1, 1);
