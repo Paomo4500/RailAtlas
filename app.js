@@ -434,6 +434,7 @@
   }
 
   function pageHome() {
+    if (window.RANative) return pageUnifiedHome(new URLSearchParams(location.hash.split("?")[1] || ""));
     var cards = discoverOrder.slice(0, discoverShown).map(seriesCard).join('');
     return '<div class="page home"><div class="wrap">' +
       '<section class="home-search" aria-label="车型搜索">' + searchForm() + '</section>' +
@@ -443,7 +444,7 @@
       '</section></div></div>';
   }
 
-  function pageExplore(params) {
+  function exploreOptions(params) {
     var country = params.get('country') || '';
     // Accept older links containing the display name of a country.
     var legacy = RA.countries.find(function (c) { return c.n === country; });
@@ -463,6 +464,59 @@
     }).map(function (group) {
       return '<option value="' + group.v + '"' + (speed === group.v ? ' selected' : '') + '>' + esc(group.n) + '</option>';
     }).join('');
+    return { country: country, type: type, speed: speed, cOpts: cOpts, tOpts: tOpts, speedOpts: speedOpts };
+  }
+  function homeFilterControls(params) {
+    var options = exploreOptions(params), cOpts = options.cOpts, tOpts = options.tOpts, speedOpts = options.speedOpts;
+    return '<form class="explore-bar home-filters" data-home-filters><label class="field"><span>运营国家 / 地区</span><select class="select" name="country">' + cOpts + '</select></label>' +
+      '<label class="field"><span>车辆类型</span><select class="select" name="type">' + tOpts + '</select></label>' +
+      '<label class="field"><span>速度分类</span><select class="select" name="speed">' + speedOpts + '</select></label></form>';
+  }
+  var homeCounts = new Map(), homeItems = [], homeVariants = {};
+  function pageUnifiedHome(params) {
+    var q = (params.get('q') || '').trim(), country = params.get('country') || '';
+    var legacy = RA.countries.find(function (c) { return c.n === country; });
+    if (legacy) { country = legacy.c; params.set('country', country); }
+    var type = params.get('type') || '', speed = params.get('speed') || '', sort = params.get('sort') || '';
+    var scores = new Map(searchModels(q).map(function (x, i) { return [x.m.s, i]; }));
+    homeVariants = {};
+    homeItems = discoverOrder.filter(function (family) {
+      var candidates = variantsOf(family).sort(function (a, b) { return a.s === family.s ? -1 : b.s === family.s ? 1 : 0; }).filter(function (m) {
+        return (!q || scores.has(m.s)) && (!country || (m.ct || []).some(function (c) { return c[0] === country; })) &&
+          (!type || groupOf(m.cat).v === type) && (!speed || speedGroupOf(m) === speed);
+      });
+      if (q) candidates.sort(function (a, b) { return scores.get(a.s) - scores.get(b.s); });
+      if (candidates.length) homeVariants[family.s] = candidates[0].s;
+      return candidates.length;
+    });
+    function model(f) { return modelBySlug[homeVariants[f.s]]; }
+    if (sort === 'year') homeItems.sort(function (a, b) { return (model(b).iy || 0) - (model(a).iy || 0); });
+    else if (sort === 'updated') homeItems.sort(function (a, b) { return String(model(b).up || '').localeCompare(String(model(a).up || '')); });
+    else if (sort === 'name') homeItems.sort(function (a, b) { return String(model(a).c).localeCompare(String(model(b).c)); });
+    else if (q) homeItems.sort(function (a, b) { return scores.get(homeVariants[a.s]) - scores.get(homeVariants[b.s]); });
+    var key = params.toString();
+    discoverShown = Math.min(homeCounts.get(key) || DISCOVER_POLICY.batchSize, homeItems.length);
+    homeCounts.set(key, discoverShown);
+    if (homeCounts.size > 12) homeCounts.delete(homeCounts.keys().next().value);
+    return '<div class="page home unified-home"><div class="wrap"><div class="app-brand">RailAtlas</div>' +
+      '<section class="home-search" aria-label="车型搜索">' + searchForm(q) + '</section>' + homeFilterControls(params) +
+      ((q || country || type || speed) ? '<a class="home-clear" href="#/">清除搜索与筛选</a>' : '') +
+      '<section class="home-discover"><div class="section-head"><div><h2>发现车型</h2><span class="result-count" role="status">' + homeItems.length + ' 个系列</span></div>' +
+      '<select class="select home-sort" id="home-sort" aria-label="车型排序">' + [['', '发现顺序'], ['name', '按名称'], ['year', '按投入运营年份'], ['updated', '按最近更新']].map(function (x) {
+        return '<option value="' + x[0] + '"' + (sort === x[0] ? ' selected' : '') + '>' + x[1] + '</option>';
+      }).join('') + '</select></div><div class="vehicle-grid" id="discover-grid">' + homeItems.slice(0, discoverShown).map(function (f) { return seriesCard(f, homeVariants[f.s]); }).join('') + '</div>' +
+      (!homeItems.length ? '<div class="empty"><h3>暂无符合条件的车型</h3><a class="btn" href="#/">清除搜索与筛选</a></div>' : '') +
+      '<div class="discover-status" id="discover-status">' + (discoverShown < homeItems.length ? '继续向下浏览' : '已浏览全部车型') + '</div></section></div></div>';
+  }
+  function updateHomeQuery(name, value) {
+    var params = new URLSearchParams(location.hash.split('?')[1] || '');
+    if (value) params.set(name, value); else params.delete(name);
+    location.hash = '#/' + (params.size ? '?' + params : '');
+  }
+
+  function pageExplore(params) {
+    var options = exploreOptions(params), country = options.country, type = options.type, speed = options.speed;
+    var cOpts = options.cOpts, tOpts = options.tOpts, speedOpts = options.speedOpts;
     var matchingModels = {};
     var items = browse.series.filter(function (s) {
       var matched = variantsOf(s).sort(function (a, b) { return a.s === s.s ? -1 : b.s === s.s ? 1 : 0; }).find(function (m) {
@@ -762,6 +816,17 @@
       if (e.target.closest('[data-lb-prev]')) show(idx - 1);
       if (e.target.closest('[data-lb-next]')) show(idx + 1);
     };
+    if (window.RANative) {
+      var photoTouch;
+      lb.ontouchstart = function (e) { if (e.touches.length === 1) photoTouch = { x: e.touches[0].clientX, y: e.touches[0].clientY }; };
+      lb.ontouchend = function (e) {
+        if (!photoTouch || !e.changedTouches.length) return;
+        var dx = e.changedTouches[0].clientX - photoTouch.x, dy = e.changedTouches[0].clientY - photoTouch.y;
+        photoTouch = null;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.8) show(idx + (dx < 0 ? 1 : -1));
+      };
+      lb.ontouchcancel = function () { photoTouch = null; };
+    }
     lb.onkeydown = function (e) {
       if (e.key === 'Escape') closeLightbox();
       if (e.key === 'ArrowLeft') show(idx - 1);
@@ -791,7 +856,8 @@
       search.addEventListener('submit', function (e) {
         e.preventDefault();
         suggestions.hidden = true;
-        location.hash = '#/search?q=' + encodeURIComponent(input.value.trim());
+        if (window.RANative && document.querySelector('.unified-home')) updateHomeQuery('q', input.value.trim());
+        else location.hash = '#/search?q=' + encodeURIComponent(input.value.trim());
       });
       input.addEventListener('input', function () {
         var q = input.value.trim(), results = searchModels(q).slice(0, 6);
@@ -814,6 +880,10 @@
         }, 0);
       });
     }
+    var homeFilters = document.querySelector('[data-home-filters]');
+    if (homeFilters) homeFilters.addEventListener('change', function (e) { updateHomeQuery(e.target.name, e.target.value); });
+    var homeSort = document.getElementById('home-sort');
+    if (homeSort) homeSort.addEventListener('change', function () { updateHomeQuery('sort', homeSort.value); });
     var explore = document.querySelector('[data-explore]');
     if (explore) explore.addEventListener('change', function (e) {
       pendingFocus = '[data-explore] [name="' + e.target.name + '"]';
@@ -872,11 +942,21 @@
     });
   }
 
+  var pageCache = new Map();
   function render(keepScroll) {
     if (discoverObserver) discoverObserver.disconnect();
     closeLightbox();
     if (currentRoute) scrollPositions[currentRoute] = window.scrollY;
+    if (window.RANative && currentRoute && !/^#\/(favorites|compare)(\?|$)/.test(currentRoute)) {
+      var priorMain = document.getElementById('main');
+      if (priorMain) pageCache.set(currentRoute, priorMain);
+      if (pageCache.size > 6) pageCache.delete(pageCache.keys().next().value);
+    }
     var raw = location.hash || '#/';
+    if (window.RANative && /^#\/(vehicles|explore|search)(\?|$)/.test(raw)) {
+      raw = raw.replace(/^#\/(vehicles|explore|search)/, '#/');
+      history.replaceState(null, '', raw);
+    }
     var parts = raw.replace(/^#/, '').split('?');
     var path = parts[0] || '/';
     var params = new URLSearchParams(parts[1] || '');
@@ -916,8 +996,10 @@
     } else body = notFound();
     currentRoute = raw;
     app.innerHTML = header(active) + '<main id="main">' + body + '</main>' + (path === '/' ? '' : footer()) + tray();
+    var cachedHome = window.RANative && !/^\/(favorites|compare)$/.test(path) && !keepScroll && pageCache.get(raw);
+    if (cachedHome) document.getElementById('main').replaceWith(cachedHome);
     syncBadges();
-    bindPage();
+    if (!cachedHome) bindPage();
     if (path === '/') setupInfinite();
     document.title = (document.querySelector('main h1') || {}).textContent ? document.querySelector('main h1').textContent + ' · RailAtlas' : 'RailAtlas · 铁路车辆百科数据库';
     requestAnimationFrame(function () {
@@ -932,12 +1014,14 @@
   function loadDiscoverBatch() {
     var grid = document.getElementById('discover-grid');
     var status = document.getElementById('discover-status');
-    if (!grid || !status || discoverShown >= discoverOrder.length) return;
-    var next = discoverOrder.slice(discoverShown, discoverShown + DISCOVER_POLICY.batchSize);
+    var order = window.RANative ? homeItems : discoverOrder;
+    if (!grid || !status || discoverShown >= order.length) return;
+    var next = order.slice(discoverShown, discoverShown + DISCOVER_POLICY.batchSize);
     discoverShown += next.length;
-    grid.insertAdjacentHTML('beforeend', next.map(seriesCard).join(''));
-    if (discoverShown >= discoverOrder.length) {
-      status.textContent = '已浏览全部 ' + discoverOrder.length + ' 款车型';
+    grid.insertAdjacentHTML('beforeend', next.map(function (f) { return seriesCard(f, window.RANative ? homeVariants[f.s] : undefined); }).join(''));
+    if (window.RANative) homeCounts.set(new URLSearchParams(location.hash.split('?')[1] || '').toString(), discoverShown);
+    if (discoverShown >= (window.RANative ? homeItems : discoverOrder).length) {
+      status.textContent = '已浏览全部 ' + (window.RANative ? homeItems : discoverOrder).length + ' 款车型';
       if (discoverObserver) discoverObserver.disconnect();
     } else requestAnimationFrame(checkDiscoverPosition);
   }
@@ -947,7 +1031,7 @@
   }
   function setupInfinite() {
     var status = document.getElementById('discover-status');
-    if (!status || discoverShown >= discoverOrder.length) return;
+    if (!status || discoverShown >= (window.RANative ? homeItems : discoverOrder).length) return;
     status.setAttribute('role', 'status');
     if ('IntersectionObserver' in window) {
       discoverObserver = new IntersectionObserver(function (entries) {

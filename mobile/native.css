@@ -1,23 +1,23 @@
 /* Applied only to the bundled iOS client. */
 html { background: #000; }
-body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+body { padding-top: env(safe-area-inset-top); padding-bottom: var(--device-bottom, env(safe-area-inset-bottom)); }
 .site-header { top: env(safe-area-inset-top); }
 body::before { content: ''; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: #000; z-index: 150; }
 .wrap { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
-.compare-tray { padding-bottom: env(safe-area-inset-bottom); }
-body.has-compare-tray { padding-bottom: calc(190px + env(safe-area-inset-bottom)); }
-body.tray-collapsed { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
-.lightbox { padding-top: max(20px, env(safe-area-inset-top)); padding-bottom: max(20px, env(safe-area-inset-bottom)); }
-.ra-toast { margin-bottom: env(safe-area-inset-bottom); }
+.compare-tray { padding-bottom: var(--device-bottom, env(safe-area-inset-bottom)); }
+body.has-compare-tray { padding-bottom: calc(190px + var(--device-bottom, env(safe-area-inset-bottom))); }
+body.tray-collapsed { padding-bottom: calc(64px + var(--device-bottom, env(safe-area-inset-bottom))); }
+.lightbox { padding-top: max(20px, env(safe-area-inset-top)); padding-bottom: max(20px, var(--device-bottom, env(safe-area-inset-bottom))); }
+.ra-toast { margin-bottom: var(--device-bottom, env(safe-area-inset-bottom)); }
 input, select, textarea { font-size: max(16px, 1em); }
 .native-startup-error { padding: 40px 24px; }
 .native-startup-error button { padding: 12px 24px; margin-top: 24px; }
-#native-save-error { position: fixed; bottom: calc(16px + env(safe-area-inset-bottom)); left: 16px; right: 16px; padding: 16px; background: #333; color: white; z-index: 300; }
+#native-save-error { position: fixed; bottom: calc(16px + var(--device-bottom, env(safe-area-inset-bottom))); left: 16px; right: 16px; padding: 16px; background: #333; color: white; z-index: 300; }
 
 /* Mobile app shell: the website never loads this stylesheet. */
 :root { --header-h: 0px; --native-dock: 90px; }
 .site-header, .site-footer, .breadcrumb, .breadcrumbs, .crumbs { display: none !important; }
-body, body.has-compare-tray, body.tray-collapsed { padding-bottom: calc(var(--native-dock) + env(safe-area-inset-bottom)); }
+body, body.has-compare-tray, body.tray-collapsed { padding-bottom: calc(var(--native-dock) + var(--device-bottom, env(safe-area-inset-bottom))); }
 .site-header .wrap { display: none; }
 .page { padding-top: 22px; }
 .page.home { padding-top: 0; }
@@ -27,8 +27,8 @@ body, body.has-compare-tray, body.tray-collapsed { padding-bottom: calc(var(--na
 .home-search .search-shell .btn { min-height: 44px; }
 #main { transition: transform .22s cubic-bezier(.2,.7,.2,1); }
 .native-can-back #main { padding-top: 44px; }
-.native-tabs { position: fixed; z-index: 120; bottom: max(10px, env(safe-area-inset-bottom)); left: 14px; right: 14px; max-width: 560px; margin: auto; height: 68px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; padding: 6px; border: 1px solid rgba(255,255,255,.14); border-radius: 29px; background: rgba(31,31,31,.85); -webkit-backdrop-filter: blur(28px) saturate(.2); backdrop-filter: blur(28px) saturate(.2); box-shadow: 0 12px 40px #000b, inset 0 1px 0 #ffffff0a; isolation: isolate; }
-.native-tabs::after { content: ''; position: absolute; z-index: -2; inset: -14px -15px calc(-1 * max(10px, env(safe-area-inset-bottom))); background: linear-gradient(transparent, #0009); pointer-events: none; }
+.native-tabs { position: fixed; z-index: 120; bottom: max(10px, var(--device-bottom, env(safe-area-inset-bottom))); left: 14px; right: 14px; max-width: 560px; margin: auto; height: 68px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; padding: 6px; border: 1px solid rgba(255,255,255,.14); border-radius: 29px; background: rgba(31,31,31,.85); -webkit-backdrop-filter: blur(28px) saturate(.2); backdrop-filter: blur(28px) saturate(.2); box-shadow: 0 12px 40px #000b, inset 0 1px 0 #ffffff0a; isolation: isolate; }
+.native-tabs::after { content: ''; position: absolute; z-index: -2; inset: -14px -15px calc(-1 * max(10px, var(--device-bottom, env(safe-area-inset-bottom)))); background: linear-gradient(transparent, #0009); pointer-events: none; }
 .native-tabs[hidden], .native-back[hidden] { display: none; }
 .native-tabs button { position: relative; border: 0; background: transparent; border-radius: 23px; min-width: 0; min-height: 54px; padding: 5px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #a7a7a7; font-size: 10px; font-weight: 500; -webkit-tap-highlight-color: transparent; transition: color .2s, transform .15s; }
 .native-tabs svg { width: 23px; height: 23px; }
@@ -42,9 +42,74 @@ body, body.has-compare-tray, body.tray-collapsed { padding-bottom: calc(var(--na
 .native-swiping #app { transform: translateX(var(--swipe-x)); }
 .native-swiping .native-swipe-hint { transform: translateX(var(--swipe-x)); opacity: 1; }
 .compare-tray { display: none !important; }
-.ra-toast, body.has-compare-tray .ra-toast, body.tray-collapsed .ra-toast { bottom: calc(var(--native-dock) + env(safe-area-inset-bottom)); margin-bottom: 0; }
+.ra-toast, body.has-compare-tray .ra-toast, body.tray-collapsed .ra-toast { bottom: calc(var(--native-dock) + var(--device-bottom, env(safe-area-inset-bottom))); margin-bottom: 0; }
 .native-keyboard .native-tabs { display: none; }
 .native-keyboard { padding-bottom: 16px !important; }
 @media (prefers-reduced-motion: reduce) { .native-tabs *, #main { transition: none !important; } }
 @media (max-width: 360px) { .native-tabs { left: 8px; right: 8px; } .wrap { padding-left: 16px; padding-right: 16px; } }
 @media (orientation: landscape) and (max-height: 500px) { .native-tabs { height: 56px; } .native-tabs button { min-height: 42px; flex-direction: row; gap: 6px; } }
+
+/* Three destinations. CSS is a fallback only; supported iOS uses UIGlassEffect in UIKit. */
+.native-tabs { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.native-tab-selection { width: calc((100% - 18px) / 3); background: #ffffff26; }
+.native-tabs button[aria-current] { color: white; }
+.native-system-glass .native-tabs { display: none !important; }
+.app-brand { font-size: 27px; font-weight: 650; letter-spacing: -.05em; padding-top: 22px; }
+.unified-home .home-search { padding-top: 18px; padding-bottom: 18px; }
+.home-filters.explore-bar { display: flex; gap: 8px; padding: 0; overflow-x: auto; scrollbar-width: none; }
+.home-filters.explore-bar .field { flex: 1; min-width: 0; }
+.home-filters.explore-bar .field > span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.home-filters.explore-bar .select { min-height: 40px; height: 40px; padding: 8px 24px 8px 12px; border-radius: 22px; font-size: 12px; text-overflow: ellipsis; background-color: #202020; }
+.home-clear { display: inline-block; color: #bbb; font-size: 12px; padding-top: 14px; min-height: 36px; }
+.unified-home .section-head { align-items: center; gap: 12px; }
+.unified-home .section-head h2 { margin-bottom: 4px; }
+.unified-home .section-head .result-count { font-size: 12px; color: #999; }
+.home-sort { max-width: 132px; min-width: 0; min-height: 40px; border: none; background-color: transparent; font-size: 12px; }
+.unified-home .vehicle-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 12px; }
+.unified-home .v-card { min-width: 0; }
+.unified-home .v-media { aspect-ratio: 4/3; }
+.unified-home .v-body { padding: 12px 0; }
+.unified-home .v-body h3 { font-size: 15px; }
+.unified-home .v-meta { font-size: 11px; line-height: 1.6; }
+.series-model-count { white-space: nowrap; }
+.native-back-preview { position: fixed; top: env(safe-area-inset-top); left: 0; width: 100%; bottom: 0; overflow: hidden; background: #000; z-index: 99; pointer-events: none; will-change: transform; }
+.native-swiping #app { position: relative; z-index: 100; background: #000; box-shadow: -10px 0 25px #0008; }
+.native-swiping #main { transition: none; }
+/* The comparison accessory stays above the native glass dock, retaining its existing controls. */
+.compare-tray:not([hidden]) { display: block !important; bottom: calc(90px + var(--device-bottom, env(safe-area-inset-bottom))); left: 12px; right: 12px; border-radius: 20px; width: auto; z-index: 110; }
+.compare-tray-inner { padding: 10px 12px; gap: 8px; }
+.compare-tray .wrap { padding-left: 12px; padding-right: 12px; }
+.compare-tray-label { font-size: 12px; }
+.compare-tray .btn { min-height: 32px; padding: 6px 10px; font-size: 12px; }
+.compare-tray-items { max-height: 108px; overflow-y: auto; }
+body.has-compare-tray { padding-bottom: calc(280px + var(--device-bottom, env(safe-area-inset-bottom))); }
+body.tray-collapsed { padding-bottom: calc(155px + var(--device-bottom, env(safe-area-inset-bottom))); }
+.native-keyboard .compare-tray { display: none !important; }
+.native-swiping .compare-tray { visibility: hidden; }
+@media (prefers-reduced-transparency: reduce) { .native-tabs, .native-back { backdrop-filter: none; -webkit-backdrop-filter: none; background: #202020; } }
+@media (prefers-reduced-motion: reduce) { .native-back-preview, .native-swiping #app { transition: none !important; } }
+.home-filters.explore-bar { flex-direction: row; flex-wrap: nowrap; border: 0; margin-bottom: 0; align-items: center; }
+.home-filters.explore-bar .field { width: 0; flex-basis: 0; }
+.home-filters.explore-bar .select { width: 100%; min-width: 0; }
+.compare-tray #tray-items { grid-column: 1; grid-row: 2; flex-wrap: nowrap; overflow-x: auto; max-height: 44px; }
+.compare-tray .tray-chip { flex-shrink: 0; }
+.compare-tray #tray-go { grid-column: 2; grid-row: 2; width: auto; min-height: 36px; }
+.compare-tray[data-collapsed="true"] #tray-items { display: none; }
+body.has-compare-tray { padding-bottom: calc(220px + var(--device-bottom, env(safe-area-inset-bottom))); }
+.compare-tray { padding-bottom: 0; }
+.unified-home .home-search { border-bottom: 0; }
+.unified-home .home-search .search-shell { height: 68px; padding-top: 8px; padding-bottom: 8px; }
+.unified-home .home-search .search-shell .btn { height: 48px; min-height: 44px; }
+.native-compare .compare-tray { display: none !important; }
+body.native-compare { padding-bottom: calc(var(--native-dock) + var(--device-bottom, env(safe-area-inset-bottom))); }
+.search-shell input, .compare-add .input, input[type="search"], textarea { font-size: 16px; }
+
+/* Supported iOS uses real UIKit controls above these layout anchors. */
+.native-system-controls .unified-home .search-shell,
+.native-system-controls .compare-add .search-shell,
+.native-system-controls .home-filters select,
+.native-system-controls #home-sort { visibility: hidden !important; pointer-events: none; }
+.native-system-controls .search-suggestions { z-index: 170; }
+/* Restore reading space between the card edge and both text lines. */
+.unified-home .v-body { padding: 13px 14px 16px; }
+@media (max-width:360px) { .unified-home .v-body { padding:12px; } }

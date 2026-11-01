@@ -77,3 +77,5 @@ npm run ios:open
 - [Capacitor Preferences](https://capacitorjs.com/docs/apis/preferences)
 - [Capacitor Browser](https://capacitorjs.com/docs/apis/browser)
 - [Capacitor 配置](https://capacitorjs.com/docs/config)
+
+2026-11-01：App 1.3/build4/native-4 接入真正系统UITabBarController及原生玻璃搜索、筛选和排序控件；统一首页与可取消的边缘返回见 APP-MOBILE-UI.md。SceneDelegate是实际启动入口。此次只安装App，没有部署网站或OTA。

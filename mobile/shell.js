@@ -1,11 +1,10 @@
-import { createNavigation, tabs, isBackSwipe } from './navigation.mjs';
-
+import { Capacitor, registerPlugin } from '@capacitor/core';
+import { createNavigation, tabs, isBackSwipe, canonicalRoute } from './navigation.mjs';
+const NativeShell = registerPlugin('RailAtlasShell');
 const paths = {
-  home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
-  train: '<rect x="6" y="3" width="12" height="16" rx="4"/><path d="M9 3v7h6V3M6 12h12M8 22l2-3m6 3-2-3"/><path d="M9 15h.01M15 15h.01"/>',
-  explore: '<circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6Z"/>',
+  home: '<path d="m3 10 9-7 9 7v10H15v-7H9v7H3Z"/>',
   bookmark: '<path d="M6 4h12v17l-6-4-6 4Z"/>',
-  compare: '<path d="M8 3v18m8-18v18M3 8l5-5 5 5m-2 8 5 5 5-5"/>',
+  compare: '<path d="M3 7h18m-5-4 5 4-5 4M21 17H3m5-4-5 4 5 4"/>',
   back: '<path d="m15 5-7 7 7 7"/>',
 };
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]}</svg>`;
@@ -13,110 +12,208 @@ const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
 export function installMobileShell() {
   document.documentElement.classList.add('native-shell');
   const navigation = createNavigation(location.hash || '#/');
+  const app = document.getElementById('app');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const previews = new Map();
   const bar = document.createElement('nav');
   bar.className = 'native-tabs';
   bar.setAttribute('aria-label', '底部主导航');
-  bar.innerHTML = '<span class="native-tab-selection" aria-hidden="true"></span>' + tabs.map(t => `<button type="button" data-native-tab="${t.id}" aria-label="${t.label}">${icon(t.icon)}<span>${t.label}</span></button>`).join('');
+  bar.innerHTML = '<span class="native-tab-selection" aria-hidden="true"></span>' + tabs.map(t => `<button type="button" data-native-tab="${t.id}">${icon(t.icon)}<span>${t.label}</span></button>`).join('');
   const back = document.createElement('button');
-  back.type = 'button';
-  back.className = 'native-back';
+  back.type = 'button'; back.className = 'native-back';
   back.setAttribute('aria-label', '返回上一页');
   back.innerHTML = icon('back') + '<span>返回</span>';
-  const hint = document.createElement('div');
-  hint.className = 'native-swipe-hint';
-  hint.setAttribute('aria-hidden', 'true');
-  hint.innerHTML = icon('back');
-  document.body.append(back, hint, bar);
-  let applying = false;
-  let suppressClickUntil = 0;
+  document.body.append(back, bar);
+  let applying = false, busy = false, native = false, suppressClickUntil = 0, touch, preview;
+  let nativeState = '';
+  const overlayOpen = () => !!document.querySelector('.lightbox:not([hidden])');
+  function remember() {
+    const main = document.getElementById('main');
+    if (!main) return;
+    const copy = main.cloneNode(true);
+    copy.style.paddingTop = getComputedStyle(main).paddingTop;
+    copy.removeAttribute('id');
+    copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+    previews.delete(navigation.state().route);
+    previews.set(navigation.state().route, { copy, scroll: window.scrollY });
+    if (previews.size > 24) previews.delete(previews.keys().next().value);
+  }
+  let formsPending = false;
+  function syncForms() {
+    if (!native || formsPending) return;
+    formsPending = true;
+    requestAnimationFrame(() => {
+      formsPending = false;
+      const suggestions = document.getElementById('search-suggestions');
+      const suggesting = suggestions && !suggestions.hidden;
+      const forms = [];
+      const search = document.querySelector('.unified-home .search-shell');
+      if (search && !overlayOpen()) {
+        const rect = search.getBoundingClientRect();
+        forms.push({id: 'query', rect: {x:rect.x,y:rect.y,width:rect.width,height:rect.height}, value:search.querySelector('input').value});
+        for (const [id, selector] of [['country','[data-home-filters] [name="country"]'],['type','[data-home-filters] [name="type"]'],['speed','[data-home-filters] [name="speed"]'],['sort','#home-sort']]) {
+          const control = document.querySelector(selector);
+          if (!control) continue;
+          const box = control.getBoundingClientRect();
+          forms.push({id, rect:{x:box.x,y:box.y,width:box.width,height:box.height}, hidden:!!suggesting,
+            label:control.selectedOptions[0]?.textContent, options:[...control.options].map(o=>({value:o.value,label:o.textContent,selected:o.selected}))});
+        }
+      }
+      if (!search && !overlayOpen()) {
+        const compareSearch = document.querySelector('.compare-add .search-shell');
+        if (compareSearch) {
+          const rect = compareSearch.getBoundingClientRect();
+          forms.push({id:'compareQuery',rect:{x:rect.x,y:rect.y,width:rect.width,height:rect.height},value:compareSearch.querySelector('input').value,placeholder:'添加对比车型'});
+        }
+      }
+      NativeShell.setForms({forms}).catch(console.error);
+    });
+  }
   function sync() {
     const state = navigation.state();
     bar.style.setProperty('--tab-index', tabs.findIndex(t => t.id === state.active));
     for (const b of bar.querySelectorAll('button')) {
-      const selected = b.dataset.nativeTab === state.active;
-      if (selected) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+      if (b.dataset.nativeTab === state.active) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     }
-    back.hidden = !state.canBack;
+    back.hidden = !state.canBack || overlayOpen();
+    document.body.classList.toggle('native-compare', state.route.split('?')[0] === '#/compare');
     document.body.classList.toggle('native-can-back', state.canBack);
-    const overlay = document.getElementById('ra-lightbox');
-    const showingImage = overlay && !overlay.hidden;
-    bar.hidden = !!showingImage;
-    if (showingImage) back.hidden = true;
+    bar.hidden = overlayOpen() || native;
+    if (native) {
+      syncForms();
+      const payload = { active: state.active, hidden: overlayOpen() || document.body.classList.contains('native-keyboard') };
+      const key = JSON.stringify(payload);
+      if (key !== nativeState) { nativeState = key; NativeShell.setState(payload).then(result => { document.documentElement.style.setProperty('--device-bottom', `${result.bottomSafe}px`); }).catch(console.error); }
+    }
   }
-  function apply(state) {
+  function apply(state, animate = true) {
     document.activeElement?.blur();
     applying = true;
     history.replaceState({ ...history.state, railatlasMobile: true }, '', state.route);
     window.dispatchEvent(new HashChangeEvent('hashchange'));
     applying = false;
     sync();
-    requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo({ top: state.scroll, behavior: 'instant' })));
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: state.scroll, behavior: 'instant' });
+      if (animate && !reduced.matches) document.getElementById('main')?.animate([{ opacity: .72, transform: 'translateY(7px)' }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'ease-out' });
+    });
   }
-  function goBack() {
-    if (!navigation.state().canBack) return;
-    apply(navigation.back(window.scrollY));
+  function goBack(animate = true) {
+    if (busy || !navigation.state().canBack) return;
+    remember(); apply(navigation.back(window.scrollY), animate);
   }
-  back.addEventListener('click', goBack);
-  bar.addEventListener('click', e => {
-    const button = e.target.closest('[data-native-tab]');
-    if (button) apply(navigation.select(button.dataset.nativeTab, window.scrollY));
-  });
+  function select(id) {
+    if (busy || id === navigation.state().active) return;
+    remember(); apply(navigation.select(id, window.scrollY));
+  }
+  back.addEventListener('click', () => goBack());
+  bar.addEventListener('click', e => { const b = e.target.closest('[data-native-tab]'); if (b) select(b.dataset.nativeTab); });
   document.addEventListener('click', e => {
-    if (performance.now() < suppressClickUntil) { e.preventDefault(); e.stopImmediatePropagation(); return; }
-    const a = e.target.closest('a[href]');
-    const route = a?.getAttribute('href');
+    if (performance.now() < suppressClickUntil || busy) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    const route = e.target.closest('a[href]')?.getAttribute('href');
     if (!route?.startsWith('#/')) return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    apply(navigation.visit(route, window.scrollY));
+    e.preventDefault(); e.stopImmediatePropagation();
+    remember(); apply(navigation.visit(canonicalRoute(route), window.scrollY));
   }, true);
-  window.addEventListener('hashchange', () => {
-    if (!applying) navigation.visit(location.hash || '#/', window.scrollY);
-    sync();
-  });
-  // App rendering and the full-screen photo viewer update independently of the shell.
-  new MutationObserver(sync).observe(document.getElementById('app'), { childList: true });
-  new MutationObserver(sync).observe(document.body, { childList: true, subtree: false });
+  // Capture hash changes made by existing forms before the shared renderer runs.
+  window.addEventListener('hashchange', e => {
+    if (applying) return;
+    e.stopImmediatePropagation();
+    remember(); apply(navigation.visit(location.hash || '#/', window.scrollY), false);
+  }, true);
+  new MutationObserver(sync).observe(app, { childList: true });
   document.addEventListener('click', () => requestAnimationFrame(sync));
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') requestAnimationFrame(sync);
     if (e.altKey && e.key === 'ArrowLeft') { e.preventDefault(); goBack(); }
   });
-  const viewport = window.visualViewport;
   function keyboard() {
-    const editing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '');
-    document.body.classList.toggle('native-keyboard', editing && viewport && window.innerHeight - viewport.height > 120);
+    const editing = !!document.activeElement?.matches('textarea,input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit])');
+    document.body.classList.toggle('native-keyboard', editing);
+    sync();
   }
-  viewport?.addEventListener('resize', keyboard);
+  window.visualViewport?.addEventListener('resize', () => { keyboard(); syncForms(); });
+  window.addEventListener('resize', syncForms);
+  document.addEventListener('focusin', keyboard);
   document.addEventListener('focusout', () => setTimeout(keyboard, 100));
-  let touch;
-  function reset() {
-    touch = null;
+  function removePreview() {
+    preview?.remove(); preview = null; touch = null;
+    app.style.transition = ''; app.style.transform = ''; app.style.willChange = '';
     document.body.classList.remove('native-swiping');
-    document.body.style.removeProperty('--swipe-x');
+    syncForms(); // The gesture transform is gone; remeasure native controls in their real position.
+  }
+  function showPrevious() {
+    const previous = navigation.previous();
+    const saved = previous && previews.get(previous.route);
+    if (!saved) return false;
+    preview = document.createElement('div');
+    preview.className = 'native-back-preview'; preview.inert = true;
+    preview.setAttribute('aria-hidden', 'true');
+    const content = saved.copy.cloneNode(true);
+    content.style.transform = `translateY(${-previous.scroll}px)`;
+    preview.append(content); document.body.append(preview);
+    document.body.classList.add('native-swiping');
+    app.style.willChange = 'transform';
+    return true;
   }
   document.addEventListener('touchstart', e => {
     const t = e.touches[0];
-    if (e.touches.length !== 1 || !navigation.state().canBack || t.clientX > 26 || document.querySelector('.lightbox:not([hidden])') || e.target.closest('input,textarea,select,.variant-tabs,.comparison-scroll')) return;
-    touch = { x: t.clientX, y: t.clientY, time: performance.now(), dx: 0, dy: 0 };
+    if (busy || e.touches.length !== 1 || !navigation.state().canBack || t.clientX > 26 || overlayOpen() || e.target.closest('input,textarea,select,.variant-tabs,.comparison-scroll,.gallery,.hero-thumbs,.native-tabs')) return;
+    touch = { x: t.clientX, y: t.clientY, time: performance.now(), dx: 0, dy: 0, tracking: false };
   }, { passive: true });
   document.addEventListener('touchmove', e => {
     if (!touch) return;
-    if (e.touches.length !== 1) { reset(); return; }
+    if (e.touches.length !== 1) { removePreview(); return; }
     touch.dx = e.touches[0].clientX - touch.x;
     touch.dy = e.touches[0].clientY - touch.y;
-    if (Math.abs(touch.dy) > 16 && Math.abs(touch.dy) > touch.dx) { reset(); return; }
-    if (touch.dx > 12 && touch.dx > Math.abs(touch.dy) * 1.8) {
+    if (!touch.tracking && Math.abs(touch.dy) > 12 && Math.abs(touch.dy) > touch.dx) { removePreview(); return; }
+    if (touch.dx > 8 && touch.dx > Math.abs(touch.dy) * 1.8) {
+      if (!touch.tracking) { if (!showPrevious()) { removePreview(); return; } touch.tracking = true; }
+    }
+    if (touch.tracking) {
       e.preventDefault();
-      document.body.classList.add('native-swiping');
-      document.body.style.setProperty('--swipe-x', `${Math.min(touch.dx * 0.38, 95)}px`);
+      const x = Math.max(0, Math.min(innerWidth, touch.dx));
+      app.style.transform = `translate3d(${x}px,0,0)`;
+      preview.style.transform = reduced.matches ? 'none' : `translate3d(${-innerWidth * .2 + x * .2}px,0,0)`;
     }
   }, { passive: false });
-  document.addEventListener('touchend', () => {
-    const completed = touch && isBackSwipe({ startX: touch.x, dx: touch.dx, dy: touch.dy, duration: performance.now() - touch.time, width: window.innerWidth });
-    reset();
-    if (completed) { suppressClickUntil = performance.now() + 350; goBack(); }
-  });
-  document.addEventListener('touchcancel', reset);
+  async function finish(cancel = false) {
+    if (!touch?.tracking) { removePreview(); return; }
+    const completed = !cancel && isBackSwipe({ startX: touch.x, dx: touch.dx, dy: touch.dy, duration: performance.now() - touch.time, width: innerWidth });
+    busy = true; suppressClickUntil = performance.now() + 400;
+    const duration = reduced.matches ? 0 : 220;
+    app.style.transition = `transform ${duration}ms cubic-bezier(.2,.7,.2,1)`;
+    app.style.transform = `translate3d(${completed ? innerWidth : 0}px,0,0)`;
+    if (preview) { preview.style.transition = app.style.transition; preview.style.transform = `translate3d(${completed ? 0 : -innerWidth * .2}px,0,0)`; }
+    await new Promise(resolve => setTimeout(resolve, duration));
+    if (completed) {
+      remember(); apply(navigation.back(window.scrollY), false);
+      // Keep the revealed page until the restored live DOM has its correct scroll position.
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    }
+    removePreview(); busy = false;
+  }
+  document.addEventListener('touchend', () => finish());
+  document.addEventListener('touchcancel', () => finish(true));
   sync();
+  if (Capacitor.isNativePlatform() && Capacitor.isPluginAvailable('RailAtlasShell')) {
+    Promise.all([
+      NativeShell.addListener('select', event => select(event.id)),
+      NativeShell.addListener('form', event => {
+        if (event.id === 'query' || event.id === 'compareQuery') {
+          const input = document.querySelector(event.id === 'query' ? '.unified-home [data-search-form] input' : '.compare-add input');
+          if (!input) return;
+          input.value = event.value;
+          if (event.submit) input.form.dispatchEvent(new Event('submit', {bubbles:true,cancelable:true}));
+          else input.dispatchEvent(new Event('input', {bubbles:true}));
+        } else {
+          const control = document.querySelector(event.id === 'sort' ? '#home-sort' : `[data-home-filters] [name="${event.id}"]`);
+          if (control) { control.value = event.value; control.dispatchEvent(new Event('change', {bubbles:true})); }
+        }
+        syncForms();
+      })
+    ]).then(() => {
+      native = true; document.documentElement.classList.add('native-system-glass', 'native-system-controls'); sync();
+    }).catch(console.error);
+  }
 }

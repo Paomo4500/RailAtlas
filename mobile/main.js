@@ -29,6 +29,7 @@ async function start() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') window.RAStorage.flush();
   });
+  window.RANative = true;
   await import('../app.js');
   installMobileShell();
   enableUpdates().catch(error => console.error('Update initialization failed', error));

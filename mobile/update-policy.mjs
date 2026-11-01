@@ -1,5 +1,5 @@
 export const UPDATE_ORIGIN = 'https://railatlas-6ae4931a.gongziming2025.chatgpt.site';
-export const NATIVE_VERSION = 'native-3';
+export const NATIVE_VERSION = 'native-4';
 
 export function validateRelease(value, builtin) {
   if (!value || value.schemaVersion !== 1 || value.nativeVersion !== builtin) throw new Error('Incompatible native release');
