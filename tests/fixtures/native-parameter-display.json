@@ -1,0 +1,5394 @@
+[
+  {
+    "input": "单辆（按编组连挂运用）",
+    "expected": "单辆（按编组连挂运用）"
+  },
+  {
+    "input": "209G / 209T / 206G / 206P / 209P",
+    "expected": "209G / 209T / 206G / 206P / 209P"
+  },
+  {
+    "input": "踏面制动／盘式制动",
+    "expected": "踏面制动／盘式制动"
+  },
+  {
+    "input": "硬座 106–118／软座 72／硬卧 57–66／软卧 30–36",
+    "expected": "硬座 106–118／软座 72／硬卧 57–66／软卧 30–36"
+  },
+  {
+    "input": "硬座、硬卧、软卧、餐车等",
+    "expected": "硬座、硬卧、软卧、餐车等"
+  },
+  {
+    "input": "按车种分为硬座车、硬卧车、软卧车、餐车、行李车等",
+    "expected": "按车种分为硬座车、硬卧车、软卧车、餐车、行李车等"
+  },
+  {
+    "input": "原设计无无障碍设施，部分改造车增设",
+    "expected": "原设计无无障碍设施，部分改造车增设"
+  },
+  {
+    "input": "燃煤或电热采暖、部分车设空调",
+    "expected": "燃煤或电热采暖、部分车设空调"
+  },
+  {
+    "input": "SW-160 / CW-200 / SW-220K",
+    "expected": "SW-160 / CW-200 / SW-220K"
+  },
+  {
+    "input": "104 / F8 型电空制动、防滑器、盘形制动",
+    "expected": "104 / F8 型电空制动、防滑器、盘形制动"
+  },
+  {
+    "input": "硬座 112–118／硬卧 60–66／软卧 36",
+    "expected": "硬座 112–118／硬卧 60–66／软卧 36"
+  },
+  {
+    "input": "原设计无无障碍设施",
+    "expected": "原设计无无障碍设施"
+  },
+  {
+    "input": "空调、电热采暖、发电车集中供电",
+    "expected": "空调、电热采暖、发电车集中供电"
+  },
+  {
+    "input": "AC 380 V / DC 600 V",
+    "expected": "AC 380 V / DC 600 V"
+  },
+  {
+    "input": "CW-200K / SW-220K",
+    "expected": "CW-200K / SW-220K"
+  },
+  {
+    "input": "104 型空气制动机 + 盘形制动，部分车装电空制动",
+    "expected": "104 型空气制动机 + 盘形制动，部分车装电空制动"
+  },
+  {
+    "input": "硬座 118／硬卧 66／软卧 36",
+    "expected": "硬座 118／硬卧 66／软卧 36"
+  },
+  {
+    "input": "硬座、硬卧、软卧、高级软卧、餐车等",
+    "expected": "硬座、硬卧、软卧、高级软卧、餐车等"
+  },
+  {
+    "input": "部分车种设无障碍卫生间与轮椅区",
+    "expected": "部分车种设无障碍卫生间与轮椅区"
+  },
+  {
+    "input": "空调、真空集便器、集中供电、行车安全监测系统",
+    "expected": "空调、真空集便器、集中供电、行车安全监测系统"
+  },
+  {
+    "input": "二等座",
+    "expected": "二等座"
+  },
+  {
+    "input": "开放式客室，16 个对坐座位、64 个顺排座位",
+    "expected": "开放式客室，16 个对坐座位、64 个顺排座位"
+  },
+  {
+    "input": "部分车辆设无障碍区与轮椅位",
+    "expected": "部分车辆设无障碍区与轮椅位"
+  },
+  {
+    "input": "2 间卫生间、阅读灯、行李架、对坐区域电源插座",
+    "expected": "2 间卫生间、阅读灯、行李架、对坐区域电源插座"
+  },
+  {
+    "input": "Bo-Bo",
+    "expected": "Bo-Bo"
+  },
+  {
+    "input": "AC 15 kV / 16.7 Hz",
+    "expected": "AC 15 kV / 16.7 Hz"
+  },
+  {
+    "input": "受电弓受流",
+    "expected": "受电弓受流"
+  },
+  {
+    "input": "三相交流异步牵引电动机",
+    "expected": "三相交流异步牵引电动机"
+  },
+  {
+    "input": "交—直—交电传动",
+    "expected": "交—直—交电传动"
+  },
+  {
+    "input": "再生制动、盘形空气制动、弹簧停放制动",
+    "expected": "再生制动、盘形空气制动、弹簧停放制动"
+  },
+  {
+    "input": "列车供电（1,000 V 级）",
+    "expected": "列车供电（1,000 V 级）"
+  },
+  {
+    "input": "LZB / PZB",
+    "expected": "LZB / PZB"
+  },
+  {
+    "input": "PZB 90、LZB I80、紧急制动旁路",
+    "expected": "PZB 90、LZB I80、紧急制动旁路"
+  },
+  {
+    "input": "GTO 牵引变流器，配 ABB GV A587 门极驱动单元",
+    "expected": "GTO 牵引变流器，配 ABB GV A587 门极驱动单元"
+  },
+  {
+    "input": "Co-Co",
+    "expected": "Co-Co"
+  },
+  {
+    "input": "交—直传动（可控硅调压）",
+    "expected": "交—直传动（可控硅调压）"
+  },
+  {
+    "input": "电阻制动 + 空气制动",
+    "expected": "电阻制动 + 空气制动"
+  },
+  {
+    "input": "列车供电",
+    "expected": "列车供电"
+  },
+  {
+    "input": "交—直传动",
+    "expected": "交—直传动"
+  },
+  {
+    "input": "PZB / LZB",
+    "expected": "PZB / LZB"
+  },
+  {
+    "input": "再生制动 + 空气制动",
+    "expected": "再生制动 + 空气制动"
+  },
+  {
+    "input": "PZB",
+    "expected": "PZB"
+  },
+  {
+    "input": "三相异步牵引电动机；1979 年原型车采用 BBC BQg 4843",
+    "expected": "三相异步牵引电动机；1979 年原型车采用 BBC BQg 4843"
+  },
+  {
+    "input": "1979 年原型车：340",
+    "expected": "1979 年原型车：340"
+  },
+  {
+    "input": "1979 年原型车：BBC 13SG01a 牵引变流器",
+    "expected": "1979 年原型车：BBC 13SG01a 牵引变流器"
+  },
+  {
+    "input": "4 台三相异步牵引电动机",
+    "expected": "4 台三相异步牵引电动机"
+  },
+  {
+    "input": "IGBT 牵引变流器",
+    "expected": "IGBT 牵引变流器"
+  },
+  {
+    "input": "轴悬式传动",
+    "expected": "轴悬式传动"
+  },
+  {
+    "input": "设列车供电装置",
+    "expected": "设列车供电装置"
+  },
+  {
+    "input": "BR 146.0：4200／BR 146.1 / 146.2：5600",
+    "expected": "BR 146.0：4200／BR 146.1 / 146.2：5600"
+  },
+  {
+    "input": "BR 146.1 / 146.2：900 kVA",
+    "expected": "BR 146.1 / 146.2：900 kVA"
+  },
+  {
+    "input": "BR 146.1 / 146.2：300",
+    "expected": "BR 146.1 / 146.2：300"
+  },
+  {
+    "input": "BR 146.1 / 146.2：265",
+    "expected": "BR 146.1 / 146.2：265"
+  },
+  {
+    "input": "BR 146.1 / 146.2：Sifa、LZB、PZB 90",
+    "expected": "BR 146.1 / 146.2：Sifa、LZB、PZB 90"
+  },
+  {
+    "input": "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz",
+    "expected": "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz"
+  },
+  {
+    "input": "1 TB 2824-0GC02 三相异步牵引电动机",
+    "expected": "1 TB 2824-0GC02 三相异步牵引电动机"
+  },
+  {
+    "input": "PZB / LZB / ETCS",
+    "expected": "PZB / LZB / ETCS"
+  },
+  {
+    "input": "Siemens SF1",
+    "expected": "Siemens SF1"
+  },
+  {
+    "input": "新轮 1150／磨耗轮 1070",
+    "expected": "新轮 1150／磨耗轮 1070"
+  },
+  {
+    "input": "三相交流电传动，HAB 高性能驱动及独立制动轴",
+    "expected": "三相交流电传动，HAB 高性能驱动及独立制动轴"
+  },
+  {
+    "input": "BR 185.1：4238／BR 185.2：4283",
+    "expected": "BR 185.1：4238／BR 185.2：4283"
+  },
+  {
+    "input": "BR 185.1：265／BR 185.2：270",
+    "expected": "BR 185.1：265／BR 185.2：270"
+  },
+  {
+    "input": "Bo′Bo′",
+    "expected": "Bo′Bo′"
+  },
+  {
+    "input": "受电弓受流（另设最后一英里柴油动力）",
+    "expected": "受电弓受流（另设最后一英里柴油动力）"
+  },
+  {
+    "input": "再生制动、空气制动",
+    "expected": "再生制动、空气制动"
+  },
+  {
+    "input": "PZB、LZB、ETCS",
+    "expected": "PZB、LZB、ETCS"
+  },
+  {
+    "input": "AC 15 kV / 16.7 Hz、25 kV / 50 Hz；DC 1500 / 3000 V",
+    "expected": "AC 15 kV / 16.7 Hz、25 kV / 50 Hz；DC 1500 / 3000 V"
+  },
+  {
+    "input": "受电弓受流（多制式）",
+    "expected": "受电弓受流（多制式）"
+  },
+  {
+    "input": "PZB / LZB / ETCS 及多国制式",
+    "expected": "PZB / LZB / ETCS 及多国制式"
+  },
+  {
+    "input": "ETCS、LZB、PZB；另配各国列控设备",
+    "expected": "ETCS、LZB、PZB；另配各国列控设备"
+  },
+  {
+    "input": "Siemens SF2",
+    "expected": "Siemens SF2"
+  },
+  {
+    "input": "新轮 1250／磨耗轮 1170",
+    "expected": "新轮 1250／磨耗轮 1170"
+  },
+  {
+    "input": "三相交流电传动，抱轴式驱动",
+    "expected": "三相交流电传动，抱轴式驱动"
+  },
+  {
+    "input": "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz；DC 1.5 kV；DC 3 kV",
+    "expected": "AC 15 kV / 16.7 Hz；AC 25 kV / 50 Hz；DC 1.5 kV；DC 3 kV"
+  },
+  {
+    "input": "4 台三相交流异步牵引电动机",
+    "expected": "4 台三相交流异步牵引电动机"
+  },
+  {
+    "input": "ETCS / PZB / LZB 及多国制式",
+    "expected": "ETCS / PZB / LZB 及多国制式"
+  },
+  {
+    "input": "Alpha Trains：250／Akiem：240",
+    "expected": "Alpha Trains：250／Akiem：240"
+  },
+  {
+    "input": "Akiem：320",
+    "expected": "Akiem：320"
+  },
+  {
+    "input": "ETCS BL 3.4 Level 1/2、PZB 90、LZB 80；依跨境配置搭载其他国家系统",
+    "expected": "ETCS BL 3.4 Level 1/2、PZB 90、LZB 80；依跨境配置搭载其他国家系统"
+  },
+  {
+    "input": "Siemens SF4",
+    "expected": "Siemens SF4"
+  },
+  {
+    "input": "车载柴油机",
+    "expected": "车载柴油机"
+  },
+  {
+    "input": "液力传动",
+    "expected": "液力传动"
+  },
+  {
+    "input": "MTU TB11",
+    "expected": "MTU TB11"
+  },
+  {
+    "input": "KE-GPR₂ R-H mZ 空气制动",
+    "expected": "KE-GPR₂ R-H mZ 空气制动"
+  },
+  {
+    "input": "AC 1000 V，400 kVA",
+    "expected": "AC 1000 V，400 kVA"
+  },
+  {
+    "input": "DB Bahnbau：122／WFL：124",
+    "expected": "DB Bahnbau：122／WFL：124"
+  },
+  {
+    "input": "DB Bahnbau：2200／WFL：2354",
+    "expected": "DB Bahnbau：2200／WFL：2354"
+  },
+  {
+    "input": "柴油发电 + 电力传动",
+    "expected": "柴油发电 + 电力传动"
+  },
+  {
+    "input": "5D49 型 16 缸四冲程柴油机",
+    "expected": "5D49 型 16 缸四冲程柴油机"
+  },
+  {
+    "input": "KE-GP mZ 空气制动",
+    "expected": "KE-GP mZ 空气制动"
+  },
+  {
+    "input": "PZB 90",
+    "expected": "PZB 90"
+  },
+  {
+    "input": "DB Bahnbau 配置：340",
+    "expected": "DB Bahnbau 配置：340"
+  },
+  {
+    "input": "DB Bahnbau 配置：200",
+    "expected": "DB Bahnbau 配置：200"
+  },
+  {
+    "input": "车载柴油机（四台）",
+    "expected": "车载柴油机（四台）"
+  },
+  {
+    "input": "4 × Caterpillar CAT C18",
+    "expected": "4 × Caterpillar CAT C18"
+  },
+  {
+    "input": "Voith 液力传动",
+    "expected": "Voith 液力传动"
+  },
+  {
+    "input": "空气制动",
+    "expected": "空气制动"
+  },
+  {
+    "input": "调车信号与无线电遥控",
+    "expected": "调车信号与无线电遥控"
+  },
+  {
+    "input": "2004 年 Railion 配置：810",
+    "expected": "2004 年 Railion 配置：810"
+  },
+  {
+    "input": "2004 年 Railion 配置：调车挡 236／线路挡 188",
+    "expected": "2004 年 Railion 配置：调车挡 236／线路挡 188"
+  },
+  {
+    "input": "MTU MB 12 V 652 TZ / TA 10",
+    "expected": "MTU MB 12 V 652 TZ / TA 10"
+  },
+  {
+    "input": "长编组：2 辆动力车 + 12 辆中间车／现代化短编组：2 辆动力车 + 9 辆中间车",
+    "expected": "长编组：2 辆动力车 + 12 辆中间车／现代化短编组：2 辆动力车 + 9 辆中间车"
+  },
+  {
+    "input": "Bo-Bo（动力车）",
+    "expected": "Bo-Bo（动力车）"
+  },
+  {
+    "input": "再生制动 + 空气制动 + 磁轨制动",
+    "expected": "再生制动 + 空气制动 + 磁轨制动"
+  },
+  {
+    "input": "LZB 连续式列车控制（兼容 PZB）",
+    "expected": "LZB 连续式列车控制（兼容 PZB）"
+  },
+  {
+    "input": "长编组：703／短编组：503",
+    "expected": "长编组：703／短编组：503"
+  },
+  {
+    "input": "一等座、二等座、餐车",
+    "expected": "一等座、二等座、餐车"
+  },
+  {
+    "input": "长编组：14／短编组：11",
+    "expected": "长编组：14／短编组：11"
+  },
+  {
+    "input": "长编组：358000／短编组：279000",
+    "expected": "长编组：358000／短编组：279000"
+  },
+  {
+    "input": "长编组：782／短编组：627",
+    "expected": "长编组：782／短编组：627"
+  },
+  {
+    "input": "长编组设 2 个轮椅位及 1 个备用位；现代化短编组设 3 个轮椅位",
+    "expected": "长编组设 2 个轮椅位及 1 个备用位；现代化短编组设 3 个轮椅位"
+  },
+  {
+    "input": "空调、电源插座、电子座位显示、家庭区域",
+    "expected": "空调、电源插座、电子座位显示、家庭区域"
+  },
+  {
+    "input": "一等及二等座客室、餐饮区、幼儿包间",
+    "expected": "一等及二等座客室、餐饮区、幼儿包间"
+  },
+  {
+    "input": "ETCS、LZB、PZB",
+    "expected": "ETCS、LZB、PZB"
+  },
+  {
+    "input": "原晶闸管变流器；改造车采用 ABB BORDLINE CC1500 AC 三电平 IGBT 变流器",
+    "expected": "原晶闸管变流器；改造车采用 ABB BORDLINE CC1500 AC 三电平 IGBT 变流器"
+  },
+  {
+    "input": "1 辆动力车 + 6 辆中间车 + 1 辆控制车",
+    "expected": "1 辆动力车 + 6 辆中间车 + 1 辆控制车"
+  },
+  {
+    "input": "LZB（兼容 PZB）",
+    "expected": "LZB（兼容 PZB）"
+  },
+  {
+    "input": "旅客信息显示、空调、座位预订显示",
+    "expected": "旅客信息显示、空调、座位预订显示"
+  },
+  {
+    "input": "中间车及控制车：Siemens SF400",
+    "expected": "中间车及控制车：Siemens SF400"
+  },
+  {
+    "input": "中间车及控制车：920（新轮）／860（磨耗）",
+    "expected": "中间车及控制车：920（新轮）／860（磨耗）"
+  },
+  {
+    "input": "一等及二等座客室、餐饮区、家庭区域",
+    "expected": "一等及二等座客室、餐饮区、家庭区域"
+  },
+  {
+    "input": "2 个轮椅席位",
+    "expected": "2 个轮椅席位"
+  },
+  {
+    "input": "6 辆中间车 + 2 辆端车",
+    "expected": "6 辆中间车 + 2 辆端车"
+  },
+  {
+    "input": "32 轴，其中 16 轴驱动",
+    "expected": "32 轴，其中 16 轴驱动"
+  },
+  {
+    "input": "再生制动 + 空气制动 + 涡流制动",
+    "expected": "再生制动 + 空气制动 + 涡流制动"
+  },
+  {
+    "input": "LZB / ETCS（兼容 PZB）",
+    "expected": "LZB / ETCS（兼容 PZB）"
+  },
+  {
+    "input": "一等座、二等座、餐吧",
+    "expected": "一等座、二等座、餐吧"
+  },
+  {
+    "input": "餐厅、空调、旅客信息显示",
+    "expected": "餐厅、空调、旅客信息显示"
+  },
+  {
+    "input": "Siemens SF500",
+    "expected": "Siemens SF500"
+  },
+  {
+    "input": "920（新轮）／830（磨耗）",
+    "expected": "920（新轮）／830（磨耗）"
+  },
+  {
+    "input": "一等及二等座客室、20 座餐厅、行李架",
+    "expected": "一等及二等座客室、20 座餐厅、行李架"
+  },
+  {
+    "input": "翻新后设 2 个轮椅席位",
+    "expected": "翻新后设 2 个轮椅席位"
+  },
+  {
+    "input": "再生制动、涡流制动、空气制动",
+    "expected": "再生制动、涡流制动、空气制动"
+  },
+  {
+    "input": "ETCS Level 2（兼容 LZB、PZB 及法国、比利时、荷兰制式）",
+    "expected": "ETCS Level 2（兼容 LZB、PZB 及法国、比利时、荷兰制式）"
+  },
+  {
+    "input": "两侧轮椅升降机、宽通道、盲文指引及座位编号",
+    "expected": "两侧轮椅升降机、宽通道、盲文指引及座位编号"
+  },
+  {
+    "input": "Bo′Bo′+2′2′+Bo′Bo′+2′2′+2′2′+Bo′Bo′+2′2′+Bo′Bo′",
+    "expected": "Bo′Bo′+2′2′+Bo′Bo′+2′2′+2′2′+Bo′Bo′+2′2′+Bo′Bo′"
+  },
+  {
+    "input": "ETCS、PZB、LZB、KVB、TVM、Crocodile、ATBL2",
+    "expected": "ETCS、PZB、LZB、KVB、TVM、Crocodile、ATBL2"
+  },
+  {
+    "input": "模块化客室，设行李架及对坐座位",
+    "expected": "模块化客室，设行李架及对坐座位"
+  },
+  {
+    "input": "空调、餐饮区、旅客信息显示屏",
+    "expected": "空调、餐饮区、旅客信息显示屏"
+  },
+  {
+    "input": "BR 411：4 动 3 拖／BR 415：3 动 2 拖",
+    "expected": "BR 411：4 动 3 拖／BR 415：3 动 2 拖"
+  },
+  {
+    "input": "BR 411：185000／BR 415：133000",
+    "expected": "BR 411：185000／BR 415：133000"
+  },
+  {
+    "input": "BR 411：386",
+    "expected": "BR 411：386"
+  },
+  {
+    "input": "BR 411：359–376／BR 415：250",
+    "expected": "BR 411：359–376／BR 415：250"
+  },
+  {
+    "input": "轮椅席位",
+    "expected": "轮椅席位"
+  },
+  {
+    "input": "餐厅、旅客信息系统",
+    "expected": "餐厅、旅客信息系统"
+  },
+  {
+    "input": "BR 411：7／BR 415：5",
+    "expected": "BR 411：7／BR 415：5"
+  },
+  {
+    "input": "BR 411：4000／BR 415：3000",
+    "expected": "BR 411：4000／BR 415：3000"
+  },
+  {
+    "input": "ETCS 欧洲列车控制系统",
+    "expected": "ETCS 欧洲列车控制系统"
+  },
+  {
+    "input": "驾驶室后观景区，7 辆编组设餐饮区",
+    "expected": "驾驶室后观景区，7 辆编组设餐饮区"
+  },
+  {
+    "input": "12 辆编组，6 辆动力车",
+    "expected": "12 辆编组，6 辆动力车"
+  },
+  {
+    "input": "每辆动力车 4 台牵引电动机",
+    "expected": "每辆动力车 4 台牵引电动机"
+  },
+  {
+    "input": "再生制动、空气制动、磁轨制动",
+    "expected": "再生制动、空气制动、磁轨制动"
+  },
+  {
+    "input": "LZB、PZB、ETCS",
+    "expected": "LZB、PZB、ETCS"
+  },
+  {
+    "input": "4 个轮椅席位、2 部升降设备、触觉导向系统",
+    "expected": "4 个轮椅席位、2 部升降设备、触觉导向系统"
+  },
+  {
+    "input": "Wi-Fi、自行车位、行李架、餐车、家庭区域",
+    "expected": "Wi-Fi、自行车位、行李架、餐车、家庭区域"
+  },
+  {
+    "input": "动力转向架 SF 500 系列／无动力转向架 FLEXX Eco",
+    "expected": "动力转向架 SF 500 系列／无动力转向架 FLEXX Eco"
+  },
+  {
+    "input": "动力车牵引变流器",
+    "expected": "动力车牵引变流器"
+  },
+  {
+    "input": "一等及二等座客室、餐饮区、家庭区域、地板高度行李空间",
+    "expected": "一等及二等座客室、餐饮区、家庭区域、地板高度行李空间"
+  },
+  {
+    "input": "12 辆编组：48 轴，其中 24 轴驱动",
+    "expected": "12 辆编组：48 轴，其中 24 轴驱动"
+  },
+  {
+    "input": "4 节编组",
+    "expected": "4 节编组"
+  },
+  {
+    "input": "低地板入口、无障碍区",
+    "expected": "低地板入口、无障碍区"
+  },
+  {
+    "input": "约 3000",
+    "expected": "约 3000"
+  },
+  {
+    "input": "贯通客室、扩大的登车区域、多用途区域",
+    "expected": "贯通客室、扩大的登车区域、多用途区域"
+  },
+  {
+    "input": "空调、LED 照明、旅客信息显示及广播",
+    "expected": "空调、LED 照明、旅客信息显示及广播"
+  },
+  {
+    "input": "慕尼黑配置：二等座",
+    "expected": "慕尼黑配置：二等座"
+  },
+  {
+    "input": "GTO 牵引变流器；ET423 II 配 ABB GV A587 门极驱动单元",
+    "expected": "GTO 牵引变流器；ET423 II 配 ABB GV A587 门极驱动单元"
+  },
+  {
+    "input": "3～5 节编组",
+    "expected": "3～5 节编组"
+  },
+  {
+    "input": "PZB / ETCS",
+    "expected": "PZB / ETCS"
+  },
+  {
+    "input": "一等座、二等座",
+    "expected": "一等座、二等座"
+  },
+  {
+    "input": "低地板入口、无障碍卫生间（部分编组）",
+    "expected": "低地板入口、无障碍卫生间（部分编组）"
+  },
+  {
+    "input": "3／4／5",
+    "expected": "3／4／5"
+  },
+  {
+    "input": "3 辆：57800／4 辆：74200／5 辆：87300",
+    "expected": "3 辆：57800／4 辆：74200／5 辆：87300"
+  },
+  {
+    "input": "3 辆：200／4 辆：260",
+    "expected": "3 辆：200／4 辆：260"
+  },
+  {
+    "input": "3 辆：2550／4 辆：2880",
+    "expected": "3 辆：2550／4 辆：2880"
+  },
+  {
+    "input": "全列贯通、低地板入口",
+    "expected": "全列贯通、低地板入口"
+  },
+  {
+    "input": "空调、视频监控、多用途区域",
+    "expected": "空调、视频监控、多用途区域"
+  },
+  {
+    "input": "850 / 780",
+    "expected": "850 / 780"
+  },
+  {
+    "input": "≤20",
+    "expected": "≤20"
+  },
+  {
+    "input": "3 辆：116／5 辆：163",
+    "expected": "3 辆：116／5 辆：163"
+  },
+  {
+    "input": "INDUSI I60R",
+    "expected": "INDUSI I60R"
+  },
+  {
+    "input": "2～6 节编组",
+    "expected": "2～6 节编组"
+  },
+  {
+    "input": "低地板入口、无障碍卫生间",
+    "expected": "低地板入口、无障碍卫生间"
+  },
+  {
+    "input": "3 辆 56200／4 辆 72300／5 辆 88400",
+    "expected": "3 辆 56200／4 辆 72300／5 辆 88400"
+  },
+  {
+    "input": "3 辆 107／4 辆 132.2／5 辆 163.5",
+    "expected": "3 辆 107／4 辆 132.2／5 辆 163.5"
+  },
+  {
+    "input": "3 辆 178／4 辆 249／5 辆 300",
+    "expected": "3 辆 178／4 辆 249／5 辆 300"
+  },
+  {
+    "input": "3 辆 2020／4–5 辆 3030",
+    "expected": "3 辆 2020／4–5 辆 3030"
+  },
+  {
+    "input": "840 / 770",
+    "expected": "840 / 770"
+  },
+  {
+    "input": "≤19.1",
+    "expected": "≤19.1"
+  },
+  {
+    "input": "3 辆：140.1／5 辆：211.2",
+    "expected": "3 辆：140.1／5 辆：211.2"
+  },
+  {
+    "input": "两辆动力端车，中间连接 2 或 4 辆客车",
+    "expected": "两辆动力端车，中间连接 2 或 4 辆客车"
+  },
+  {
+    "input": "2 个轮椅席位及陪同座位",
+    "expected": "2 个轮椅席位及陪同座位"
+  },
+  {
+    "input": "双层客室、安静区、亲子区、两处多用途区域",
+    "expected": "双层客室、安静区、亲子区、两处多用途区域"
+  },
+  {
+    "input": "空调、旅客信息屏、座位电源、阅读灯、餐桌、视频监控",
+    "expected": "空调、旅客信息屏、座位电源、阅读灯、餐桌、视频监控"
+  },
+  {
+    "input": "4／6",
+    "expected": "4／6"
+  },
+  {
+    "input": "动力端车：25900／中间车：26800",
+    "expected": "动力端车：25900／中间车：26800"
+  },
+  {
+    "input": "中间车：约 2800",
+    "expected": "中间车：约 2800"
+  },
+  {
+    "input": "中间车：约 4600",
+    "expected": "中间车：约 4600"
+  },
+  {
+    "input": "动力端车：66／中间车：50",
+    "expected": "动力端车：66／中间车：50"
+  },
+  {
+    "input": "动力端车短时功率：2300",
+    "expected": "动力端车短时功率：2300"
+  },
+  {
+    "input": "双动力端车短时总功率：4600",
+    "expected": "双动力端车短时总功率：4600"
+  },
+  {
+    "input": "4 辆编组：1.2",
+    "expected": "4 辆编组：1.2"
+  },
+  {
+    "input": "动力端车：91／中间车：121",
+    "expected": "动力端车：91／中间车：121"
+  },
+  {
+    "input": "2 辆编组",
+    "expected": "2 辆编组"
+  },
+  {
+    "input": "DC 750 V",
+    "expected": "DC 750 V"
+  },
+  {
+    "input": "第三轨受流",
+    "expected": "第三轨受流"
+  },
+  {
+    "input": "ZBS 列车防护系统",
+    "expected": "ZBS 列车防护系统"
+  },
+  {
+    "input": "轮椅与婴儿车区域",
+    "expected": "轮椅与婴儿车区域"
+  },
+  {
+    "input": "旅客信息显示、监控、紧急通话、多用途区",
+    "expected": "旅客信息显示、监控、紧急通话、多用途区"
+  },
+  {
+    "input": "对坐式座椅、多用途区域",
+    "expected": "对坐式座椅、多用途区域"
+  },
+  {
+    "input": "两轴转向架，固定轴距 2200 mm",
+    "expected": "两轴转向架，固定轴距 2200 mm"
+  },
+  {
+    "input": "每个两辆编组 6 台牵引电机，单台 97.5 kW",
+    "expected": "每个两辆编组 6 台牵引电机，单台 97.5 kW"
+  },
+  {
+    "input": "改造车设视频监控、乘客紧急呼叫和紧急制动装置",
+    "expected": "改造车设视频监控、乘客紧急呼叫和紧急制动装置"
+  },
+  {
+    "input": "BR 483：2 辆／BR 484：4 辆",
+    "expected": "BR 483：2 辆／BR 484：4 辆"
+  },
+  {
+    "input": "侧面接触式第三轨受流",
+    "expected": "侧面接触式第三轨受流"
+  },
+  {
+    "input": "电制动、空气制动、磁轨制动",
+    "expected": "电制动、空气制动、磁轨制动"
+  },
+  {
+    "input": "柏林 S-Bahn 信号制式",
+    "expected": "柏林 S-Bahn 信号制式"
+  },
+  {
+    "input": "全列地板高度 1000 mm；无障碍入口，司机室附近设专用轮椅区域",
+    "expected": "全列地板高度 1000 mm；无障碍入口，司机室附近设专用轮椅区域"
+  },
+  {
+    "input": "空调、车厢监控、旅客信息系统、多用途区",
+    "expected": "空调、车厢监控、旅客信息系统、多用途区"
+  },
+  {
+    "input": "BR 483：2／BR 484：4",
+    "expected": "BR 483：2／BR 484：4"
+  },
+  {
+    "input": "BR 483：36800／BR 484：73600",
+    "expected": "BR 483：36800／BR 484：73600"
+  },
+  {
+    "input": "BR 483：68.9／BR 484：133.6",
+    "expected": "BR 483：68.9／BR 484：133.6"
+  },
+  {
+    "input": "BR 483：82／BR 484：190",
+    "expected": "BR 483：82／BR 484：190"
+  },
+  {
+    "input": "BR 483：840／BR 484：1680",
+    "expected": "BR 483：840／BR 484：1680"
+  },
+  {
+    "input": "BR 483：104／BR 484：208",
+    "expected": "BR 483：104／BR 484：208"
+  },
+  {
+    "input": "BR 483：(1A)Bo′ + Bo′(A1)；BR 484：由两组相同轴式组成",
+    "expected": "BR 483：(1A)Bo′ + Bo′(A1)；BR 484：由两组相同轴式组成"
+  },
+  {
+    "input": "两轴动力／混合动力转向架，固定轴距 2100 mm",
+    "expected": "两轴动力／混合动力转向架，固定轴距 2100 mm"
+  },
+  {
+    "input": "每辆车 3 × 140 = 420",
+    "expected": "每辆车 3 × 140 = 420"
+  },
+  {
+    "input": "每辆车 3 台牵引电机，单台 140 kW",
+    "expected": "每辆车 3 台牵引电机，单台 140 kW"
+  },
+  {
+    "input": "全列贯通、对坐式座椅、可折叠座椅、儿童推车及自行车多用途区域",
+    "expected": "全列贯通、对坐式座椅、可折叠座椅、儿童推车及自行车多用途区域"
+  },
+  {
+    "input": "内外摄像头，司机室可查看图像",
+    "expected": "内外摄像头，司机室可查看图像"
+  },
+  {
+    "input": "3 辆编组",
+    "expected": "3 辆编组"
+  },
+  {
+    "input": "DC 1200 V；双制式车兼容 AC 15 kV / 16.7 Hz",
+    "expected": "DC 1200 V；双制式车兼容 AC 15 kV / 16.7 Hz"
+  },
+  {
+    "input": "第三轨；双制式车兼备受电弓",
+    "expected": "第三轨；双制式车兼备受电弓"
+  },
+  {
+    "input": "空调、乘客信息显示屏",
+    "expected": "空调、乘客信息显示屏"
+  },
+  {
+    "input": "8 台牵引电动机",
+    "expected": "8 台牵引电动机"
+  },
+  {
+    "input": "车厢贯通、多用途区域",
+    "expected": "车厢贯通、多用途区域"
+  },
+  {
+    "input": "单制式：127.4／双制式：134.2",
+    "expected": "单制式：127.4／双制式：134.2"
+  },
+  {
+    "input": "4 辆动力车",
+    "expected": "4 辆动力车"
+  },
+  {
+    "input": "车载柴油发电机组",
+    "expected": "车载柴油发电机组"
+  },
+  {
+    "input": "LZB、PZB、ZUB",
+    "expected": "LZB、PZB、ZUB"
+  },
+  {
+    "input": "约 106000",
+    "expected": "约 106000"
+  },
+  {
+    "input": "Siemens SF600 TDG／LDG，带主动机电式倾摆机构",
+    "expected": "Siemens SF600 TDG／LDG，带主动机电式倾摆机构"
+  },
+  {
+    "input": "新轮 860／磨耗轮 790",
+    "expected": "新轮 860／磨耗轮 790"
+  },
+  {
+    "input": "4 辆固定编组；客室贯通分布，司机室以玻璃隔墙和玻璃门与客室分隔",
+    "expected": "4 辆固定编组；客室贯通分布，司机室以玻璃隔墙和玻璃门与客室分隔"
+  },
+  {
+    "input": "每辆车配独立柴油机，无外部受电装置",
+    "expected": "每辆车配独立柴油机，无外部受电装置"
+  },
+  {
+    "input": "2 节编组",
+    "expected": "2 节编组"
+  },
+  {
+    "input": "柴油液力传动",
+    "expected": "柴油液力传动"
+  },
+  {
+    "input": "空气制动、液力制动、磁轨制动",
+    "expected": "空气制动、液力制动、磁轨制动"
+  },
+  {
+    "input": "空调、旅客信息系统、自行车区域",
+    "expected": "空调、旅客信息系统、自行车区域"
+  },
+  {
+    "input": "两辆动车固定编组，客室配有空调；车门位于每辆车靠中部区域",
+    "expected": "两辆动车固定编组，客室配有空调；车门位于每辆车靠中部区域"
+  },
+  {
+    "input": "车载柴油机供能，无外部受电装置",
+    "expected": "车载柴油机供能，无外部受电装置"
+  },
+  {
+    "input": "无独立电牵引电机，柴油机经液力传动驱动车轴",
+    "expected": "无独立电牵引电机，柴油机经液力传动驱动车轴"
+  },
+  {
+    "input": "无牵引变流器，采用柴油液力传动",
+    "expected": "无牵引变流器，采用柴油液力传动"
+  },
+  {
+    "input": "柴油机械传动",
+    "expected": "柴油机械传动"
+  },
+  {
+    "input": "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道",
+    "expected": "低地板无障碍入口、无障碍卫生间、轮椅区域及对讲装置、自动缝隙搭桥和移动坡道"
+  },
+  {
+    "input": "空调、座位电源、视频监控、视听旅客信息系统",
+    "expected": "空调、座位电源、视频监控、视听旅客信息系统"
+  },
+  {
+    "input": "B′2′ + B′2′ + B′B′",
+    "expected": "B′2′ + B′2′ + B′B′"
+  },
+  {
+    "input": "4 × 390 kW 柴油机",
+    "expected": "4 × 390 kW 柴油机"
+  },
+  {
+    "input": "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息",
+    "expected": "空调客室，设行李和自行车空间；视听信息屏显示运行及换乘信息"
+  },
+  {
+    "input": "无独立电牵引电机，柴油机经机械传动驱动车轴",
+    "expected": "无独立电牵引电机，柴油机经机械传动驱动车轴"
+  },
+  {
+    "input": "无牵引变流器，采用柴油机械传动",
+    "expected": "无牵引变流器，采用柴油机械传动"
+  },
+  {
+    "input": "vlexx／Northrail：1170／ODEG Stage V：1200",
+    "expected": "vlexx／Northrail：1170／ODEG Stage V：1200"
+  },
+  {
+    "input": "Northrail：3 × MTU 6H 1800 R84P／R85L",
+    "expected": "Northrail：3 × MTU 6H 1800 R84P／R85L"
+  },
+  {
+    "input": "B′2′ + B′B′",
+    "expected": "B′2′ + B′B′"
+  },
+  {
+    "input": "ODEG／Northrail 配置：4280",
+    "expected": "ODEG／Northrail 配置：4280"
+  },
+  {
+    "input": "628.2：Voith T 320 rz 液力传动",
+    "expected": "628.2：Voith T 320 rz 液力传动"
+  },
+  {
+    "input": "628.2：KE-P-A-Mg 空气盘式制动及磁轨制动",
+    "expected": "628.2：KE-P-A-Mg 空气盘式制动及磁轨制动"
+  },
+  {
+    "input": "MICAS 列车控制；PZB 列车防护",
+    "expected": "MICAS 列车控制；PZB 列车防护"
+  },
+  {
+    "input": "轮椅和婴儿车区域",
+    "expected": "轮椅和婴儿车区域"
+  },
+  {
+    "input": "BR 628.2：410／BR 628.4：485",
+    "expected": "BR 628.2：410／BR 628.4：485"
+  },
+  {
+    "input": "BR 628.2：143／BR 628.4：146",
+    "expected": "BR 628.2：143／BR 628.4：146"
+  },
+  {
+    "input": "628.4：两端多用途区域，放置轮椅、童车和自行车；中部卫生间、强制通风、IBIS 旅客信息系统",
+    "expected": "628.4：两端多用途区域，放置轮椅、童车和自行车；中部卫生间、强制通风、IBIS 旅客信息系统"
+  },
+  {
+    "input": "628.2：2′B′+2′2′",
+    "expected": "628.2：2′B′+2′2′"
+  },
+  {
+    "input": "628.2：两轴转向架，固定轴距 1900 mm，二系空气弹簧",
+    "expected": "628.2：两轴转向架，固定轴距 1900 mm，二系空气弹簧"
+  },
+  {
+    "input": "628.2 新轮：770",
+    "expected": "628.2 新轮：770"
+  },
+  {
+    "input": "628.2：45400",
+    "expected": "628.2：45400"
+  },
+  {
+    "input": "628.2：2850",
+    "expected": "628.2：2850"
+  },
+  {
+    "input": "628.2 车体：4154",
+    "expected": "628.2 车体：4154"
+  },
+  {
+    "input": "628.2：67",
+    "expected": "628.2：67"
+  },
+  {
+    "input": "628.2：≤11.6",
+    "expected": "628.2：≤11.6"
+  },
+  {
+    "input": "628.2：410／628.4：485",
+    "expected": "628.2：410／628.4：485"
+  },
+  {
+    "input": "628.2：10 个一等座、112 个二等座、21 个折叠座",
+    "expected": "628.2：10 个一等座、112 个二等座、21 个折叠座"
+  },
+  {
+    "input": "B′2′B′",
+    "expected": "B′2′B′"
+  },
+  {
+    "input": "vlexx：69／ODEG：69.5",
+    "expected": "vlexx：69／ODEG：69.5"
+  },
+  {
+    "input": "vlexx：129／ODEG：124",
+    "expected": "vlexx：129／ODEG：124"
+  },
+  {
+    "input": "DB：550／vlexx：630／ODEG：672",
+    "expected": "DB：550／vlexx：630／ODEG：672"
+  },
+  {
+    "input": "ODEG：4229",
+    "expected": "ODEG：4229"
+  },
+  {
+    "input": "ODEG：0–50 km/h 平均 0.55",
+    "expected": "ODEG：0–50 km/h 平均 0.55"
+  },
+  {
+    "input": "DB：275／vlexx：315／ODEG：336",
+    "expected": "DB：275／vlexx：315／ODEG：336"
+  },
+  {
+    "input": "贯通式低地板客室、多用途区域",
+    "expected": "贯通式低地板客室、多用途区域"
+  },
+  {
+    "input": "空调、旅客信息显示屏及广播、视频监控、紧急通话装置",
+    "expected": "空调、旅客信息显示屏及广播、视频监控、紧急通话装置"
+  },
+  {
+    "input": "Siemens SF4000 TDG 动力转向架／SF4000 JLDG 雅各布式拖车转向架",
+    "expected": "Siemens SF4000 TDG 动力转向架／SF4000 JLDG 雅各布式拖车转向架"
+  },
+  {
+    "input": "新轮 770／磨耗轮 710",
+    "expected": "新轮 770／磨耗轮 710"
+  },
+  {
+    "input": "动力转向架采用轴装盘式制动，雅各布式转向架采用轮盘制动，可配磁轨制动",
+    "expected": "动力转向架采用轴装盘式制动，雅各布式转向架采用轮盘制动，可配磁轨制动"
+  },
+  {
+    "input": "约 60% 低地板，设轮椅坡道、自动缝隙搭桥、无障碍卫生间及触觉图标",
+    "expected": "约 60% 低地板，设轮椅坡道、自动缝隙搭桥、无障碍卫生间及触觉图标"
+  },
+  {
+    "input": "DB Regio Schleswig-Holstein 2007 订购车：126",
+    "expected": "DB Regio Schleswig-Holstein 2007 订购车：126"
+  },
+  {
+    "input": "DB Regio Schleswig-Holstein 2007 订购车：670",
+    "expected": "DB Regio Schleswig-Holstein 2007 订购车：670"
+  },
+  {
+    "input": "客室与司机室空调、供暖通风、旅客信息系统、多用途区域",
+    "expected": "客室与司机室空调、供暖通风、旅客信息系统、多用途区域"
+  },
+  {
+    "input": "低地板客室、轮椅和自行车区域",
+    "expected": "低地板客室、轮椅和自行车区域"
+  },
+  {
+    "input": "DB Regio Schleswig-Holstein 2007 订购车：335／辆",
+    "expected": "DB Regio Schleswig-Holstein 2007 订购车：335／辆"
+  },
+  {
+    "input": "单节",
+    "expected": "单节"
+  },
+  {
+    "input": "柴油机械传动，Voith DIWA D864 四挡变速箱及缓速器",
+    "expected": "柴油机械传动，Voith DIWA D864 四挡变速箱及缓速器"
+  },
+  {
+    "input": "无障碍客室区域、1 间无障碍卫生间、各门口设缝隙搭桥装置",
+    "expected": "无障碍客室区域、1 间无障碍卫生间、各门口设缝隙搭桥装置"
+  },
+  {
+    "input": "ODEG 配置：约42",
+    "expected": "ODEG 配置：约42"
+  },
+  {
+    "input": "ODEG 2002／2004 年车：514；2008／2011 年车：530",
+    "expected": "ODEG 2002／2004 年车：514；2008／2011 年车：530"
+  },
+  {
+    "input": "HEROS 首批车 0–50 km/h 平均：1.2／ODEG 配置：0.82",
+    "expected": "HEROS 首批车 0–50 km/h 平均：1.2／ODEG 配置：0.82"
+  },
+  {
+    "input": "ODEG：72 个座席、105 个站位",
+    "expected": "ODEG：72 个座席、105 个站位"
+  },
+  {
+    "input": "车体 3700／ODEG 整车 4041",
+    "expected": "车体 3700／ODEG 整车 4041"
+  },
+  {
+    "input": "B′B′",
+    "expected": "B′B′"
+  },
+  {
+    "input": "HEROS 首批车：2 × MAN D 2866 LUH 21",
+    "expected": "HEROS 首批车：2 × MAN D 2866 LUH 21"
+  },
+  {
+    "input": "PZB 90 / I60R",
+    "expected": "PZB 90 / I60R"
+  },
+  {
+    "input": "舒适座椅与宽敞多用途区域，每侧 2 个客门",
+    "expected": "舒适座椅与宽敞多用途区域，每侧 2 个客门"
+  },
+  {
+    "input": "空调、语音及屏幕旅客信息、视频监控、紧急对讲、8 个自行车位",
+    "expected": "空调、语音及屏幕旅客信息、视频监控、紧急对讲、8 个自行车位"
+  },
+  {
+    "input": "两台两轴动力转向架，固定轴距 1800 mm，二系空气弹簧",
+    "expected": "两台两轴动力转向架，固定轴距 1800 mm，二系空气弹簧"
+  },
+  {
+    "input": "HEROS 首批车：14",
+    "expected": "HEROS 首批车：14"
+  },
+  {
+    "input": "HEROS 首批车：KBGM-P（KC-P-H-D-A-Mg-el），带液力缓速器",
+    "expected": "HEROS 首批车：KBGM-P（KC-P-H-D-A-Mg-el），带液力缓速器"
+  },
+  {
+    "input": "单辆（编入重载单元列车运用）",
+    "expected": "单辆（编入重载单元列车运用）"
+  },
+  {
+    "input": "4 轴（2 个二轴转向架）",
+    "expected": "4 轴（2 个二轴转向架）"
+  },
+  {
+    "input": "120 型空气制动、NSW 手制动",
+    "expected": "120 型空气制动、NSW 手制动"
+  },
+  {
+    "input": "煤炭",
+    "expected": "煤炭"
+  },
+  {
+    "input": "顶部装载、翻车机翻卸",
+    "expected": "顶部装载、翻车机翻卸"
+  },
+  {
+    "input": "转 K6",
+    "expected": "转 K6"
+  },
+  {
+    "input": "长编 18 辆 / 短编 9 辆（两端为动力车与控制车）",
+    "expected": "长编 18 辆 / 短编 9 辆（两端为动力车与控制车）"
+  },
+  {
+    "input": "AC 25 kV / 50 Hz",
+    "expected": "AC 25 kV / 50 Hz"
+  },
+  {
+    "input": "CTCS-2 / LKJ2000（视线路条件）",
+    "expected": "CTCS-2 / LKJ2000（视线路条件）"
+  },
+  {
+    "input": "列车自动防护（ATP）",
+    "expected": "列车自动防护（ATP）"
+  },
+  {
+    "input": "动力车向全列供电",
+    "expected": "动力车向全列供电"
+  },
+  {
+    "input": "一等座、二等座（部分编组设卧铺）",
+    "expected": "一等座、二等座（部分编组设卧铺）"
+  },
+  {
+    "input": "拖车沿用 25T 型客车断面并作动车组化改造",
+    "expected": "拖车沿用 25T 型客车断面并作动车组化改造"
+  },
+  {
+    "input": "设无障碍卫生间与轮椅存放区",
+    "expected": "设无障碍卫生间与轮椅存放区"
+  },
+  {
+    "input": "车载 WiFi、座椅充电插座",
+    "expected": "车载 WiFi、座椅充电插座"
+  },
+  {
+    "input": "8 辆编组（4 动 4 拖）",
+    "expected": "8 辆编组（4 动 4 拖）"
+  },
+  {
+    "input": "动车：Bo′Bo′／拖车：2′2′",
+    "expected": "动车：Bo′Bo′／拖车：2′2′"
+  },
+  {
+    "input": "SWM-400E1（动力）／SWT-400E1（拖车），H 形无摇枕转向架",
+    "expected": "SWM-400E1（动力）／SWT-400E1（拖车），H 形无摇枕转向架"
+  },
+  {
+    "input": "新轮 920／磨耗轮 850",
+    "expected": "新轮 920／磨耗轮 850"
+  },
+  {
+    "input": "≤17",
+    "expected": "≤17"
+  },
+  {
+    "input": "再生制动 + 微机控制直通电空制动",
+    "expected": "再生制动 + 微机控制直通电空制动"
+  },
+  {
+    "input": "三相异步牵引电动机；YJ302A（部分车辆）",
+    "expected": "三相异步牵引电动机；YJ302A（部分车辆）"
+  },
+  {
+    "input": "IGBT 水冷牵引变流器",
+    "expected": "IGBT 水冷牵引变流器"
+  },
+  {
+    "input": "CTCS-3（兼容 CTCS-2）",
+    "expected": "CTCS-3（兼容 CTCS-2）"
+  },
+  {
+    "input": "失稳监测、烟火报警、轴温检测、受电弓视频监测",
+    "expected": "失稳监测、烟火报警、轴温检测、受电弓视频监测"
+  },
+  {
+    "input": "556／576",
+    "expected": "556／576"
+  },
+  {
+    "input": "商务座、一等座、二等座",
+    "expected": "商务座、一等座、二等座"
+  },
+  {
+    "input": "含商务座车、一等座车、二等座车及餐车/合造车",
+    "expected": "含商务座车、一等座车、二等座车及餐车/合造车"
+  },
+  {
+    "input": "车载 WiFi、座椅充电插座、婴儿护理台",
+    "expected": "车载 WiFi、座椅充电插座、婴儿护理台"
+  },
+  {
+    "input": "0–200 km/h：≥0.4",
+    "expected": "0–200 km/h：≥0.4"
+  },
+  {
+    "input": "16 辆编组（8 动 8 拖）",
+    "expected": "16 辆编组（8 动 8 拖）"
+  },
+  {
+    "input": "CTCS-3",
+    "expected": "CTCS-3"
+  },
+  {
+    "input": "17 辆编组（8 动 9 拖）",
+    "expected": "17 辆编组（8 动 9 拖）"
+  },
+  {
+    "input": "Bo-Bo（动车与拖车转向架）",
+    "expected": "Bo-Bo（动车与拖车转向架）"
+  },
+  {
+    "input": "CW350D（动力）／CW350（拖车），H 形无摇枕转向架",
+    "expected": "CW350D（动力）／CW350（拖车），H 形无摇枕转向架"
+  },
+  {
+    "input": "SKMB-200（动力）／SKTB-200（拖车），初期平台",
+    "expected": "SKMB-200（动力）／SKTB-200（拖车），初期平台"
+  },
+  {
+    "input": "CTCS-2",
+    "expected": "CTCS-2"
+  },
+  {
+    "input": "含一等座车、二等座车与餐车",
+    "expected": "含一等座车、二等座车与餐车"
+  },
+  {
+    "input": "部分改造车设无障碍设施",
+    "expected": "部分改造车设无障碍设施"
+  },
+  {
+    "input": "座椅充电插座（部分改造车）",
+    "expected": "座椅充电插座（部分改造车）"
+  },
+  {
+    "input": "2007 年配置：352.424",
+    "expected": "2007 年配置：352.424"
+  },
+  {
+    "input": "0–120 km/h 平均：＞0.3",
+    "expected": "0–120 km/h 平均：＞0.3"
+  },
+  {
+    "input": "8 辆编组（6 动 2 拖）",
+    "expected": "8 辆编组（6 动 2 拖）"
+  },
+  {
+    "input": "SWMB-400（动力）／SWTB-400（拖车）",
+    "expected": "SWMB-400（动力）／SWTB-400（拖车）"
+  },
+  {
+    "input": "YJ92B2 等三相异步牵引电动机；YJ92B2 额定功率 365 kW",
+    "expected": "YJ92B2 等三相异步牵引电动机；YJ92B2 额定功率 365 kW"
+  },
+  {
+    "input": "中国铁路配置：480／港铁配置：579",
+    "expected": "中国铁路配置：480／港铁配置：579"
+  },
+  {
+    "input": "含商务座车、一等座车、二等座车及餐车",
+    "expected": "含商务座车、一等座车、二等座车及餐车"
+  },
+  {
+    "input": "港铁配置：2 个轮椅席位",
+    "expected": "港铁配置：2 个轮椅席位"
+  },
+  {
+    "input": "座椅充电插座、部分编组设观光区",
+    "expected": "座椅充电插座、部分编组设观光区"
+  },
+  {
+    "input": "港铁动感号配置：408",
+    "expected": "港铁动感号配置：408"
+  },
+  {
+    "input": "8 辆编组（5 动 3 拖）",
+    "expected": "8 辆编组（5 动 3 拖）"
+  },
+  {
+    "input": "YJ87A 三相异步牵引电机；YJ87A 额定功率 568 kW",
+    "expected": "YJ87A 三相异步牵引电机；YJ87A 额定功率 568 kW"
+  },
+  {
+    "input": "固定座椅：622／可旋转座椅：586",
+    "expected": "固定座椅：622／可旋转座椅：586"
+  },
+  {
+    "input": "一等座 2+2、二等座 2+3",
+    "expected": "一等座 2+2、二等座 2+3"
+  },
+  {
+    "input": "0–65 km/h：0.56",
+    "expected": "0–65 km/h：0.56"
+  },
+  {
+    "input": "新轮 890／磨耗轮 820",
+    "expected": "新轮 890／磨耗轮 820"
+  },
+  {
+    "input": "2007 年空车配置：444.168",
+    "expected": "2007 年空车配置：444.168"
+  },
+  {
+    "input": "CW250D（动力）／CW250（拖车）",
+    "expected": "CW250D（动力）／CW250（拖车）"
+  },
+  {
+    "input": "双节重联",
+    "expected": "双节重联"
+  },
+  {
+    "input": "2（Co-Co）",
+    "expected": "2（Co-Co）"
+  },
+  {
+    "input": "踏面制动、电阻制动、电空制动",
+    "expected": "踏面制动、电阻制动、电空制动"
+  },
+  {
+    "input": "交—直流电传动",
+    "expected": "交—直流电传动"
+  },
+  {
+    "input": "2 × 16V280ZJA",
+    "expected": "2 × 16V280ZJA"
+  },
+  {
+    "input": "LonWorks 网络控制系统",
+    "expected": "LonWorks 网络控制系统"
+  },
+  {
+    "input": "机车信号、列车运行监控装置",
+    "expected": "机车信号、列车运行监控装置"
+  },
+  {
+    "input": "辅助柴油发电机组集中供电",
+    "expected": "辅助柴油发电机组集中供电"
+  },
+  {
+    "input": "ZD106E",
+    "expected": "ZD106E"
+  },
+  {
+    "input": "JF204D 交流主发电机、整流装置",
+    "expected": "JF204D 交流主发电机、整流装置"
+  },
+  {
+    "input": "准高速三轴转向架，轮对空心轴弹性驱动",
+    "expected": "准高速三轴转向架，轮对空心轴弹性驱动"
+  },
+  {
+    "input": "单节六轴",
+    "expected": "单节六轴"
+  },
+  {
+    "input": "柴油机最大运用功率 2940／机车标称功率 2425",
+    "expected": "柴油机最大运用功率 2940／机车标称功率 2425"
+  },
+  {
+    "input": "16V240ZJD 型柴油机",
+    "expected": "16V240ZJD 型柴油机"
+  },
+  {
+    "input": "LKJ2000",
+    "expected": "LKJ2000"
+  },
+  {
+    "input": "客运型可向客车供电",
+    "expected": "客运型可向客车供电"
+  },
+  {
+    "input": "两台三轴转向架；牵引电动机采用滚动抱轴承悬挂",
+    "expected": "两台三轴转向架；牵引电动机采用滚动抱轴承悬挂"
+  },
+  {
+    "input": "双节固定重联",
+    "expected": "双节固定重联"
+  },
+  {
+    "input": "Bo-Bo + Bo-Bo",
+    "expected": "Bo-Bo + Bo-Bo"
+  },
+  {
+    "input": "CCB II 微机控制空气制动、再生制动、轮盘制动",
+    "expected": "CCB II 微机控制空气制动、再生制动、轮盘制动"
+  },
+  {
+    "input": "三相异步牵引电动机",
+    "expected": "三相异步牵引电动机"
+  },
+  {
+    "input": "SIBAS 32、TCN（MVB / WTB）、LOCOTROL",
+    "expected": "SIBAS 32、TCN（MVB / WTB）、LOCOTROL"
+  },
+  {
+    "input": "具备列车供电能力",
+    "expected": "具备列车供电能力"
+  },
+  {
+    "input": "每节两台两轴转向架，H 型焊接构架、抱轴式半悬挂",
+    "expected": "每节两台两轴转向架，H 型焊接构架、抱轴式半悬挂"
+  },
+  {
+    "input": "水冷 IGBT 牵引变流器",
+    "expected": "水冷 IGBT 牵引变流器"
+  },
+  {
+    "input": "LKJ2000 / CTCS-0（视线路条件）",
+    "expected": "LKJ2000 / CTCS-0（视线路条件）"
+  },
+  {
+    "input": "基本型不设列车供电（HXD3C 等客运型另设）",
+    "expected": "基本型不设列车供电（HXD3C 等客运型另设）"
+  },
+  {
+    "input": "两台三轴转向架",
+    "expected": "两台三轴转向架"
+  },
+  {
+    "input": "二等座（部分编组含一等座车）",
+    "expected": "二等座（部分编组含一等座车）"
+  },
+  {
+    "input": "Bnrz：3 段中央通道客室，2+2 对坐布局",
+    "expected": "Bnrz：3 段中央通道客室，2+2 对坐布局"
+  },
+  {
+    "input": "Bnrz：29–33",
+    "expected": "Bnrz：29–33"
+  },
+  {
+    "input": "Bnrz：Minden-Deutz 43（MD43）",
+    "expected": "Bnrz：Minden-Deutz 43（MD43）"
+  },
+  {
+    "input": "Bnrz 新轮 950／磨耗轮 900",
+    "expected": "Bnrz 新轮 950／磨耗轮 900"
+  },
+  {
+    "input": "Bnrz：随载荷调节的空气盘式制动，R KE-GPR-A（D）",
+    "expected": "Bnrz：随载荷调节的空气盘式制动，R KE-GPR-A（D）"
+  },
+  {
+    "input": "Bnrz：96 个固定座椅、4 个折叠座椅",
+    "expected": "Bnrz：96 个固定座椅、4 个折叠座椅"
+  },
+  {
+    "input": "Bnrz：1 间真空式或直排式卫生间、荧光照明、固定窗及滑窗",
+    "expected": "Bnrz：1 间真空式或直排式卫生间、荧光照明、固定窗及滑窗"
+  },
+  {
+    "input": "电阻制动、空气制动、电空联合制动",
+    "expected": "电阻制动、空气制动、电空联合制动"
+  },
+  {
+    "input": "交—直流电传动（相控整流）",
+    "expected": "交—直流电传动（相控整流）"
+  },
+  {
+    "input": "6 台 900 kW 脉流牵引电动机",
+    "expected": "6 台 900 kW 脉流牵引电动机"
+  },
+  {
+    "input": "三段不等分半控桥整流装置",
+    "expected": "三段不等分半控桥整流装置"
+  },
+  {
+    "input": "DC 600 V，2 × 400 kW",
+    "expected": "DC 600 V，2 × 400 kW"
+  },
+  {
+    "input": "三轴转向架，牵引电机架承式全悬挂、轮对空心轴六连杆传动",
+    "expected": "三轴转向架，牵引电机架承式全悬挂、轮对空心轴六连杆传动"
+  },
+  {
+    "input": "4 辆中间车 + 1 辆控制车",
+    "expected": "4 辆中间车 + 1 辆控制车"
+  },
+  {
+    "input": "462 + 6 个折叠座位",
+    "expected": "462 + 6 个折叠座位"
+  },
+  {
+    "input": "空调、封闭式卫生间、座位电源、电子旅客信息、9 个自行车位",
+    "expected": "空调、封闭式卫生间、座位电源、电子旅客信息、9 个自行车位"
+  },
+  {
+    "input": "单机",
+    "expected": "单机"
+  },
+  {
+    "input": "1150 / 1070（新轮 / 磨耗限）",
+    "expected": "1150 / 1070（新轮 / 磨耗限）"
+  },
+  {
+    "input": "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动",
+    "expected": "空气制动 + 电力再生制动；制动力 150/240 kN；弹簧储能停放制动"
+  },
+  {
+    "input": "电力传动，空心轴万向传动（Kardanhohlwellenantrieb）",
+    "expected": "电力传动，空心轴万向传动（Kardanhohlwellenantrieb）"
+  },
+  {
+    "input": "1000 V 16.7 Hz；最大900 kVA",
+    "expected": "1000 V 16.7 Hz；最大900 kVA"
+  },
+  {
+    "input": "15 kV 16.7 Hz AC（仅单系统）",
+    "expected": "15 kV 16.7 Hz AC（仅单系统）"
+  },
+  {
+    "input": "接触网受电，受电弓 Siemens 8 WLO 127（部分早期车设第三受电弓）",
+    "expected": "接触网受电，受电弓 Siemens 8 WLO 127（部分早期车设第三受电弓）"
+  },
+  {
+    "input": "1 TB 2824-0GC02 × 4",
+    "expected": "1 TB 2824-0GC02 × 4"
+  },
+  {
+    "input": "Alstom Atlas ETCS L1/2；LZB、PZB",
+    "expected": "Alstom Atlas ETCS L1/2；LZB、PZB"
+  },
+  {
+    "input": "Sifa（司机警惕装置）",
+    "expected": "Sifa（司机警惕装置）"
+  },
+  {
+    "input": "1150 / 1070（新/磨耗）",
+    "expected": "1150 / 1070（新/磨耗）"
+  },
+  {
+    "input": "电力传动，空心轴万向传动",
+    "expected": "电力传动，空心轴万向传动"
+  },
+  {
+    "input": "Zugheizung 900 kVA；1 kV 16.7 Hz、1.5 kV 50 Hz、1 kV 50 Hz",
+    "expected": "Zugheizung 900 kVA；1 kV 16.7 Hz、1.5 kV 50 Hz、1 kV 50 Hz"
+  },
+  {
+    "input": "15 kV 16.7 Hz AC；25 kV 50 Hz AC",
+    "expected": "15 kV 16.7 Hz AC；25 kV 50 Hz AC"
+  },
+  {
+    "input": "接触网，受电弓 Siemens 8 WLO 127",
+    "expected": "接触网，受电弓 Siemens 8 WLO 127"
+  },
+  {
+    "input": "PZB、LZB、ETCS、EVM、ZUB、Integra-Signum",
+    "expected": "PZB、LZB、ETCS、EVM、ZUB、Integra-Signum"
+  },
+  {
+    "input": "Sifa",
+    "expected": "Sifa"
+  },
+  {
+    "input": "1150 / 1070（新轮 / 磨耗）",
+    "expected": "1150 / 1070（新轮 / 磨耗）"
+  },
+  {
+    "input": "额定6000 kW；6400 kW（5分钟Booster）",
+    "expected": "额定6000 kW；6400 kW（5分钟Booster）"
+  },
+  {
+    "input": "电空制动（Elektropneumatisch）；列车制动为电子调节 + 气动后备",
+    "expected": "电空制动（Elektropneumatisch）；列车制动为电子调节 + 气动后备"
+  },
+  {
+    "input": "万向轴-空心轴驱动（Kardan-Hohlwellen-Antrieb）",
+    "expected": "万向轴-空心轴驱动（Kardan-Hohlwellen-Antrieb）"
+  },
+  {
+    "input": "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC",
+    "expected": "15 kV 16.7 Hz AC；25 kV 50 Hz AC；3 kV DC"
+  },
+  {
+    "input": "模块化受电弓（交流宽滑板 + 内侧直流窄滑板）",
+    "expected": "模块化受电弓（交流宽滑板 + 内侧直流窄滑板）"
+  },
+  {
+    "input": "4 台",
+    "expected": "4 台"
+  },
+  {
+    "input": "Alstom Atlas ETCS L1/2；LZB、PZB；A型SCMT、C型MIREL（按装备）",
+    "expected": "Alstom Atlas ETCS L1/2；LZB、PZB；A型SCMT、C型MIREL（按装备）"
+  },
+  {
+    "input": "1250 / 1160（新轮 / 磨耗）",
+    "expected": "1250 / 1160（新轮 / 磨耗）"
+  },
+  {
+    "input": "本车队核准 160 / 200 km/h",
+    "expected": "本车队核准 160 / 200 km/h"
+  },
+  {
+    "input": "交流 6400 kW；3 kV直流 6000 kW",
+    "expected": "交流 6400 kW；3 kV直流 6000 kW"
+  },
+  {
+    "input": "6400（AC）/ 6000（DC 3 kV）",
+    "expected": "6400（AC）/ 6000（DC 3 kV）"
+  },
+  {
+    "input": "轮装盘式制动 + 电力再生制动；电制动 240 kN",
+    "expected": "轮装盘式制动 + 电力再生制动；电制动 240 kN"
+  },
+  {
+    "input": "牵引电机挠性支承于转向架构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）",
+    "expected": "牵引电机挠性支承于转向架构架，多盘联轴器 + 减速齿轮（可选全空心轴驱动）"
+  },
+  {
+    "input": "受电弓",
+    "expected": "受电弓"
+  },
+  {
+    "input": "Siemens 1TB2723-0GA02",
+    "expected": "Siemens 1TB2723-0GA02"
+  },
+  {
+    "input": "Alstom IVC ETCS L1/2；LZB、PZB、MIREL、SCMT、SHP（依装备包）",
+    "expected": "Alstom IVC ETCS L1/2；LZB、PZB、MIREL、SCMT、SHP（依装备包）"
+  },
+  {
+    "input": "模块化安全设备柜与预设计安装点",
+    "expected": "模块化安全设备柜与预设计安装点"
+  },
+  {
+    "input": "160 km/h；1293 047–051 为 200 km/h",
+    "expected": "160 km/h；1293 047–051 为 200 km/h"
+  },
+  {
+    "input": "Bo'Bo'（UIC）",
+    "expected": "Bo'Bo'（UIC）"
+  },
+  {
+    "input": "1100（新）/ 1020（磨耗）",
+    "expected": "1100（新）/ 1020（磨耗）"
+  },
+  {
+    "input": "柴油机2000 kW；牵引1750 kW（不供暖）/1600 kW（供暖）",
+    "expected": "柴油机2000 kW；牵引1750 kW（不供暖）/1600 kW（供暖）"
+  },
+  {
+    "input": "2,000（装机）；牵引可用功率 1,750 kW（无列车供电 ZS）/ 1,600 kW（有列车供电 ZS）",
+    "expected": "2,000（装机）；牵引可用功率 1,750 kW（无列车供电 ZS）/ 1,600 kW（有列车供电 ZS）"
+  },
+  {
+    "input": "间接（空气/气动）制动 + 动态（电）制动；机车制动 SW-GPRmZ+E",
+    "expected": "间接（空气/气动）制动 + 动态（电）制动；机车制动 SW-GPRmZ+E"
+  },
+  {
+    "input": "柴油电力（dieselelektrisch / diesel-electric）",
+    "expected": "柴油电力（dieselelektrisch / diesel-electric）"
+  },
+  {
+    "input": "MTU 16V4000 系列，16缸四冲程",
+    "expected": "MTU 16V4000 系列，16缸四冲程"
+  },
+  {
+    "input": "列车供电（Zugsammelschiene, ZS）400 kW",
+    "expected": "列车供电（Zugsammelschiene, ZS）400 kW"
+  },
+  {
+    "input": "PZB 90、Sifa、MIREL VZ1（仅 2016 080 与 090 装备）；Eurorunner 通用列控另列 ETCS",
+    "expected": "PZB 90、Sifa、MIREL VZ1（仅 2016 080 与 090 装备）；Eurorunner 通用列控另列 ETCS"
+  },
+  {
+    "input": "Sifa；PZB 90；2016 080/090增设MIREL VZ1",
+    "expected": "Sifa；PZB 90；2016 080/090增设MIREL VZ1"
+  },
+  {
+    "input": "MaK-Einheits-Drehgestelle（MaK 统一焊接箱形空心转向架）",
+    "expected": "MaK-Einheits-Drehgestelle（MaK 统一焊接箱形空心转向架）"
+  },
+  {
+    "input": "1000（新）/ 920（磨耗）",
+    "expected": "1000（新）/ 920（磨耗）"
+  },
+  {
+    "input": "100（调车/货运）；另有 45 km/h 调车速度",
+    "expected": "100（调车/货运）；另有 45 km/h 调车速度"
+  },
+  {
+    "input": "柴油机最大745 kW；驱动功率738 kW",
+    "expected": "柴油机最大745 kW；驱动功率738 kW"
+  },
+  {
+    "input": "直接制动 + 间接制动 + 停放制动（direkte und indirekte Bremse sowie Feststellbremse）",
+    "expected": "直接制动 + 间接制动 + 停放制动（direkte und indirekte Bremse sowie Feststellbremse）"
+  },
+  {
+    "input": "Voith L3R4 zseU2 双变矩器液力传动",
+    "expected": "Voith L3R4 zseU2 双变矩器液力传动"
+  },
+  {
+    "input": "Caterpillar 3412E DI-TTA，12缸四冲程",
+    "expected": "Caterpillar 3412E DI-TTA，12缸四冲程"
+  },
+  {
+    "input": "Sifa、PZB 90",
+    "expected": "Sifa、PZB 90"
+  },
+  {
+    "input": "Sifa、PZB 90；部分机车装备 Funkfernsteuerung（无线电遥控）、Vielfachsteuerung（重联控制）；个别车加装 SBL 信号、VETAG（Badner Bahn）、防爆设备（OMV 工矿线）",
+    "expected": "Sifa、PZB 90；部分机车装备 Funkfernsteuerung（无线电遥控）、Vielfachsteuerung（重联控制）；个别车加装 SBL 信号、VETAG（Badner Bahn）、防爆设备（OMV 工矿线）"
+  },
+  {
+    "input": "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列",
+    "expected": "电力（交—直—交；受电弓→变流器→牵引电机）；变流器型号未列"
+  },
+  {
+    "input": "架空接触网，受电弓",
+    "expected": "架空接触网，受电弓"
+  },
+  {
+    "input": "低地板贯通区、多用途区",
+    "expected": "低地板贯通区、多用途区"
+  },
+  {
+    "input": "3辆铰接式电力动车组",
+    "expected": "3辆铰接式电力动车组"
+  },
+  {
+    "input": "约52000",
+    "expected": "约52000"
+  },
+  {
+    "input": "15 kV 16.7 Hz AC",
+    "expected": "15 kV 16.7 Hz AC"
+  },
+  {
+    "input": "Bo′2′2′Bo′",
+    "expected": "Bo′2′2′Bo′"
+  },
+  {
+    "input": "雅各布斯铰接转向架；两端为动力转向架",
+    "expected": "雅各布斯铰接转向架；两端为动力转向架"
+  },
+  {
+    "input": "4辆铰接式电力动车组",
+    "expected": "4辆铰接式电力动车组"
+  },
+  {
+    "input": "Bo′2′2′2′Bo′",
+    "expected": "Bo′2′2′2′Bo′"
+  },
+  {
+    "input": "电力（交—直—交；受电弓→变流器→牵引电机）",
+    "expected": "电力（交—直—交；受电弓→变流器→牵引电机）"
+  },
+  {
+    "input": "双层、多用途区",
+    "expected": "双层、多用途区"
+  },
+  {
+    "input": "5辆双层电力动车组",
+    "expected": "5辆双层电力动车组"
+  },
+  {
+    "input": "架空接触网供电",
+    "expected": "架空接触网供电"
+  },
+  {
+    "input": "约300",
+    "expected": "约300"
+  },
+  {
+    "input": "CAT机场快线",
+    "expected": "CAT机场快线"
+  },
+  {
+    "input": "6辆双层电力动车组",
+    "expected": "6辆双层电力动车组"
+  },
+  {
+    "input": "434＋73折叠座",
+    "expected": "434＋73折叠座"
+  },
+  {
+    "input": "一等、二等",
+    "expected": "一等、二等"
+  },
+  {
+    "input": "LZB；ETCS Baseline 3.6",
+    "expected": "LZB；ETCS Baseline 3.6"
+  },
+  {
+    "input": "4辆双层电力动车组",
+    "expected": "4辆双层电力动车组"
+  },
+  {
+    "input": "持续4000 kW；小时4800 kW",
+    "expected": "持续4000 kW；小时4800 kW"
+  },
+  {
+    "input": "318＋53折叠座",
+    "expected": "318＋53折叠座"
+  },
+  {
+    "input": "二等",
+    "expected": "二等"
+  },
+  {
+    "input": "ETCS Baseline 3.6",
+    "expected": "ETCS Baseline 3.6"
+  },
+  {
+    "input": "持续4000 kW；小时5200 kW",
+    "expected": "持续4000 kW；小时5200 kW"
+  },
+  {
+    "input": "518＋73折叠座",
+    "expected": "518＋73折叠座"
+  },
+  {
+    "input": "动力分散 EMU",
+    "expected": "动力分散 EMU"
+  },
+  {
+    "input": "Bo'Bo' + 2'2' + Bo'Bo'",
+    "expected": "Bo'Bo' + 2'2' + Bo'Bo'"
+  },
+  {
+    "input": "Typ SF6500，轴距 2300 mm",
+    "expected": "Typ SF6500，轴距 2300 mm"
+  },
+  {
+    "input": "< 17",
+    "expected": "< 17"
+  },
+  {
+    "input": "轮盘制动、压缩空气制动、弹簧储能制动；紧急时含磁轨制动",
+    "expected": "轮盘制动、压缩空气制动、弹簧储能制动；紧急时含磁轨制动"
+  },
+  {
+    "input": "交-直-交，空心轴驱动（Hohlwellenantrieb），基于 IGBT 的四象限制动 + 脉冲逆变器",
+    "expected": "交-直-交，空心轴驱动（Hohlwellenantrieb），基于 IGBT 的四象限制动 + 脉冲逆变器"
+  },
+  {
+    "input": "电暖（Elektrische Heizung）；具体辅助供电容量未找到",
+    "expected": "电暖（Elektrische Heizung）"
+  },
+  {
+    "input": "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~（接触网）",
+    "expected": "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~（接触网）"
+  },
+  {
+    "input": "受电弓（端部车）",
+    "expected": "受电弓（端部车）"
+  },
+  {
+    "input": "8 台三相异步电机（Drehstrom-Asynchronmotoren）",
+    "expected": "8 台三相异步电机（Drehstrom-Asynchronmotoren）"
+  },
+  {
+    "input": "IGBT 四象限制动 + 脉冲逆变器",
+    "expected": "IGBT 四象限制动 + 脉冲逆变器"
+  },
+  {
+    "input": "PZB、ETCS Level 2（未提及 LZB）",
+    "expected": "PZB、ETCS Level 2（未提及 LZB）"
+  },
+  {
+    "input": "上述列车防护系统",
+    "expected": "上述列车防护系统"
+  },
+  {
+    "input": "仅二等（2. Klasse）",
+    "expected": "仅二等（2. Klasse）"
+  },
+  {
+    "input": "低地板比例约 65%，地板高 600 mm ü. SoK；3 个多功能区（轮椅/婴儿车/自行车）",
+    "expected": "低地板比例约 65%，地板高 600 mm ü. SoK；3 个多功能区（轮椅/婴儿车/自行车）"
+  },
+  {
+    "input": "低地板入口、无障碍卫生间 + 标准卫生间、WLAN；适配 600 mm 站台",
+    "expected": "低地板入口、无障碍卫生间 + 标准卫生间、WLAN；适配 600 mm 站台"
+  },
+  {
+    "input": "空调、LED 头灯、昼夜感应照明、品牌 Cityjet 内饰",
+    "expected": "空调、LED 头灯、昼夜感应照明、品牌 Cityjet 内饰"
+  },
+  {
+    "input": "轮盘制动、压缩空气制动、弹簧储能制动；紧急含磁轨制动",
+    "expected": "轮盘制动、压缩空气制动、弹簧储能制动；紧急含磁轨制动"
+  },
+  {
+    "input": "交-直-交，空心轴驱动，IGBT 四象限制动 + 脉冲逆变器",
+    "expected": "交-直-交，空心轴驱动，IGBT 四象限制动 + 脉冲逆变器"
+  },
+  {
+    "input": "电暖；具体辅助供电容量未找到",
+    "expected": "电暖"
+  },
+  {
+    "input": "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~",
+    "expected": "15 kV 16,7 Hz ~ 及 25 kV 50 Hz ~"
+  },
+  {
+    "input": "8 台三相异步电机",
+    "expected": "8 台三相异步电机"
+  },
+  {
+    "input": "PZB、ETCS Level 2",
+    "expected": "PZB、ETCS Level 2"
+  },
+  {
+    "input": "低地板约 65%，地板高 600 mm；3 个多功能区；每侧 6 门",
+    "expected": "低地板约 65%，地板高 600 mm；3 个多功能区；每侧 6 门"
+  },
+  {
+    "input": "低地板入口、无障碍 + 标准卫生间、WLAN（后期批次增 USB-A/C、盲道音提示）",
+    "expected": "低地板入口、无障碍 + 标准卫生间、WLAN（后期批次增 USB-A/C、盲道音提示）"
+  },
+  {
+    "input": "空调、LED 头灯、昼夜感应照明",
+    "expected": "空调、LED 头灯、昼夜感应照明"
+  },
+  {
+    "input": "单辆（中间车）",
+    "expected": "单辆（中间车）"
+  },
+  {
+    "input": "Siemens SF400（基于 SGP Modularwagen 平台；转向架轴距 2500 mm，中心销距 19 m）",
+    "expected": "Siemens SF400（基于 SGP Modularwagen 平台；转向架轴距 2500 mm，中心销距 19 m）"
+  },
+  {
+    "input": "盘式制动、磁轨制动及停放制动",
+    "expected": "盘式制动、磁轨制动及停放制动"
+  },
+  {
+    "input": "由牵引机车经列车供电母线供电（具体电压/容量未找到；Viaggio Comfort 空调由 Liebherr 供应）",
+    "expected": "由牵引机车经列车供电母线供电"
+  },
+  {
+    "input": "二等（Economy Class）",
+    "expected": "二等（Economy Class）"
+  },
+  {
+    "input": "开敞式（Großraum），2+2 座椅",
+    "expected": "开敞式（Großraum），2+2 座椅"
+  },
+  {
+    "input": "空调、电源插座、车载信息显示（Bmpz 专属细节未找到）",
+    "expected": "空调、电源插座、车载信息显示"
+  },
+  {
+    "input": "2′2′",
+    "expected": "2′2′"
+  },
+  {
+    "input": "单辆无动力货车",
+    "expected": "单辆无动力货车"
+  },
+  {
+    "input": "2轴单轮对",
+    "expected": "2轴单轮对"
+  },
+  {
+    "input": "托盘货物、纸张及其他需侧面装卸的货物",
+    "expected": "托盘货物、纸张及其他需侧面装卸的货物"
+  },
+  {
+    "input": "侧壁滑移开启，叉车从侧面装卸",
+    "expected": "侧壁滑移开启，叉车从侧面装卸"
+  },
+  {
+    "input": "7辆无动力客车固定编组",
+    "expected": "7辆无动力客车固定编组"
+  },
+  {
+    "input": "由牵引机车列车供电（具体未找到）",
+    "expected": "由牵引机车列车供电"
+  },
+  {
+    "input": "视频监控系统、NFC 电子门禁",
+    "expected": "视频监控系统、NFC 电子门禁"
+  },
+  {
+    "input": "卧铺（Comfort / Comfort Plus）、软卧（4 人隔间 + Mini Cabin）、座席",
+    "expected": "卧铺（Comfort / Comfort Plus）、软卧（4 人隔间 + Mini Cabin）、座席"
+  },
+  {
+    "input": "卧铺车每间独立卫生间+淋浴；软卧车内嵌床铺、4 人隔间；Mini Cabin 单人睡眠舱（含折叠桌、阅读灯）；座席车双座桶形座椅带扶手、全长头枕、感应充电",
+    "expected": "卧铺车每间独立卫生间+淋浴；软卧车内嵌床铺、4 人隔间；Mini Cabin 单人睡眠舱（含折叠桌、阅读灯）；座席车双座桶形座椅带扶手、全长头枕、感应充电"
+  },
+  {
+    "input": "低地板入口、无障碍躺卧隔间与无障碍卫生间",
+    "expected": "低地板入口、无障碍躺卧隔间与无障碍卫生间"
+  },
+  {
+    "input": "免费Wi-Fi、USB与电源插座、感应充电、车载信息显示、自行车和大件行李区域",
+    "expected": "免费Wi-Fi、USB与电源插座、感应充电、车载信息显示、自行车和大件行李区域"
+  },
+  {
+    "input": "7辆客车＋独立牵引机车",
+    "expected": "7辆客车＋独立牵引机车"
+  },
+  {
+    "input": "电空制动（带防滑、紧急制动旁路、滚动监控）；磁轨制动（控制车后转向架除外）；弹簧储能制动",
+    "expected": "电空制动（带防滑、紧急制动旁路、滚动监控）；磁轨制动（控制车后转向架除外）；弹簧储能制动"
+  },
+  {
+    "input": "列车母线（Zugsammelschiene）交流 1000 V / 16,7 Hz 或 1500 V / 50 Hz，直流 1500 V 或 3000 V（UIC 四电压制式）；具体供电容量未找到",
+    "expected": "列车母线（Zugsammelschiene）交流 1000 V / 16,7 Hz 或 1500 V / 50 Hz，直流 1500 V 或 3000 V（UIC 四电压制式）"
+  },
+  {
+    "input": "上述列车防护系统即为主要安全系统",
+    "expected": "上述列车防护系统即为主要安全系统"
+  },
+  {
+    "input": "ÖBB 编组 01–51：404 座；编组 52–60：442 座；ČD：442 座",
+    "expected": "ÖBB 编组 01–51：404 座；编组 52–60：442 座；ČD：442 座"
+  },
+  {
+    "input": "Business Class / First Class（1. Kl）/ Economy Class（2. Kl）+ Bordrestaurant（餐车）",
+    "expected": "Business Class / First Class（1. Kl）/ Economy Class（2. Kl）+ Bordrestaurant（餐车）"
+  },
+  {
+    "input": "Economy 2+2、First 1+2、Business 包厢式；气密通过台；空调",
+    "expected": "Economy 2+2、First 1+2、Business 包厢式；气密通过台；空调"
+  },
+  {
+    "input": "无障碍卫生间（全列）、轮椅升降台（每侧上下车处）、3 个轮椅位（ARbmpz 车厢）、婴儿车区",
+    "expected": "无障碍卫生间（全列）、轮椅升降台（每侧上下车处）、3 个轮椅位（ARbmpz 车厢）、婴儿车区"
+  },
+  {
+    "input": "Bordbistro/小卖部、部分车次插座与信息娱乐系统",
+    "expected": "Bordbistro/小卖部、部分车次插座与信息娱乐系统"
+  },
+  {
+    "input": "9辆客车＋独立牵引机车",
+    "expected": "9辆客车＋独立牵引机车"
+  },
+  {
+    "input": "列车母线（同一代 UIC 四电压）；具体容量未找到",
+    "expected": "列车母线（同一代 UIC 四电压）"
+  },
+  {
+    "input": "Business / First（1. Kl）/ Economy（2. Kl）+ Bord-Bistro",
+    "expected": "Business / First（1. Kl）/ Economy（2. Kl）+ Bord-Bistro"
+  },
+  {
+    "input": "二等 2+2（连续长椅），含安静区与家庭区；一等 2+1 皮椅；部分六人包厢；全车插座/USB-A",
+    "expected": "二等 2+2（连续长椅），含安静区与家庭区；一等 2+1 皮椅；部分六人包厢；全车插座/USB-A"
+  },
+  {
+    "input": "3个轮椅位，6个自行车位，低地板无障碍入口",
+    "expected": "3个轮椅位，6个自行车位，低地板无障碍入口"
+  },
+  {
+    "input": "Bord-Bistro、插座/USB、安静区/家庭区",
+    "expected": "Bord-Bistro、插座/USB、安静区/家庭区"
+  },
+  {
+    "input": "约240000（9辆客车，不含机车）",
+    "expected": "约240000（9辆客车，不含机车）"
+  },
+  {
+    "input": "D类线路：100 km/h时70 t；120 km/h时60 t",
+    "expected": "D类线路：100 km/h时70 t；120 km/h时60 t"
+  },
+  {
+    "input": "100 / 120 km/h（随载重）",
+    "expected": "100 / 120 km/h（随载重）"
+  },
+  {
+    "input": "ISO集装箱、交换箱",
+    "expected": "ISO集装箱、交换箱"
+  },
+  {
+    "input": "上部起重吊装；集装箱定位销固定",
+    "expected": "上部起重吊装；集装箱定位销固定"
+  },
+  {
+    "input": "4M4T，8 辆",
+    "expected": "4M4T，8 辆"
+  },
+  {
+    "input": "2015 年（2015-12-31 沈丹客专试运营）",
+    "expected": "2015 年（2015-12-31 沈丹客专试运营）"
+  },
+  {
+    "input": "CW280D / CW280（由 CW300 改进）",
+    "expected": "CW280D / CW280（由 CW300 改进）"
+  },
+  {
+    "input": "最大 15",
+    "expected": "最大 15"
+  },
+  {
+    "input": "交-直-交，IGBT VVVF",
+    "expected": "交-直-交，IGBT VVVF"
+  },
+  {
+    "input": "25 kV 50 Hz 交流",
+    "expected": "25 kV 50 Hz 交流"
+  },
+  {
+    "input": "DSA250",
+    "expected": "DSA250"
+  },
+  {
+    "input": "IGBT VVVF",
+    "expected": "IGBT VVVF"
+  },
+  {
+    "input": "CTCS2-300T + LKJ2000",
+    "expected": "CTCS2-300T + LKJ2000"
+  },
+  {
+    "input": "有（04 车）",
+    "expected": "有（04 车）"
+  },
+  {
+    "input": "616 座（全二等）（清单值，待核实）",
+    "expected": "616 座（全二等）"
+  },
+  {
+    "input": "装机 5 280 kW（5 300×16？）；轮周牵引功率 5 120 kW（清单值，待核实）",
+    "expected": "装机 5 280 kW（5 300×16？）；轮周牵引功率 5 120 kW"
+  },
+  {
+    "input": "铝合金",
+    "expected": "铝合金"
+  },
+  {
+    "input": "有（04 车无障碍卫生间）",
+    "expected": "有（04 车无障碍卫生间）"
+  },
+  {
+    "input": "有",
+    "expected": "有"
+  },
+  {
+    "input": "全二等座（2+2，不可旋转）；定员 616",
+    "expected": "全二等座（2+2，不可旋转）；定员 616"
+  },
+  {
+    "input": "275 km/h",
+    "expected": "275 km/h"
+  },
+  {
+    "input": "标定起动加速度 1.69 km/h/s（非实际运用情况）",
+    "expected": "标定起动加速度 1.69 km/h/s（非实际运用情况）"
+  },
+  {
+    "input": "320 kW/台（制造商产品页；不据此推算整列功率）",
+    "expected": "320 kW/台"
+  },
+  {
+    "input": "8 辆（4M4T）",
+    "expected": "8 辆（4M4T）"
+  },
+  {
+    "input": "2013 年下线（2013-04-18）；2019-10-14 获型号合格证与制造许可证",
+    "expected": "2013 年下线（2013-04-18）；2019-10-14 获型号合格证与制造许可证"
+  },
+  {
+    "input": "最大 17",
+    "expected": "最大 17"
+  },
+  {
+    "input": "单台约 300 kW（16 台）；装机 5 520 kW",
+    "expected": "单台约 300 kW（16 台）；装机 5 520 kW"
+  },
+  {
+    "input": "CTCS2-200C + LKJ2000",
+    "expected": "CTCS2-200C + LKJ2000"
+  },
+  {
+    "input": "一等 / 二等",
+    "expected": "一等 / 二等"
+  },
+  {
+    "input": "622 座（一等 70 + 二等 552）（清单值，待核实）",
+    "expected": "622 座（一等 70 + 二等 552）"
+  },
+  {
+    "input": "装机 5 520 kW；轮周牵引功率 5 360 kW（清单值，待核实）",
+    "expected": "装机 5 520 kW；轮周牵引功率 5 360 kW"
+  },
+  {
+    "input": "一等 70 / 二等 552；定员 622",
+    "expected": "一等 70 / 二等 552；定员 622"
+  },
+  {
+    "input": "标定起动加速度 2.088 km/h/s（非实际运用情况）",
+    "expected": "标定起动加速度 2.088 km/h/s（非实际运用情况）"
+  },
+  {
+    "input": "4 辆（2M2T），可重联为 8 辆或扩编为 16 辆",
+    "expected": "4 辆（2M2T），可重联为 8 辆或扩编为 16 辆"
+  },
+  {
+    "input": "2019 年（2019-12-24 长株潭城际投运；2016 样车下线）",
+    "expected": "2019 年（2019-12-24 长株潭城际投运；2016 样车下线）"
+  },
+  {
+    "input": "ZUD160-B0 / ZUD160-2",
+    "expected": "ZUD160-B0 / ZUD160-2"
+  },
+  {
+    "input": "交-直-交，主辅一体 IGBT VVVF",
+    "expected": "交-直-交，主辅一体 IGBT VVVF"
+  },
+  {
+    "input": "架控空气制动 + 电制动（CAN 总线单元）",
+    "expected": "架控空气制动 + 电制动（CAN 总线单元）"
+  },
+  {
+    "input": "DSA200",
+    "expected": "DSA200"
+  },
+  {
+    "input": "YQ-250-4A，额定 250 kW / 最大 322 kW",
+    "expected": "YQ-250-4A，额定 250 kW / 最大 322 kW"
+  },
+  {
+    "input": "t Power-TI7 主辅一体 IGBT VVVF",
+    "expected": "t Power-TI7 主辅一体 IGBT VVVF"
+  },
+  {
+    "input": "CTCS2-200 + LKJ2000",
+    "expected": "CTCS2-200 + LKJ2000"
+  },
+  {
+    "input": "二等（2+2）",
+    "expected": "二等（2+2）"
+  },
+  {
+    "input": "额定 681 / 最大 897",
+    "expected": "额定 681 / 最大 897"
+  },
+  {
+    "input": "自重 14.5 t / 最大 17 t（清单值，待核实）",
+    "expected": "自重 14.5 t / 最大 17 t"
+  },
+  {
+    "input": "装机 2 576 kW（电机 YQ-250-4A，额定 250 kW / 最大 322 kW，共 8 台）（清单值，待核实）",
+    "expected": "装机 2 576 kW（电机 YQ-250-4A，额定 250 kW / 最大 322 kW，共 8 台）"
+  },
+  {
+    "input": "辅助逆变器 + 蓄电池 + 充电机（集成于牵引变流器柜）",
+    "expected": "辅助逆变器 + 蓄电池 + 充电机（集成于牵引变流器柜）"
+  },
+  {
+    "input": "有（顶部送风）",
+    "expected": "有（顶部送风）"
+  },
+  {
+    "input": "2+2；额定 681 / 最大 897（来源：百度百科，量产数据）（清单值，待核实）",
+    "expected": "2+2；额定 681 / 最大 897"
+  },
+  {
+    "input": "180 km/h（设计 160 km/h）",
+    "expected": "180 km/h（设计 160 km/h）"
+  },
+  {
+    "input": "标定起动加速度 2.9 km/h/s（非实际运用情况）",
+    "expected": "标定起动加速度 2.9 km/h/s（非实际运用情况）"
+  },
+  {
+    "input": "2020 年（2020-12-25 昆明南—大理首发）",
+    "expected": "2020 年（2020-12-25 昆明南—大理首发）"
+  },
+  {
+    "input": "≤ 17",
+    "expected": "≤ 17"
+  },
+  {
+    "input": "交-直-交，IGBT 水冷 VVVF（株洲中车时代电气）",
+    "expected": "交-直-交，IGBT 水冷 VVVF（株洲中车时代电气）"
+  },
+  {
+    "input": "再生制动 + 直通电空制动",
+    "expected": "再生制动 + 直通电空制动"
+  },
+  {
+    "input": "中车株洲电机 鼠笼式三相异步交流牵引电动机（4×4 台，共 16 台）；单台功率未单列",
+    "expected": "中车株洲电机 鼠笼式三相异步交流牵引电动机（4×4 台，共 16 台）；单台功率未单列"
+  },
+  {
+    "input": "株洲中车时代电气 t Power-TI31/TI45、北京纵横机电 TKD510C-2000 等 IGBT 水冷 VVVF",
+    "expected": "株洲中车时代电气 t Power-TI31/TI45、北京纵横机电 TKD510C-2000 等 IGBT 水冷 VVVF"
+  },
+  {
+    "input": "一等 / 二等（标准版无商务座）",
+    "expected": "一等 / 二等（标准版无商务座）"
+  },
+  {
+    "input": "250 km/h 级，推测 CTCS-2 / CTCS-3 兼容（估算）",
+    "expected": "250 km/h 级 CTCS-2 / CTCS-3 兼容"
+  },
+  {
+    "input": "613 座（一等 48 + 二等 565）；特殊编组 598 座（清单值，待核实）",
+    "expected": "613 座（一等 48 + 二等 565）；特殊编组 598 座"
+  },
+  {
+    "input": "有（二等 / 餐座合造车）",
+    "expected": "有（二等 / 餐座合造车）"
+  },
+  {
+    "input": "一等 48 / 二等 565（标准 613）；特殊编组 商务 5 / 一等 28 / 二等 565（598，车号 1005~1009 及海南东环版）",
+    "expected": "一等 48 / 二等 565（标准 613）；特殊编组 商务 5 / 一等 28 / 二等 565（598，车号 1005~1009 及海南东环版）"
+  },
+  {
+    "input": "275 km/h（设计速度 300 km/h）",
+    "expected": "275 km/h（设计速度 300 km/h）"
+  },
+  {
+    "input": "8 辆（4M4T；02/04/05/07 动，01/03/06/08 拖）",
+    "expected": "8 辆（4M4T；02/04/05/07 动，01/03/06/08 拖）"
+  },
+  {
+    "input": "2020 年（2020-12-24 南京南—赣榆首发，C3887 次）",
+    "expected": "2020 年（2020-12-24 南京南—赣榆首发，C3887 次）"
+  },
+  {
+    "input": "交-直-交，IGBT 水冷 VVVF",
+    "expected": "交-直-交，IGBT 水冷 VVVF"
+  },
+  {
+    "input": "YJ-305A 鼠笼式三相异步（中车永济），4×4 台共 16 台",
+    "expected": "YJ-305A 鼠笼式三相异步（中车永济），4×4 台共 16 台"
+  },
+  {
+    "input": "北京纵横机电 TKD510A/B-2000、株洲中车时代电气 t Power-TI32、中车永济 YGZN2Q282 等 IGBT 水冷 VVVF",
+    "expected": "北京纵横机电 TKD510A/B-2000、株洲中车时代电气 t Power-TI32、中车永济 YGZN2Q282 等 IGBT 水冷 VVVF"
+  },
+  {
+    "input": "≤ 17 t（推算同平台；资料未单列，按 CR300 级标注）（估算）",
+    "expected": "≤ 17 t"
+  },
+  {
+    "input": "613 座（一等 48 + 二等 565）（清单值，待核实）",
+    "expected": "613 座（一等 48 + 二等 565）"
+  },
+  {
+    "input": "同平台 CR300AF 为 5 460 kW，可参考；本文不列推算值以免误用（估算）",
+    "expected": "约 5 460 kW"
+  },
+  {
+    "input": "一等 48 / 二等 565（613）",
+    "expected": "一等 48 / 二等 565（613）"
+  },
+  {
+    "input": "2019 年前后（智能型试验）；量产智能型为 CR400AF-Z",
+    "expected": "2019 年前后（智能型试验）；量产智能型为 CR400AF-Z"
+  },
+  {
+    "input": "交-直-交，水冷 IGBT-VVVF",
+    "expected": "交-直-交，水冷 IGBT-VVVF"
+  },
+  {
+    "input": "YQ-625 系列",
+    "expected": "YQ-625 系列"
+  },
+  {
+    "input": "株洲中车时代电气 水冷 IGBT-VVVF",
+    "expected": "株洲中车时代电气 水冷 IGBT-VVVF"
+  },
+  {
+    "input": "CTCS-3 + ATO（自动驾驶）",
+    "expected": "CTCS-3 + ATO（自动驾驶）"
+  },
+  {
+    "input": "商务 / 一等 / 二等",
+    "expected": "商务 / 一等 / 二等"
+  },
+  {
+    "input": "约 578 座（依据同平台配置推算，待核实）",
+    "expected": "约 578 座"
+  },
+  {
+    "input": "与 CR400AF 同平台 10.4 MW 级推算（估算）",
+    "expected": "约 10.4 MW"
+  },
+  {
+    "input": "商务 / 一等 / 二等（具体未单列，约 578 座级，与 CR400AF-Z 相近）",
+    "expected": "商务 / 一等 / 二等"
+  },
+  {
+    "input": "420 km/h",
+    "expected": "420 km/h"
+  },
+  {
+    "input": "16 辆（8M8T）",
+    "expected": "16 辆（8M8T）"
+  },
+  {
+    "input": "2018 年（2018-06-12 下线；2018-06-29 京沪运营）",
+    "expected": "2018 年（2018-06-12 下线；2018-06-29 京沪运营）"
+  },
+  {
+    "input": "YJ-268A / YJ-305A 系列；总功率 20.28 MW",
+    "expected": "YJ-268A / YJ-305A 系列；总功率 20.28 MW"
+  },
+  {
+    "input": "1 193 座（22 商务 + 148 一等 + 1 023 二等）（清单值，待核实）",
+    "expected": "1 193 座（22 商务 + 148 一等 + 1 023 二等）"
+  },
+  {
+    "input": "商务 22 / 一等 148 / 二等 1 023",
+    "expected": "商务 22 / 一等 148 / 二等 1 023"
+  },
+  {
+    "input": "17 辆（8M9T）",
+    "expected": "17 辆（8M9T）"
+  },
+  {
+    "input": "2019 年（2019-01-05）",
+    "expected": "2019 年（2019-01-05）"
+  },
+  {
+    "input": "YJ 系列",
+    "expected": "YJ 系列"
+  },
+  {
+    "input": "1 283 座（22 商务 + 148 一等 + 1 113 二等）（清单值，待核实）",
+    "expected": "1 283 座（22 商务 + 148 一等 + 1 113 二等）"
+  },
+  {
+    "input": "同动力平台推算约 20 MW 级（估算）",
+    "expected": "约 20 MW"
+  },
+  {
+    "input": "商务 22 / 一等 148 / 二等 1 113",
+    "expected": "商务 22 / 一等 148 / 二等 1 113"
+  },
+  {
+    "input": "8 辆（4M4T）（注：任务描述记为\"智能型\"，与公开资料一致；但请注意 CR400BF-B 才是 17 辆，C 为 8 辆智能型，见附录）",
+    "expected": "8 辆（4M4T）（注：任务描述记为\"智能型\"，与公开资料一致；但请注意 CR400BF-B 才是 17 辆，C 为 8 辆智能型，见附录）"
+  },
+  {
+    "input": "2019 年（2019-12-30 京张高铁）",
+    "expected": "2019 年（2019-12-30 京张高铁）"
+  },
+  {
+    "input": "YJ-268A / YJ-305A；总功率 10.14 MW",
+    "expected": "YJ-268A / YJ-305A；总功率 10.14 MW"
+  },
+  {
+    "input": "CTCS-3 + ATO",
+    "expected": "CTCS-3 + ATO"
+  },
+  {
+    "input": "576 座 或 541 座（清单值，待核实）",
+    "expected": "576 座 或 541 座"
+  },
+  {
+    "input": "商务 10 / 一等 28 / 二等 538（576）或 商务 10 / 一等 28 / 二等 503（541）",
+    "expected": "商务 10 / 一等 28 / 二等 538（576）或 商务 10 / 一等 28 / 二等 503（541）"
+  },
+  {
+    "input": "8 辆（5 动 3 拖，5M3T）",
+    "expected": "8 辆（5 动 3 拖，5M3T）"
+  },
+  {
+    "input": "2007 年（首批 2007 年交付，2008 年前后投入运营）",
+    "expected": "2007 年（首批 2007 年交付，2008 年前后投入运营）"
+  },
+  {
+    "input": "≤16",
+    "expected": "≤16"
+  },
+  {
+    "input": "交-直-交（IGBT 牵引变流器）",
+    "expected": "交-直-交（IGBT 牵引变流器）"
+  },
+  {
+    "input": "单相交流 25 kV、50 Hz，架空接触网取电",
+    "expected": "单相交流 25 kV、50 Hz，架空接触网取电"
+  },
+  {
+    "input": "CTCS-2（200–250 km/h 级线路适用）",
+    "expected": "CTCS-2（200–250 km/h 级线路适用）"
+  },
+  {
+    "input": "420.4 t（整列，来源：豆瓣汇总）（清单值，待核实）",
+    "expected": "420.4 t（整列）"
+  },
+  {
+    "input": "未找到具体原文（基于庞巴迪平台应为再生制动 + 电空制动，属推算，非一手来源）（估算）",
+    "expected": "再生制动 + 电空制动"
+  },
+  {
+    "input": "670 人（或 604 人，按批次/布局不同；CRH1A-A 统型 613 人）（来源：百度知道/豆瓣；数值存在冲突，已并列）（资料有冲突，待核实）",
+    "expected": "670 人（或 604 人，按批次/布局不同；CRH1A-A 统型 613 人）"
+  },
+  {
+    "input": "5,300 kW（265 kW × 20 台，来源：百度文库/百度知道）（清单值，待核实）",
+    "expected": "5,300 kW（265 kW × 20 台）"
+  },
+  {
+    "input": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 20 台（合计 5,300 kW）（清单值，待核实）",
+    "expected": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 20 台（合计 5,300 kW）"
+  },
+  {
+    "input": "不锈钢（早期 CRH1A）；铝合金（CRH1A-A）",
+    "expected": "不锈钢（早期 CRH1A）；铝合金（CRH1A-A）"
+  },
+  {
+    "input": "辅助变流器（ACM）供电（来源：主电路说明；具体参数未找到）（清单值，待核实）",
+    "expected": "辅助变流器（ACM）供电"
+  },
+  {
+    "input": "标配动车组空调（具体参数未找到）（清单值，待核实）",
+    "expected": "标配动车组空调"
+  },
+  {
+    "input": "二等座 2+3；部分一等座 2+2（具体布局未找到）（清单值，待核实）",
+    "expected": "二等座 2+3；部分一等座 2+2"
+  },
+  {
+    "input": "2.16 km/h/s（来源：百度知道）（清单值，待核实）",
+    "expected": "2.16 km/h/s"
+  },
+  {
+    "input": "16 辆（10 动 6 拖，10M6T）",
+    "expected": "16 辆（10 动 6 拖，10M6T）"
+  },
+  {
+    "input": "2009 年（前后投入运营）",
+    "expected": "2009 年（前后投入运营）"
+  },
+  {
+    "input": "交-直-交",
+    "expected": "交-直-交"
+  },
+  {
+    "input": "单相交流 25 kV、50 Hz",
+    "expected": "单相交流 25 kV、50 Hz"
+  },
+  {
+    "input": "庞巴迪 MITRAC LCM/MCM",
+    "expected": "庞巴迪 MITRAC LCM/MCM"
+  },
+  {
+    "input": "约 883 t 为按 CRH1A 420.4 t 推算的两单元值，非直接来源（估算）",
+    "expected": "约 883 t"
+  },
+  {
+    "input": "未找到具体原文（基于平台为再生制动 + 电空制动，推算）（估算）",
+    "expected": "再生制动 + 电空制动"
+  },
+  {
+    "input": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T，按 CRH1A 每单元 20 台 ×2，合计 11,000 kW）（估算）",
+    "expected": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台"
+  },
+  {
+    "input": "1,299 人（来源：百度知道/豆瓣）（清单值，待核实）",
+    "expected": "1,299 人"
+  },
+  {
+    "input": "11,000 kW（来源：百度百科 CRH1B / 百度文库 CRH1E 均记 11,000 kW）（清单值，待核实）",
+    "expected": "11,000 kW"
+  },
+  {
+    "input": "不锈钢",
+    "expected": "不锈钢"
+  },
+  {
+    "input": "辅助变流器（ACM）（具体参数未找到）（清单值，待核实）",
+    "expected": "辅助变流器（ACM）"
+  },
+  {
+    "input": "设餐车（长编组，具体未找到）（清单值，待核实）",
+    "expected": "设餐车（长编组）"
+  },
+  {
+    "input": "标配（具体参数未找到）（清单值，待核实）",
+    "expected": "标配"
+  },
+  {
+    "input": "一等 2+2、二等 2+3（具体未找到）（清单值，待核实）",
+    "expected": "一等 2+2、二等 2+3"
+  },
+  {
+    "input": "2.16 km/h/s（同系）（估算，待核实）",
+    "expected": "2.16 km/h/s"
+  },
+  {
+    "input": "2009 年 11 月（京沪线投入运营）",
+    "expected": "2009 年 11 月（京沪线投入运营）"
+  },
+  {
+    "input": "软卧（卧铺）",
+    "expected": "软卧（卧铺）"
+  },
+  {
+    "input": "设计 250 km/h（来源：百度百科）（清单值，待核实）",
+    "expected": "设计 250 km/h"
+  },
+  {
+    "input": "未找到具体原文（基于平台再生制动 + 电空制动，推算）（估算）",
+    "expected": "再生制动 + 电空制动"
+  },
+  {
+    "input": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台（推算：10M6T × 每单元 20 台，合计 11,000 kW）（估算）",
+    "expected": "庞巴迪 MITRAC 牵引电机，265 kW/台，全列 40 台"
+  },
+  {
+    "input": "618 人（卧铺铺位，来源：豆瓣/百度知道）；CRH1E-NG 软卧模式 642 人、软座模式 908 人（来源：百度百科）（清单值，待核实）",
+    "expected": "618 人（卧铺铺位）；CRH1E-NG 软卧模式 642 人、软座模式 908 人"
+  },
+  {
+    "input": "11,000 kW（来源：百度百科 CRH1E / 文库）（清单值，待核实）",
+    "expected": "11,000 kW"
+  },
+  {
+    "input": "不锈钢（原）；铝合金（CRH1E-NG）",
+    "expected": "不锈钢（原）；铝合金（CRH1E-NG）"
+  },
+  {
+    "input": "设餐车（卧铺动车组）",
+    "expected": "设餐车（卧铺动车组）"
+  },
+  {
+    "input": "软卧铺位（具体未找到）（清单值，待核实）",
+    "expected": "软卧铺位"
+  },
+  {
+    "input": "16 辆（8 动 8 拖，8M8T），4 个基本动力单元",
+    "expected": "16 辆（8 动 8 拖，8M8T），4 个基本动力单元"
+  },
+  {
+    "input": "2008 年 8 月 1 日",
+    "expected": "2008 年 8 月 1 日"
+  },
+  {
+    "input": "≤14 （部分资料 ≤15.5 ）",
+    "expected": "≤14 （部分资料 ≤15.5 ）"
+  },
+  {
+    "input": "按单元推算约 707 t，非直接来源（估算）",
+    "expected": "约 707 t"
+  },
+  {
+    "input": "持续 250 km/h；最高试验 275 km/h（来源：百度百科 CRH2B）（清单值，待核实）",
+    "expected": "持续 250 km/h；最高试验 275 km/h"
+  },
+  {
+    "input": "再生制动 + 电空制动（惯例；维基未列具体）（清单值，待核实）",
+    "expected": "再生制动 + 电空制动"
+  },
+  {
+    "input": "300 kW/台，全列 32 台（推算：8M8T，每动车 4 电机，合计 9,600 kW）（估算）",
+    "expected": "300 kW/台，全列 32 台"
+  },
+  {
+    "input": "9,600 kW（4,800 × 2，来源：微信/文库）（清单值，待核实）",
+    "expected": "9,600 kW（4,800 × 2）"
+  },
+  {
+    "input": "铝合金（中空型材）",
+    "expected": "铝合金（中空型材）"
+  },
+  {
+    "input": "设餐车（长编组）",
+    "expected": "设餐车（长编组）"
+  },
+  {
+    "input": "275 km/h（见上）",
+    "expected": "275 km/h（见上）"
+  },
+  {
+    "input": "8 辆（6 动 2 拖，6M2T）",
+    "expected": "8 辆（6 动 2 拖，6M2T）"
+  },
+  {
+    "input": "一阶段 2008 年；二阶段 2009–2010 年（至 2011 年共造 60 组，含 3 组高速综合检测列车）",
+    "expected": "一阶段 2008 年；二阶段 2009–2010 年（至 2011 年共造 60 组，含 3 组高速综合检测列车）"
+  },
+  {
+    "input": "SSS400+ 型高速受电弓（第 4、6 车厢，两侧加装整流罩）（来源：china-emu CRH2C 一阶段）",
+    "expected": "SSS400+ 型高速受电弓（第 4、6 车厢，两侧加装整流罩）"
+  },
+  {
+    "input": "CTCS-3（350 km/h 级；早期兼容 CTCS-2）",
+    "expected": "CTCS-3（350 km/h 级；早期兼容 CTCS-2）"
+  },
+  {
+    "input": "商务座（二阶段增）、一等座、二等座",
+    "expected": "商务座（二阶段增）、一等座、二等座"
+  },
+  {
+    "input": "一阶段空载 370.8 / 372.8 t（来源：china-emu CRH2C 一阶段）；整备约 380–390 t（推算）（估算）",
+    "expected": "一阶段空载 370.8 / 372.8 t；整备约 380–390 t"
+  },
+  {
+    "input": "未找到具体（常见记 ≤15.5 t，非一手来源）（清单值，待核实）",
+    "expected": "≤15.5 t"
+  },
+  {
+    "input": "一阶段 365 kW 级 × 24 台（6M2T，每动车 4 电机）合计 7,200 kW；二阶段 大功率电机（单台约 365–422 kW）合计约 8,208 kW（具体型号未找到）（估算）",
+    "expected": "一阶段 365 kW 级 × 24 台（6M2T，每动车 4 电机）合计 7,200 kW；二阶段 大功率电机（单台约 365–422 kW）合计约 8,208 kW"
+  },
+  {
+    "input": "一阶段约 610 人；二阶段约 490–560 人（商务/一等/二等布局调整，常见记二阶段约 494）（精确值未找到，存疑）（估算）",
+    "expected": "一阶段约 610 人；二阶段约 490–560 人（商务/一等/二等布局调整，常见记二阶段约 494）"
+  },
+  {
+    "input": "一阶段 7,200 kW（来源：china-emu）；二阶段 8,208 kW（来源：文库「功率达 8208 千瓦」）；另有 8,256 kW 记载（冲突：8208 vs 8256）（资料有冲突，待核实）",
+    "expected": "一阶段 7,200 kW；二阶段 8,208 kW；另有 8,256 kW 记载"
+  },
+  {
+    "input": "二等 2+3，一阶段含一等；二阶段增商务座（具体未找到）（清单值，待核实）",
+    "expected": "二等 2+3，一阶段含一等；二阶段增商务座"
+  },
+  {
+    "input": "一阶段 350 km/h（实测）；二阶段 380 km/h 以上（具体未找到精确值）（清单值，待核实）",
+    "expected": "一阶段 350 km/h（实测）；二阶段 380 km/h 以上"
+  },
+  {
+    "input": "16 辆（8 动 8 拖，8M8T），卧铺",
+    "expected": "16 辆（8 动 8 拖，8M8T），卧铺"
+  },
+  {
+    "input": "2008 年（下线/2009 年前后投入夜间卧铺运营；2025 年仍开行夜间动卧）",
+    "expected": "2008 年（下线/2009 年前后投入夜间卧铺运营；2025 年仍开行夜间动卧）"
+  },
+  {
+    "input": "≤14",
+    "expected": "≤14"
+  },
+  {
+    "input": "持续 250 km/h；标称 200 km/h（设计/标定级别）（清单值，待核实）",
+    "expected": "持续 250 km/h；标称 200 km/h（设计/标定级别）"
+  },
+  {
+    "input": "约 630 人（卧铺；常见记 630 / 642，冲突已并列）（来源：百度文库及汇总）（估算）",
+    "expected": "约 630 人"
+  },
+  {
+    "input": "9,600 kW（与 CRH2B 同，来源：文库/微信）（清单值，待核实）",
+    "expected": "9,600 kW"
+  },
+  {
+    "input": "16 辆（14 动 2 拖，14M2T）",
+    "expected": "16 辆（14 动 2 拖，14M2T）"
+  },
+  {
+    "input": "2011 年 6 月 30 日",
+    "expected": "2011 年 6 月 30 日"
+  },
+  {
+    "input": "SWMB-400 / SWTB-400 无摇枕空气弹簧转向架",
+    "expected": "SWMB-400 / SWTB-400 无摇枕空气弹簧转向架"
+  },
+  {
+    "input": "交-直-交（IGBT 水冷 VVVF）",
+    "expected": "交-直-交（IGBT 水冷 VVVF）"
+  },
+  {
+    "input": "再生制动 + 直通式电空制动（含停放制动，后期批次增加）",
+    "expected": "再生制动 + 直通式电空制动（含停放制动，后期批次增加）"
+  },
+  {
+    "input": "AC 25 kV、50 Hz",
+    "expected": "AC 25 kV、50 Hz"
+  },
+  {
+    "input": "DSA350 型（部分批次资料称 DSA350/DSA380，维基载 DSA350）",
+    "expected": "DSA350 型（部分批次资料称 DSA350/DSA380）"
+  },
+  {
+    "input": "YQ-365 或 永济 YJ-92B（385 kW 级）；全列 56 台",
+    "expected": "YQ-365 或 永济 YJ-92B（385 kW 级）；全列 56 台"
+  },
+  {
+    "input": "南车时代 CI 系列 IGBT 水冷 VVVF（维基未列具体型号）",
+    "expected": "南车时代 CI 系列 IGBT 水冷 VVVF"
+  },
+  {
+    "input": "商务座（VIP）、一等座、二等座",
+    "expected": "商务座（VIP）、一等座、二等座"
+  },
+  {
+    "input": "设计最高 380 km/h；持续运营 350 km/h；现行限速 310 km/h（清单值，待核实）",
+    "expected": "设计最高 380 km/h；持续运营 350 km/h；现行限速 310 km/h"
+  },
+  {
+    "input": "前期 1,028 人；后期 1,061 人（清单值，待核实）",
+    "expected": "前期 1,028 人；后期 1,061 人"
+  },
+  {
+    "input": "轮周功率 20,440 kW；电机总功率 21,560 kW（清单值，待核实）",
+    "expected": "轮周功率 20,440 kW；电机总功率 21,560 kW"
+  },
+  {
+    "input": "设餐车（含吧台）",
+    "expected": "设餐车（含吧台）"
+  },
+  {
+    "input": "标配（未列具体参数）（清单值，待核实）",
+    "expected": "标配"
+  },
+  {
+    "input": "前期商务 28 + 一等 162 + 二等 838 = 1,028 人；后期（二阶段统型）商务 26 + 一等 112 + 二等 923 = 1,061 人；含 1 辆商务车（VIP）、2 辆一等、10 辆二等、另有餐车",
+    "expected": "前期商务 28 + 一等 162 + 二等 838 = 1,028 人；后期（二阶段统型）商务 26 + 一等 112 + 二等 923 = 1,061 人；含 1 辆商务车（VIP）、2 辆一等、10 辆二等、另有餐车"
+  },
+  {
+    "input": "486.1 km/h（2010-12-03 京沪高铁试验）",
+    "expected": "486.1 km/h（2010-12-03 京沪高铁试验）"
+  },
+  {
+    "input": "8 辆（4 动 4 拖，4M4T）",
+    "expected": "8 辆（4 动 4 拖，4M4T）"
+  },
+  {
+    "input": "2014 年 1 月 16 日（非高寒型）；高寒型 CRH380BG 较早",
+    "expected": "2014 年 1 月 16 日（非高寒型）；高寒型 CRH380BG 较早"
+  },
+  {
+    "input": "CW400 / CW400D 型无摇枕空气弹簧转向架",
+    "expected": "CW400 / CW400D 型无摇枕空气弹簧转向架"
+  },
+  {
+    "input": "再生制动 + 直通式电空制动",
+    "expected": "再生制动 + 直通式电空制动"
+  },
+  {
+    "input": "IGBT 水冷 VVVF（西门子 E1550 D2800/880 M5 或北京纵横 TKD501/501A 等，维基载于「控制系统」项）",
+    "expected": "IGBT 水冷 VVVF（西门子 E1550 D2800/880 M5 或北京纵横 TKD501/501A 等）"
+  },
+  {
+    "input": "一等座、二等座（头尾车含一等/观光）",
+    "expected": "一等座、二等座（头尾车含一等/观光）"
+  },
+  {
+    "input": "维基原文未列；另有二手资料称约 16 t，未列入（估算）",
+    "expected": "约 16 t"
+  },
+  {
+    "input": "设计最高 380 km/h；现行营运限速 310 km/h（维基信息框「营运速度 310」）（清单值，待核实）",
+    "expected": "设计最高 380 km/h；现行营运限速 310 km/h"
+  },
+  {
+    "input": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW（推算：9,376÷16），全列 16 台（估算）",
+    "expected": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW，全列 16 台"
+  },
+  {
+    "input": "CTCS-3（维基信息框未单列 ATP 型号，按本系列惯例）（清单值，待核实）",
+    "expected": "CTCS-3"
+  },
+  {
+    "input": "轮周功率 9,200 kW；电机总功率 9,376 kW（清单值，待核实）",
+    "expected": "轮周功率 9,200 kW；电机总功率 9,376 kW"
+  },
+  {
+    "input": "大断面通长薄壁中空铝合金型材焊接结构",
+    "expected": "大断面通长薄壁中空铝合金型材焊接结构"
+  },
+  {
+    "input": "头尾车设一等座/观光车；定员 556 人；高寒型布局略异",
+    "expected": "头尾车设一等座/观光车；定员 556 人；高寒型布局略异"
+  },
+  {
+    "input": "400 km/h 以上（维基正文；487.3 km/h 纪录属长编 BL，非本型）",
+    "expected": "400 km/h 以上"
+  },
+  {
+    "input": "16 辆（8 动 8 拖，8M8T）",
+    "expected": "16 辆（8 动 8 拖，8M8T）"
+  },
+  {
+    "input": "2011 年 1 月 13 日",
+    "expected": "2011 年 1 月 13 日"
+  },
+  {
+    "input": "IGBT 水冷 VVVF（同 B 型体系）",
+    "expected": "IGBT 水冷 VVVF（同 B 型体系）"
+  },
+  {
+    "input": "维基未列；二手资料称约 16–17 t，未列入（估算）",
+    "expected": "约 16–17 t"
+  },
+  {
+    "input": "设计最高 380 km/h；现行营运限速 310 km/h（清单值，待核实）",
+    "expected": "设计最高 380 km/h；现行营运限速 310 km/h"
+  },
+  {
+    "input": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW，全列 32 台（按 8M8T 倍数推算）（估算）",
+    "expected": "中车永济 YJ-105A1（西门子技术授权），单台约 586 kW，全列 32 台"
+  },
+  {
+    "input": "轮周功率 18,400 kW；电机总功率 18,752 kW（约为 B 型两倍）（估算）",
+    "expected": "轮周功率 18,400 kW；电机总功率 18,752 kW（约为 B 型两倍）"
+  },
+  {
+    "input": "设餐车（维基未列具体，按本系列 16 编惯例）（估算，待核实）",
+    "expected": "设餐车"
+  },
+  {
+    "input": "商务座 28 + 一等座 186 + 二等座 791 = 1,005 人",
+    "expected": "商务座 28 + 一等座 186 + 二等座 791 = 1,005 人"
+  },
+  {
+    "input": "487.3 km/h（2011-01-09，CRH380B-6402L 试验编组，京沪高铁）",
+    "expected": "487.3 km/h（2011-01-09，CRH380B-6402L 试验编组，京沪高铁）"
+  },
+  {
+    "input": "2013 年 4 月 3 日（信息框投运年份）",
+    "expected": "2013 年 4 月 3 日"
+  },
+  {
+    "input": "交-直-交（日立原设计 IGBT 水冷 VVVF）",
+    "expected": "交-直-交（日立原设计 IGBT 水冷 VVVF）"
+  },
+  {
+    "input": "AC 25 kV、50 Hz（网压 22.5–29 kV 范围输出额定功率）",
+    "expected": "AC 25 kV、50 Hz（网压 22.5–29 kV 范围输出额定功率）"
+  },
+  {
+    "input": "CII-HHR1460A 型（日立原设计 IGBT 水冷 VVVF，多数由西安日立永济代工）",
+    "expected": "CII-HHR1460A 型（日立原设计 IGBT 水冷 VVVF，多数由西安日立永济代工）"
+  },
+  {
+    "input": "商务座（VIP/特等）、一等座、二等座",
+    "expected": "商务座（VIP/特等）、一等座、二等座"
+  },
+  {
+    "input": "中车永济 YJ-105B（全闭式外扇形三相感应交流电动机），单台 615 kW，全列 32 台（按 8M8T、每动轴 1 台推算：8 动车×4 轴=32；32×615=19,680 kW 与信息框吻合）（估算）",
+    "expected": "中车永济 YJ-105B（全闭式外扇形三相感应交流电动机），单台 615 kW，全列 32 台"
+  },
+  {
+    "input": "⚠️ 冲突值——信息框「编组定员 1,053」；正文 CL 小节「定员为 1,015」。按编组表计算（除试制车 5601 外）为 1,015 人，本清单以 1,015 人 为主，并列 1,053（信息框）。试制车 5601 因布局不同略异。（资料有冲突，待核实）",
+    "expected": "1,053 / 1,015"
+  },
+  {
+    "input": "⚠️ 冲突值——信息框「牵引功率 19,680 kW」（恰为 32×615，疑为电机总装车功率）；正文专指 CL 小节「牵引功率 19,200 千瓦」。本清单以正文 19,200 kW 为主，并列 19,680 kW（信息框）。（资料有冲突，待核实）",
+    "expected": "19,680 kW / 19,200 kW"
+  },
+  {
+    "input": "设餐车（CA，第 9 车）",
+    "expected": "设餐车（CA，第 9 车）"
+  },
+  {
+    "input": "2 辆商务车（VIP）+ 2 辆一等座车 + 11 辆二等座车 + 1 辆餐车 = 16 辆（量产车布局）",
+    "expected": "2 辆商务车（VIP）+ 2 辆一等座车 + 11 辆二等座车 + 1 辆餐车 = 16 辆（量产车布局）"
+  },
+  {
+    "input": "420 km/h（信息框；正文称「400 公里以上」）",
+    "expected": "420 km/h"
+  },
+  {
+    "input": "1.76 km/h/s（信息框）",
+    "expected": "1.76 km/h/s"
+  },
+  {
+    "input": "8 辆（4 动 4 拖，4M4T；可两组重联为 16 辆）",
+    "expected": "8 辆（4 动 4 拖，4M4T；可两组重联为 16 辆）"
+  },
+  {
+    "input": "2014 年 4 月 19 日投运；2015 年 5 月 20 日起正式载客",
+    "expected": "2014 年 4 月 19 日投运；2015 年 5 月 20 日起正式载客"
+  },
+  {
+    "input": "庞巴迪 FLEXX Speed 高速转向架",
+    "expected": "庞巴迪 FLEXX Speed 高速转向架"
+  },
+  {
+    "input": "交-直-交（庞巴迪 MITRAC TC1120 15 W AE LM IGBT-VVVF）",
+    "expected": "交-直-交（庞巴迪 MITRAC TC1120 15 W AE LM IGBT-VVVF）"
+  },
+  {
+    "input": "电空制动（盘形制动）+ 电阻制动 + 再生制动",
+    "expected": "电空制动（盘形制动）+ 电阻制动 + 再生制动"
+  },
+  {
+    "input": "单相 AC 25 kV、50 Hz",
+    "expected": "单相 AC 25 kV、50 Hz"
+  },
+  {
+    "input": "CTCS-3（维基记为 CTCS-300 / 中国列车控制系统）",
+    "expected": "CTCS-3"
+  },
+  {
+    "input": "设计最高 380 km/h；设计运营 350 km/h；现行实际运营 310 km/h（清单值，待核实）",
+    "expected": "设计最高 380 km/h；设计运营 350 km/h；现行实际运营 310 km/h"
+  },
+  {
+    "input": "庞巴迪运输制 MJA 280-4，单台 630 kW；全列电机数量维基未明示（按 4M4T 每动轴 1 台推算为 16 台，但原文未确认，不列总数）（估算）",
+    "expected": "庞巴迪运输制 MJA 280-4，单台 630 kW"
+  },
+  {
+    "input": "最大轮周功率 10,000 kW；持续轮周功率 9,600 kW（清单值，待核实）",
+    "expected": "最大轮周功率 10,000 kW；持续轮周功率 9,600 kW"
+  },
+  {
+    "input": "铝合金（庞巴迪 Zefiro 轻量化车体）",
+    "expected": "铝合金（庞巴迪 Zefiro 轻量化车体）"
+  },
+  {
+    "input": "设二等/餐车（ZEC，第 5 车）",
+    "expected": "设二等/餐车（ZEC，第 5 车）"
+  },
+  {
+    "input": "422 km/h（信息框；研发章节称原合同预计 420 km/h）",
+    "expected": "422 km/h"
+  },
+  {
+    "input": "8 辆（4 动 4 拖，4M4T），2 个基本动力单元",
+    "expected": "8 辆（4 动 4 拖，4M4T），2 个基本动力单元"
+  },
+  {
+    "input": "2008 年 8 月 1 日（投入运营）；2008 年 4 月 11 日下线",
+    "expected": "2008 年 8 月 1 日（投入运营）；2008 年 4 月 11 日下线"
+  },
+  {
+    "input": "电空制动（来源：百度百科明确「电空制动系统」）",
+    "expected": "电空制动"
+  },
+  {
+    "input": "CTCS-3（早期 CTCS-3D，来源：百度百科「装备 CTCS-3D 列车运行控制系统」）",
+    "expected": "CTCS-3（早期 CTCS-3D）"
+  },
+  {
+    "input": "3,265 mm（维基/百度知道；另有 3,257 mm 记载，冲突：3265 vs 3257）（资料有冲突，待核实）",
+    "expected": "3,265 mm"
+  },
+  {
+    "input": "常见约 480 t，非一手来源（估算）",
+    "expected": "约 480 t"
+  },
+  {
+    "input": "设计 350 km/h；持续运营 310 km/h（现行干线限速值，来源：百度百科）；最高营运 350 km/h（清单值，待核实）",
+    "expected": "设计 350 km/h；持续运营 310 km/h（现行干线限速值）；最高营运 350 km/h"
+  },
+  {
+    "input": "西门子 1TB2019-0GC02，550 kW/台（共 16 台），并与中车永济 YJ-105A 混装（来源：百度知道）；合计 8,800 kW（清单值，待核实）",
+    "expected": "西门子 1TB2019-0GC02，550 kW/台（共 16 台），并与中车永济 YJ-105A 混装；合计 8,800 kW"
+  },
+  {
+    "input": "557 人（中文维基信息框；另有 601 人记载，冲突：557 vs 601）（资料有冲突，待核实）",
+    "expected": "557 人"
+  },
+  {
+    "input": "8,800 kW（来源：百度文库；16 台电机 × 550 kW）（清单值，待核实）",
+    "expected": "8,800 kW"
+  },
+  {
+    "input": "大型中空铝合金型材焊接",
+    "expected": "大型中空铝合金型材焊接"
+  },
+  {
+    "input": "394.3 km/h（2008-06-24，来源：百度百科）（清单值，待核实）",
+    "expected": "394.3 km/h（2008-06-24）"
+  },
+  {
+    "input": "8 辆（4M4T，Tc M Tp T M T Mp Tc）；另有 CRH6A-A 四辆编组",
+    "expected": "8 辆（4M4T，Tc M Tp T M T Mp Tc）；另有 CRH6A-A 四辆编组"
+  },
+  {
+    "input": "2014 年",
+    "expected": "2014 年"
+  },
+  {
+    "input": "株洲中车时代电气 IGBT VVVF",
+    "expected": "株洲中车时代电气 IGBT VVVF"
+  },
+  {
+    "input": "二等（城际座席，2+2）",
+    "expected": "二等（城际座席，2+2）"
+  },
+  {
+    "input": "最大载客 1506（含站立）",
+    "expected": "最大载客 1506（含站立）"
+  },
+  {
+    "input": "2+2 横排，部分可反转；座席约 586，最大 1 506",
+    "expected": "2+2 横排，部分可反转；座席约 586，最大 1 506"
+  },
+  {
+    "input": "2+2 非反转座椅；座席约 1 545，最大 2 110",
+    "expected": "2+2 非反转座椅；座席约 1 545，最大 2 110"
+  },
+  {
+    "input": "单机（机车自身无编组；曾牵引 11–13 辆编组客车）",
+    "expected": "单机（机车自身无编组；曾牵引 11–13 辆编组客车）"
+  },
+  {
+    "input": "1994 年 12 月随广深准高速通车运营（1992 首台，1996 鉴定批量）",
+    "expected": "1994 年 12 月随广深准高速通车运营（1992 首台，1996 鉴定批量）"
+  },
+  {
+    "input": "Co'Co'（UIC）；华氏 0-6-6-0",
+    "expected": "Co'Co'（UIC）；华氏 0-6-6-0"
+  },
+  {
+    "input": "踏面制动 + 电阻制动（列车空气制动）",
+    "expected": "踏面制动 + 电阻制动（列车空气制动）"
+  },
+  {
+    "input": "16V280ZJA，16 缸 V（装车 4,910 马力 / 3,610 kW）",
+    "expected": "16V280ZJA，16 缸 V（装车 4,910 马力 / 3,610 kW）"
+  },
+  {
+    "input": "交—直流电传动；无接触网",
+    "expected": "交—直流电传动；无接触网"
+  },
+  {
+    "input": "16 位微机（全中文显示，恒功励磁、防空转、故障诊断）；软件大连所、硬件株洲所",
+    "expected": "16 位微机（全中文显示，恒功励磁、防空转、故障诊断）；软件大连所、硬件株洲所"
+  },
+  {
+    "input": "170 km/h（高原型 153 km/h）；广深执行 157–165 km/h（清单值，待核实）",
+    "expected": "170 km/h（高原型 153 km/h）；广深执行 157–165 km/h"
+  },
+  {
+    "input": "4,910 马力（3,610 kW）（清单值，待核实）",
+    "expected": "4,910 马力（3,610 kW）"
+  },
+  {
+    "input": "JF204C 同步发电机 + GTF-5010/930 硅整流装置",
+    "expected": "JF204C 同步发电机 + GTF-5010/930 硅整流装置"
+  },
+  {
+    "input": "183 km/h（1994.04 北京环铁，0001 牵引 7 辆创\"中国铁路第一速\"）；另有 173.5/183.7/175.7 km/h 等试验纪录",
+    "expected": "183 km/h（1994.04 北京环铁，0001 牵引 7 辆创\"中国铁路第一速\"）；另有 173.5/183.7/175.7 km/h 等试验纪录"
+  },
+  {
+    "input": "持续 160 kN（高原型 181.5 kN）；起动 245 kN（高原型 277 kN）",
+    "expected": "持续 160 kN（高原型 181.5 kN）；起动 245 kN（高原型 277 kN）"
+  },
+  {
+    "input": "1997 年 8 月 GKD4-0001 落成；1997 年 12 月定型 DF12 并考核",
+    "expected": "1997 年 8 月 GKD4-0001 落成；1997 年 12 月定型 DF12 并考核"
+  },
+  {
+    "input": "Co'Co'",
+    "expected": "Co'Co'"
+  },
+  {
+    "input": "踏面制动（单侧单闸瓦、铸铁闸瓦、间隙自动调节）；列车空气制动；停放手制动",
+    "expected": "踏面制动（单侧单闸瓦、铸铁闸瓦、间隙自动调节）；列车空气制动；停放手制动"
+  },
+  {
+    "input": "16V240ZJB，16 缸 V",
+    "expected": "16V240ZJB，16 缸 V"
+  },
+  {
+    "input": "ZQDR-410，410 kW × 6",
+    "expected": "ZQDR-410，410 kW × 6"
+  },
+  {
+    "input": "LK9000（大连所）/ CFWJ-3（资阳）/ LCS32（株洲时代）微机；保留功调电阻励磁备份",
+    "expected": "LK9000（大连所）/ CFWJ-3（资阳）/ LCS32（株洲时代）微机；保留功调电阻励磁备份"
+  },
+  {
+    "input": "23±3% / 25±3% t（可加压铁至 25 t）（清单值，待核实）",
+    "expected": "23±3% / 25±3% t（可加压铁至 25 t）"
+  },
+  {
+    "input": "19,900 mm（车钩中心距）；底架长 18,700 mm（清单值，待核实）",
+    "expected": "19,900 mm（车钩中心距）；底架长 18,700 mm"
+  },
+  {
+    "input": "柴油机 3,300 马力（2,430 kW）；标称/牵引 2,660 马力（1,985 kW）（清单值，待核实）",
+    "expected": "柴油机 3,300 马力（2,430 kW）；标称/牵引 2,660 马力（1,985 kW）"
+  },
+  {
+    "input": "两对角布置操纵台（前进/后退方向），可任选方向操纵；电气室与司机室有中门",
+    "expected": "两对角布置操纵台（前进/后退方向），可任选方向操纵；电气室与司机室有中门"
+  },
+  {
+    "input": "ZQF-80 起动发电机 110 V 直流；两台 NPT5 空压机",
+    "expected": "ZQF-80 起动发电机 110 V 直流；两台 NPT5 空压机"
+  },
+  {
+    "input": "TQFR-3000（2,985 kVA）+ GTF-4800/770（36×ZP500-20，770 V / 4,800 A）",
+    "expected": "TQFR-3000（2,985 kVA）+ GTF-4800/770（36×ZP500-20，770 V / 4,800 A）"
+  },
+  {
+    "input": "13 号下作用车钩",
+    "expected": "13 号下作用车钩"
+  },
+  {
+    "input": "驼峰 2.5‰ 坡道解编能力 >5,200 t；直取 5,000 t 级重载；小运转平直道牵 4,000 t（平衡 75 km/h）",
+    "expected": "驼峰 2.5‰ 坡道解编能力 >5,200 t；直取 5,000 t 级重载；小运转平直道牵 4,000 t（平衡 75 km/h）"
+  },
+  {
+    "input": "起动 437 kN；持续 317.7 kN",
+    "expected": "起动 437 kN；持续 317.7 kN"
+  },
+  {
+    "input": "单机（可重联）",
+    "expected": "单机（可重联）"
+  },
+  {
+    "input": "1984 年批量",
+    "expected": "1984 年批量"
+  },
+  {
+    "input": "电阻制动 + 踏面制动（JZ-7）",
+    "expected": "电阻制动 + 踏面制动（JZ-7）"
+  },
+  {
+    "input": "16V240ZJB，16 缸",
+    "expected": "16V240ZJB，16 缸"
+  },
+  {
+    "input": "ZQDR-410，410 kW",
+    "expected": "ZQDR-410，410 kW"
+  },
+  {
+    "input": "联合调节器油马达 / 后期微机励磁",
+    "expected": "联合调节器油马达 / 后期微机励磁"
+  },
+  {
+    "input": "4,755 mm / 4,725 mm【冲突：同客运型，并存】（资料有冲突，待核实）",
+    "expected": "4,755 mm / 4,725 mm"
+  },
+  {
+    "input": "3,300 马力（2,430 kW）（清单值，待核实）",
+    "expected": "3,300 马力（2,430 kW）"
+  },
+  {
+    "input": "全钢焊接框架式侧墙承载（16Mn 骨架 + 2.5 mm 蒙皮）",
+    "expected": "全钢焊接框架式侧墙承载（16Mn 骨架 + 2.5 mm 蒙皮）"
+  },
+  {
+    "input": "双司机室、内走廊式",
+    "expected": "双司机室、内走廊式"
+  },
+  {
+    "input": "ZQF-80 起动发电机，110 V 直流",
+    "expected": "ZQF-80 起动发电机，110 V 直流"
+  },
+  {
+    "input": "TQFR-3000（2,985 kVA）+ GTF-4800/770",
+    "expected": "TQFR-3000（2,985 kVA）+ GTF-4800/770"
+  },
+  {
+    "input": "13 号下作用车钩（1990 后）",
+    "expected": "13 号下作用车钩（1990 后）"
+  },
+  {
+    "input": "起动 435 kN，持续 324 kN",
+    "expected": "起动 435 kN，持续 324 kN"
+  },
+  {
+    "input": "单机（可重联，改造型如东风4E 为双机）",
+    "expected": "单机（可重联，改造型如东风4E 为双机）"
+  },
+  {
+    "input": "1982 年 12 月首台出厂；1984 年 7 月批量生产",
+    "expected": "1982 年 12 月首台出厂；1984 年 7 月批量生产"
+  },
+  {
+    "input": "电阻制动 + 踏面制动（JZ-7 型空气制动机）",
+    "expected": "电阻制动 + 踏面制动（JZ-7 型空气制动机）"
+  },
+  {
+    "input": "16V240ZJB 型，16 缸 V 型（50°夹角，缸径 240×行程 275 mm）",
+    "expected": "16V240ZJB 型，16 缸 V 型（50°夹角，缸径 240×行程 275 mm）"
+  },
+  {
+    "input": "ZQDR-410 四极串励直流电动机，410 kW（550 V，800 A）；客运型后期 ZQDR-410C（ZD109），480 kW",
+    "expected": "ZQDR-410 四极串励直流电动机，410 kW（550 V，800 A）；客运型后期 ZQDR-410C（ZD109），480 kW"
+  },
+  {
+    "input": "早期联合调节器油马达恒功率励磁；后期电子/微机励磁（Zilog Z80、ZY2000 等）",
+    "expected": "早期联合调节器油马达恒功率励磁；后期电子/微机励磁（Zilog Z80、ZY2000 等）"
+  },
+  {
+    "input": "4,755 mm（概览表）/ 4,725 mm（技术特点章）——【冲突：两值并存，来源均为中文维基东风4B型条目】（资料有冲突，待核实）",
+    "expected": "4,755 mm/ 4,725 mm——"
+  },
+  {
+    "input": "21,100 mm（车钩中心距）；车体长 20,490 mm（清单值，待核实）",
+    "expected": "21,100 mm（车钩中心距）；车体长 20,490 mm"
+  },
+  {
+    "input": "客运型 120 km/h（货运型 100 km/h）（清单值，待核实）",
+    "expected": "客运型 120 km/h（货运型 100 km/h）"
+  },
+  {
+    "input": "柴油机 3,300 马力（2,430 kW）；机车标称/牵引功率 2,660–2,670 马力（约 1,990 kW）（估算）",
+    "expected": "柴油机 3,300 马力（2,430 kW）；机车标称/牵引功率 2,660–2,670 马力（约 1,990 kW）"
+  },
+  {
+    "input": "全钢焊接框架式侧墙承载车体；骨架 16Mn 低合金钢；蒙皮 2.5 mm 钢板",
+    "expected": "全钢焊接框架式侧墙承载车体；骨架 16Mn 低合金钢；蒙皮 2.5 mm 钢板"
+  },
+  {
+    "input": "双司机室、内走廊式、可双向操纵；顺序：司机室→电气室→动力室→冷却室→司机室",
+    "expected": "双司机室、内走廊式、可双向操纵；顺序：司机室→电气室→动力室→冷却室→司机室"
+  },
+  {
+    "input": "ZQF-80 起动发电机，输出 110 V 直流电供蓄电池充电及辅助/控制电路",
+    "expected": "ZQF-80 起动发电机，输出 110 V 直流电供蓄电池充电及辅助/控制电路"
+  },
+  {
+    "input": "TQFR-3000 三相交流同步发电机（2,985 kVA）；GTF-4800/770 硅整流装置（36×ZP500-20）",
+    "expected": "TQFR-3000 三相交流同步发电机（2,985 kVA）；GTF-4800/770 硅整流装置（36×ZP500-20）"
+  },
+  {
+    "input": "初期改进下开式 3 号车钩；1990 年后按 TB1595-85 改 13 号下作用车钩",
+    "expected": "初期改进下开式 3 号车钩；1990 年后按 TB1595-85 改 13 号下作用车钩"
+  },
+  {
+    "input": "客运型起动 327 kN（ZQDR-410）/ 344 kN（ZQDR-410C），持续 243 kN / 232 kN；货运型起动 435 kN，持续 324 kN",
+    "expected": "客运型起动 327 kN（ZQDR-410）/ 344 kN（ZQDR-410C），持续 243 kN / 232 kN；货运型起动 435 kN，持续 324 kN"
+  },
+  {
+    "input": "单机（调车通常单机）",
+    "expected": "单机（调车通常单机）"
+  },
+  {
+    "input": "1976 年（唐山厂 0001 号交付北京内燃机务段）",
+    "expected": "1976 年（唐山厂 0001 号交付北京内燃机务段）"
+  },
+  {
+    "input": "踏面制动（单侧单闸瓦，带闸瓦间隙自动调节）",
+    "expected": "踏面制动（单侧单闸瓦，带闸瓦间隙自动调节）"
+  },
+  {
+    "input": "一代 8V240ZJ（8 缸 V）；二代 8240ZJ 直列 8 缸（试装 6PA6L-280 直列 6 缸）；后期 8240ZJC 直列 8 缸",
+    "expected": "一代 8V240ZJ（8 缸 V）；二代 8240ZJ 直列 8 缸（试装 6PA6L-280 直列 6 缸）；后期 8240ZJC 直列 8 缸"
+  },
+  {
+    "input": "ZQDR-410，410 kW（550 V）",
+    "expected": "ZQDR-410，410 kW（550 V）"
+  },
+  {
+    "input": "一代 3,300 mm；二/三代 3,285 mm（清单值，待核实）",
+    "expected": "一代 3,300 mm；二/三代 3,285 mm"
+  },
+  {
+    "input": "一代 4,550 mm；二代 4,752 mm；三代 4,648.5 mm（清单值，待核实）",
+    "expected": "一代 4,550 mm；二代 4,752 mm；三代 4,648.5 mm"
+  },
+  {
+    "input": "一代 120 t；二代大连 135 t / 四方 138 t；三代 138 t（清单值，待核实）",
+    "expected": "一代 120 t；二代大连 135 t / 四方 138 t；三代 138 t"
+  },
+  {
+    "input": "一代 20 t；二代大连 22.5 t / 四方 23 t；三代 23 t（清单值，待核实）",
+    "expected": "一代 20 t；二代大连 22.5 t / 四方 23 t；三代 23 t"
+  },
+  {
+    "input": "一代 16,900 mm；二代 18,800 mm；三代 19,400 mm（清单值，待核实）",
+    "expected": "一代 16,900 mm；二代 18,800 mm；三代 19,400 mm"
+  },
+  {
+    "input": "一代 100 km/h；二代大连 80 / 四方 100；三代 100 km/h（清单值，待核实）",
+    "expected": "一代 100 km/h；二代大连 80 / 四方 100；三代 100 km/h"
+  },
+  {
+    "input": "功调电阻→电子恒功→微机→三代 PLC（欧姆龙 CQM1H）（清单值，待核实）",
+    "expected": "功调电阻→电子恒功→微机→三代 PLC（欧姆龙 CQM1H）"
+  },
+  {
+    "input": "8V240ZJ/8240ZJ 1,650 马力（1,210 kW）；8240ZJC 1,800 马力（1,324 kW）；6PA6L-280 试装 2,000 马力（1,470 kW）（清单值，待核实）",
+    "expected": "8V240ZJ/8240ZJ 1,650 马力（1,210 kW）；8240ZJC 1,800 马力（1,324 kW）；6PA6L-280 试装 2,000 马力（1,470 kW）"
+  },
+  {
+    "input": "中梁承载罩式车体（具体材质未找到）（清单值，待核实）",
+    "expected": "中梁承载罩式车体"
+  },
+  {
+    "input": "二代仅在长罩端方向左侧设操纵台；三代标准化司机室",
+    "expected": "二代仅在长罩端方向左侧设操纵台；三代标准化司机室"
+  },
+  {
+    "input": "ZQF-80 起动发电机 110 V 直流；三代可选交流辅助传动",
+    "expected": "ZQF-80 起动发电机 110 V 直流；三代可选交流辅助传动"
+  },
+  {
+    "input": "一/二代 TQFR-3000（2,985 kVA）+ GTF-4800/770；三代 JF208C 无刷励磁（2,570 kVA）+ GZTD70 整流柜",
+    "expected": "一/二代 TQFR-3000（2,985 kVA）+ GTF-4800/770；三代 JF208C 无刷励磁（2,570 kVA）+ GZTD70 整流柜"
+  },
+  {
+    "input": "13 号上作用车钩（基本型）；口岸型可换 SA-3 或 13 号",
+    "expected": "13 号上作用车钩（基本型）；口岸型可换 SA-3 或 13 号"
+  },
+  {
+    "input": "一代起动 349 / 持续 302；二代大连 397 / 315.7；二代四方 392.4 / 315.8；三代 435 / 324 kN",
+    "expected": "一代起动 349 / 持续 302；二代大连 397 / 315.7；二代四方 392.4 / 315.8；三代 435 / 324 kN"
+  },
+  {
+    "input": "单机（调车）",
+    "expected": "单机（调车）"
+  },
+  {
+    "input": "1982 年（两台样车 8 月出厂，9 月运用考核）；1986 批量",
+    "expected": "1982 年（两台样车 8 月出厂，9 月运用考核）；1986 批量"
+  },
+  {
+    "input": "机车踏面制动；列车空气制动（JZ-7）",
+    "expected": "机车踏面制动；列车空气制动（JZ-7）"
+  },
+  {
+    "input": "12V240ZJ1，12 缸 V 型四冲程废气涡轮增压",
+    "expected": "12V240ZJ1，12 缸 V 型四冲程废气涡轮增压"
+  },
+  {
+    "input": "ZQDR-410，410 kW（550 V，800 A）",
+    "expected": "ZQDR-410，410 kW（550 V，800 A）"
+  },
+  {
+    "input": "DHT-A 电子恒功率调节器 + 功调电阻励磁",
+    "expected": "DHT-A 电子恒功率调节器 + 功调电阻励磁"
+  },
+  {
+    "input": "2,000 马力（1,470 kW）；标称 1,600 马力（1,180 kW）（清单值，待核实）",
+    "expected": "2,000 马力（1,470 kW）；标称 1,600 马力（1,180 kW）"
+  },
+  {
+    "input": "司机室 3 门通外走廊 + 1 门通电气室；车体两侧检修拉门数量未明",
+    "expected": "司机室 3 门通外走廊 + 1 门通电气室；车体两侧检修拉门数量未明"
+  },
+  {
+    "input": "顺序 辅助室→冷却室→动力室→司机室→电气室；0003 起操纵台改面向长罩端左侧",
+    "expected": "顺序 辅助室→冷却室→动力室→司机室→电气室；0003 起操纵台改面向长罩端左侧"
+  },
+  {
+    "input": "ZQF-80 起动发电机 110 V 直流；蓄电池 96 V；NPT5 空压机",
+    "expected": "ZQF-80 起动发电机 110 V 直流；蓄电池 96 V；NPT5 空压机"
+  },
+  {
+    "input": "TQFR-3000（2,985 kVA）+ GTF-4800/770（36×ZP500-20）",
+    "expected": "TQFR-3000（2,985 kVA）+ GTF-4800/770（36×ZP500-20）"
+  },
+  {
+    "input": "13 号上作用车钩",
+    "expected": "13 号上作用车钩"
+  },
+  {
+    "input": "试验单机牵 6,000 t 煤炭专列均衡 41.5 km/h；设计面向 4,000 t 以上编组站",
+    "expected": "试验单机牵 6,000 t 煤炭专列均衡 41.5 km/h；设计面向 4,000 t 以上编组站"
+  },
+  {
+    "input": "持续 308 kN，起动 428 kN（实测最大 460 kN）",
+    "expected": "持续 308 kN，起动 428 kN（实测最大 460 kN）"
+  },
+  {
+    "input": "1991 年（原型 5001/5002 落成配属上海局南翔）；1992 批量",
+    "expected": "1991 年（原型 5001/5002 落成配属上海局南翔）；1992 批量"
+  },
+  {
+    "input": "踏面制动；电阻制动为无/选配/有（依子型号）",
+    "expected": "踏面制动；电阻制动为无/选配/有（依子型号）"
+  },
+  {
+    "input": "基础型 12V240ZJE/ZJ6/ZJ6D；改进型 12V240ZJ6F（2,500 马力）/ZJ6E（3,000 马力口岸）/ZJ6B/L，均 12 缸 V",
+    "expected": "基础型 12V240ZJE/ZJ6/ZJ6D；改进型 12V240ZJ6F（2,500 马力）/ZJ6E（3,000 马力口岸）/ZJ6B/L，均 12 缸 V"
+  },
+  {
+    "input": "ZQDR-410A，410 kW（550 V，800 A）",
+    "expected": "ZQDR-410A，410 kW（550 V，800 A）"
+  },
+  {
+    "input": "非模块化 EQDH 电子恒功 + 功调电阻；模块化 EQT2000 微机",
+    "expected": "非模块化 EQDH 电子恒功 + 功调电阻；模块化 EQT2000 微机"
+  },
+  {
+    "input": "非模块化 3,344 mm；模块化 3,310 mm（清单值，待核实）",
+    "expected": "非模块化 3,344 mm；模块化 3,310 mm"
+  },
+  {
+    "input": "非模块化 4,750 mm；模块化 4,765 mm（清单值，待核实）",
+    "expected": "非模块化 4,750 mm；模块化 4,765 mm"
+  },
+  {
+    "input": "135 t / 138 t（清单值，待核实）",
+    "expected": "135 t / 138 t"
+  },
+  {
+    "input": "22.5 t / 23 t（C1/C2/C3/模块化）（清单值，待核实）",
+    "expected": "22.5 t / 23 t（C1/C2/C3/模块化）"
+  },
+  {
+    "input": "非模块化 18,800 mm；模块化 19,980 mm（清单值，待核实）",
+    "expected": "非模块化 18,800 mm；模块化 19,980 mm"
+  },
+  {
+    "input": "基础型 2,000 马力（1,470 kW）；C1/C2/部分模块化 2,500 马力（1,840 kW）；宽轨口岸型 3,000 马力（2,200 kW）（清单值，待核实）",
+    "expected": "基础型 2,000 马力（1,470 kW）；C1/C2/部分模块化 2,500 马力（1,840 kW）；宽轨口岸型 3,000 马力（2,200 kW）"
+  },
+  {
+    "input": "非模块化双对角操纵台；模块化/东风7C3 标准化司机室",
+    "expected": "非模块化双对角操纵台；模块化/东风7C3 标准化司机室"
+  },
+  {
+    "input": "ZQF-80 起动发电机 110 V 直流；蓄电池 96 V",
+    "expected": "ZQF-80 起动发电机 110 V 直流；蓄电池 96 V"
+  },
+  {
+    "input": "非模块化 TQFR-3000 + GTF-4800/770；模块化可选 JF208A 无刷励磁 + DF-J81A 整流柜",
+    "expected": "非模块化 TQFR-3000 + GTF-4800/770；模块化可选 JF208A 无刷励磁 + DF-J81A 整流柜"
+  },
+  {
+    "input": "13 号上开式（标准）；宽轨口岸 SA-3 型",
+    "expected": "13 号上开式（标准）；宽轨口岸 SA-3 型"
+  },
+  {
+    "input": "基础型起动 428 kN、持续 308 kN",
+    "expected": "基础型起动 428 kN、持续 308 kN"
+  },
+  {
+    "input": "2003 年 10 月批量",
+    "expected": "2003 年 10 月批量"
+  },
+  {
+    "input": "单侧铸铁闸瓦制动 + 手制动停车制动",
+    "expected": "单侧铸铁闸瓦制动 + 手制动停车制动"
+  },
+  {
+    "input": "微机控制系统（未指定品牌）",
+    "expected": "微机控制系统（未指定品牌）"
+  },
+  {
+    "input": "规范化司机室，两组主副操纵台可双向操纵；室顺序 制动→司机→电气→动力→冷却→辅助",
+    "expected": "规范化司机室，两组主副操纵台可双向操纵；室顺序 制动→司机→电气→动力→冷却→辅助"
+  },
+  {
+    "input": "辅助交流发电机驱动冷却风扇、通风机",
+    "expected": "辅助交流发电机驱动冷却风扇、通风机"
+  },
+  {
+    "input": "JF208A 三相交流无刷励磁同步发电机 + 硅整流",
+    "expected": "JF208A 三相交流无刷励磁同步发电机 + 硅整流"
+  },
+  {
+    "input": "普通型未找到；口岸型用独联体标准 SA-3 自动车钩（清单值，待核实）",
+    "expected": "口岸型用独联体标准 SA-3 自动车钩"
+  },
+  {
+    "input": "起动 435 kN（或 438 kN）/ 持续 317 kN",
+    "expected": "起动 435 kN（或 438 kN）/ 持续 317 kN"
+  },
+  {
+    "input": "2002 年 12 月试制；2003 下半年批量",
+    "expected": "2002 年 12 月试制；2003 下半年批量"
+  },
+  {
+    "input": "单侧铸铁闸瓦 + 手制动",
+    "expected": "单侧铸铁闸瓦 + 手制动"
+  },
+  {
+    "input": "日本 OMRON 可编程逻辑控制器（PLC），含故障诊断",
+    "expected": "日本 OMRON 可编程逻辑控制器（PLC），含故障诊断"
+  },
+  {
+    "input": "1840–2200（按批次）",
+    "expected": "1840–2200（按批次）"
+  },
+  {
+    "input": "规范化司机室，两组操纵台可双向操纵；室顺序 制动→司机→电气→辅助→动力→冷却",
+    "expected": "规范化司机室，两组操纵台可双向操纵；室顺序 制动→司机→电气→辅助→动力→冷却"
+  },
+  {
+    "input": "JF208A 无刷励磁同步发电机 + 硅整流",
+    "expected": "JF208A 无刷励磁同步发电机 + 硅整流"
+  },
+  {
+    "input": "起动 435 kN / 持续 324 kN",
+    "expected": "起动 435 kN / 持续 324 kN"
+  },
+  {
+    "input": "单机（支持双机重联）",
+    "expected": "单机（支持双机重联）"
+  },
+  {
+    "input": "1997 年（首两台 6/7 月落成，沪宁线考核）",
+    "expected": "1997 年（首两台 6/7 月落成，沪宁线考核）"
+  },
+  {
+    "input": "普通型三轴常规转向架；径向型自导向径向机构（戚墅堰+西南交大）或 HTCR 径向转向架（资阳引进 EMD）",
+    "expected": "普通型三轴常规转向架；径向型自导向径向机构（戚墅堰+西南交大）或 HTCR 径向转向架（资阳引进 EMD）"
+  },
+  {
+    "input": "踏面制动 + 电阻制动",
+    "expected": "踏面制动 + 电阻制动"
+  },
+  {
+    "input": "16V280ZJA，16 缸 V（缸径 280×行程 285 mm）",
+    "expected": "16V280ZJA，16 缸 V（缸径 280×行程 285 mm）"
+  },
+  {
+    "input": "微机控制（株洲所/时代电气/武汉正远等）；重联线/网络重联",
+    "expected": "微机控制（株洲所/时代电气/武汉正远等）；重联线/网络重联"
+  },
+  {
+    "input": "151.6 t（25 t）/ 143.5 t（23 t）【概览】；技术特点章写 150 t(有压铁)/138 t(无压铁)【冲突：两表述并存】（资料有冲突，待核实）",
+    "expected": "151.6 t（25 t）/ 143.5 t（23 t）；技术特点章写 150 t(有压铁)/138 t(无压铁)"
+  },
+  {
+    "input": "23+2 t（25 t 有压铁 / 23 t 无压铁）（清单值，待核实）",
+    "expected": "23+2 t（25 t 有压铁 / 23 t 无压铁）"
+  },
+  {
+    "input": "机车长 20,900 mm；车钩中心距 22,000 mm（清单值，待核实）",
+    "expected": "机车长 20,900 mm；车钩中心距 22,000 mm"
+  },
+  {
+    "input": "标称 3,100 kW（4,157 马力）；柴油机运用 3,680 kW（5,000 马力）；UIC 标定 3,860 kW（5,250 马力）；高原型海拔 5,100 m 约 2,700 kW（估算）",
+    "expected": "标称 3,100 kW（4,157 马力）；柴油机运用 3,680 kW（5,000 马力）；UIC 标定 3,860 kW（5,250 马力）；高原型海拔 5,100 m 约 2,700 kW"
+  },
+  {
+    "input": "全钢焊接桁架式侧墙承载；主要骨架 Q345 高强度低合金钢",
+    "expected": "全钢焊接桁架式侧墙承载；主要骨架 Q345 高强度低合金钢"
+  },
+  {
+    "input": "双端司机室、双侧内走廊；2002 下半年起标准化司机室",
+    "expected": "双端司机室、双侧内走廊；2002 下半年起标准化司机室"
+  },
+  {
+    "input": "机械—静液压传动 或 交流变频传动",
+    "expected": "机械—静液压传动 或 交流变频传动"
+  },
+  {
+    "input": "JF204D 交流同步发电机 + 主整流柜",
+    "expected": "JF204D 交流同步发电机 + 主整流柜"
+  },
+  {
+    "input": "13 号下作用车钩 + MT-3 牵引缓冲装置 + 排障器",
+    "expected": "13 号下作用车钩 + MT-3 牵引缓冲装置 + 排障器"
+  },
+  {
+    "input": "设计/试验验证可牵引 5,000 t 级（背景提繁忙干线 5,000–6,000 t）；高原型初期 2,000 t 后 3,000 t",
+    "expected": "设计/试验验证可牵引 5,000 t 级（背景提繁忙干线 5,000–6,000 t）；高原型初期 2,000 t 后 3,000 t"
+  },
+  {
+    "input": "径向型 132 km/h；普通型 5,000 t 重载试验最高 86 km/h",
+    "expected": "径向型 132 km/h；普通型 5,000 t 重载试验最高 86 km/h"
+  },
+  {
+    "input": "试验最大起动 531.995 kN、持续 349.5 kN；概览最大 480 kN、持续 340 kN【冲突：试验/概览两值并存】；高原型最大起动 446.5 kN（清单值，待核实）",
+    "expected": "试验最大起动 531.995 kN、持续 349.5 kN；概览最大 480 kN、持续 340 kN；高原型最大起动 446.5 kN"
+  },
+  {
+    "input": "单节机车，6 轴（Co-Co）",
+    "expected": "单节机车，6 轴（Co-Co）"
+  },
+  {
+    "input": "2009 年（2009-01 首台下线，2009-07 交付武汉局）",
+    "expected": "2009 年（2009-01 首台下线，2009-07 交付武汉局）"
+  },
+  {
+    "input": "Co'Co'（Co-Co）；华氏 0-6-6-0",
+    "expected": "Co'Co'（Co-Co）；华氏 0-6-6-0"
+  },
+  {
+    "input": "ZED120-Co 型三轴转向架（两台，\"目\"字构架）",
+    "expected": "ZED120-Co 型三轴转向架（两台，\"目\"字构架）"
+  },
+  {
+    "input": "交—直—交，IGBT 水冷",
+    "expected": "交—直—交，IGBT 水冷"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 9,600 kW）+ 空气制动；CCB II 微机控制电空制动",
+    "expected": "轮盘制动 + 再生制动（电制动 9,600 kW）+ 空气制动；CCB II 微机控制电空制动"
+  },
+  {
+    "input": "AC 25 kV 50 Hz",
+    "expected": "AC 25 kV 50 Hz"
+  },
+  {
+    "input": "TSG15B 型单臂式，车顶 2 台",
+    "expected": "TSG15B 型单臂式，车顶 2 台"
+  },
+  {
+    "input": "西门子 1TB2822-0SF02 或中车株洲电机 YQ-1633，额定 1,633 kW ×6 台（直接转矩控制）",
+    "expected": "西门子 1TB2822-0SF02 或中车株洲电机 YQ-1633，额定 1,633 kW ×6 台（直接转矩控制）"
+  },
+  {
+    "input": "西门子 SIBAC E34-3000（6500V/600A IGBT 水冷）",
+    "expected": "西门子 SIBAC E34-3000（6500V/600A IGBT 水冷）"
+  },
+  {
+    "input": "SIBAS 32 微机 + TCN（WTB/MVB）+ CCB II 制动",
+    "expected": "SIBAS 32 微机 + TCN（WTB/MVB）+ CCB II 制动"
+  },
+  {
+    "input": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）（清单值，待核实）",
+    "expected": "持续 9,600 kW，最大 9,900 kW（单轴 1,600 kW）"
+  },
+  {
+    "input": "双端司机室",
+    "expected": "双端司机室"
+  },
+  {
+    "input": "2 台 IGBT 辅助逆变器（CVCF + VVVF）",
+    "expected": "2 台 IGBT 辅助逆变器（CVCF + VVVF）"
+  },
+  {
+    "input": "平原单机牵引 5,500～6,000 t 货列",
+    "expected": "平原单机牵引 5,500～6,000 t 货列"
+  },
+  {
+    "input": "132 km/h（2009-05 HXD1B-0002 动力学试验）",
+    "expected": "132 km/h（2009-05 HXD1B-0002 动力学试验）"
+  },
+  {
+    "input": "启动 570 kN，持续 422 kN",
+    "expected": "启动 570 kN，持续 422 kN"
+  },
+  {
+    "input": "单节 6 轴（Co-Co）；衍生 CR200J 动力集中动车组采用 HXD1D-J",
+    "expected": "单节 6 轴（Co-Co）；衍生 CR200J 动力集中动车组采用 HXD1D-J"
+  },
+  {
+    "input": "2012 年（原型车及首台量产 0001；同年 9 月武汉局试验）",
+    "expected": "2012 年（原型车及首台量产 0001；同年 9 月武汉局试验）"
+  },
+  {
+    "input": "ZED-160CO（ZED-160Co）三轴转向架（基于出口乌兹别克 O'Z-Y 转向架改进）",
+    "expected": "ZED-160CO（ZED-160Co）三轴转向架（基于出口乌兹别克 O'Z-Y 转向架改进）"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动；CCB II 微机控制电空制动",
+    "expected": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动；CCB II 微机控制电空制动"
+  },
+  {
+    "input": "中车株洲电机 YQ-1224 三相异步，额定 1,225 kW ×6 台（直接转矩控制）",
+    "expected": "中车株洲电机 YQ-1224 三相异步，额定 1,225 kW ×6 台（直接转矩控制）"
+  },
+  {
+    "input": "TGA9C（中车时代电气 IGBT-VVVF，3300V/1200A 水冷）",
+    "expected": "TGA9C（中车时代电气 IGBT-VVVF，3300V/1200A 水冷）"
+  },
+  {
+    "input": "TGA9C + 直接转矩控制（DTC）；CCB II 制动；司机室 4 摄像头监测",
+    "expected": "TGA9C + 直接转矩控制（DTC）；CCB II 制动；司机室 4 摄像头监测"
+  },
+  {
+    "input": "持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）（清单值，待核实）",
+    "expected": "持续 7,200 kW，最大 7,500 kW（原型车持续 9,600 kW）"
+  },
+  {
+    "input": "180 km/h（定型车）；200 km/h 为原型车设计速度",
+    "expected": "180 km/h（定型车）；200 km/h 为原型车设计速度"
+  },
+  {
+    "input": "启动 420 kN，持续 324 kN（量产车）",
+    "expected": "启动 420 kN，持续 324 kN（量产车）"
+  },
+  {
+    "input": "双节重联（Bo-Bo+Bo-Bo，8 轴）",
+    "expected": "双节重联（Bo-Bo+Bo-Bo，8 轴）"
+  },
+  {
+    "input": "2015 年出厂，2017 年投入兰新客专运营",
+    "expected": "2015 年出厂，2017 年投入兰新客专运营"
+  },
+  {
+    "input": "Bo-Bo+Bo-Bo；华氏 0-4-4-0+0-4-4-0",
+    "expected": "Bo-Bo+Bo-Bo；华氏 0-4-4-0+0-4-4-0"
+  },
+  {
+    "input": "ZED-200 转向架（轴距 2,900 mm）",
+    "expected": "ZED-200 转向架（轴距 2,900 mm）"
+  },
+  {
+    "input": "交—直—交",
+    "expected": "交—直—交"
+  },
+  {
+    "input": "轮盘制动 + 再生制动；列车电磁自动空气制动",
+    "expected": "轮盘制动 + 再生制动；列车电磁自动空气制动"
+  },
+  {
+    "input": "YQ-1430（三相异步）/ t Driver-MD39（永磁同步）；单轴功率 1,400 kW",
+    "expected": "YQ-1430（三相异步）/ t Driver-MD39（永磁同步）；单轴功率 1,400 kW"
+  },
+  {
+    "input": "中车时代电气 IGBT 水冷（t Power-TI10 系列）",
+    "expected": "中车时代电气 IGBT 水冷（t Power-TI10 系列）"
+  },
+  {
+    "input": "中车时代电气调速系统；LKJ，预留 CTCS",
+    "expected": "中车时代电气调速系统；LKJ，预留 CTCS"
+  },
+  {
+    "input": "2×76 t（约 152 t）（估算）",
+    "expected": "2×76 t（约 152 t）"
+  },
+  {
+    "input": "双节重联两端司机室（每节半机车单端司机室）",
+    "expected": "双节重联两端司机室（每节半机车单端司机室）"
+  },
+  {
+    "input": "231 km/h（构造速度 210 km/h）",
+    "expected": "231 km/h（构造速度 210 km/h）"
+  },
+  {
+    "input": "启动 480 kN，持续 424 kN",
+    "expected": "启动 480 kN，持续 424 kN"
+  },
+  {
+    "input": "双节重联（两节完全相同的单端司机室 4 轴半机车连挂成 8 轴）",
+    "expected": "双节重联（两节完全相同的单端司机室 4 轴半机车连挂成 8 轴）"
+  },
+  {
+    "input": "2007 年（2007-12-04 投入大秦铁路）",
+    "expected": "2007 年（2007-12-04 投入大秦铁路）"
+  },
+  {
+    "input": "Bo-Bo+Bo-Bo（UIC）；华氏 0-4-4-0+0-4-4-0",
+    "expected": "Bo-Bo+Bo-Bo（UIC）；华氏 0-4-4-0+0-4-4-0"
+  },
+  {
+    "input": "23（25）（标准 23 ，可加压铁至 25 ）",
+    "expected": "23（25）（标准 23 ，可加压铁至 25 ）"
+  },
+  {
+    "input": "交—直—交，IGBT 水冷 VVVF",
+    "expected": "交—直—交，IGBT 水冷 VVVF"
+  },
+  {
+    "input": "踏面制动（单侧双闸瓦）+ 再生制动（电制动 10,000 kW）+ 空气制动",
+    "expected": "踏面制动（单侧双闸瓦）+ 再生制动（电制动 10,000 kW）+ 空气制动"
+  },
+  {
+    "input": "DSA-200 型，每节 1 台",
+    "expected": "DSA-200 型，每节 1 台"
+  },
+  {
+    "input": "阿尔斯通 6FRA-4567B 或国产中车永济 YJ-90A（A1），额定 1,275 kW ×8 台",
+    "expected": "阿尔斯通 6FRA-4567B 或国产中车永济 YJ-90A（A1），额定 1,275 kW ×8 台"
+  },
+  {
+    "input": "阿尔斯通 ONIX 233 XHP（3300V/1200A IGBT）；国产 YGZN2Q214/239；东芝 COV100-A0（部分）",
+    "expected": "阿尔斯通 ONIX 233 XHP（3300V/1200A IGBT）；国产 YGZN2Q214/239；东芝 COV100-A0（部分）"
+  },
+  {
+    "input": "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）；深度国产化用自主系统",
+    "expected": "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）；深度国产化用自主系统"
+  },
+  {
+    "input": "2×92（100）t（双节 184 / 200 t）（清单值，待核实）",
+    "expected": "2×92（100）t（双节 184 / 200 t）"
+  },
+  {
+    "input": "持续 9,600 kW，最大 10,000 kW（清单值，待核实）",
+    "expected": "持续 9,600 kW，最大 10,000 kW"
+  },
+  {
+    "input": "每节半机车为单端司机室",
+    "expected": "每节半机车为单端司机室"
+  },
+  {
+    "input": "单机牵引 1 万吨；双机重联牵引 2 万吨组合列车",
+    "expected": "单机牵引 1 万吨；双机重联牵引 2 万吨组合列车"
+  },
+  {
+    "input": "启动 700（760）kN，持续 514（554）kN（括号内为 25 t 轴重工况）",
+    "expected": "启动 700（760）kN，持续 514（554）kN（括号内为 25 t 轴重工况）"
+  },
+  {
+    "input": "单节机车，6 轴（Co-Co，可两台重联）",
+    "expected": "单节机车，6 轴（Co-Co，可两台重联）"
+  },
+  {
+    "input": "2010 年（2010-05 批量，2010-09 配属上海局）",
+    "expected": "2010 年（2010-05 批量，2010-09 配属上海局）"
+  },
+  {
+    "input": "Co'Co'；华氏 0-6-6-0",
+    "expected": "Co'Co'；华氏 0-6-6-0"
+  },
+  {
+    "input": "交—直—交，ONIX IGBT 水冷轴控",
+    "expected": "交—直—交，ONIX IGBT 水冷轴控"
+  },
+  {
+    "input": "踏面制动（单侧双闸瓦）+ 再生制动（电制动 9,600 kW）；法维莱 Eurotrol 微机控制电空制动",
+    "expected": "踏面制动（单侧双闸瓦）+ 再生制动（电制动 9,600 kW）；法维莱 Eurotrol 微机控制电空制动"
+  },
+  {
+    "input": "DSA-200 型，车顶 2 台",
+    "expected": "DSA-200 型，车顶 2 台"
+  },
+  {
+    "input": "中车永济 YJ90B（阿尔斯通授权），额定 1,224 kW ×6 台（文中亦称单轴功率 1,600 kW）",
+    "expected": "中车永济 YJ90B（阿尔斯通授权），额定 1,224 kW ×6 台（文中亦称单轴功率 1,600 kW）"
+  },
+  {
+    "input": "阿尔斯通 ONIX 233 XHP（6500V/600A IGBT，中间直流 3750V）",
+    "expected": "阿尔斯通 ONIX 233 XHP（6500V/600A IGBT，中间直流 3750V）"
+  },
+  {
+    "input": "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）",
+    "expected": "阿尔斯通 Agate 微机网络控制（WorldFIP 总线）"
+  },
+  {
+    "input": "≤4,800 mm（降弓状态）（清单值，待核实）",
+    "expected": "≤4,800 mm（降弓状态）"
+  },
+  {
+    "input": "启动 584 kN，持续 455 kN",
+    "expected": "启动 584 kN，持续 455 kN"
+  },
+  {
+    "input": "单节 6 轴（Co-Co）",
+    "expected": "单节 6 轴（Co-Co）"
+  },
+  {
+    "input": "2013 年研制（试制车）",
+    "expected": "2013 年研制（试制车）"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动",
+    "expected": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动"
+  },
+  {
+    "input": "改造前 YJ-288A 三相异步；改造后 YJ-286B 永磁电动机（中车永济制）",
+    "expected": "改造前 YJ-288A 三相异步；改造后 YJ-286B 永磁电动机（中车永济制）"
+  },
+  {
+    "input": "中车永济电机（具体型号未列）",
+    "expected": "中车永济电机"
+  },
+  {
+    "input": "原文未列；轮径 1,250 mm，轴距 2,250~2,100 mm（清单值，待核实）",
+    "expected": ""
+  },
+  {
+    "input": "按 6×22 t 推算约 132 t，标注「推算」（估算）",
+    "expected": "约 132 t，标注「」"
+  },
+  {
+    "input": "持续 7,200 kW，最大 7,500 kW（清单值，待核实）",
+    "expected": "持续 7,200 kW，最大 7,500 kW"
+  },
+  {
+    "input": "启动 500 kN，持续 324 kN",
+    "expected": "启动 500 kN，持续 324 kN"
+  },
+  {
+    "input": "单节机车，6 轴（Co-Co，可最多 3 台重联）",
+    "expected": "单节机车，6 轴（Co-Co，可最多 3 台重联）"
+  },
+  {
+    "input": "2009 年（2008-12 首台下线，2009-10 首批配属上海局试运行）",
+    "expected": "2009 年（2008-12 首台下线，2009-10 首批配属上海局试运行）"
+  },
+  {
+    "input": "交—直—交，IGBT 水冷 VVVF，单轴控制",
+    "expected": "交—直—交，IGBT 水冷 VVVF，单轴控制"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 9,600 kW，制动力 480 kN）+ 空气制动（CCB II）",
+    "expected": "轮盘制动 + 再生制动（电制动 9,600 kW，制动力 480 kN）+ 空气制动（CCB II）"
+  },
+  {
+    "input": "TSG15 型单臂式，车顶 2 台",
+    "expected": "TSG15 型单臂式，车顶 2 台"
+  },
+  {
+    "input": "庞巴迪 MITRAC TM 3800 F（TM-3800N），额定 1,632 kW ×6 台（单轴功率 1,600 kW）",
+    "expected": "庞巴迪 MITRAC TM 3800 F（TM-3800N），额定 1,632 kW ×6 台（单轴功率 1,600 kW）"
+  },
+  {
+    "input": "庞巴迪 MITRAC TC 3300 AC V07（4500V/600A IGBT 水冷，中间直流 2800V）",
+    "expected": "庞巴迪 MITRAC TC 3300 AC V07（4500V/600A IGBT 水冷，中间直流 2800V）"
+  },
+  {
+    "input": "庞巴迪 MITRAC 微机控制（TCN+以太网，32 位，重联最多 3 台）",
+    "expected": "庞巴迪 MITRAC 微机控制（TCN+以太网，32 位，重联最多 3 台）"
+  },
+  {
+    "input": "持续 9,600 kW，最大 9,900 kW（清单值，待核实）",
+    "expected": "持续 9,600 kW，最大 9,900 kW"
+  },
+  {
+    "input": "3 台 IGBT 辅助变流器（1 CVCF + 2 VVVF）",
+    "expected": "3 台 IGBT 辅助变流器（1 CVCF + 2 VVVF）"
+  },
+  {
+    "input": "120 km/h 平直道紧急空制，最大 <1,100 m",
+    "expected": "120 km/h 平直道紧急空制，最大 <1,100 m"
+  },
+  {
+    "input": "平原单机牵引 5,500～6,500 t 货列",
+    "expected": "平原单机牵引 5,500～6,500 t 货列"
+  },
+  {
+    "input": "启动 570 kN，持续 506 kN",
+    "expected": "启动 570 kN，持续 506 kN"
+  },
+  {
+    "input": "单节 6 轴（Co-Co），支持重联",
+    "expected": "单节 6 轴（Co-Co），支持重联"
+  },
+  {
+    "input": "2010 年（2010-09 批量，2010-10 首批配属沈阳等局）",
+    "expected": "2010 年（2010-09 批量，2010-10 首批配属沈阳等局）"
+  },
+  {
+    "input": "138（150）",
+    "expected": "138（150）"
+  },
+  {
+    "input": "23（25）",
+    "expected": "23（25）"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动（CCB II）",
+    "expected": "轮盘制动 + 再生制动（电制动 7,200 kW）+ 空气制动（CCB II）"
+  },
+  {
+    "input": "YJ-85A1（东芝 SEA-107C），额定 1,250 kW ×6 台",
+    "expected": "YJ-85A1（东芝 SEA-107C），额定 1,250 kW ×6 台"
+  },
+  {
+    "input": "东芝 COV071-C0/D0/E0 或中车永济 YGZN2Q245（4500V/900A IGBT，中间直流 2800V）",
+    "expected": "东芝 COV071-C0/D0/E0 或中车永济 YGZN2Q245（4500V/900A IGBT，中间直流 2800V）"
+  },
+  {
+    "input": "东芝 TCMS（基于 TCN，32 位，主/热备冗余）",
+    "expected": "东芝 TCMS（基于 TCN，32 位，主/热备冗余）"
+  },
+  {
+    "input": "持续 7,200 kW（向列车供电时降为 6,400 kW），最大 7,500 kW（清单值，待核实）",
+    "expected": "持续 7,200 kW（向列车供电时降为 6,400 kW），最大 7,500 kW"
+  },
+  {
+    "input": "120 km/h 平直道紧急空制，最大 <800 m（23 t）/ <900 m（25 t）",
+    "expected": "120 km/h 平直道紧急空制，最大 <800 m（23 t）/ <900 m（25 t）"
+  },
+  {
+    "input": "启动 520（570）kN，持续 370（400）kN（23/25 t 轴重）",
+    "expected": "启动 520（570）kN，持续 370（400）kN（23/25 t 轴重）"
+  },
+  {
+    "input": "2013 年（首批 50 台，2013-09 配属沈阳局；2014-01 春运前投用）",
+    "expected": "2013 年（首批 50 台，2013-09 配属沈阳局；2014-01 春运前投用）"
+  },
+  {
+    "input": "Co'Co'（AAR C-C）；华氏 0-6-6-0",
+    "expected": "Co'Co'（AAR C-C）；华氏 0-6-6-0"
+  },
+  {
+    "input": "交—直—交（IEGT 水冷 VVVF）",
+    "expected": "交—直—交（IEGT 水冷 VVVF）"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（电制动 7,200 kW，制动力 250 kN）+ 空气制动",
+    "expected": "轮盘制动 + 再生制动（电制动 7,200 kW，制动力 250 kN）+ 空气制动"
+  },
+  {
+    "input": "DSA-200D 型集电弓（与其他多数交流电机车 TSG15/DSA200 不同）",
+    "expected": "DSA-200D 型集电弓（与其他多数交流电机车 TSG15/DSA200 不同）"
+  },
+  {
+    "input": "YJ-217A（东芝 SEA-110B），中车永济制；额定单台功率未单列（总 7,200 kW）",
+    "expected": "YJ-217A（东芝 SEA-110B），中车永济制；额定单台功率未单列（总 7,200 kW）"
+  },
+  {
+    "input": "东芝 COV097-A0（大连东芝代工），IEGT 水冷 VVVF",
+    "expected": "东芝 COV097-A0（大连东芝代工），IEGT 水冷 VVVF"
+  },
+  {
+    "input": "东芝 TCMS",
+    "expected": "东芝 TCMS"
+  },
+  {
+    "input": "额定 7,200 kW，最高 7,500 kW（清单值，待核实）",
+    "expected": "额定 7,200 kW，最高 7,500 kW"
+  },
+  {
+    "input": "启动 420 kN，持续 324 kN",
+    "expected": "启动 420 kN，持续 324 kN"
+  },
+  {
+    "input": "2016 年出厂（2017-10-22 投入兰新客专）",
+    "expected": "2016 年出厂（2017-10-22 投入兰新客专）"
+  },
+  {
+    "input": "交—直—交流（IEGT 水冷 VVVF）",
+    "expected": "交—直—交流（IEGT 水冷 VVVF）"
+  },
+  {
+    "input": "轮盘制动 + 再生制动（制动力 305 kN）",
+    "expected": "轮盘制动 + 再生制动（制动力 305 kN）"
+  },
+  {
+    "input": "YJ-227A（东芝 SEA-113），三相异步，额定 1,430 kW ×8 台；六连杆中空轴架悬驱动",
+    "expected": "YJ-227A（东芝 SEA-113），三相异步，额定 1,430 kW ×8 台；六连杆中空轴架悬驱动"
+  },
+  {
+    "input": "东芝 COV113-A0（IEGT 水冷 VVVF，大连东芝代工）",
+    "expected": "东芝 COV113-A0（IEGT 水冷 VVVF，大连东芝代工）"
+  },
+  {
+    "input": "2×78 t（约 156 t）（估算）",
+    "expected": "2×78 t（约 156 t）"
+  },
+  {
+    "input": "不低于 160 km/h（营运）；构造 210 km/h；试验 241 km/h（清单值，待核实）",
+    "expected": "不低于 160 km/h（营运）；构造 210 km/h；试验 241 km/h"
+  },
+  {
+    "input": "241 km/h（单机，打破 SS8 中国机车速度纪录）",
+    "expected": "241 km/h（单机，打破 SS8 中国机车速度纪录）"
+  },
+  {
+    "input": "单机或最多三台重联",
+    "expected": "单机或最多三台重联"
+  },
+  {
+    "input": "2008 年 7 月首台下线；2009 年 3 月批量配属沈阳局",
+    "expected": "2008 年 7 月首台下线；2009 年 3 月批量配属沈阳局"
+  },
+  {
+    "input": "\"HTSC China\"三轴转向架（近 SD70MAC 的 HTSC 径向转向架，取消径向功能）",
+    "expected": "\"HTSC China\"三轴转向架（近 SD70MAC 的 HTSC 径向转向架，取消径向功能）"
+  },
+  {
+    "input": "交—直—交流电传动（AC-DC-AC）",
+    "expected": "交—直—交流电传动（AC-DC-AC）"
+  },
+  {
+    "input": "踏面制动 + 电阻制动；空气制动为克诺尔 CCB II 微机电空",
+    "expected": "踏面制动 + 电阻制动；空气制动为克诺尔 CCB II 微机电空"
+  },
+  {
+    "input": "16V265H，16 缸（EMD，V 45°）",
+    "expected": "16V265H，16 缸（EMD，V 45°）"
+  },
+  {
+    "input": "交—直—交流电传动（AC-DC-AC）；无接触网",
+    "expected": "交—直—交流电传动（AC-DC-AC）；无接触网"
+  },
+  {
+    "input": "A2938-5 鼠笼式三相异步（基于西门子 1TB2630 改进），690 kW × 6",
+    "expected": "A2938-5 鼠笼式三相异步（基于西门子 1TB2630 改进），690 kW × 6"
+  },
+  {
+    "input": "EMD EM2000 微机 + FIRE 显示",
+    "expected": "EMD EM2000 微机 + FIRE 显示"
+  },
+  {
+    "input": "桁架式整体承载车体；底架鱼腹结构整体承载式燃油箱（钢材牌号未明）",
+    "expected": "桁架式整体承载车体；底架鱼腹结构整体承载式燃油箱（钢材牌号未明）"
+  },
+  {
+    "input": "双端司机室、双侧贯通内走廊；司机室整体独立、与车体悬浮式连接",
+    "expected": "双端司机室、双侧贯通内走廊；司机室整体独立、与车体悬浮式连接"
+  },
+  {
+    "input": "主辅发电机同轴副发电机（347 kVA）",
+    "expected": "主辅发电机同轴副发电机（347 kVA）"
+  },
+  {
+    "input": "TA20JBF-TA9C 主辅发电机（主 4,403 kVA / 副 347 kVA）；二极管整流，直流输出 2,650 V",
+    "expected": "TA20JBF-TA9C 主辅发电机（主 4,403 kVA / 副 347 kVA）；二极管整流，直流输出 2,650 V"
+  },
+  {
+    "input": "设计平直道单机 5,000 t；实际单机牵引 10,000 t 煤炭重载（通霍线）；神华两台黄骅港重载调车",
+    "expected": "设计平直道单机 5,000 t；实际单机牵引 10,000 t 煤炭重载（通霍线）；神华两台黄骅港重载调车"
+  },
+  {
+    "input": "起动 620 kN；持续 598 kN（按 1,013 mm 轮径）",
+    "expected": "起动 620 kN；持续 598 kN（按 1,013 mm 轮径）"
+  },
+  {
+    "input": "2008 年（进口样车抵华试运行）；2009 年 5 月批量配属哈尔滨局",
+    "expected": "2008 年（进口样车抵华试运行）；2009 年 5 月批量配属哈尔滨局"
+  },
+  {
+    "input": "踏面制动 + 电阻制动（制动功率 4,004 kW；空气制动克诺尔 CCB II 电空）",
+    "expected": "踏面制动 + 电阻制动（制动功率 4,004 kW；空气制动克诺尔 CCB II 电空）"
+  },
+  {
+    "input": "GEVO-16，16 缸（V 45°，四冲程涡轮增压）",
+    "expected": "GEVO-16，16 缸（V 45°，四冲程涡轮增压）"
+  },
+  {
+    "input": "5GEB32B1 鼠笼式三相异步，693 kW × 6",
+    "expected": "5GEB32B1 鼠笼式三相异步，693 kW × 6"
+  },
+  {
+    "input": "GE 综合控制架构（CCA），3 台智能显示器、奔腾 MMX 处理器、ARCNET 局域网",
+    "expected": "GE 综合控制架构（CCA），3 台智能显示器、奔腾 MMX 处理器、ARCNET 局域网"
+  },
+  {
+    "input": "高强度车架承载式结构；底架双箱形梁及整体承载式燃油箱（牌号未提）",
+    "expected": "高强度车架承载式结构；底架双箱形梁及整体承载式燃油箱（牌号未提）"
+  },
+  {
+    "input": "单端司机室（单司机室外走廊）；后期双司机室改进型（编号 2001 起）",
+    "expected": "单端司机室（单司机室外走廊）；后期双司机室改进型（编号 2001 起）"
+  },
+  {
+    "input": "辅助发电机（490 kVA）供主发电机励磁、冷却风机、蓄电池充电、辅助电机",
+    "expected": "辅助发电机（490 kVA）供主发电机励磁、冷却风机、蓄电池充电、辅助电机"
+  },
+  {
+    "input": "5GMG201E1 三相交流同步牵引辅助发电机（主 4,690 kVA）；二极管整流，直流输出 1,400 V",
+    "expected": "5GMG201E1 三相交流同步牵引辅助发电机（主 4,690 kVA）；二极管整流，直流输出 1,400 V"
+  },
+  {
+    "input": "平直道单机 5,000 t；南疆吐鲁番—库尔勒由 2,200 t 提至 2,800 t",
+    "expected": "平直道单机 5,000 t；南疆吐鲁番—库尔勒由 2,200 t 提至 2,800 t"
+  },
+  {
+    "input": "持续 565 kN；起动 620 kN（牵引功率 4,003 kW）",
+    "expected": "持续 565 kN；起动 620 kN（牵引功率 4,003 kW）"
+  },
+  {
+    "input": "2013 年研制成功；2014 年量产",
+    "expected": "2013 年研制成功；2014 年量产"
+  },
+  {
+    "input": "R12V280ZJ，12 缸（缸径 280 × 行程 300 mm）；发动机功率 3,530 kW",
+    "expected": "R12V280ZJ，12 缸（缸径 280 × 行程 300 mm）；发动机功率 3,530 kW"
+  },
+  {
+    "input": "TGA-22 调速（株洲中车时代电气制 IGBT 水冷 VVVF 变流柜）",
+    "expected": "TGA-22 调速（株洲中车时代电气制 IGBT 水冷 VVVF 变流柜）"
+  },
+  {
+    "input": "CDJF212 主辅发电机",
+    "expected": "CDJF212 主辅发电机"
+  },
+  {
+    "input": "准轨 13 号（或 100 型）；口岸型 CA-3 车钩",
+    "expected": "准轨 13 号（或 100 型）；口岸型 CA-3 车钩"
+  },
+  {
+    "input": "最大 560 kN；持续 540 kN",
+    "expected": "最大 560 kN；持续 540 kN"
+  },
+  {
+    "input": "单节六轴机车（常双机重联牵引重载，但机车本体系单节）",
+    "expected": "单节六轴机车（常双机重联牵引重载，但机车本体系单节）"
+  },
+  {
+    "input": "1979年研制成功，1986年批量生产（生产期 1978—2007）",
+    "expected": "1979年研制成功，1986年批量生产（生产期 1978—2007）"
+  },
+  {
+    "input": "UIC：Co'Co'；华氏：0-6-6-0",
+    "expected": "UIC：Co'Co'；华氏：0-6-6-0"
+  },
+  {
+    "input": "三轴转向架（首台曾用均衡梁组合式后弃用；后期独立悬挂；4000系平行拉杆牵引装置，无单独型号代号）",
+    "expected": "三轴转向架（首台曾用均衡梁组合式后弃用；后期独立悬挂；4000系平行拉杆牵引装置，无单独型号代号）"
+  },
+  {
+    "input": "交—直（交—直流电传动）",
+    "expected": "交—直（交—直流电传动）"
+  },
+  {
+    "input": "踏面制动 + 电阻制动（4000系为加馈电阻制动，电阻制动功率约4,000 kW）；列车空气制动",
+    "expected": "踏面制动 + 电阻制动（4000系为加馈电阻制动，电阻制动功率约4,000 kW）；列车空气制动"
+  },
+  {
+    "input": "单相交流 25 kV / 50 Hz",
+    "expected": "单相交流 25 kV / 50 Hz"
+  },
+  {
+    "input": "ZQ800-1（ZD103）× 6；小时功率 800 kW，持续 720 kW，额定电压 1,550 V",
+    "expected": "ZQ800-1（ZD103）× 6；小时功率 800 kW，持续 720 kW，额定电压 1,550 V"
+  },
+  {
+    "input": "双拍全波桥式整流；早期低压侧调压开关+晶闸管相控，4000系为不等分三段半控桥相控无级调压",
+    "expected": "双拍全波桥式整流；早期低压侧调压开关+晶闸管相控，4000系为不等分三段半控桥相控无级调压"
+  },
+  {
+    "input": "早期8级级间晶闸管相控平滑调压；4000系全相控平滑调压，恒流限制控制",
+    "expected": "早期8级级间晶闸管相控平滑调压；4000系全相控平滑调压，恒流限制控制"
+  },
+  {
+    "input": "4,700 mm（落弓状态）；车顶平面至轨面 4,380 mm（清单值，待核实）",
+    "expected": "4,700 mm（落弓状态）；车顶平面至轨面 4,380 mm"
+  },
+  {
+    "input": "持续 4,320 kW；小时 4,800 kW（正文另述小时4,900 kW）（清单值，待核实）",
+    "expected": "持续 4,320 kW；小时 4,800 kW"
+  },
+  {
+    "input": "框架式整体承载钢结构（轻量化，具体牌号未找到）（清单值，待核实）",
+    "expected": "框架式整体承载钢结构（轻量化）"
+  },
+  {
+    "input": "两端司机室门（具体数量未找到）（清单值，待核实）",
+    "expected": "两端司机室门"
+  },
+  {
+    "input": "两端司机室、双侧内走廊",
+    "expected": "两端司机室、双侧内走廊"
+  },
+  {
+    "input": "大秦线万吨试验“不到800 m”（双机重联10,698 t，1990年）",
+    "expected": "大秦线万吨试验“不到800 m”（双机重联10,698 t，1990年）"
+  },
+  {
+    "input": "双机重联万吨级：1983年试验总重 10,081 t；1990年 10,698 t（大秦铁路）",
+    "expected": "双机重联万吨级：1983年试验总重 10,081 t；1990年 10,698 t（大秦铁路）"
+  },
+  {
+    "input": "0.367 km/h/s（设计值）",
+    "expected": "0.367 km/h/s（设计值）"
+  },
+  {
+    "input": "起动 470 kN；持续 317.8 kN",
+    "expected": "起动 470 kN；持续 317.8 kN"
+  },
+  {
+    "input": "固定重联十二轴（两节相同六轴机车通过中间车钩、橡胶联挂风挡、电气/空气重联管线连接；无外重联，不能另与一台 SS3B 重联）",
+    "expected": "固定重联十二轴（两节相同六轴机车通过中间车钩、橡胶联挂风挡、电气/空气重联管线连接；无外重联，不能另与一台 SS3B 重联）"
+  },
+  {
+    "input": "2002年（2002.12 首两组出厂，2003.1 试运行；生产期 2002—2011）",
+    "expected": "2002年（2002.12 首两组出厂，2003.1 试运行；生产期 2002—2011）"
+  },
+  {
+    "input": "2×(Co'Co')（UIC：Co'Co'+Co'Co'）",
+    "expected": "2×(Co'Co')（UIC：Co'Co'+Co'Co'）"
+  },
+  {
+    "input": "三轴不等轴距转向架（与 SS3 4000系相同，无单独型号代号）",
+    "expected": "三轴不等轴距转向架（与 SS3 4000系相同，无单独型号代号）"
+  },
+  {
+    "input": "交—直",
+    "expected": "交—直"
+  },
+  {
+    "input": "踏面制动 + 加馈电阻制动（电气制动轮周功率达 8,000 kW）；电控空气制动",
+    "expected": "踏面制动 + 加馈电阻制动（电气制动轮周功率达 8,000 kW）；电控空气制动"
+  },
+  {
+    "input": "DSA200 型（每节司机室后车顶一台）",
+    "expected": "DSA200 型（每节司机室后车顶一台）"
+  },
+  {
+    "input": "ZQ800-1（ZD103）× 6/节；小时 800 kW，持续 720 kW，额定 1,550 V",
+    "expected": "ZQ800-1（ZD103）× 6/节；小时 800 kW，持续 720 kW，额定 1,550 V"
+  },
+  {
+    "input": "主变压器低压侧晶闸管不等分三段半控桥相控平滑调压，双拍全波桥式整流",
+    "expected": "主变压器低压侧晶闸管不等分三段半控桥相控平滑调压，双拍全波桥式整流"
+  },
+  {
+    "input": "不等分三段半控桥相控无级调压；基于 TCN（MVB+WTB）的分布式网络控制",
+    "expected": "不等分三段半控桥相控无级调压；基于 TCN（MVB+WTB）的分布式网络控制"
+  },
+  {
+    "input": "2 × 138 t = 276 t（清单值，待核实）",
+    "expected": "2 × 138 t = 276 t"
+  },
+  {
+    "input": "2 × 4,320 kW（持续）；2 × 4,800 kW（小时）（正文另述持续 2×4,350 kW）（清单值，待核实）",
+    "expected": "2 × 4,320 kW（持续）；2 × 4,800 kW（小时）"
+  },
+  {
+    "input": "框架式整体承载钢结构，贯通式双侧内走廊",
+    "expected": "框架式整体承载钢结构，贯通式双侧内走廊"
+  },
+  {
+    "input": "每节一端司机室，两节间中间走廊连通",
+    "expected": "每节一端司机室，两节间中间走廊连通"
+  },
+  {
+    "input": "中间车钩（未找到具体型号）（清单值，待核实）",
+    "expected": "中间车钩"
+  },
+  {
+    "input": "4‰ 直线坡道：停坡起动 10,000 t，均衡速度 54 km/h；6‰ 坡道：6,000 t，64 km/h；12‰～13‰ 长大坡道实测牵引 4,000 t",
+    "expected": "4‰ 直线坡道：停坡起动 10,000 t，均衡速度 54 km/h；6‰ 坡道：6,000 t，64 km/h；12‰～13‰ 长大坡道实测牵引 4,000 t"
+  },
+  {
+    "input": "持续 2 × 317.8 = 635.6 kN；起动 2 × 470.9 = 941.8 kN",
+    "expected": "持续 2 × 317.8 = 635.6 kN；起动 2 × 470.9 = 941.8 kN"
+  },
+  {
+    "input": "双机重联 8 轴（两节相同四轴机车经中间车钩+橡胶风挡连接；两端设重联装置，可再与另一台八轴机车重联）",
+    "expected": "双机重联 8 轴（两节相同四轴机车经中间车钩+橡胶风挡连接；两端设重联装置，可再与另一台八轴机车重联）"
+  },
+  {
+    "input": "1985.9 首台（0001）落成；1989 批量生产；1993 起 SS4 改型（SS4G）批量",
+    "expected": "1985.9 首台（0001）落成；1989 批量生产；1993 起 SS4 改型（SS4G）批量"
+  },
+  {
+    "input": "2×(Bo-Bo)（UIC：Bo-Bo+Bo-Bo；华氏：0-4-4-0+0-4-4-0）",
+    "expected": "2×(Bo-Bo)（UIC：Bo-Bo+Bo-Bo；华氏：0-4-4-0+0-4-4-0）"
+  },
+  {
+    "input": "四台两轴转向架（基础型平行牵引杆；改进型推挽式中间单斜拉杆；无单独型号代号，二者车体接口不通用）",
+    "expected": "四台两轴转向架（基础型平行牵引杆；改进型推挽式中间单斜拉杆；无单独型号代号，二者车体接口不通用）"
+  },
+  {
+    "input": "踏面制动 + 加馈电阻制动（电制动功率 5,570 kW，制动力 363 kN）；改进型增空电联合制动",
+    "expected": "踏面制动 + 加馈电阻制动（电制动功率 5,570 kW，制动力 363 kN）；改进型增空电联合制动"
+  },
+  {
+    "input": "ZD105 / ZD105A × 8（台）；单台 800 kW 串励直流",
+    "expected": "ZD105 / ZD105A × 8（台）；单台 800 kW 串励直流"
+  },
+  {
+    "input": "晶闸管多段桥相控整流",
+    "expected": "晶闸管多段桥相控整流"
+  },
+  {
+    "input": "基础型：经济四段半控桥晶闸管相控平滑调压，恒压/恒流控制；改进型 SS4G：不等分三段半控桥，恒流准恒速控制，微机控制",
+    "expected": "基础型：经济四段半控桥晶闸管相控平滑调压，恒压/恒流控制；改进型 SS4G：不等分三段半控桥，恒流准恒速控制，微机控制"
+  },
+  {
+    "input": "2 × 92 t = 184 t（清单值，待核实）",
+    "expected": "2 × 92 t = 184 t"
+  },
+  {
+    "input": "单节：16,416 mm（车钩中心距）/ 15,200 mm（车底架长）；双机总：32,832 mm / 30,400 mm（清单值，待核实）",
+    "expected": "单节：16,416 mm（车钩中心距）/ 15,200 mm（车底架长）；双机总：32,832 mm / 30,400 mm"
+  },
+  {
+    "input": "6,400 kW（双机重联总持续功率）；单节推算 3,200 kW（按 8×800 kW 均分两节）（估算）",
+    "expected": "6,400 kW（双机重联总持续功率）；单节 3,200 kW（按 8×800 kW 均分两节）"
+  },
+  {
+    "input": "整体承载式低合金高强度钢板全焊接（非承载件用铝合金）",
+    "expected": "整体承载式低合金高强度钢板全焊接（非承载件用铝合金）"
+  },
+  {
+    "input": "每节两端司机室、双侧纵向内走廊",
+    "expected": "每节两端司机室、双侧纵向内走廊"
+  },
+  {
+    "input": "传统劈相机及电容分相起动的单—三相变流（每节1台劈相机）",
+    "expected": "传统劈相机及电容分相起动的单—三相变流（每节1台劈相机）"
+  },
+  {
+    "input": "中间车钩（两节连接），机车两端设重联装置（具体型号未找到）（清单值，待核实）",
+    "expected": "中间车钩（两节连接），机车两端设重联装置"
+  },
+  {
+    "input": "未给出单机固定吨位；用于长大列车重载，大秦铁路曾以 4 台 SS4 组成 2 万吨组合列车（4×5,000 t）",
+    "expected": "未给出单机固定吨位；用于长大列车重载，大秦铁路曾以 4 台 SS4 组成 2 万吨组合列车（4×5,000 t）"
+  },
+  {
+    "input": "起动 628 kN；持续 436.5 kN",
+    "expected": "起动 628 kN；持续 436.5 kN"
+  },
+  {
+    "input": "双机重联 2×(Bo-Bo)，可分离独立运行、外重联组16轴",
+    "expected": "双机重联 2×(Bo-Bo)，可分离独立运行、外重联组16轴"
+  },
+  {
+    "input": "1995.12 首台（0001）；1996.8 运用考核",
+    "expected": "1995.12 首台（0001）；1996.8 运用考核"
+  },
+  {
+    "input": "2(Bo-Bo)",
+    "expected": "2(Bo-Bo)"
+  },
+  {
+    "input": "两轴转向架，中央低位斜拉杆推挽式（参照8K）",
+    "expected": "两轴转向架，中央低位斜拉杆推挽式（参照8K）"
+  },
+  {
+    "input": "25 kV / 50 Hz",
+    "expected": "25 kV / 50 Hz"
+  },
+  {
+    "input": "TSG3-630/25 单臂式（仿8K）",
+    "expected": "TSG3-630/25 单臂式（仿8K）"
+  },
+  {
+    "input": "ZD114/ZD114A × 8（株洲—日立，800 kW）",
+    "expected": "ZD114/ZD114A × 8（株洲—日立，800 kW）"
+  },
+  {
+    "input": "微机控制+故障自动检测（源自8K国产化诊断系统）",
+    "expected": "微机控制+故障自动检测（源自8K国产化诊断系统）"
+  },
+  {
+    "input": "同左（2×16,416 / 2×15,200 mm）（清单值，待核实）",
+    "expected": "（2×16,416 / 2×15,200 mm）"
+  },
+  {
+    "input": "双劈相机辅助电路系统",
+    "expected": "双劈相机辅助电路系统"
+  },
+  {
+    "input": "起动 628 kN；持续 450 kN",
+    "expected": "起动 628 kN；持续 450 kN"
+  },
+  {
+    "input": "双机重联 2×(Bo-Bo)",
+    "expected": "双机重联 2×(Bo-Bo)"
+  },
+  {
+    "input": "1993（从0159起）",
+    "expected": "1993（从0159起）"
+  },
+  {
+    "input": "两轴转向架，推挽式中间单斜拉杆（粘着0.925）",
+    "expected": "两轴转向架，推挽式中间单斜拉杆（粘着0.925）"
+  },
+  {
+    "input": "踏面+加馈电阻（5,570 kW）+ 空电联合制动",
+    "expected": "踏面+加馈电阻（5,570 kW）+ 空电联合制动"
+  },
+  {
+    "input": "ZD105/ZD105A × 8（800 kW）",
+    "expected": "ZD105/ZD105A × 8（800 kW）"
+  },
+  {
+    "input": "不等分三段半控桥",
+    "expected": "不等分三段半控桥"
+  },
+  {
+    "input": "微机控制、恒流准恒速",
+    "expected": "微机控制、恒流准恒速"
+  },
+  {
+    "input": "双机 32,832 mm（钩距）/ 30,400 mm（架长）（清单值，待核实）",
+    "expected": "双机 32,832 mm（钩距）/ 30,400 mm（架长）"
+  },
+  {
+    "input": "整体承载全焊接，大顶盖高台架",
+    "expected": "整体承载全焊接，大顶盖高台架"
+  },
+  {
+    "input": "每节两端司机室、双侧内走廊",
+    "expected": "每节两端司机室、双侧内走廊"
+  },
+  {
+    "input": "劈相机单—三相变流",
+    "expected": "劈相机单—三相变流"
+  },
+  {
+    "input": "中间车钩（具体型号未找到）（清单值，待核实）",
+    "expected": "中间车钩"
+  },
+  {
+    "input": "单节六轴机车（机车牵引）",
+    "expected": "单节六轴机车（机车牵引）"
+  },
+  {
+    "input": "1992.12 首台出厂；1993.3 宝成线考核；1996 批量",
+    "expected": "1992.12 首台出厂；1993.3 宝成线考核；1996 批量"
+  },
+  {
+    "input": "UIC：Bo'Bo'Bo'（三台二轴转向架，全动轴）",
+    "expected": "UIC：Bo'Bo'Bo'（三台二轴转向架，全动轴）"
+  },
+  {
+    "input": "无摇枕转向架（借鉴6K，旁承弹簧承载）；中间转向架横向位移220 mm；固定轴距2,880 mm",
+    "expected": "无摇枕转向架（借鉴6K，旁承弹簧承载）；中间转向架横向位移220 mm；固定轴距2,880 mm"
+  },
+  {
+    "input": "踏面制动 + 再生制动（电制动功率 4,000 kW）；列车空气制动",
+    "expected": "踏面制动 + 再生制动（电制动功率 4,000 kW）；列车空气制动"
+  },
+  {
+    "input": "TSG3 型（仿8K）或 LV-2600III 型（仿6K 法维莱）单臂式",
+    "expected": "TSG3 型（仿8K）或 LV-2600III 型（仿6K 法维莱）单臂式"
+  },
+  {
+    "input": "ZD111 × 6（客运型 ZD120 × 6）；ZD111 复励脉流，持续 800 kW/台",
+    "expected": "ZD111 × 6（客运型 ZD120 × 6）；ZD111 复励脉流，持续 800 kW/台"
+  },
+  {
+    "input": "晶闸管两段串联相控整流桥（一段半控+一段全控）",
+    "expected": "晶闸管两段串联相控整流桥（一段半控+一段全控）"
+  },
+  {
+    "input": "两段串联相控无级调速，恒流起动、准恒速运行；微机防空转（16位 8098）",
+    "expected": "两段串联相控无级调速，恒流起动、准恒速运行；微机防空转（16位 8098）"
+  },
+  {
+    "input": "框架式整体承载钢结构",
+    "expected": "框架式整体承载钢结构"
+  },
+  {
+    "input": "两端司机室、双侧走廊",
+    "expected": "两端司机室、双侧走廊"
+  },
+  {
+    "input": "主变压器预留 800 kVA、1,500 V×2 交流供电绕组（列车供电功能未开放）；车体通风",
+    "expected": "主变压器预留 800 kVA、1,500 V×2 交流供电绕组（列车供电功能未开放）；车体通风"
+  },
+  {
+    "input": "起动 485 kN；持续 351 kN（客运型起动310 kN）",
+    "expected": "起动 485 kN；持续 351 kN（客运型起动310 kN）"
+  },
+  {
+    "input": "单节六轴机车（曾牵引 17 节客车）",
+    "expected": "单节六轴机车（曾牵引 17 节客车）"
+  },
+  {
+    "input": "2001年底首台（0001）；2002.2 陇海线考核（生产期 2001—2006）",
+    "expected": "2001年底首台（0001）；2002.2 陇海线考核（生产期 2001—2006）"
+  },
+  {
+    "input": "六轴 Co-Co，架承式全悬挂，双侧六连杆轮对空心轴驱动（与 SS8 基本相同）",
+    "expected": "六轴 Co-Co，架承式全悬挂，双侧六连杆轮对空心轴驱动（与 SS8 基本相同）"
+  },
+  {
+    "input": "踏面制动 + 加馈电阻制动（电制动功率 4,000 kW，制动力 150 kN / 10～96 km/h）",
+    "expected": "踏面制动 + 加馈电阻制动（电制动功率 4,000 kW，制动力 150 kN / 10～96 km/h）"
+  },
+  {
+    "input": "DSA200 型",
+    "expected": "DSA200 型"
+  },
+  {
+    "input": "ZD120A × 6；单台 800 kW",
+    "expected": "ZD120A × 6；单台 800 kW"
+  },
+  {
+    "input": "三段不等分半控整流桥",
+    "expected": "三段不等分半控整流桥"
+  },
+  {
+    "input": "相控无级调压（三段不等分半控整流桥）；微机控制+LCU",
+    "expected": "相控无级调压（三段不等分半控整流桥）；微机控制+LCU"
+  },
+  {
+    "input": "框架式整体承载钢结构，流线型司机室",
+    "expected": "框架式整体承载钢结构，流线型司机室"
+  },
+  {
+    "input": "两端司机室（流线型）",
+    "expected": "两端司机室（流线型）"
+  },
+  {
+    "input": "四象限交流辅助变流器（国内直流传动机车首次）；2 套 DC600V 列车供电（见下）",
+    "expected": "四象限交流辅助变流器（国内直流传动机车首次）；2 套 DC600V 列车供电（见下）"
+  },
+  {
+    "input": "200.3 km/h（瞬时，京广试验）；持续 187 km/h",
+    "expected": "200.3 km/h（瞬时，京广试验）；持续 187 km/h"
+  },
+  {
+    "input": "持续 171 kN；起动 245 kN",
+    "expected": "持续 171 kN；起动 245 kN"
+  },
+  {
+    "input": "单节四轴机车（机车牵引）",
+    "expected": "单节四轴机车（机车牵引）"
+  },
+  {
+    "input": "1995年（1995.2 首两台样车，1995.8 正式牵引旅客列车；2001 停产）",
+    "expected": "1995年（1995.2 首两台样车，1995.8 正式牵引旅客列车；2001 停产）"
+  },
+  {
+    "input": "UIC：Bo'Bo'（华氏：0-4-4-0）——四轴，非 Co-Co",
+    "expected": "UIC：Bo'Bo'（华氏：0-4-4-0）——四轴，非 Co-Co"
+  },
+  {
+    "input": "两台相同架悬式二轴转向架，轮对空心轴六连杆弹性传动（无单独型号代号）",
+    "expected": "两台相同架悬式二轴转向架，轮对空心轴六连杆弹性传动（无单独型号代号）"
+  },
+  {
+    "input": "加馈电阻制动（机车动态制动，功率 2,700 kW，制动力 130 kN）；列车电空制动",
+    "expected": "加馈电阻制动（机车动态制动，功率 2,700 kW，制动力 130 kN）；列车电空制动"
+  },
+  {
+    "input": "早期 TSG3 630/25 型；后期全数更换为 DSA200 型（部分 DSA150）",
+    "expected": "早期 TSG3 630/25 型；后期全数更换为 DSA200 型（部分 DSA150）"
+  },
+  {
+    "input": "ZD115 × 4；额定 900 kW（全叠片焊接机座、带补偿绕组六极串励）；原型车曾用 ZD107 800 kW",
+    "expected": "ZD115 × 4；额定 900 kW（全叠片焊接机座、带补偿绕组六极串励）；原型车曾用 ZD107 800 kW"
+  },
+  {
+    "input": "不等分三段半控桥相控整流",
+    "expected": "不等分三段半控桥相控整流"
+  },
+  {
+    "input": "晶闸管相控无级调速，晶闸管分路无级磁场削弱；微机控制+LCU",
+    "expected": "晶闸管相控无级调速，晶闸管分路无级磁场削弱；微机控制+LCU"
+  },
+  {
+    "input": "框架式整体承载全钢焊接（轻量化）",
+    "expected": "框架式整体承载全钢焊接（轻量化）"
+  },
+  {
+    "input": "两端司机室、双侧走廊，司机室倾斜减阻",
+    "expected": "两端司机室、双侧走廊，司机室倾斜减阻"
+  },
+  {
+    "input": "单—三相旋转劈相机；带 DC600V 列车供电（见下）",
+    "expected": "单—三相旋转劈相机；带 DC600V 列车供电（见下）"
+  },
+  {
+    "input": "240 km/h（1998.6.24 SS8-0001，试验纪录）",
+    "expected": "240 km/h（1998.6.24 SS8-0001，试验纪录）"
+  },
+  {
+    "input": "最大 210 kN；持续 126 kN",
+    "expected": "最大 210 kN；持续 126 kN"
+  },
+  {
+    "input": "11 辆固定编组",
+    "expected": "11 辆固定编组"
+  },
+  {
+    "input": "8 号车设 2 个轮椅席位",
+    "expected": "8 号车设 2 个轮椅席位"
+  },
+  {
+    "input": "455 座及 2 个行动不便旅客位置（FS 2019 配置）",
+    "expected": "455 座及 2 个行动不便旅客位置（FS 2019 配置）"
+  },
+  {
+    "input": "16 台三相异步电机，50% 车轴为动轴",
+    "expected": "16 台三相异步电机，50% 车轴为动轴"
+  },
+  {
+    "input": "ERTMS / ETCS",
+    "expected": "ERTMS / ETCS"
+  },
+  {
+    "input": "Executive、Business、Premium、Standard（FS 2019）",
+    "expected": "Executive、Business、Premium、Standard（FS 2019）"
+  },
+  {
+    "input": "Wi-Fi、电源插座、客室显示屏、空调",
+    "expected": "Wi-Fi、电源插座、客室显示屏、空调"
+  },
+  {
+    "input": "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置",
+    "expected": "无障碍空间和出入口；2019 资料列出 2 个行动不便旅客位置"
+  },
+  {
+    "input": "8 辆，动力分散式 4M4T；DM1–TT2–M3–T4–T5–M6–TT7–DM8",
+    "expected": "8 辆，动力分散式 4M4T；DM1–TT2–M3–T4–T5–M6–TT7–DM8"
+  },
+  {
+    "input": "UIC 分类 B′o B′o + 2′2′ + B′o B′o + 2′2′ + 2′2′ + B′o B′o + 2′2′ + B′o B′o",
+    "expected": "UIC 分类 B′o B′o + 2′2′ + B′o B′o + 2′2′ + 2′2′ + B′o B′o + 2′2′ + B′o B′o"
+  },
+  {
+    "input": "393.8（2016-02-26 都灵–米兰线，意大利铁路速度纪录）；389（2015-11-26 测试）",
+    "expected": "393.8（2016-02-26 都灵–米兰线，意大利铁路速度纪录）；389（2015-11-26 测试）"
+  },
+  {
+    "input": "再生制动 + 动力（电阻）制动 + 电空制动",
+    "expected": "再生制动 + 动力（电阻）制动 + 电空制动"
+  },
+  {
+    "input": "水冷 IGBT-VVVF 逆变器 + 三相交流异步电机（牵引系统）",
+    "expected": "水冷 IGBT-VVVF 逆变器 + 三相交流异步电机（牵引系统）"
+  },
+  {
+    "input": "25 kV 50 Hz AC、3 kV DC、1.5 kV DC；15 kV AC 为选装方案",
+    "expected": "25 kV 50 Hz AC、3 kV DC、1.5 kV DC；15 kV AC 为选装方案"
+  },
+  {
+    "input": "受电弓（架空接触网）",
+    "expected": "受电弓（架空接触网）"
+  },
+  {
+    "input": "16 台水冷 IGBT 牵引逆变器",
+    "expected": "16 台水冷 IGBT 牵引逆变器"
+  },
+  {
+    "input": "SCMT、ETCS、ERTMS",
+    "expected": "SCMT、ETCS、ERTMS"
+  },
+  {
+    "input": "FS 2019 配置：Executive 10 座、Business 69 座、Premium 76 座、Standard 300 座；另设 2 个行动不便旅客位置",
+    "expected": "FS 2019 配置：Executive 10 座、Business 69 座、Premium 76 座、Standard 300 座；另设 2 个行动不便旅客位置"
+  },
+  {
+    "input": "历史九辆编组；初期亦有六辆及八辆配置",
+    "expected": "历史九辆编组；初期亦有六辆及八辆配置"
+  },
+  {
+    "input": "动车 (1A)(A1)；拖车按实际编组区分",
+    "expected": "动车 (1A)(A1)；拖车按实际编组区分"
+  },
+  {
+    "input": "890（动轮）",
+    "expected": "890（动轮）"
+  },
+  {
+    "input": "带驾驶室车厢 26,900；中间车厢 24,700（IT Wiki）；列车总长 234,000（9 辆编组，DE Wiki）/ 233.9 m（EN Wiki）",
+    "expected": "带驾驶室车厢 26,900；中间车厢 24,700；列车总长 234,000（9 辆编组，）/ 233.9 m"
+  },
+  {
+    "input": "435（9 辆编组，DE Wiki 信息框 \"Leermasse\"）",
+    "expected": "435（9 辆编组，）"
+  },
+  {
+    "input": "小时功率 5568（8 辆动力配置基准）；持续功率 5008",
+    "expected": "小时功率 5568（8 辆动力配置基准）；持续功率 5008"
+  },
+  {
+    "input": "190–208",
+    "expected": "190–208"
+  },
+  {
+    "input": "直—直（DC 斩波器）驱动直流牵引电动机；每动车 2 台，传动比 34/63",
+    "expected": "直—直（DC 斩波器）驱动直流牵引电动机；每动车 2 台，传动比 34/63"
+  },
+  {
+    "input": "3,000 V 直流（3 kV DC）",
+    "expected": "3,000 V 直流（3 kV DC）"
+  },
+  {
+    "input": "架空接触网 + 受电弓",
+    "expected": "架空接触网 + 受电弓"
+  },
+  {
+    "input": "直流牵引电动机，16 台（EN Wiki；IT Wiki：每动车 2 台，全列共 16 台）；具体型号未找到",
+    "expected": "直流牵引电动机，16 台"
+  },
+  {
+    "input": "电子斩波器（frazionatore elettronico / full chopper），由 Ercole Marelli 提供",
+    "expected": "电子斩波器（frazionatore elettronico / full chopper），由 Ercole Marelli 提供"
+  },
+  {
+    "input": "390（126 一等 + 264 二等，信息框基准；历史上曾为 172+218、132+258 等）",
+    "expected": "390（126 一等 + 264 二等，）"
+  },
+  {
+    "input": "初期仅一等；后引入二等；二等亦为 2+1 布局（IT Wiki）；含 RH 无障碍 / 餐车车厢",
+    "expected": "初期仅一等；后引入二等；二等亦为 2+1 布局；含 RH 无障碍 / 餐车车厢"
+  },
+  {
+    "input": "含 RH 无障碍车厢（具体配置未详）",
+    "expected": "含 RH 无障碍车厢（具体配置未详）"
+  },
+  {
+    "input": "餐车（部分编组）",
+    "expected": "餐车（部分编组）"
+  },
+  {
+    "input": "1985–1992（意大利资料）；清单另记 1987–1992",
+    "expected": "1985–1992（意大利资料）"
+  },
+  {
+    "input": "9 辆固定编组",
+    "expected": "9 辆固定编组"
+  },
+  {
+    "input": "动车 (1A)(A1)；拖车 2'2'（IT Wiki；DE Wiki 全列串列：(1A)'(A1)'+(1A)'(A1)'+2'2'+2'2'+(1A)'(A1)'+(1A)'(A1)'+2'2'+(1A)'(A1)'+(1A)'(A1)'）",
+    "expected": "动车 (1A)(A1)；拖车 2'2'"
+  },
+  {
+    "input": "列车总长 236,600（DE Wiki）/ 236 m（EN Wiki）；单节长度未找到",
+    "expected": "列车总长 236,600/ 236 m"
+  },
+  {
+    "input": "406.5（德语资料空重；440 为意大利资料运行质量）",
+    "expected": "406.5（德语资料空重；440 为意大利资料运行质量）"
+  },
+  {
+    "input": "13.5（EN Wiki）【注：WikiMili 称约 14.5 t / 轴，存冲突】",
+    "expected": "13.5"
+  },
+  {
+    "input": "5880（意大利资料小时功率）；德语资料另记小时 6000、持续 5880，口径待统一",
+    "expected": "5880（意大利资料小时功率）；德语资料另记小时 6000、持续 5880，口径待统一"
+  },
+  {
+    "input": "208（IT Wiki）【来源冲突：DE Wiki 列 260 kN】",
+    "expected": "208"
+  },
+  {
+    "input": "电力制动为电阻制动（reostatico，可回馈模式）；机械制动为盘形制动（dischi），由 Wabcontrol 电空装置控制",
+    "expected": "电力制动为电阻制动（reostatico，可回馈模式）；机械制动为盘形制动（dischi），由 Wabcontrol 电空装置控制"
+  },
+  {
+    "input": "三相异步牵引电动机，GTO-VVVF 逆变器",
+    "expected": "三相异步牵引电动机，GTO-VVVF 逆变器"
+  },
+  {
+    "input": "3,000 V 直流（单电压，仅意大利网）",
+    "expected": "3,000 V 直流（单电压，仅意大利网）"
+  },
+  {
+    "input": "12 台三相异步电动机（IT Wiki）；型号未找到",
+    "expected": "12 台三相异步电动机"
+  },
+  {
+    "input": "GTO 技术 VVVF 逆变器（每牵引单元 1 台）",
+    "expected": "GTO 技术 VVVF 逆变器（每牵引单元 1 台）"
+  },
+  {
+    "input": "超过 220 km/h 时启用 \"Apparato Controllo Instabilità Carrelli\"（车体 / 转向架失稳监控）",
+    "expected": "超过 220 km/h 时启用 \"Apparato Controllo Instabilità Carrelli\"（车体 / 转向架失稳监控）"
+  },
+  {
+    "input": "9 辆编排 BAC1(49)–BB1(52)–RH1(36)+2H–RB(餐 / 吧)–BA2(68)–BB2(69)–RA2(69)–BB2(69)–BAC2(66)（DE Wiki 手册）；二等 2+2 布局",
+    "expected": "9 辆编排 BAC1(49)–BB1(52)–RH1(36)+2H–RB(餐 / 吧)–BA2(68)–BB2(69)–RA2(69)–BB2(69)–BAC2(66)；二等 2+2 布局"
+  },
+  {
+    "input": "2 个无障碍座位",
+    "expected": "2 个无障碍座位"
+  },
+  {
+    "input": "餐车 / 吧台（RB）、空调、插座、广播、行李空间；运营商资料列出 3 号车婴儿护理台",
+    "expected": "餐车 / 吧台（RB）、空调、插座、广播、行李空间；运营商资料列出 3 号车婴儿护理台"
+  },
+  {
+    "input": "1993–1995",
+    "expected": "1993–1995"
+  },
+  {
+    "input": "9 辆固定编组（3 独立牵引单元）",
+    "expected": "9 辆固定编组（3 独立牵引单元）"
+  },
+  {
+    "input": "头车 27,650；中间车 26,900（IT Wiki）；列车总长 236,600（DE Wiki）",
+    "expected": "头车 27,650；中间车 26,900；列车总长 236,600"
+  },
+  {
+    "input": "451（德语资料空重；468 为运行质量，二者口径不同）",
+    "expected": "451（德语资料空重；468 为运行质量，二者口径不同）"
+  },
+  {
+    "input": "13.5（DE Wiki：\"Achslast auf 13,5 Tonnen begrenzt\"）",
+    "expected": "13.5"
+  },
+  {
+    "input": "小时 6600；持续 5880（意大利资料）；德语资料另记小时 6000",
+    "expected": "小时 6600；持续 5880（意大利资料）；德语资料另记小时 6000"
+  },
+  {
+    "input": "三相异步牵引电动机，GTO 逆变器（3 台，每台 2 MW）",
+    "expected": "三相异步牵引电动机，GTO 逆变器（3 台，每台 2 MW）"
+  },
+  {
+    "input": "3,000 V 直流 + 15 kV 16.7 Hz 交流（原始跨国制式）；希腊改装增加 25 kV 50 Hz 交流",
+    "expected": "3,000 V 直流 + 15 kV 16.7 Hz 交流（原始跨国制式）；希腊改装增加 25 kV 50 Hz 交流"
+  },
+  {
+    "input": "架空接触网 + 受电弓（原设计 4 个受电弓）",
+    "expected": "架空接触网 + 受电弓（原设计 4 个受电弓）"
+  },
+  {
+    "input": "12 台三相异步电动机（3 单元 × 4）；型号未找到",
+    "expected": "12 台三相异步电动机（3 单元 × 4）"
+  },
+  {
+    "input": "GTO 逆变器，每独立单元 1 台 2 MW（全列 3 台）",
+    "expected": "GTO 逆变器，每独立单元 1 台 2 MW（全列 3 台）"
+  },
+  {
+    "input": "475（151 一等 + 322 二等 + 2 无障碍，EN / IT Wiki）【来源冲突：DE Wiki 列 151+322=473】",
+    "expected": "475（151 一等 + 322 二等 + 2 无障碍，）"
+  },
+  {
+    "input": "9 辆：3 一等 + 1 餐车 + 5 二等（EN Wiki）；首列车厢编号 BAC001, BB201, RA501, RB401, BB251, BAH101, RA301, BB252, BAC051",
+    "expected": "9 辆：3 一等 + 1 餐车 + 5 二等；首列车厢编号 BAC001, BB201, RA501, RB401, BB251, BAH101, RA301, BB252, BAC051"
+  },
+  {
+    "input": "餐车 / 酒吧；资料列餐厅约 29 座",
+    "expected": "餐车 / 酒吧；资料列餐厅约 29 座"
+  },
+  {
+    "input": "1996–1997（意大利资料；其他资料含原型期）",
+    "expected": "1996–1997（意大利资料；其他资料含原型期）"
+  },
+  {
+    "input": "ETR 480 历史配置 480；ETR 485 现行运营商配置 489",
+    "expected": "ETR 480 历史配置 480；ETR 485 现行运营商配置 489"
+  },
+  {
+    "input": "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）",
+    "expected": "9 辆编组（3 组 UDT 动力单元，每组含 2 节动车）"
+  },
+  {
+    "input": "890（动轮；来源：it.wikipedia \"Diametro ruote motrici\"）",
+    "expected": "890（动轮）"
+  },
+  {
+    "input": "列车总长 236,600（236.6 m，en.wikipedia）；单节长度 未找到",
+    "expected": "列车总长 236,600"
+  },
+  {
+    "input": "409（en.wikipedia，ETR 480）",
+    "expected": "409"
+  },
+  {
+    "input": "最大 13.5（en.wikipedia \"max axle load\"）",
+    "expected": "最大 13.5"
+  },
+  {
+    "input": "5880（UIC 小时功率，意大利资料）；6000（英语资料，口径不同）",
+    "expected": "5880（UIC 小时功率，意大利资料）；6000（英语资料，口径不同）"
+  },
+  {
+    "input": "交—直—交（VVVF 逆变器 + 三相异步电机，具体型号未列）",
+    "expected": "交—直—交（VVVF 逆变器 + 三相异步电机）"
+  },
+  {
+    "input": "ETR 480 原 3 kV 直流；ETR 485 为 3 kV 直流 + 25 kV 50 Hz 交流（多电流制）",
+    "expected": "ETR 480 原 3 kV 直流；ETR 485 为 3 kV 直流 + 25 kV 50 Hz 交流（多电流制）"
+  },
+  {
+    "input": "受电弓（Pantograph）；ETR 485 加装辅助受电弓以兼容 25 kV",
+    "expected": "受电弓（Pantograph）；ETR 485 加装辅助受电弓以兼容 25 kV"
+  },
+  {
+    "input": "三相异步电机（asincrono trifase，it.wikipedia）；数量未找到（由 3 组 UDT 驱动，每组含若干电机）",
+    "expected": "三相异步电机"
+  },
+  {
+    "input": "一等、二等；含 2 个轮椅位；23 个餐车座位",
+    "expected": "一等、二等；含 2 个轮椅位；23 个餐车座位"
+  },
+  {
+    "input": "9 辆编组 = 3 一等 + 1 酒吧餐车 + 5 二等（两类配置相同）",
+    "expected": "9 辆编组 = 3 一等 + 1 酒吧餐车 + 5 二等（两类配置相同）"
+  },
+  {
+    "input": "2 个轮椅位",
+    "expected": "2 个轮椅位"
+  },
+  {
+    "input": "酒吧 / 餐车（bar-restaurant）",
+    "expected": "酒吧 / 餐车（bar-restaurant）"
+  },
+  {
+    "input": "1997–1998",
+    "expected": "1997–1998"
+  },
+  {
+    "input": "3 kV DC；双电压型另支持 25 kV 50 Hz AC；三电压型另支持 1.5 kV DC",
+    "expected": "3 kV DC；双电压型另支持 25 kV 50 Hz AC；三电压型另支持 1.5 kV DC"
+  },
+  {
+    "input": "2 机车 + 11 客车（推挽式）",
+    "expected": "2 机车 + 11 客车（推挽式）"
+  },
+  {
+    "input": "机车 Bo′Bo′（4 轴动力）；客车 2′2′（拖车）",
+    "expected": "机车 Bo′Bo′（4 轴动力）；客车 2′2′（拖车）"
+  },
+  {
+    "input": "机车 1,040",
+    "expected": "机车 1,040"
+  },
+  {
+    "input": "机车 20,565；客车 26,100；整列 327,600",
+    "expected": "机车 20,565；客车 26,100；整列 327,600"
+  },
+  {
+    "input": "机车 3,000；客车 2,845",
+    "expected": "机车 3,000；客车 2,845"
+  },
+  {
+    "input": "机车 4,000；客车 3,800",
+    "expected": "机车 4,000；客车 3,800"
+  },
+  {
+    "input": "362（2009 年诊断车 ETR.500 Y1）；原型车 317 / 321（1989 年）",
+    "expected": "362（2009 年诊断车 ETR.500 Y1）；原型车 317 / 321（1989 年）"
+  },
+  {
+    "input": "2 × 170 = 340（整列，原文称 \"Sforzo all'avviamento 2×170 kN\"）",
+    "expected": "2 × 170 = 340（整列，）"
+  },
+  {
+    "input": "RS4、SCMT；二代 ETCS（ERTMS）；ETR 500 F 增加 KVB、TVM 430",
+    "expected": "RS4、SCMT；二代 ETCS（ERTMS）；ETR 500 F 增加 KVB、TVM 430"
+  },
+  {
+    "input": "574（现行 4 级服务布局，Trenitalia 官网）；早期布局为 187（一等）+ 469（二等）= 656 人",
+    "expected": "574（现行 4 级服务布局，Trenitalia 官网）；早期布局为 187（一等）+ 469（二等）= 656 人"
+  },
+  {
+    "input": "Executive / Business / Premium / Standard（现行 4 级）；早期为一等、二等",
+    "expected": "Executive / Business / Premium / Standard（现行 4 级）；早期为一等、二等"
+  },
+  {
+    "input": "1 号车 Executive；2–4 号车 Business；5 号车 Business + Bistrò；6 号车 Premium；7–11 号车 Standard（来源：Trenitalia 官网）",
+    "expected": "1 号车 Executive；2–4 号车 Business；5 号车 Business + Bistrò；6 号车 Premium；7–11 号车 Standard"
+  },
+  {
+    "input": "FRECCIAbistrò 餐吧车（来源：Trenitalia 官网）；Wi-Fi / 娱乐等未找到明确来源故标注未找到",
+    "expected": "FRECCIAbistrò 餐吧车"
+  },
+  {
+    "input": "机车 4 轴；客车 4 轴",
+    "expected": "机车 4 轴；客车 4 轴"
+  },
+  {
+    "input": "432（2014 年政府技术评估所列配置）",
+    "expected": "432（2014 年政府技术评估所列配置）"
+  },
+  {
+    "input": "Business、Premium、Standard（现行运营商页面）",
+    "expected": "Business、Premium、Standard（现行运营商页面）"
+  },
+  {
+    "input": "7 辆编组（4 动 3 拖）",
+    "expected": "7 辆编组（4 动 3 拖）"
+  },
+  {
+    "input": "(1A)(A1)+(1A)(A1)+2′2′+2′2′+2′2′+(1A)(A1)+(1A)(A1)（it.wikipedia \"Rodiggio\"）",
+    "expected": "(1A)(A1)+(1A)(A1)+2′2′+2′2′+2′2′+(1A)(A1)+(1A)(A1)"
+  },
+  {
+    "input": "280（试验中达到，en.wikipedia \"280 km/h reached during test drives\"）",
+    "expected": "280"
+  },
+  {
+    "input": "5664（意大利资料持续功率）；平台资料另记 5500，口径未统一",
+    "expected": "5664（意大利资料持续功率）；平台资料另记 5500，口径未统一"
+  },
+  {
+    "input": "交—直—交（VVVF 逆变器 + 三相异步牵引电机）",
+    "expected": "交—直—交（VVVF 逆变器 + 三相异步牵引电机）"
+  },
+  {
+    "input": "3 kV 直流 及 25 kV 50 Hz 交流（双电流制，politensione e policorrente）",
+    "expected": "3 kV 直流 及 25 kV 50 Hz 交流（双电流制，politensione e policorrente）"
+  },
+  {
+    "input": "受电弓（Pantograph）",
+    "expected": "受电弓（Pantograph）"
+  },
+  {
+    "input": "三相异步 6 FJA 3257 A；单台 708 kW；不以总功率倒算并填入单节功率",
+    "expected": "三相异步 6 FJA 3257 A；单台 708 kW；不以总功率倒算并填入单节功率"
+  },
+  {
+    "input": "7 辆编组，第 3 节设酒吧 / 自助（bar / self service）",
+    "expected": "7 辆编组，第 3 节设酒吧 / 自助（bar / self service）"
+  },
+  {
+    "input": "2 个轮椅位（Business 区）",
+    "expected": "2 个轮椅位（Business 区）"
+  },
+  {
+    "input": "餐吧车、品牌化座席等级",
+    "expected": "餐吧车、品牌化座席等"
+  },
+  {
+    "input": "2006–2008",
+    "expected": "2006–2008"
+  },
+  {
+    "input": "402（SBB 现行 Astoro）；最多 430（Alstom 2017 配置）；390 为意大利二手资料历史配置",
+    "expected": "402（SBB 现行 Astoro）；最多 430（Alstom 2017 配置）；390 为意大利二手资料历史配置"
+  },
+  {
+    "input": "电制动；制动能量反馈接触网（SBB 第二批）",
+    "expected": "电制动；制动能量反馈接触网（SBB 第二批）"
+  },
+  {
+    "input": "ERTMS / Alstom Atlas（SBB 第二批）",
+    "expected": "ERTMS / Alstom Atlas（SBB 第二批）"
+  },
+  {
+    "input": "餐厅、家庭区、插座、WLAN、移动信号增强器、电子座位预订显示、自行车及行李存放空间（SBB 现行配置）",
+    "expected": "餐厅、家庭区、插座、WLAN、移动信号增强器、电子座位预订显示、自行车及行李存放空间（SBB 现行配置）"
+  },
+  {
+    "input": "优先座位、轮椅空间、无障碍卫生间；无低地板入口（SBB）",
+    "expected": "优先座位、轮椅空间、无障碍卫生间；无低地板入口（SBB）"
+  },
+  {
+    "input": "一等、二等（Trenitalia EuroCity）",
+    "expected": "一等、二等（Trenitalia EuroCity）"
+  },
+  {
+    "input": "交—直—交（VVVF + 三相异步电机）",
+    "expected": "交—直—交（VVVF + 三相异步电机）"
+  },
+  {
+    "input": "1.5 kV 直流、3 kV 直流、25 kV 50 Hz 交流、15 kV 16⅔ Hz 交流（四电流制，it.wikipedia Cisalpino）",
+    "expected": "1.5 kV 直流、3 kV 直流、25 kV 50 Hz 交流、15 kV 16⅔ Hz 交流"
+  },
+  {
+    "input": "asincrono trifase 6FJA 3257（三相异步电机，it.wikipedia）",
+    "expected": "asincrono trifase 6FJA 3257"
+  },
+  {
+    "input": "多国信号兼容（上述）",
+    "expected": "多国信号兼容（上述）"
+  },
+  {
+    "input": "7 辆编组，第 3 节设餐厅",
+    "expected": "7 辆编组，第 3 节设餐厅"
+  },
+  {
+    "input": "2006–2011（首批）",
+    "expected": "2006–2011（首批）"
+  },
+  {
+    "input": "7 辆固定编组",
+    "expected": "7 辆固定编组"
+  },
+  {
+    "input": "3 号车设 2 个轮椅席位",
+    "expected": "3 号车设 2 个轮椅席位"
+  },
+  {
+    "input": "再生制动（制造商说明，其他制动形式本次未核实）",
+    "expected": "再生制动（制造商说明，其他制动形式本次未核实）"
+  },
+  {
+    "input": "动力分散式牵引",
+    "expected": "动力分散式牵引"
+  }
+]

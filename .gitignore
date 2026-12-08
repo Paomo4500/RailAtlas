@@ -13,3 +13,6 @@ __pycache__/
 /ios/DerivedData/
 xcuserdata/
 *.xcuserstate
+
+/work/
+/ios/App/App/NativeData/

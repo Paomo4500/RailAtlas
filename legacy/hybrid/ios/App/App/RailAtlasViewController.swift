@@ -9,19 +9,32 @@ public class RailAtlasShellPlugin: CAPPlugin, CAPBridgedPlugin {
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "setState", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "setForms", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getLayout", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "beginTransition", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "endTransition", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "endTransition", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "completeBack", returnType: CAPPluginReturnPromise)
     ]
     weak var host: RailAtlasViewController?
     @objc func setState(_ call: CAPPluginCall) {
         DispatchQueue.main.async { [weak self] in
             self?.host?.tabHost?.updateShell(active: call.getString("active") ?? "home", hidden: call.getBool("hidden") ?? false)
-            call.resolve(["nativeGlass": true, "bottomSafe": self?.host?.view.window?.safeAreaInsets.bottom ?? 34])
+            self?.host?.updateRoute(route: call.getString("route") ?? "#/", previous: call.getString("previousRoute"), enabled: !(call.getBool("hidden") ?? false))
+            call.resolve(["nativeBack": true, "nativeGlass": true, "bottomSafe": self?.host?.view.window?.safeAreaInsets.bottom ?? 34])
         }
     }
     @objc func setForms(_ call: CAPPluginCall) {
         let forms = call.getArray("forms", JSObject.self) ?? []
-        DispatchQueue.main.async { [weak self] in self?.host?.updateForms(forms); call.resolve() }
+        let revision = call.getInt("revision") ?? -1
+        DispatchQueue.main.async { [weak self] in
+            let accepted = self?.host?.updateForms(forms, revision: revision) ?? false
+            call.resolve(["accepted": accepted])
+        }
+    }
+    @objc func getLayout(_ call: CAPPluginCall) {
+        DispatchQueue.main.async { [weak self] in
+            self?.host?.view.layoutIfNeeded()
+            call.resolve(["revision": self?.host?.layoutRevision ?? 0])
+        }
     }
     @objc func beginTransition(_ call: CAPPluginCall) {
         DispatchQueue.main.async { [weak self] in self?.host?.beginTransition(); call.resolve() }
@@ -31,6 +44,9 @@ public class RailAtlasShellPlugin: CAPPlugin, CAPBridgedPlugin {
             guard let host = self?.host else { call.resolve(); return }
             host.endTransition(kind: call.getString("kind") ?? "push") { call.resolve() }
         }
+    }
+    @objc func completeBack(_ call: CAPPluginCall) {
+        DispatchQueue.main.async { [weak self] in self?.host?.completeBack(); call.resolve() }
     }
     func event(_ name: String, _ data: JSObject) { notifyListeners(name, data: data) }
 }
@@ -100,13 +116,33 @@ class RailAtlasTabController: UITabBarController, UITabBarControllerDelegate {
     deinit { NotificationCenter.default.removeObserver(self) }
 }
 
-class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
+class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate, UIGestureRecognizerDelegate {
     let shell = RailAtlasShellPlugin()
     weak var tabHost: RailAtlasTabController?
+    private(set) var layoutRevision = 0
+    private var layoutSize: CGSize = .zero
+    private var layoutInsets: UIEdgeInsets = .zero
     private var controls: [String: UIView] = [:]
     private var frames: [String: CGRect] = [:]
     private var transitionSnapshot: UIView?
     private var animatingTransition = false
+    private var currentRoute = "#/"
+    private var previousRoute: String?
+    private var backEnabled = false
+    private var pageSnapshots: [String: UIView] = [:]
+    private var snapshotOrder: [String] = []
+    private var swipeCover: UIView?
+    private var swipeFront: UIView?
+    private var swipeBack: UIView?
+    private var swipeProgress: CGFloat = 0
+    private var swipeStartX: CGFloat = 0
+    private var initialSwipeDistance: CGFloat = 0
+    private lazy var edgePan: UIPanGestureRecognizer = {
+        let gesture = UIPanGestureRecognizer(target: self, action: #selector(handleEdgePan(_:)))
+        gesture.maximumNumberOfTouches = 1
+        gesture.delegate = self
+        return gesture
+    }()
     private func scrollOffset() -> CGFloat {
         guard let scroll = webView?.scrollView else { return 0 }
         return scroll.contentOffset.y + scroll.adjustedContentInset.top
@@ -125,7 +161,21 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
         webView?.scrollView.alwaysBounceHorizontal = false
         webView?.scrollView.isDirectionalLockEnabled = true
         webView?.scrollView.decelerationRate = .normal
+        tabHost?.view.addGestureRecognizer(edgePan)
         scrollObservation = webView?.scrollView.observe(\.contentOffset, options: [.new]) { [weak self] _, _ in self?.positionForms() }
+    }
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        guard view.bounds.size != layoutSize || view.safeAreaInsets != layoutInsets else { return }
+        layoutSize = view.bounds.size
+        layoutInsets = view.safeAreaInsets
+        layoutRevision += 1
+        if swipeCover != nil { completeBack() }
+        pageSnapshots.removeAll()
+        snapshotOrder.removeAll()
+        // A web measurement from the previous safe area must never appear in the new layout.
+        controls.values.forEach { $0.isHidden = true }
+        shell.event("layout", ["revision": layoutRevision])
     }
     private func glassSearch(id: String) -> UIView {
         let effect: UIVisualEffect
@@ -160,7 +210,9 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
         queryField = field
         return container
     }
-    func updateForms(_ forms: [JSObject]) {
+    @discardableResult
+    func updateForms(_ forms: [JSObject], revision: Int) -> Bool {
+        guard revision == layoutRevision else { return false }
         let valid = Set(forms.compactMap { $0["id"] as? String })
         for id in Array(controls.keys) where !valid.contains(id) {
             controls[id]?.endEditing(true)
@@ -214,6 +266,8 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
         }
         positionForms()
         if let snapshot = transitionSnapshot { tabHost?.view.bringSubviewToFront(snapshot) }
+        if let cover = swipeCover { tabHost?.view.bringSubviewToFront(cover) }
+        return true
     }
     private func positionForms() {
         guard !animatingTransition else { return }
@@ -232,10 +286,13 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
             control.frame = view.convert(frame, to: tabHost?.view)
         }
     }
-    func beginTransition() {
-        transitionSnapshot?.removeFromSuperview()
-        guard let root = tabHost?.view else { return }
-        root.endEditing(true)
+    func updateRoute(route: String, previous: String?, enabled: Bool) {
+        currentRoute = route
+        previousRoute = previous
+        backEnabled = enabled && previous != nil
+    }
+    private func capturePage() -> UIView? {
+        guard let root = tabHost?.view, let image = root.snapshotView(afterScreenUpdates: false) else { return nil }
         let snapshot = UIView(frame: root.bounds)
         snapshot.isUserInteractionEnabled = false
         snapshot.clipsToBounds = true
@@ -243,12 +300,105 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
         if let bar = tabHost?.tabBar, !bar.isHidden {
             snapshot.frame.size.height = bar.convert(bar.bounds, to: root).minY
         }
-        if let image = root.snapshotView(afterScreenUpdates: false) {
-            image.frame = root.bounds
-            snapshot.addSubview(image)
-        }
-        root.addSubview(snapshot)
+        image.frame = root.bounds
+        snapshot.addSubview(image)
+        return snapshot
+    }
+    private func cachePage(_ snapshot: UIView, route: String) {
+        pageSnapshots[route] = snapshot
+        snapshotOrder.removeAll { $0 == route }
+        snapshotOrder.append(route)
+        while snapshotOrder.count > 8 { pageSnapshots.removeValue(forKey: snapshotOrder.removeFirst()) }
+    }
+    func beginTransition() {
+        transitionSnapshot?.removeFromSuperview()
+        guard swipeCover == nil, let snapshot = capturePage() else { return }
+        tabHost?.view.endEditing(true)
+        cachePage(snapshot, route: currentRoute)
+        tabHost?.view.addSubview(snapshot)
         transitionSnapshot = snapshot
+    }
+    func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer) -> Bool {
+        // WebKit's touch-delivery recognizer must not suppress the native page pan.
+        return gestureRecognizer === edgePan || other === edgePan
+    }
+    func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        guard gestureRecognizer === edgePan, backEnabled, !animatingTransition, transitionSnapshot == nil, swipeCover == nil else { return false }
+        let velocity = edgePan.velocity(in: tabHost?.view)
+        let startX = edgePan.location(in: tabHost?.view).x - edgePan.translation(in: tabHost?.view).x
+        let allowed = startX <= 26 && velocity.x > abs(velocity.y) && tabHost?.tabBar.isHidden == false
+        if allowed {
+            swipeStartX = startX
+            initialSwipeDistance = edgePan.translation(in: tabHost?.view).x
+        }
+        return allowed
+    }
+    @objc private func handleEdgePan(_ gesture: UIPanGestureRecognizer) {
+        guard let root = tabHost?.view else { return }
+        switch gesture.state {
+        case .began:
+            guard let front = capturePage() else { return }
+            // Cold deep links may not have a cached page. Still move the entire outgoing page.
+            let back = previousRoute.flatMap { pageSnapshots[$0] } ?? UIView(frame: front.bounds)
+            back.alpha = 1
+            back.transform = .identity
+            let cover = UIView(frame: front.frame)
+            cover.clipsToBounds = true
+            cover.backgroundColor = .black
+            cover.addSubview(back)
+            cover.addSubview(front)
+            root.addSubview(cover)
+            swipeCover = cover; swipeFront = front; swipeBack = back
+            tabHost?.tabBar.isUserInteractionEnabled = false
+            front.layer.shadowColor = UIColor.black.cgColor
+            front.layer.shadowOpacity = 0.3
+            front.layer.shadowRadius = 12
+            front.layer.shadowPath = UIBezierPath(rect: front.bounds).cgPath
+            front.clipsToBounds = false
+            positionSwipe(progress: initialSwipeDistance / max(root.bounds.width, 1))
+            NSLog("RailAtlas native back: began")
+        case .changed:
+            positionSwipe(progress: (gesture.location(in: root).x - swipeStartX) / max(root.bounds.width, 1))
+        case .ended, .cancelled, .failed:
+            guard let cover = swipeCover else { return }
+            // UIPan can clear translation on touch-up; retain the last rendered progress.
+            let velocity = gesture.velocity(in: root).x
+            let distance = swipeProgress * root.bounds.width
+            let finish = gesture.state == .ended && velocity > -250 &&
+                (distance >= min(72, max(48, root.bounds.width * 0.16)) || (velocity > 650 && distance > 20))
+            let remaining = finish ? 1 - swipeProgress : swipeProgress
+            let duration = UIAccessibility.isReduceMotionEnabled ? 0.12 : min(0.34, max(0.16, Double(remaining) * 0.32))
+            UIView.animate(withDuration: duration, delay: 0, usingSpringWithDamping: 1,
+                           initialSpringVelocity: min(4, abs(velocity) / max(remaining * root.bounds.width, 1)),
+                           options: [.beginFromCurrentState, .allowUserInteraction]) {
+                self.positionSwipe(progress: finish ? 1 : 0)
+            } completion: { _ in
+                guard self.swipeCover === cover else { return }
+                if finish {
+                    // Keep the revealed page covering the old DOM until JS restores route, scroll and controls.
+                    self.shell.event("back", [:])
+                    NSLog("RailAtlas native back: committed")
+                } else {
+                    self.completeBack()
+                    NSLog("RailAtlas native back: cancelled")
+                }
+            }
+        default: break
+        }
+    }
+    private func positionSwipe(progress: CGFloat) {
+        swipeProgress = min(1, max(0, progress))
+        let width = swipeCover?.bounds.width ?? 0
+        swipeFront?.transform = CGAffineTransform(translationX: width * swipeProgress, y: 0)
+        swipeBack?.transform = CGAffineTransform(translationX: UIAccessibility.isReduceMotionEnabled ? 0 : -width * 0.22 * (1 - swipeProgress), y: 0)
+    }
+    func completeBack() {
+        swipeCover?.removeFromSuperview()
+        swipeBack?.removeFromSuperview()
+        swipeBack?.transform = .identity
+        swipeFront = nil; swipeBack = nil; swipeCover = nil
+        tabHost?.tabBar.isUserInteractionEnabled = true
+        positionForms()
     }
     func endTransition(kind: String, completion: @escaping () -> Void) {
         let old = transitionSnapshot
@@ -269,6 +419,8 @@ class RailAtlasViewController: CAPBridgeViewController, UITextFieldDelegate {
             if !reduce { old?.transform = back ? CGAffineTransform(translationX: 100, y: 0) : push ? CGAffineTransform(scaleX: 0.98, y: 0.98) : .identity }
         } completion: { _ in
             old?.removeFromSuperview()
+            old?.transform = .identity
+            old?.alpha = 1
             self.animatingTransition = false
             self.positionForms()
             completion()

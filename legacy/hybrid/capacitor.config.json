@@ -6,7 +6,7 @@
   "plugins": {
     "CapacitorUpdater": {
       "autoUpdate": false,
-      "version": "native-5",
+      "version": "native-7",
       "appReadyTimeout": 30000,
       "responseTimeout": 30,
       "autoDeleteFailed": false,

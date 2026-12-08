@@ -1,1 +1,1 @@
-CAPACITOR_DEBUG = true
+// Native iOS Debug configuration. No web runtime.

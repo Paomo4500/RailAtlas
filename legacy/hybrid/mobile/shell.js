@@ -24,10 +24,12 @@ export function installMobileShell() {
   back.setAttribute('aria-label', '返回上一页');
   back.innerHTML = icon('back') + '<span>返回</span>';
   document.body.append(back, bar);
+  let nativeBack = false;
   let applying = false, busy = false, native = false, suppressClickUntil = 0, touch, preview;
   let nativeState = '';
   const overlayOpen = () => !!document.querySelector('.lightbox:not([hidden])');
   function remember() {
+    if (nativeBack) return; // Native navigation caches composited pages, including the back button.
     const main = document.getElementById('main');
     if (!main) return;
     const copy = main.cloneNode(true);
@@ -38,12 +40,15 @@ export function installMobileShell() {
     previews.set(navigation.state().route, { copy, scroll: window.scrollY });
     if (previews.size > 24) previews.delete(previews.keys().next().value);
   }
+  let layoutRevision = -1;
   let formsPending = false, formsTask = Promise.resolve();
   function syncForms() {
     if (!native || formsPending) return formsTask;
     formsPending = true;
-    formsTask = new Promise(resolve => requestAnimationFrame(() => {
+    formsTask = new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(async () => {
+      // Wait for WebKit to apply a native viewport/safe-area change before measuring.
       formsPending = false;
+      const revision = layoutRevision;
       const suggestions = document.getElementById('search-suggestions');
       const suggesting = suggestions && !suggestions.hidden;
       const forms = [];
@@ -66,8 +71,16 @@ export function installMobileShell() {
           forms.push({id:'compareQuery',rect:{x:rect.x,y:rect.y + window.scrollY,width:rect.width,height:rect.height},value:compareSearch.querySelector('input').value,placeholder:'添加对比车型'});
         }
       }
-      NativeShell.setForms({forms}).catch(console.error).finally(resolve);
-    }));
+      try {
+        const result = await NativeShell.setForms({forms, revision});
+        if (!result.accepted) {
+          layoutRevision = (await NativeShell.getLayout()).revision;
+          syncForms();
+        }
+      } catch (error) { console.error(error); }
+      finally { resolve(); }
+    })));
+
     return formsTask;
   }
   function sync() {
@@ -82,9 +95,9 @@ export function installMobileShell() {
     bar.hidden = overlayOpen() || native;
     if (native) {
       syncForms();
-      const payload = { active: state.active, hidden: overlayOpen() || document.body.classList.contains('native-keyboard') };
+      const payload = { active: state.active, route: state.route, previousRoute: navigation.previous()?.route, hidden: overlayOpen() || document.body.classList.contains('native-keyboard') };
       const key = JSON.stringify(payload);
-      if (key !== nativeState) { nativeState = key; NativeShell.setState(payload).then(result => { document.documentElement.style.setProperty('--device-bottom', `${result.bottomSafe}px`); }).catch(console.error); }
+      if (key !== nativeState) { nativeState = key; NativeShell.setState(payload).then(result => { nativeBack = !!result.nativeBack; document.documentElement.style.setProperty('--device-bottom', `${result.bottomSafe}px`); }).catch(console.error); }
     }
   }
   function apply(state, animate = true) {
@@ -146,6 +159,9 @@ export function installMobileShell() {
     requestAnimationFrame(() => requestAnimationFrame(syncForms));
   }, true);
   new MutationObserver(sync).observe(app, { childList: true });
+  // Safe-area padding and decoded content can move anchors without a window resize.
+  new ResizeObserver(() => syncForms()).observe(app);
+  new ResizeObserver(() => syncForms()).observe(document.body);
   document.addEventListener('click', () => requestAnimationFrame(sync));
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') requestAnimationFrame(sync);
@@ -162,7 +178,7 @@ export function installMobileShell() {
   document.addEventListener('focusout', () => setTimeout(keyboard, 100));
   function removePreview() {
     preview?.remove(); preview = null; touch = null;
-    app.style.transition = ''; app.style.transform = ''; app.style.willChange = '';
+    for (const node of [app, back]) { node.style.transition = ''; node.style.transform = ''; node.style.willChange = ''; }
     document.body.classList.remove('native-swiping');
     syncForms(); // The gesture transform is gone; remeasure native controls in their real position.
   }
@@ -177,12 +193,12 @@ export function installMobileShell() {
     content.style.transform = `translateY(${-previous.scroll}px)`;
     preview.append(content); document.body.append(preview);
     document.body.classList.add('native-swiping');
-    app.style.willChange = 'transform';
+    app.style.willChange = back.style.willChange = 'transform';
     return true;
   }
   document.addEventListener('touchstart', e => {
     const t = e.touches[0];
-    if (busy || e.touches.length !== 1 || !navigation.state().canBack || t.clientX > 26 || overlayOpen() || e.target.closest('input,textarea,select,.variant-tabs,.comparison-scroll,.gallery,.hero-thumbs,.native-tabs')) return;
+    if (nativeBack || busy || e.touches.length !== 1 || !navigation.state().canBack || t.clientX > 26 || overlayOpen() || e.target.closest('input,textarea,select,.variant-tabs,.comparison-scroll,.gallery,.hero-thumbs,.native-tabs')) return;
     touch = { x: t.clientX, y: t.clientY, time: performance.now(), dx: 0, dy: 0, tracking: false };
   }, { passive: true });
   document.addEventListener('touchmove', e => {
@@ -197,7 +213,7 @@ export function installMobileShell() {
     if (touch.tracking) {
       e.preventDefault();
       const x = Math.max(0, Math.min(innerWidth, touch.dx));
-      app.style.transform = `translate3d(${x}px,0,0)`;
+      app.style.transform = back.style.transform = `translate3d(${x}px,0,0)`;
       preview.style.transform = reduced.matches ? 'none' : `translate3d(${-innerWidth * .2 + x * .2}px,0,0)`;
     }
   }, { passive: false });
@@ -206,8 +222,8 @@ export function installMobileShell() {
     const completed = !cancel && isBackSwipe({ startX: touch.x, dx: touch.dx, dy: touch.dy, duration: performance.now() - touch.time, width: innerWidth });
     busy = true; suppressClickUntil = performance.now() + 400;
     const duration = reduced.matches ? 0 : 220;
-    app.style.transition = `transform ${duration}ms cubic-bezier(.2,.7,.2,1)`;
-    app.style.transform = `translate3d(${completed ? innerWidth : 0}px,0,0)`;
+    app.style.transition = back.style.transition = `transform ${duration}ms cubic-bezier(.2,.7,.2,1)`;
+    app.style.transform = back.style.transform = `translate3d(${completed ? innerWidth : 0}px,0,0)`;
     if (preview) { preview.style.transition = app.style.transition; preview.style.transform = `translate3d(${completed ? 0 : -innerWidth * .2}px,0,0)`; }
     await new Promise(resolve => setTimeout(resolve, duration));
     if (completed) {
@@ -222,6 +238,23 @@ export function installMobileShell() {
   sync();
   if (Capacitor.isNativePlatform() && Capacitor.isPluginAvailable('RailAtlasShell')) {
     Promise.all([
+      NativeShell.addListener('back', async () => {
+        busy = true;
+        suppressClickUntil = performance.now() + 400;
+        try {
+          apply(navigation.back(window.scrollY), false);
+          await nextFrame();
+          await nextFrame();
+          await syncForms();
+          // Give WebKit a paint after scroll restoration before releasing the native cover.
+          await nextFrame();
+        } catch (error) { console.error('Interactive back failed', error); }
+        finally { await NativeShell.completeBack(); busy = false; }
+      }),
+      NativeShell.addListener('layout', event => {
+        layoutRevision = event.revision;
+        syncForms();
+      }),
       NativeShell.addListener('select', event => select(event.id)),
       NativeShell.addListener('form', event => {
         if (event.id === 'query' || event.id === 'compareQuery') {
@@ -236,7 +269,8 @@ export function installMobileShell() {
         }
         syncForms();
       })
-    ]).then(() => {
+    ]).then(async () => {
+      layoutRevision = (await NativeShell.getLayout()).revision;
       native = true; document.documentElement.classList.add('native-system-glass', 'native-system-controls'); sync();
     }).catch(console.error);
   }
